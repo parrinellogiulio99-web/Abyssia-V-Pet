@@ -6,8 +6,24 @@ Generato da `tools/edizione/revisione_lb2.py`. Ogni riga è un'operazione verifi
 |---|---|---|---|---|
 | Refuso | 05_Capitolo_IX_PWR_Definizioni.md | 1 | nelil catalogo | nel catalogo |
 | Refuso | 05_Capitolo_IX_PWR_Definizioni.md | 1 | dalil catalogo | dal catalogo |
+| Refuso | 05_Capitolo_IX_PWR_Definizioni.md | 4 | Negozziatore | Negoziatore |
+| Refuso | 01_Capitoli_I-IV_Motore_Pilastri_Creazione_Macro.md | 1 | Negozziatore | Negoziatore |
 | Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | Q3 1 8 m | Q3 18 m |
 | Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | Q3 3 6 m | Q3 36 m |
+| Refuso | 05_Capitolo_IX_PWR_Definizioni.md | 1 | catalogo qualitativa di IX.10.10 | catalogo qualitativo di IX.10.10 |
+| Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | Portavoce interponde un diaframma | Portavoce interpone un diaframma |
+| Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | Ccomune comprende soltanto | C_comune comprende soltanto |
+| Refuso | 03_Capitolo_VII_Magia.md | 8 | usa la udito effettiva | usa l’udito effettivo |
+| Refuso | 03_Capitolo_VII_Magia.md | 8 | la udito personale è sostituita | l’udito personale è sostituito |
+| Refuso | 03_Capitolo_VII_Magia.md | 53 | 1 AP complessivi | 1 AP complessivo |
+| Refuso | 03_Capitolo_VII_Magia.md | 39 | 1 AP totali | 1 AP totale |
+| Refuso | 03_Capitolo_VII_Magia.md | 72 | ;. \\| Limiti | . \\| Limiti |
+| Refuso | 04_Capitolo_VIII_Equipaggiamento.md | 1 | P Caldo 0 ; nessuna PA | P Caldo 0; nessuna PA |
+| Refuso | 05_Capitolo_IX_PWR_Definizioni.md | 1 | nel Capitolo V . Ogni | nel Capitolo V. Ogni |
+| Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | La PA nativa: ; si applica soltanto agli eventi che ammettono PA; ; non concede automaticamente Parata; ; non autorizza una seconda protezione non riportata nel | La PA nativa: si applica soltanto agli eventi che ammettono PA; non concede automaticamente Parata; non autorizza una seconda protezione non riportata nella sch |
+| Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | stesso ID: ; non si somma; ; non amplia la parte del corpo interessata; ; non prolunga la durata; ; non sposta la scadenza. | stesso ID: non si somma; non amplia la parte del corpo interessata; non prolunga la durata; non sposta la scadenza. |
+| Refuso | 07_Capitoli_XI-XV_Guida_Bestiario_Faglie_Condizioni_Schede.md | 1 | vengono sospesi: ; Fame; ; Sete; ; accumulo di Fatica; ; Veglia; ; esposizione termica del corpo; ; consumo della riserva d’apnea; ; pulsazioni residue di Emorr | vengono sospesi: Fame; Sete; accumulo di Fatica; Veglia; esposizione termica del corpo; consumo della riserva d’apnea; pulsazioni residue di Emorragia; pulsazio |
+| Refuso | 02_Capitoli_V-VI_Talenti_Combattimento.md | 1 | PWR: si applicano IX e IX e VI.15.6 | PWR: si applicano IX.3, IX.12 e VI.15.6 |
 | E1-01 spareggio | 01_Capitoli_I-IV_Motore_Pilastri_Creazione_Macro.md | 1 | Se anche i margini sono pari, prevale R più basso. | Se anche i margini sono pari, prevale il Target Finale più alto; se anche i Target sono pari, si ha stallo. |
 | E1-10 | 05_Capitolo_IX_PWR_Definizioni.md | 1 | si consideri PNG-N01 Custode di VI.16.7 | si consideri PNG-N02 Custode degli accessi di VI.16.7 |
 | E1-15 | 06_Capitolo_X_Sopravvivenza.md | 1 | Il modello compilabile APP-K-024 appartiene alle appendici operative | I moduli compilabili A16–A19 appartengono alle appendici operative |

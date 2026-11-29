@@ -1310,7 +1310,7 @@ G = somma dei contributi pertinenti dei PG + A
 
 A = Σ(p_a per a ∈ 𝒜) + C_comune
 
-pᵢ è il contributo pertinente di ciascun PG. 𝒜 comprende gli alleati autonomi realmente disponibili. Ccomune comprende soltanto i contributi comuni non già attribuiti alle schede incluse.
+pᵢ è il contributo pertinente di ciascun PG. 𝒜 comprende gli alleati autonomi realmente disponibili. C_comune comprende soltanto i contributi comuni non già attribuiti alle schede incluse.
 
 Le configurazioni con presenze controllate sono comprese nelle schede dei rispettivi controllori. Non formano ulteriori addendi autonomi.
 
@@ -1576,7 +1576,7 @@ Le creature e gli avversari utilizzano le normali procedure di Attacco, Difesa e
 
 Per ogni singolo evento di danno fisico si determina anzitutto la PA effettivamente disponibile contro la PEN dell'attacco: PA efficace = max(0, PA − PEN) L'armatura può assorbire al massimo metà del danno lordo prodotto da quell'evento, con arrotondamento per difetto: Assorbimento PA = min(PA efficace, floor(Danno lordo / 2)) Il danno rimasto dopo la protezione è quindi: Danno dopo PA = max(0, Danno lordo − Assorbimento PA) La riduzione viene applicata evento per evento. Non si determina prima il danno medio per poi applicarvi PA e arrotondamenti. Un danno lordo positivo non può essere annullato integralmente dalla sola PA quando il limite del 50% impedisce di assorbirne l'intero valore.
 
-Dopo la PA vengono applicati, nell'ordine previsto dai rispettivi record, eventuali rapporti elementali, Resistenze, Vulnerabilità, Immunità o mitigazioni specifiche fino a ottenere il danno netto finale. PA nativa Quando una creatura possiede PA nativa, il valore rappresenta una protezione fisica del corpo che copre le cinque zone corporee rilevanti. Non possiede IP separati salvo diversa indicazione e non implica l'esistenza di un'armatura equipaggiata aggiuntiva. La PA nativa: ; si applica soltanto agli eventi che ammettono PA; ; non concede automaticamente Parata; ; non autorizza una seconda protezione non riportata nella scheda; ; non modifica gli effetti che dichiarano espressamente di ignorare o non utilizzare PA. Danni diretti, effetti magici e capacità speciali seguono sempre il proprio record.
+Dopo la PA vengono applicati, nell'ordine previsto dai rispettivi record, eventuali rapporti elementali, Resistenze, Vulnerabilità, Immunità o mitigazioni specifiche fino a ottenere il danno netto finale. PA nativa Quando una creatura possiede PA nativa, il valore rappresenta una protezione fisica del corpo che copre le cinque zone corporee rilevanti. Non possiede IP separati salvo diversa indicazione e non implica l'esistenza di un'armatura equipaggiata aggiuntiva. La PA nativa: si applica soltanto agli eventi che ammettono PA; non concede automaticamente Parata; non autorizza una seconda protezione non riportata nella scheda; non modifica gli effetti che dichiarano espressamente di ignorare o non utilizzare PA. Danni diretti, effetti magici e capacità speciali seguono sempre il proprio record.
 
 Resistenze, Vulnerabilità e Immunità L'aspetto o il tema di una creatura non attribuiscono automaticamente proprietà elementali. Una creatura descritta come minerale, infuocata, oscura, glaciale o anomala mantiene un rapporto neutro con una fonte di danno finché la propria scheda non dichiara espressamente una Resistenza, Vulnerabilità o Immunità. Lo stesso principio vale per le Condizioni. Una capacità nativa che concede immunità a una Condizione specifica protegge soltanto da quella Condizione e nella misura espressamente dichiarata. Non produce immunità generiche a PF, PS, AP, magia o altre fonti.
 
@@ -2336,7 +2336,7 @@ Tattica: Portavoce interferisce, custode blocca il transito, emittente tiene una
 
 **OST-MB10-M04 — Inseguitore** \| Ruolo descrittivo: Striker / Infiltrato \| GDR: DPS; Tank \| Pilastri: 16/18/16/17/17/18/17/16/18 \| Bonus nativi: +10 PF, +2 AP \| Parametri: PF 34 · PS 21 · PM 13 · AP 11 · Ini 18 · Mov 10 m · Vs 9 km/h · Visione 19 m · PP 17 · SPELL 8 · Carico 79 kg. \| Macro: M-5 16; M-31 18; M-14 17; M-39 17; M-3 17; M-30 18. \| Attacco/Difesa: M-5 16 · 2 AP · 3D6 Contundente · PEN 1 · portata 1 m · PA nativa 3 · Schivata M-31 18, 1 AP. \| Facoltà: nessuna ulteriore \| PWR: noto 574 + nativo 33 = I 607; E 0; totale 607
 
-Tattica: Portavoce interponde un diaframma; gli altri mantengono posizioni reali senza fondere PF o AP. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il contenitore nella camera isolata, lasciare entrare tutti i custodi e chiudere la camera. Scarto unico: CMP-STR-01 ×6.
+Tattica: Portavoce interpone un diaframma; gli altri mantengono posizioni reali senza fondere PF o AP. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il contenitore nella camera isolata, lasciare entrare tutti i custodi e chiudere la camera. Scarto unico: CMP-STR-01 ×6.
 
 ## XII.14.6 Dieci Boss
 
@@ -3496,7 +3496,7 @@ Le fonti che possiedono un ordine espresso lo mantengono; in assenza di una rego
 
 ## XIV.2.4 Finestra refrattaria dei nuovi effetti acuti
 
-Le Condizioni acute di Accecato, Assordato, Sonno imposto, Frenesia, Atassia, Pietrificazione e Congelamento localizzato hanno una durata massima ordinaria di 18 secondi. La Paralisi ordinaria ha invece una durata massima di 6 secondi. Finché uno di questi stati è già attivo, una nuova applicazione dello stesso ID: ; non si somma; ; non amplia la parte del corpo interessata; ; non prolunga la durata; ; non sposta la scadenza. Quando la Condizione termina, il soggetto entra in una finestra refrattaria di 6 secondi durante la quale ignora nuove applicazioni acute dello stesso ID, indipendentemente dalla fonte che tenta di produrle. La finestra refrattaria si applica anche quando la Condizione è stata rimossa prima della propria scadenza naturale. Questa regola non si applica a sonno volontario, Non vedente, vincoli materiali, Bruciatura o COND-001–022.
+Le Condizioni acute di Accecato, Assordato, Sonno imposto, Frenesia, Atassia, Pietrificazione e Congelamento localizzato hanno una durata massima ordinaria di 18 secondi. La Paralisi ordinaria ha invece una durata massima di 6 secondi. Finché uno di questi stati è già attivo, una nuova applicazione dello stesso ID: non si somma; non amplia la parte del corpo interessata; non prolunga la durata; non sposta la scadenza. Quando la Condizione termina, il soggetto entra in una finestra refrattaria di 6 secondi durante la quale ignora nuove applicazioni acute dello stesso ID, indipendentemente dalla fonte che tenta di produrle. La finestra refrattaria si applica anche quando la Condizione è stata rimossa prima della propria scadenza naturale. Questa regola non si applica a sonno volontario, Non vedente, vincoli materiali, Bruciatura o COND-001–022.
 
 Non modifica inoltre le immunità temporanee già previste per Stordimento e Paura. Una variante persistente, più grave o capace di superare questi limiti richiede un record autonomo che definisca espressamente durata, risposta, misura e condizioni di rimozione.
 
@@ -3662,7 +3662,7 @@ Quando il soggetto si trova già a 15 PC, ogni ulteriore PC che dovrebbe essere 
 
 Pietrificato — COND-029. Il corpo viene temporaneamente trasformato in una forma minerale immobile. Durante Pietrificato la coscienza operativa è sospesa. Il soggetto non può compiere azioni volontarie, muoversi, vocalizzare, Parare o Schivare. Pietrificato non equivale a Morte e non conclude una eventuale Instabilità già presente. Il profilo ordinario dura al massimo 18 secondi e conserva invariati: PF · PS · PM · Pilastri · CAP · massa corporea · dotazione La trasformazione non concede PA aggiuntiva, immunità, affinità Terra, Integrità supplementare o altre proprietà minerali non dichiarate. Il danno che può legalmente colpire il corpo continua a essere applicato ai PF utilizzando soltanto le protezioni realmente presenti. Gli oggetti trasportati non vengono trasformati insieme al corpo e la forma pietrificata non può essere trattata come materiale recuperabile o vendibile.
 
-Sospensione biologica Durante Pietrificato vengono sospesi: ; Fame; ; Sete; ; accumulo di Fatica; ; Veglia; ; esposizione termica del corpo; ; consumo della riserva d’apnea; ; pulsazioni residue di Emorragia; ; pulsazioni di VEN-ORD-01; ; pulsazioni di Bruciatura; ; recuperi naturali; ; maturazione del sonno utile. I valori già acquisiti non vengono cancellati. La riserva d’apnea non viene consumata durante la trasformazione, ma non viene nemmeno ricaricata. Per le pulsazioni fisiologiche sospese si conserva il tempo mancante alla prossima scadenza. Quando Pietrificato termina, tutti questi contatori riprendono dai valori e dai residui conservati. Le scadenze sospese vengono quindi rinviate della durata effettiva della Pietrificazione. La respirazione viene verificata nella posizione in cui il soggetto si trova al termine dello stato. Non viene concessa una nuova riserva d’apnea gratuita.
+Sospensione biologica Durante Pietrificato vengono sospesi: Fame; Sete; accumulo di Fatica; Veglia; esposizione termica del corpo; consumo della riserva d’apnea; pulsazioni residue di Emorragia; pulsazioni di VEN-ORD-01; pulsazioni di Bruciatura; recuperi naturali; maturazione del sonno utile. I valori già acquisiti non vengono cancellati. La riserva d’apnea non viene consumata durante la trasformazione, ma non viene nemmeno ricaricata. Per le pulsazioni fisiologiche sospese si conserva il tempo mancante alla prossima scadenza. Quando Pietrificato termina, tutti questi contatori riprendono dai valori e dai residui conservati. Le scadenze sospese vengono quindi rinviate della durata effettiva della Pietrificazione. La respirazione viene verificata nella posizione in cui il soggetto si trova al termine dello stato. Non viene concessa una nuova riserva d’apnea gratuita.
 
 Le finestre alimentari e idriche riprendono dal proprio tempo biologico residuo. Non vengono invece sospesi: Instabilità · PC · durata di magie ed evocazioni · Orologio del Dossier · eventi esterni Questi continuano a seguire il calendario comune. Altri veleni vengono sospesi soltanto quando il loro record dichiara espressamente la compatibilità con Pietrificato. Pietrificazione, trauma e Morte Pietrificato non stabilizza un soggetto a 0 PF. Le scadenze dell’Instabilità continuano normalmente e un nuovo trauma compatibile subito a 0 PF produce le proprie conseguenze. Se il soggetto muore durante la Pietrificazione, il termine della trasformazione ripristina la forma ordinaria del corpo, non la vita. Pietrificato non può quindi essere utilizzato come procedura di stabilizzazione o cura se una capacità non lo dichiara espressamente.
 
@@ -4772,7 +4772,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 ## XVI.2.1 Prove e combattimento
 
-**Spareggio delle contrapposte (I.3.3).** A parità di categoria e di Margine prevale il Target Finale più alto; a parità anche di Target si ha stallo. In Attacco contro Difesa lo stallo favorisce il Difensore (VI.4.3). La matrice VI.15.1 aggiornata è in XVI.7.
+**Spareggio delle contrapposte (I.3.3).** A parità di categoria e di Margine prevale il Target Finale più alto; a parità anche di Target si ha stallo. In Attacco contro Difesa lo stallo favorisce il Difensore (VI.4.3). La matrice VI.15.1 aggiornata è in XVI.8.
 
 **Parità d'Iniziativa (VI.1.2).** Agisce prima chi ha COO più alta, poi COG più alta. Se la parità persiste, un tiro di 1D6 per ciascuno, ripetuto finché serve, fissa l'ordine una volta per tutto lo scontro.
 
@@ -4871,6 +4871,7 @@ XVI.3.6 **Passivi con effetto equivalente (V.4).** I Talenti passivi di fonti di
 XVI.3.7 **Preparazioni attive (V.7).** In tutti i gruppi di famiglie un personaggio mantiene al massimo una preparazione B e una C attive per linea.
 
 XVI.3.8 **Definizioni GDR (III.2.3, IX.10.10).** «Demolitore» è un qualificatore e non occupa posizioni: la coppia «Bruiser / Demolitore» occupa le 2 posizioni di Bruiser. Entrano nel catalogo IX.10.10 tre nuove definizioni:
+
 - **Supporto Tecnico**: sostiene il gruppo con riparazioni, strumenti, dispositivi e interfacce;
 - **Supporto Tattico**: coordina posizioni, tempi e risorse del gruppo durante l'azione;
 - **Analista dell'Anomalo**: studia e classifica fenomeni, entità e tracce anomale.
@@ -4890,6 +4891,7 @@ XVI.4.3 **Allineamento della Tecnologia Aliena.** I Sub-Incantesimi di Impulso d
 XVI.4.4 **Artigli di risonanza.** Il danno di ogni Grado aumenta di 1 (Grado I: 2 Tagliente), così da non essere mai inferiore al colpo a mani nude REF-NU.
 
 XVI.4.5 **Gradi con miglioramento.** Ogni Grado migliora il precedente:
+
 - Velo dei sensi V: −3 a M-14;
 - Memoria V: effetto di 10 minuti;
 - Decantazione VI: −3 PC;
@@ -4899,11 +4901,14 @@ XVI.4.6 **Contromisure estese.** Cerchio di avversione protegge da tutte le evoc
 
 XVI.4.7 **Cadenza dei Gradi alti.** I Gradi VIII restano colpi decisivi: circa un lancio per riserva piena.
 
+XVI.4.8 **PM e carriera magica.** Ogni livello di Lancio posseduto aggiunge +1 al Massimo dei PM, fino a +8, entro il tetto totale di 25 (II.2.6). Effetto verificato: il lanciatore offensivo ottiene circa il 78% del danno marziale per scontro alla creazione, il 50% a metà carriera, il 59% ai Gradi avanzati e il 53% al vertice. A questo si aggiungono gittata, aree, assenza di Parata e controllo.
+
 # XVI.5 PWR, IPC e difficoltà degli incontri
 
 XVI.5.1 **Ruolo del PWR.** Il PWR misura lo sviluppo: progressione, fasce, quote e Definizioni GDR. Il contributo di Pilastri e Macro diventa continuo: c(Pilastro) = 3 × valore e c(Macro posseduta) = valore, per ogni valore da 1 in su. Scompare il salto a 7; i personaggi creati secondo il Capitolo III non cambiano.
 
 XVI.5.2 **Indice di Pressione di Combattimento (IPC).** Misura la minaccia in combattimento. Per ogni unità si calcolano due termini rispetto al Combattente di riferimento R (Attacco 10, Schivata 10, PA 1, danno 1D6 PEN 0 a 1 AP, PF 10, AP 2).
+
 - **Offesa relativa**: danno netto atteso per round dell'unità contro R, diviso per quello di R contro R.
 - **Tenuta relativa**: round che R impiega ad abbattere l'unità, divisi per quelli che impiega ad abbattere un altro R.
 
@@ -4935,7 +4940,52 @@ XVI.6.4 **Difficoltà di fabbricazione (VIII.9).** Target della prova di fabbric
 
 XVI.6.5 **Gate di LAV-TRA.** Le lavorazioni di trasferimento non hanno Gate di fabbricazione («—»).
 
-# XVI.7 Matrice VI.15.1 aggiornata
+XVI.6.6 **Arma base nei kit (VIII.5).** I kit degli archetipi che non contenevano armi ricevono un'arma comune, pagata con i Crediti residui:
+
+- Pistola compatta WC-F01-9 con un lotto di 10 cartucce AMM-003 (52 Cr): BO-03, BO-04, BO-05, BO-06, BO-07, BO-12, BO-15, BO-16, BO-19, BO-20, BO-21, BO-23;
+- Randello WM-01 (4 Cr): BO-08, BO-09, BO-10, BO-17, BO-18, BO-22, BO-24.
+
+I Crediti residui stampati in III.2.2 si riducono del costo dell'arma; masse e Carico restano entro i limiti. L'arma si usa con le Macro dell'archetipo o, in mancanza, con l'uso generale di XVI.6.7.
+
+XVI.6.7 **Uso generale delle armi semplici (IV.1.3).** Senza la Macro pertinente, chiunque usa le armi semplici (randello WM-01, coltello WM-02, pistole compatte CAT-F01, balestre leggere CAT-D07) con Target Base 8 invece di 6, entro il CAP. Le altre armi seguono l'uso generale ordinario. Effetto: il personaggio non addestrato colpisce circa una volta su quattro, contro più di due su tre di un combattente addestrato.
+
+# XVI.7 Ranghi di minaccia e scontri epici
+
+XVI.7.1 **Ranghi.** Ogni creatura o PNG del Bestiario si può schierare a quattro ranghi: Base, Veterano, Élite, Leggendario. Ogni rango sopra Base aggiunge:
+
+- +2 al Target d'attacco e alle Difese (Schivata, Parata);
+- PF × 1,5, arrotondati per difetto;
+- +2 al danno lordo di ogni attacco;
+- +1 AP, fino a 15.
+
+Facoltà, PA nativa e PEN restano invariate. Il rango si annota accanto all'ID (es. OST-B03 Élite).
+
+XVI.7.2 **Effetto sull'IPC.** In mediana sul Bestiario ogni rango moltiplica l'IPC per circa 2,9 (Veterano), 6,1 (Élite) e 10,3 (Leggendario). I PF dei ranghi possono superare il tetto di 60: è una regola speciale dei ranghi. Il premio d'incontro usa il Grado IPC effettivo, come in XVI.5.5.
+
+XVI.7.3 **Rango consigliato.** Grado d'incontro della tipologia mediana di ogni classe per 4 PG tipici del Grado indicato. I PG di riferimento sono senza Talenti né incantesimi; i gruppi reali sono più forti, quindi conviene salire di un rango in caso di dubbio.
+
+| Grado PG | Classe | Base | Veterano | Élite | Leggendario |
+|---|---|---|---|---|---|
+| I | Singolo | 1 | 4 | 14 | 16 |
+| I | Gruppo | 4 | 16 | 16 | 16 |
+| XII | Singolo | 1 | 1 | 2 | 5 |
+| XII | Gruppo | 1 | 3 | 16 | 16 |
+| XII | Mini Boss | 2 | 6 | 11 | 16 |
+| XII | Boss | 6 | 12 | 16 | 16 |
+| XXV | Gruppo | 1 | 1 | 8 | 16 |
+| XXV | Mini Boss | 1 | 2 | 4 | 7 |
+| XXV | Boss | 2 | 5 | 8 | 13 |
+| XXXIII | Gruppo | 1 | 1 | 5 | 11 |
+| XXXIII | Mini Boss | 1 | 1 | 2 | 4 |
+| XXXIII | Boss | 1 | 3 | 5 | 8 |
+
+Ai Gradi PG più alti la sfida si costruisce combinando più tipologie nello stesso incontro: l'IPC dello schieramento è (somma delle offese) × (somma delle tenute), quindi due Boss valgono circa quattro volte uno. A questo si aggiungono gli scontri epici di XVI.7.4.
+
+XVI.7.4 **Scontri epici.** OST-G16, OST-G17, OST-G18, OST-G19, OST-G20, OST-MB09, OST-MB10 e OST-B10 (IPC da 466 a 3.220) sono **scontri epici**, pensati per gruppi di 5-6 PG al vertice o per le condizioni di vittoria alternative di XII.13. La loro scheda resta invariata; la Guida li dichiara epici nella preparazione dell'incontro.
+
+XVI.7.5 **IPC di riferimento dei PG.** Valori indicativi per un gruppo di 4 PG combattenti tipici, senza Talenti né incantesimi: Grado I 29; Grado XII 148; Grado XXV 342; Grado XXXIII 528. Il valore esatto si calcola dalla scheda (XVI.5.2) o con il motore digitale.
+
+# XVI.8 Matrice VI.15.1 aggiornata
 
 Probabilità di colpo in %, con lo spareggio di XVI.2.1, Critico solo su 3 e nessun Dado Esteso.
 
@@ -4947,9 +4997,10 @@ Probabilità di colpo in %, con lo spareggio di XVI.2.1, Critico solo su 3 e nes
 | 15 | 95,37 | 94,64 | 91,15 | 78,39 | 45,30 | 20,65 |
 | 18 | 99,54 | 99,06 | 98,33 | 93,58 | 79,33 | 45,36 |
 
-# XVI.8 Appendice non normativa: enigmi e minigiochi
+# XVI.9 Appendice non normativa: enigmi e minigiochi
 
-XVI.8.1 La sezione «Tecniche della guida» che segue XV.7 è un'appendice non normativa di suggerimenti per la Guida. Le sue meccaniche si leggono così:
+XVI.9.1 La sezione «Tecniche della guida» che segue XV.7 è un'appendice non normativa di suggerimenti per la Guida. Le sue meccaniche si leggono così:
+
 - ogni confronto fra giocatori è una prova contrapposta di I.3 (roll-under): prevale chi ottiene la categoria migliore e, a parità, il Margine maggiore;
 - l'«Orologio» da 3 successi e 2 fallimenti si chiama **Sequenza di prove** e non ha relazione con l'Orologio del Dossier (XI.5);
 - il titolo ripetuto «ENIGMI, MINIGIOCHI E PROVE DI LOGICA» va letto una sola volta.

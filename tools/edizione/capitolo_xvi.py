@@ -33,7 +33,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 ## XVI.2.1 Prove e combattimento
 
-**Spareggio delle contrapposte (I.3.3).** A parità di categoria e di Margine prevale il Target Finale più alto; a parità anche di Target si ha stallo. In Attacco contro Difesa lo stallo favorisce il Difensore (VI.4.3). La matrice VI.15.1 aggiornata è in XVI.7.
+**Spareggio delle contrapposte (I.3.3).** A parità di categoria e di Margine prevale il Target Finale più alto; a parità anche di Target si ha stallo. In Attacco contro Difesa lo stallo favorisce il Difensore (VI.4.3). La matrice VI.15.1 aggiornata è in XVI.8.
 
 **Parità d'Iniziativa (VI.1.2).** Agisce prima chi ha COO più alta, poi COG più alta. Se la parità persiste, un tiro di 1D6 per ciascuno, ripetuto finché serve, fissa l'ordine una volta per tutto lo scontro.
 
@@ -160,6 +160,8 @@ XVI.4.6 **Contromisure estese.** Cerchio di avversione protegge da tutte le evoc
 
 XVI.4.7 **Cadenza dei Gradi alti.** I Gradi VIII restano colpi decisivi: circa un lancio per riserva piena.
 
+XVI.4.8 **PM e carriera magica.** Ogni livello di Lancio posseduto aggiunge +1 al Massimo dei PM, fino a +8, entro il tetto totale di 25 (II.2.6). Effetto verificato: il lanciatore offensivo ottiene circa il 78% del danno marziale per scontro alla creazione, il 50% a metà carriera, il 59% ai Gradi avanzati e il 53% al vertice. A questo si aggiungono gittata, aree, assenza di Parata e controllo.
+
 # XVI.5 PWR, IPC e difficoltà degli incontri
 
 XVI.5.1 **Ruolo del PWR.** Il PWR misura lo sviluppo: progressione, fasce, quote e Definizioni GDR. Il contributo di Pilastri e Macro diventa continuo: c(Pilastro) = 3 × valore e c(Macro posseduta) = valore, per ogni valore da 1 in su. Scompare il salto a 7; i personaggi creati secondo il Capitolo III non cambiano.
@@ -196,7 +198,50 @@ XVI.6.4 **Difficoltà di fabbricazione (VIII.9).** Target della prova di fabbric
 
 XVI.6.5 **Gate di LAV-TRA.** Le lavorazioni di trasferimento non hanno Gate di fabbricazione («—»).
 
-# XVI.7 Matrice VI.15.1 aggiornata
+XVI.6.6 **Arma base nei kit (VIII.5).** I kit degli archetipi che non contenevano armi ricevono un'arma comune, pagata con i Crediti residui:
+- Pistola compatta WC-F01-9 con un lotto di 10 cartucce AMM-003 (52 Cr): BO-03, BO-04, BO-05, BO-06, BO-07, BO-12, BO-15, BO-16, BO-19, BO-20, BO-21, BO-23;
+- Randello WM-01 (4 Cr): BO-08, BO-09, BO-10, BO-17, BO-18, BO-22, BO-24.
+
+I Crediti residui stampati in III.2.2 si riducono del costo dell'arma; masse e Carico restano entro i limiti. L'arma si usa con le Macro dell'archetipo o, in mancanza, con l'uso generale di XVI.6.7.
+
+XVI.6.7 **Uso generale delle armi semplici (IV.1.3).** Senza la Macro pertinente, chiunque usa le armi semplici (randello WM-01, coltello WM-02, pistole compatte CAT-F01, balestre leggere CAT-D07) con Target Base 8 invece di 6, entro il CAP. Le altre armi seguono l'uso generale ordinario. Effetto: il personaggio non addestrato colpisce circa una volta su quattro, contro più di due su tre di un combattente addestrato.
+
+# XVI.7 Ranghi di minaccia e scontri epici
+
+XVI.7.1 **Ranghi.** Ogni creatura o PNG del Bestiario si può schierare a quattro ranghi: Base, Veterano, Élite, Leggendario. Ogni rango sopra Base aggiunge:
+- +2 al Target d'attacco e alle Difese (Schivata, Parata);
+- PF × 1,5, arrotondati per difetto;
+- +2 al danno lordo di ogni attacco;
+- +1 AP, fino a 15.
+
+Facoltà, PA nativa e PEN restano invariate. Il rango si annota accanto all'ID (es. OST-B03 Élite).
+
+XVI.7.2 **Effetto sull'IPC.** In mediana sul Bestiario ogni rango moltiplica l'IPC per circa 2,9 (Veterano), 6,1 (Élite) e 10,3 (Leggendario). I PF dei ranghi possono superare il tetto di 60: è una regola speciale dei ranghi. Il premio d'incontro usa il Grado IPC effettivo, come in XVI.5.5.
+
+XVI.7.3 **Rango consigliato.** Grado d'incontro della tipologia mediana di ogni classe per 4 PG tipici del Grado indicato. I PG di riferimento sono senza Talenti né incantesimi; i gruppi reali sono più forti, quindi conviene salire di un rango in caso di dubbio.
+
+| Grado PG | Classe | Base | Veterano | Élite | Leggendario |
+|---|---|---|---|---|---|
+| I | Singolo | 1 | 4 | 14 | 16 |
+| I | Gruppo | 4 | 16 | 16 | 16 |
+| XII | Singolo | 1 | 1 | 2 | 5 |
+| XII | Gruppo | 1 | 3 | 16 | 16 |
+| XII | Mini Boss | 2 | 6 | 11 | 16 |
+| XII | Boss | 6 | 12 | 16 | 16 |
+| XXV | Gruppo | 1 | 1 | 8 | 16 |
+| XXV | Mini Boss | 1 | 2 | 4 | 7 |
+| XXV | Boss | 2 | 5 | 8 | 13 |
+| XXXIII | Gruppo | 1 | 1 | 5 | 11 |
+| XXXIII | Mini Boss | 1 | 1 | 2 | 4 |
+| XXXIII | Boss | 1 | 3 | 5 | 8 |
+
+Ai Gradi PG più alti la sfida si costruisce combinando più tipologie nello stesso incontro: l'IPC dello schieramento è (somma delle offese) × (somma delle tenute), quindi due Boss valgono circa quattro volte uno. A questo si aggiungono gli scontri epici di XVI.7.4.
+
+XVI.7.4 **Scontri epici.** OST-G16, OST-G17, OST-G18, OST-G19, OST-G20, OST-MB09, OST-MB10 e OST-B10 (IPC da 466 a 3.220) sono **scontri epici**, pensati per gruppi di 5-6 PG al vertice o per le condizioni di vittoria alternative di XII.13. La loro scheda resta invariata; la Guida li dichiara epici nella preparazione dell'incontro.
+
+XVI.7.5 **IPC di riferimento dei PG.** Valori indicativi per un gruppo di 4 PG combattenti tipici, senza Talenti né incantesimi: Grado I 29; Grado XII 148; Grado XXV 342; Grado XXXIII 528. Il valore esatto si calcola dalla scheda (XVI.5.2) o con il motore digitale.
+
+# XVI.8 Matrice VI.15.1 aggiornata
 
 Probabilità di colpo in %, con lo spareggio di XVI.2.1, Critico solo su 3 e nessun Dado Esteso.
 
@@ -208,9 +253,9 @@ Probabilità di colpo in %, con lo spareggio di XVI.2.1, Critico solo su 3 e nes
 | 15 | 95,37 | 94,64 | 91,15 | 78,39 | 45,30 | 20,65 |
 | 18 | 99,54 | 99,06 | 98,33 | 93,58 | 79,33 | 45,36 |
 
-# XVI.8 Appendice non normativa: enigmi e minigiochi
+# XVI.9 Appendice non normativa: enigmi e minigiochi
 
-XVI.8.1 La sezione «Tecniche della guida» che segue XV.7 è un'appendice non normativa di suggerimenti per la Guida. Le sue meccaniche si leggono così:
+XVI.9.1 La sezione «Tecniche della guida» che segue XV.7 è un'appendice non normativa di suggerimenti per la Guida. Le sue meccaniche si leggono così:
 - ogni confronto fra giocatori è una prova contrapposta di I.3 (roll-under): prevale chi ottiene la categoria migliore e, a parità, il Margine maggiore;
 - l'«Orologio» da 3 successi e 2 fallimenti si chiama **Sequenza di prove** e non ha relazione con l'Orologio del Dossier (XI.5);
 - il titolo ripetuto «ENIGMI, MINIGIOCHI E PROVE DI LOGICA» va letto una sola volta.

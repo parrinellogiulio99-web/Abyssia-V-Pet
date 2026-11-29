@@ -32,6 +32,10 @@ TIERS = [
     ("Avanzato (Grado PG ~XXV)", 15, 4, 20, 5, "1D10", 2, 13, 3),
     ("Vertice (Grado PG XXXIII)", 17, 4, 25, 8, "1D10", 2, 14, 3),
 ]
+# PM con XVI.4.8: +1 per livello di Lancio posseduto (I..VIII = grado), tetto 25
+PM_LB1 = [t[3] for t in TIERS]
+TIERS = [(n, T, ap, min(25, pm + g), g, wd, pen, Td, pa) for (n, T, ap, pm, g, wd, pen, Td, pa) in TIERS
+]
 
 
 def per_fight(T, ap, pm, grade, dmg, rounds=3, Td=12, pa=2):
@@ -57,8 +61,32 @@ def caster_attack(a, lb2=True):
     return None
 
 
+SIMPLE = {"WM-01", "WM-02"}
+SIMPLE_PREFIX = ("WC-F01", "WC-D07")
+
+
+def arma_base(a):
+    """XVI.6.6: arma nei kit che non ne avevano."""
+    pist = {"BO-03", "BO-04", "BO-05", "BO-06", "BO-07", "BO-12", "BO-15", "BO-16", "BO-19", "BO-20", "BO-21", "BO-23"}
+    rand = {"BO-08", "BO-09", "BO-10", "BO-17", "BO-18", "BO-22", "BO-24"}
+    if a["id"] in pist:
+        return sb.WEAP["WC-F01-9"]
+    if a["id"] in rand:
+        return sb.WEAP["WM-01"]
+    return None
+
+
 def build_pc(a, idx, lb2=True):
     c = sb.build_pc(a, idx)
+    if lb2:
+        w = arma_base(a)
+        m = sb.arch_macros(a)
+        if w is not None:
+            mode = w["damage_modes"][0]
+            macro = w["macro"]
+            T = m.get(macro, 8)                       # XVI.6.7: armi semplici a Target 8
+            c.attacks.append(Attack(w["id"], T, DamageProfile.parse(mode["formula"], pen=w.get("pen") or 0),
+                                    ap=w.get("ap") or 1))
     c.pm = a["published_params"]["PM"]
     sp = caster_attack(a, lb2)
     if sp:
@@ -82,6 +110,19 @@ def sim(lb2, trials=200, seed=11):
     return statistics.mean(res)
 
 
+def sim_random(lb2, trials=150, seed=5):
+    rng = random.Random(seed)
+    res = {}
+    for t in sb.TYPES:
+        w = 0
+        for _ in range(trials):
+            party = [build_pc(a, i, lb2) for i, a in enumerate(rng.sample(sb.ARCH, 4))]
+            foes = [sb.build_body(sb.BODIES[b], i) for i, b in enumerate(t["body_ids"])]
+            w += run_battle(party + foes, rng)["winner"] == "PG"
+        res.setdefault(t["class"], []).append(w / trials)
+    return {k: statistics.mean(v) for k, v in res.items()}
+
+
 def main():
     out = ["# Bilanciamento LB2 — magia offensiva e lanciatori", "",
            "Generato da `tools/bilanciamento_lb2.py`. Scontro di riferimento: 3 round contro un difensore con Schivata e PA "
@@ -89,9 +130,9 @@ def main():
            "## Danno per scontro: incantesimo d'attacco migliore contro arma", "",
            "| Livello | Arma (danno, PEN) | Danno arma | Incantesimo | Danno LB1 | Danno LB2 | LB2 / arma |",
            "|---|---|---|---|---|---|---|"]
-    for name, T, ap, pm, g, wd, pen, Td, pa in TIERS:
+    for (name, T, ap, pm, g, wd, pen, Td, pa), pm1 in zip(TIERS, PM_LB1):
         mart = martial_fight(T, ap, wd, pen, Td=Td, pa=pa)
-        d1, c1 = per_fight(T, ap, pm, g, LB1_DAR[g], Td=Td, pa=pa)
+        d1, c1 = per_fight(T, ap, pm1, g, LB1_DAR[g], Td=Td, pa=pa)
         d2, c2 = per_fight(T, ap, pm, g, LB2_DAR[g], Td=Td, pa=pa)
         out.append(f"| {name} | {wd} PEN {pen} | {mart:.1f} | Grado {['I','II','III','IV','V','VI','VII','VIII'][g-1]} ({c2} lanci, {pm} PM) "
                    f"| {d1:.1f} | {d2:.1f} | {d2 / mart:.0%} |")
@@ -108,6 +149,13 @@ def main():
             f"- Vittoria media del gruppo con le regole LB2: **{w2:.0%}**", "",
             "Alla creazione la differenza è contenuta (Grado I: 1D4+1 contro 2): la revisione agisce soprattutto ai Gradi alti, "
             "dove LB1 lasciava la magia offensiva a circa un quarto del danno marziale.", ""]
+    r1, r2 = sim_random(False), sim_random(True)
+    out += ["## Simulazione: gruppi di 4 archetipi casuali (armi base e Target 8 in LB2) contro tutto il Bestiario", "",
+            "| Classe | Vittoria media LB1 | Vittoria media LB2 |", "|---|---|---|"]
+    for k in ("Singolo", "Gruppo", "Mini Boss", "Boss"):
+        out.append(f"| {k} | {r1[k]:.0%} | {r2[k]:.0%} |")
+    out += ["", "Mini Boss e Boss restano fuori portata per PG appena creati: si affrontano più avanti o con i ranghi "
+            "di minaccia (XVI.7) scelti in base all'IPC del gruppo.", ""]
     with open(os.path.join(ROOT, "reports", "BILANCIAMENTO_LB2.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(out) + "\n")
     print("\n".join(out))

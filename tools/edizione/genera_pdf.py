@@ -108,6 +108,7 @@ def build_markdown() -> str:
     front = open(os.path.join(SRC, "00_Frontespizio_LB2.md"), encoding="utf-8").read()
     front = re.sub(r"(?m)^# .*\n", "", front, count=1)
     front = re.sub(r"(?m)^## (.*)$", r"# Nota sull'edizione\n\n**\1**", front, count=1)
+    front = re.sub(r"(?m)^([^\n-][^\n]*)\n(- )", r"\1\n\n\2", front)
     chunks = [front]
     for fname, title in PARTS:
         chunks.append(demath(promote(open(os.path.join(SRC, fname), encoding="utf-8").read(), title)))

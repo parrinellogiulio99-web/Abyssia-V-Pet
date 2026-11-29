@@ -6,9 +6,9 @@ Generato da `tools/bilanciamento_lb2.py`. Scontro di riferimento: 3 round contro
 
 | Livello | Arma (danno, PEN) | Danno arma | Incantesimo | Danno LB1 | Danno LB2 | LB2 / arma |
 |---|---|---|---|---|---|---|
-| Creazione (Grado PG I) | 1D6 PEN 0 | 6.8 | Grado I (5 lanci, 10 PM) | 2.1 | 5.3 | 78% |
-| Intermedio (Grado PG ~XII) | 1D8 PEN 1 | 23.6 | Grado III (3 lanci, 15 PM) | 4.7 | 8.8 | 37% |
-| Avanzato (Grado PG ~XXV) | 1D10 PEN 2 | 34.5 | Grado V (3 lanci, 20 PM) | 7.0 | 15.2 | 44% |
+| Creazione (Grado PG I) | 1D6 PEN 0 | 6.8 | Grado I (5 lanci, 11 PM) | 2.1 | 5.3 | 78% |
+| Intermedio (Grado PG ~XII) | 1D8 PEN 1 | 23.6 | Grado III (4 lanci, 18 PM) | 4.7 | 11.7 | 50% |
+| Avanzato (Grado PG ~XXV) | 1D10 PEN 2 | 34.5 | Grado V (4 lanci, 25 PM) | 7.0 | 20.3 | 59% |
 | Vertice (Grado PG XXXIII) | 1D10 PEN 2 | 37.0 | Grado VIII (2 lanci, 25 PM) | 7.8 | 19.7 | 53% |
 
 Obiettivo della decisione 32: lanciatore offensivo al 50-60% del danno marziale per scontro, a cui si aggiungono gittata (6-24 m), assenza di Parata, aree e controllo. Alla creazione il mago resta comparabile al combattente.
@@ -30,4 +30,15 @@ Obiettivo della decisione 32: lanciatore offensivo al 50-60% del danno marziale 
 - Vittoria media del gruppo con le regole LB2: **57%**
 
 Alla creazione la differenza è contenuta (Grado I: 1D4+1 contro 2): la revisione agisce soprattutto ai Gradi alti, dove LB1 lasciava la magia offensiva a circa un quarto del danno marziale.
+
+## Simulazione: gruppi di 4 archetipi casuali (armi base e Target 8 in LB2) contro tutto il Bestiario
+
+| Classe | Vittoria media LB1 | Vittoria media LB2 |
+|---|---|---|
+| Singolo | 48% | 55% |
+| Gruppo | 27% | 33% |
+| Mini Boss | 1% | 1% |
+| Boss | 0% | 0% |
+
+Mini Boss e Boss restano fuori portata per PG appena creati: si affrontano più avanti o con i ranghi di minaccia (XVI.7) scelti in base all'IPC del gruppo.
 

@@ -53,3 +53,12 @@ Queste decisioni sono la base della revisione **LB2** del manuale e del motore. 
 | # | Tema | Decisione |
 |---|---|---|
 | 32 | Danno magico ai Gradi alti | Nuova curva di danno a costi PM invariati: Grado I 1D4+1, II 1D6+1, III 2D4+1, IV 2D6, V 2D6+2; Sub-Incantesimi VI 3D6, VII 3D6+2, VIII 4D6; 1 AP fino al Grado III. Obiettivo: Nuker al 50-60% del danno marziale per scontro, più gittata, aree e controllo |
+
+## Completezza e progressione
+| # | Tema | Decisione |
+|---|---|---|
+| 33 | Sfida per tutta la campagna | Ranghi di minaccia (Base, Veterano, Élite, Leggendario): per rango +2 Attacco e Difese, PF ×1,5, +2 danno, +1 AP; circa IPC ×2,9, ×6,1, ×10,3 (XVI.7) |
+| 34 | Tipologie estreme (IPC 466-3.220) | Restano invariate come «scontri epici» per 5-6 PG al vertice o con vittoria alternativa |
+| 35 | PM a metà carriera | +1 PM massimo per livello di Lancio posseduto (max +8, tetto 25) |
+| 36 | Archetipi senza armi | Arma base nei kit: pistola compatta + 10 cartucce (12 archetipi) o randello (7 archetipi), pagata con i Crediti residui |
+| 37 | Uso generale delle armi | Armi semplici (randello, coltello, pistola compatta, balestra leggera) a Target Base 8 senza la Macro (XVI.6.7) |

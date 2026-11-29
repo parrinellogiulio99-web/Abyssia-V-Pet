@@ -364,6 +364,278 @@
   "lancio_window_pair": "migliore coppia fra A, B, C",
   "excess_bound_G": "generici a Conoscenza piena",
   "H_without_casting": "valgono come S",
-  "tiebreak": "Target piu' alto"
- }
+  "tiebreak": "Target piu' alto",
+  "pm_casting_level_bonus": "+1 PM massimo per livello di Lancio posseduto, max +8, tetto 25",
+  "threat_ranks": {
+   "per_rank": {
+    "attack": 2,
+    "defenses": 2,
+    "pf_mult": 1.5,
+    "damage_bonus": 2,
+    "ap": 1
+   },
+   "names": [
+    "Base",
+    "Veterano",
+    "Élite",
+    "Leggendario"
+   ],
+   "ipc_mult_median": [
+    1,
+    2.9,
+    6.1,
+    10.3
+   ]
+  }
+ },
+ "kits": [
+  {
+   "id": "KIT-BO-03",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-04",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-05",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-06",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-07",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-12",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-15",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-16",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-19",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-20",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-21",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-23",
+   "add": [
+    {
+     "id": "WC-F01-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-003",
+     "qty": 10
+    }
+   ],
+   "credits_delta": -52.0
+  },
+  {
+   "id": "KIT-BO-08",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  },
+  {
+   "id": "KIT-BO-09",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  },
+  {
+   "id": "KIT-BO-10",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  },
+  {
+   "id": "KIT-BO-17",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  },
+  {
+   "id": "KIT-BO-18",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  },
+  {
+   "id": "KIT-BO-22",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  },
+  {
+   "id": "KIT-BO-24",
+   "add": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    }
+   ],
+   "credits_delta": -4.0
+  }
+ ],
+ "epic_encounters": [
+  "OST-G16",
+  "OST-G17",
+  "OST-G18",
+  "OST-G19",
+  "OST-G20",
+  "OST-MB09",
+  "OST-MB10",
+  "OST-B10"
+ ]
 }

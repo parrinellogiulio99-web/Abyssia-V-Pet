@@ -195,6 +195,11 @@ def base_pm_caster(p: Pillars, school: Optional[str] = None) -> int:
     return base_pm(p)
 
 
+def pm_casting_level_bonus(casting_levels_owned: int) -> int:
+    """LB2 XVI.4.8: +1 PM massimo per ogni livello di Lancio posseduto (fino a +8; tetto totale 25)."""
+    return max(0, min(8, casting_levels_owned))
+
+
 def new_casting_level_start(previous_level_value: int, cap_new_level: int) -> int:
     """LB2 XVI.3.5: un nuovo livello di Lancio parte dal precedente − 2 (minimo 7, entro il CAP)."""
     return min(cap_new_level, max(7, previous_level_value - 2))

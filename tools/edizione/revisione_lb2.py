@@ -157,7 +157,8 @@ def apply_edits(texts):
     # (regole in Capitolo XVI; il testo degli archetipi resta, con il qualificatore dichiarato in XVI)
 
     # ---------------- Capitolo XVI e frontespizio ----------------
-    texts["07"] = texts["07"].rstrip() + "\n\n" + CAPITOLO_XVI.strip() + "\n"
+    xvi = re.sub(r"(?m)^([^\n-][^\n]*)\n(- )", r"\1\n\n\2", CAPITOLO_XVI.strip())   # riga vuota prima degli elenchi
+    texts["07"] = texts["07"].rstrip() + "\n\n" + xvi + "\n"
     LOG.append(("Capitolo XVI", F["07"], 1, "(fine file)", "Capitolo XVI Revisione LB2 aggiunto"))
 
 

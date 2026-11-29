@@ -41,3 +41,16 @@ def test_pm_degli_incantesimi_in_scontro():
     assert mage.pm == 1
     with pytest.raises(RuntimeError):
         perform_attack(mage, mage.attacks[0], tgt, rng, 1)
+
+
+def test_ranghi_di_minaccia_XVI_9():
+    from abyssis.pressure import apply_threat_rank, catalog_ipc
+    base = Combatant("c", "B", 20, 3, 10, [Attack("a", 12, DamageProfile.parse("2D6"))], pa=1, dodge_target=11)
+    v = apply_threat_rank(base, 1)
+    assert (v.pf_max, v.ap_budget, v.attacks[0].target, v.dodge_target, v.attacks[0].damage.bonus) == (30, 4, 14, 13, 2)
+    ipcs = [catalog_ipc([apply_threat_rank(base, r)]) for r in range(4)]
+    assert ipcs == sorted(ipcs) and ipcs[1] / ipcs[0] > 2
+
+
+def test_pm_per_livello_di_lancio_XVI_4_8():
+    assert [P.pm_casting_level_bonus(n) for n in (0, 1, 3, 8, 10)] == [0, 1, 3, 8, 8]

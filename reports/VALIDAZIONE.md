@@ -86,7 +86,16 @@ Per un videogioco conviene usare il PWR **solo all'interno della stessa classe**
 | Decisioni della Guida nel motore | Profilo motore ufficiale | `docs/PROFILO_MOTORE.md`, `abyssis/profile.py` |
 | Correzioni al testo | Errata separata; LB1 in repo identico all'originale | `reports/ERRATA.md` |
 
-## 7. Decisioni ancora aperte
+## 7. Edizione LB2 (29/11/2026)
+
+Tutte le decisioni aperte sono state poste all'autore e prese: 37 in totale, elencate in `reports/DECISIONI_PRESE.md`. Le ha applicate `tools/edizione/revisione_lb2.py` in 50 operazioni verificate, per 305 modifiche al testo: refusi, errata, record di incantesimi, armi e armature, più il nuovo Capitolo XVI. Il risultato è `docs/3D6_ABYSSIS_LB2_Gioco_completo.pdf`.
+
+Bilanciamento misurato (`reports/BILANCIAMENTO_LB2.md`):
+- **Magia offensiva**: 78% / 50% / 59% / 53% del danno marziale per scontro, dalla creazione al vertice. In LB1 era il 31% alla creazione e il 20-21% nel resto della carriera.
+- **Ranghi di minaccia**: ogni tipologia resta una sfida dalla creazione al vertice (IPC ×2,9 / ×6,1 / ×10,3).
+- **Armi base e Target 8 per le armi semplici**: gruppi casuali di 4 archetipi battono il 55% dei Singoli, contro il 48% di LB1.
+
+## 8. Decisioni ancora aperte (storico)
 
 L'elenco completo è in `reports/DECISIONI.md`, raccolto dalle sezioni «Decisioni per l'autore» di ogni `anomalie.md`. Le più rilevanti per il motore (le prime tre sono state decise, vedi §6):
 1. **Spareggio a MdS pari** (I.3.3, VI-01): «R più basso» equivale a «Target più basso». Favorisce il contendente meno abile e rende inutile un +1 alla Difesa quando i Target sono pari (91 casi su 91).

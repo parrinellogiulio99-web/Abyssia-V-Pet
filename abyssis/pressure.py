@@ -130,3 +130,23 @@ def encounter_grade(rho: float) -> int:
         return 1
     g = 2 + math.floor(round((rho - 0.25) / 0.1, 9))
     return min(16, g)
+
+
+# ---------------------------------------------------------------------------
+# Ranghi di minaccia (LB2 XVI.9)
+# ---------------------------------------------------------------------------
+THREAT_RANKS = ("Base", "Veterano", "Élite", "Leggendario")
+
+
+def apply_threat_rank(c: Combatant, rank: int) -> Combatant:
+    """Rango 0-3: per rango +2 Attacco e Difesa, PF ×1,5 (per difetto), +2 al danno lordo, +1 AP (max 15).
+    I ranghi possono superare il tetto biologico dei PF (regola speciale XVI.9.2)."""
+    if rank <= 0:
+        return c
+    atks = [Attack(a.name, a.target + 2 * rank, DamageProfile(a.damage.dice, a.damage.bonus + 2 * rank, a.damage.pen,
+                                                                a.damage.admits_pa, a.damage.damage_type),
+                   a.ap, a.crit_max, a.can_be_parried, a.can_be_dodged, a.pm_cost) for a in c.attacks]
+    return Combatant(c.id, c.side, int(c.pf_max * 1.5 ** rank), min(15, c.ap_budget + rank), c.initiative, atks,
+                     pa=c.pa, dodge_target=(c.dodge_target + 2 * rank) if c.dodge_target is not None else None,
+                     parry_target=(c.parry_target + 2 * rank) if c.parry_target is not None else None,
+                     living=c.living, ordinary_evocation=c.ordinary_evocation, pillars=dict(c.pillars))

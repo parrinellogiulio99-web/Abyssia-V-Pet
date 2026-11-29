@@ -212,7 +212,7 @@ La possibilità di tentare una procedura senza possedere la Macro non attribuisc
 
 Macro differenti che condividono lo stesso nodo biologico mantengono contributi distinti: ciascuna possiede il proprio addestramento. L’impiego della stessa Macro attraverso più Sub-Competenze, procedure o ambiti non moltiplica invece il suo contributo.
 
-Le Macro di Lancio seguono la stessa regola generale, applicando i valori e le condizioni definiti in VII.1, VII.2 e nel Capitolo V . Ogni ID di Macro viene contato una sola volta; eventuali profili di Scuola riferiti a quell’ID conservano i propri requisiti senza generare ulteriori copie della Macro.
+Le Macro di Lancio seguono la stessa regola generale, applicando i valori e le condizioni definiti in VII.1, VII.2 e nel Capitolo V. Ogni ID di Macro viene contato una sola volta; eventuali profili di Scuola riferiti a quell’ID conservano i propri requisiti senza generare ulteriori copie della Macro.
 
 ### Valori ordinari
 
@@ -1126,7 +1126,7 @@ Campi: Dimensione \| Dati da considerare
 
 Le dimensioni restano distinte. La descrizione conserva i dati che permettono di valutare concretamente la funzione.
 
-Vantaggi, debolezze e interazioni delle singole definizioni vengono sviluppati nel catalogo qualitativa di IX.10.10.
+Vantaggi, debolezze e interazioni delle singole definizioni vengono sviluppati nel catalogo qualitativo di IX.10.10.
 
 La potenza verticale è la profondità della funzione: non è un punteggio aggiuntivo. Si legge attraverso valori, accessi, specializzazioni, capacità, repertorio, dotazione, affidabilità, sostenibilità e limiti. Una scheda sviluppata in molte direzioni può avere una funzione molto profonda; un PWR elevato può invece essere distribuito fra funzioni differenti.
 
@@ -1238,15 +1238,15 @@ Campi: Definizione e funzione \| Vantaggio caratteristico \| Limiti e debolezze 
 
 **Lettore sociale / Empatico — Lettura dei segnali relazionali. Interpreta segnali emotivi e comportamentali osservabili.** \| Vantaggio: Può orientare il modo di rivolgersi all’interlocutore e individuare aspetti da approfondire. \| Limiti: Dipende dal contesto e dalla riconoscibilità dei segnali. Non garantisce lettura del pensiero o individuazione delle menzogne. \| Sinergie/contrasto: Sostiene Persuasore e Mediatore. Un Ingannatore lo contrasta se produce segnali credibili; un Verificatore può controllare fatti che la lettura sociale non accerta.
 
-**Connettore — Accesso attraverso relazioni. Utilizza contatti e reti effettivamente disponibili.** \| Vantaggio: Può consentire incontri, presentazioni e accessi mediati. \| Limiti: Relazioni, disponibilità e condizioni dei contatti delimitano il risultato. Non garantisce favori o collaborazione. \| Sinergie/contrasto: Può aprire un canale a Ricercatore o Negozziatore. Indisponibilità del contatto e interruzione della relazione limitano l’accesso concreto.
+**Connettore — Accesso attraverso relazioni. Utilizza contatti e reti effettivamente disponibili.** \| Vantaggio: Può consentire incontri, presentazioni e accessi mediati. \| Limiti: Relazioni, disponibilità e condizioni dei contatti delimitano il risultato. Non garantisce favori o collaborazione. \| Sinergie/contrasto: Può aprire un canale a Ricercatore o Negoziatore. Indisponibilità del contatto e interruzione della relazione limitano l’accesso concreto.
 
 **Performer — Prestazione davanti a un pubblico. Esegue attività espressive o dimostrative pertinenti.** \| Vantaggio: Può ottenere attenzione e rendere fruibile una rappresentazione. \| Limiti: Richiede pubblico, mezzi e contesto appropriati. Non modifica automaticamente opinioni, ricordi o azioni degli spettatori. \| Sinergie/contrasto: Può sostenere un Comunicatore o una presentazione persuasiva. Una distrazione produce conseguenze soltanto quando le procedure e la situazione le consentono.
 
 **Persuasore — Influenza attraverso argomenti. Sostiene una richiesta mediante ragioni pertinenti all’interlocutore.** \| Vantaggio: Può favorire una risposta praticabile quando esistono motivazioni adeguate. \| Limiti: Comprensione, interessi, prove e possibilità concrete delimitano l’esito. La funzione non concede controllo generale sul comportamento. \| Sinergie/contrasto: Comunicatore e Lettore sociale possono rendere pertinente la proposta. Prove contrarie o interessi incompatibili possono limitarla secondo la procedura applicabile.
 
-**Negozziatore — Costruzione degli scambi. Tratta condizioni, concessioni e contropartite.** \| Vantaggio: Può rendere conveniente un accordo fra soggetti con interessi differenti. \| Limiti: Dipende da risorse, disponibilità e mandato reali. Non crea beni, proprietà o facoltà di disporne. \| Sinergie/contrasto: Un Connettore può consentire il contatto; un Verificatore può controllare le contropartite. L’indisponibilità di una risorsa promessa può rendere impraticabile l’accordo.
+**Negoziatore — Costruzione degli scambi. Tratta condizioni, concessioni e contropartite.** \| Vantaggio: Può rendere conveniente un accordo fra soggetti con interessi differenti. \| Limiti: Dipende da risorse, disponibilità e mandato reali. Non crea beni, proprietà o facoltà di disporne. \| Sinergie/contrasto: Un Connettore può consentire il contatto; un Verificatore può controllare le contropartite. L’indisponibilità di una risorsa promessa può rendere impraticabile l’accordo.
 
-**Mediatore — Composizione fra parti. Cerca condizioni compatibili fra soggetti in contrasto.** \| Vantaggio: Può costruire una via praticabile quando esistono termini accettabili. \| Limiti: Richiede accesso alle parti e possibilità concrete di accordo. Non impone consenso e non elimina automaticamente il conflitto. \| Sinergie/contrasto: Comunicatore e Negozziatore sostengono lo scambio. Inganni riconosciuti o nuove minacce possono modificare le premesse sulle quali si fonda la mediazione.
+**Mediatore — Composizione fra parti. Cerca condizioni compatibili fra soggetti in contrasto.** \| Vantaggio: Può costruire una via praticabile quando esistono termini accettabili. \| Limiti: Richiede accesso alle parti e possibilità concrete di accordo. Non impone consenso e non elimina automaticamente il conflitto. \| Sinergie/contrasto: Comunicatore e Negoziatore sostengono lo scambio. Inganni riconosciuti o nuove minacce possono modificare le premesse sulle quali si fonda la mediazione.
 
 **Ingannatore — Produzione di rappresentazioni false. Presenta affermazioni, identità o apparenze ingannevoli mediante mezzi adeguati.** \| Vantaggio: Può influenzare decisioni fondate su informazioni incomplete o falsificate. \| Limiti: Dipende da credibilità, coerenza e mezzi disponibili. Contraddizioni, riconoscimenti e riscontri possono comprometterlo. \| Sinergie/contrasto: Un Connettore può offrire un’occasione d’accesso. Un Verificatore lo contrasta quando possiede un controllo capace di distinguere la falsificazione.
 
@@ -1348,7 +1348,7 @@ Campi: Nome o famiglia \| Raccordo funzionale \| Criterio di registrazione
 
 **Infiltrato / Impostore / Sottocopertura** \| Accesso discreto e, quando pertinente, Ingannatore o Specialista d’accesso. \| Falsa identità, superamento delle barriere e discrezione richiedono mezzi propri. Il nome non assegna automaticamente tutte queste capacità.
 
-**Faccia / Face** \| Profilo relazionale composto da funzioni effettive. \| Si dichiarano una o due funzioni rappresentative, come Persuasore e Negozziatore. Il nome non nasconde ulteriori definizioni.
+**Faccia / Face** \| Profilo relazionale composto da funzioni effettive. \| Si dichiarano una o due funzioni rappresentative, come Persuasore e Negoziatore. Il nome non nasconde ulteriori definizioni.
 
 **Diplomatico / Rappresentante** \| Funzioni relazionali con eventuale mandato effettivo. \| Il mandato delimita ciò che il soggetto può proporre o impegnare; non concede autorità universale.
 

@@ -1922,7 +1922,7 @@ P Freddo e P Caldo sono protezioni ambientali di X, distinte da PA. Per la stess
 
 **RCF-OGG-066** \| Lavorazione: LAV-TES \| Gate CAP di fabbricazione: 7 \| Qualità: Q1 \| Risultato: 1 unità \| Tempo: 90 min \| Componenti: TES × 81; STR × 21 \| Scarto: 20 g
 
-**OGG-067 — Completo isolante** \| Massa: 3 kg \| IP massimi: 6 \| Prezzo: 25,00 Cr \| Mani o impiego: Indossato; 2 min per indossare/chiudere o togliere. — P Freddo 2 a IP≥3, P1 a IP 1–2, P0 a IP 0; P Caldo 0 ; nessuna PA. \| PWR base dedicato 1; proprietà aggiuntive 0; PWR proprio 1
+**OGG-067 — Completo isolante** \| Massa: 3 kg \| IP massimi: 6 \| Prezzo: 25,00 Cr \| Mani o impiego: Indossato; 2 min per indossare/chiudere o togliere. — P Freddo 2 a IP≥3, P1 a IP 1–2, P0 a IP 0; P Caldo 0; nessuna PA. \| PWR base dedicato 1; proprietà aggiuntive 0; PWR proprio 1
 
 **RCF-OGG-067** \| Lavorazione: LAV-TES \| Gate CAP di fabbricazione: 9 \| Qualità: Q1 \| Risultato: 1 unità \| Tempo: 240 min \| Componenti: TES × 251; STR × 51 \| Scarto: 20 g
 

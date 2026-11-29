@@ -3792,7 +3792,7 @@ Esiti compatibili con interessi, possibilità e requisiti degli interlocutori.
 
 **SC-M040-01 Persuasione** \| Ambito: Presentare argomenti e richieste per ottenere risposte praticabili. \| GDR: Persuasore
 
-**SC-M040-02 Negoziazione** \| Ambito: Cercare condizioni concordabili attraverso concessioni e risorse effettive. \| GDR: Negozziatore
+**SC-M040-02 Negoziazione** \| Ambito: Cercare condizioni concordabili attraverso concessioni e risorse effettive. \| GDR: Negoziatore
 
 **SC-M040-03 Mediazione** \| Ambito: Facilitare accordi fra interlocutori con interessi o posizioni differenti. \| GDR: Mediatore
 
