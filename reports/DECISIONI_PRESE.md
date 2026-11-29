@@ -48,3 +48,8 @@ Queste decisioni sono la base della revisione **LB2** del manuale e del motore. 
 | 29 | Nomi delle Sub (V-04) | Canonici quelli di IV.3 |
 | 30 | M-25 (IV-01) | Confine operativo: «Manualità generale; riparazioni M-32/33/36, scasso M-36, disinnesco M-34» |
 | 31 | «Tecniche della guida» (XV-01) | Appendice non normativa, riscritta con prove contrapposte roll-under e «Sequenza di prove» al posto dell'Orologio |
+
+## Bilanciamento della magia offensiva
+| # | Tema | Decisione |
+|---|---|---|
+| 32 | Danno magico ai Gradi alti | Nuova curva di danno a costi PM invariati: Grado I 1D4+1, II 1D6+1, III 2D4+1, IV 2D6, V 2D6+2; Sub-Incantesimi VI 3D6, VII 3D6+2, VIII 4D6; 1 AP fino al Grado III. Obiettivo: Nuker al 50-60% del danno marziale per scontro, più gittata, aree e controllo |

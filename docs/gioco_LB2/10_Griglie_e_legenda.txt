@@ -1,0 +1,259 @@
+Griglia tattica A3 15 x 10 caselle
+1 casella = 1 m | Lato stampato 25 mm | Dimensioni effettive 100% senza adattamento
+
+          A              B             C             D             E              F           G   H   I   J   K   L   M   N   O
+
+
+
+ 1
+
+
+
+
+ 2
+
+
+
+
+ 3
+
+
+
+
+ 4
+
+
+
+
+ 5
+
+
+
+
+ 6
+
+
+
+
+ 7
+
+
+
+
+ 8
+
+
+
+
+ 9
+
+
+
+
+10
+
+
+
+
+Area utilizzabile A-O / 1-10 | Coordinate e legenda esterne al terreno | Legenda a pagina 6                                       1/6
+Modulo A4 1 di 4 | A-H / 1-5
+1 casella = 1 m | Lato stampato 25 mm | Dimensioni effettive 100% senza adattamento
+
+
+
+
+                          A              B              C              D              E     F   G   H
+
+
+
+                 1
+
+
+
+
+                 2
+
+
+
+
+                 3
+
+
+
+
+                 4
+
+
+
+
+                 5
+
+
+
+
+Rifila sul bordo della griglia e accosta: H con I; riga 5 con riga 6. Legenda a pagina 6.
+                                                                                                        2/6
+Modulo A4 2 di 4 | I-O / 1-5
+1 casella = 1 m | Lato stampato 25 mm | Dimensioni effettive 100% senza adattamento
+
+
+
+
+                                  I              J             K              L             M   N   O
+
+
+
+                        1
+
+
+
+
+                        2
+
+
+
+
+                        3
+
+
+
+
+                        4
+
+
+
+
+                        5
+
+
+
+
+Rifila sul bordo della griglia e accosta: H con I; riga 5 con riga 6. Legenda a pagina 6.
+                                                                                                        3/6
+Modulo A4 3 di 4 | A-H / 6-10
+1 casella = 1 m | Lato stampato 25 mm | Dimensioni effettive 100% senza adattamento
+
+
+
+
+                          A              B              C              D              E     F   G   H
+
+
+
+                 6
+
+
+
+
+                 7
+
+
+
+
+                 8
+
+
+
+
+                 9
+
+
+
+
+               10
+
+
+
+
+Rifila sul bordo della griglia e accosta: H con I; riga 5 con riga 6. Legenda a pagina 6.
+                                                                                                        4/6
+Modulo A4 4 di 4 | I-O / 6-10
+1 casella = 1 m | Lato stampato 25 mm | Dimensioni effettive 100% senza adattamento
+
+
+
+
+                                  I              J             K              L             M   N   O
+
+
+
+                        6
+
+
+
+
+                        7
+
+
+
+
+                        8
+
+
+
+
+                        9
+
+
+
+
+                       10
+
+
+
+
+Rifila sul bordo della griglia e accosta: H con I; riga 5 con riga 6. Legenda a pagina 6.
+                                                                                                        5/6
+Legenda della griglia
+XV.5 | Simboli monocromatici e controllo della scala
+
+         Muro o ostacolo
+         Linea doppia continua; indica il confine materiale e il relativo ID.
+
+         Porta
+         Interruzione con anta; aggiungi lo stato aperto, chiuso o quello del record.
+
+         Riparo
+         Rettangolo tratteggiato con ID; la Copertura dipende dal tiro concreto.
+
+         Terreno
+         Tratteggio obliquo con ID del record di costo o di effetto.
+
+         Scala
+         Linea a gradini con quota dei livelli collegati.
+
+         Acqua
+         Bordo ondulato; indica la profondità quando pertinente.
+
+         Area
+         Contorno puntinato con ID, canale, durata e stato del record.
+
+         Faglia
+         Rombo con croce; indica l'ancoraggio reale FAG e l'istanza.
+
+         Personaggio
+  1      Cerchio numerato con ID del corpo.
+
+         PNG o ostile
+  1      Esagono numerato con ID del corpo autonomo.
+
+         Presenza collegata
+         Cerchio con collegamento e ID del controllore.
+
+         Pericolo
+   !     Quadrato con punto esclamativo e ID della fonte.
+
+
+I simboli rappresentano record, non assegnano effetti. La forma della pedina non determina alleanza
+o ostilità. Conserva le informazioni nascoste su una copia della Guida.
+
+
+                   Controllo stampa
+                   Questo quadrato deve misurare 25 x 25 mm. Se la misura
+                   cambia, disattiva l'adattamento e stampa al 100%.
+
+
+
+
+3D6 ABYSSIS | Griglia e legenda                                                                6/6
+

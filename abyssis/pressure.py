@@ -23,6 +23,8 @@ from fractions import Fraction
 from functools import lru_cache
 from typing import Iterable, List, Optional, Sequence, Tuple
 
+REFERENCE_ROUNDS = 3
+
 from .combat import OFFENSIVE_QUOTA, Attack, Combatant, DamageProfile, hit_probability, net_damage
 
 
@@ -39,6 +41,9 @@ def attack_value_per_round(att: Combatant, attack: Attack, defender: Combatant, 
     dai suoi AP residui); 0,5 e' il valore di calibrazione (vedi reports/PWR_REVISIONE.md).
     """
     n = min(OFFENSIVE_QUOTA, att.ap_budget // max(1, attack.ap))
+    if attack.pm_cost > 0:
+        # incantesimi: lanci distribuiti su uno scontro di riferimento di 3 round
+        n = min(n, (att.pm // attack.pm_cost) / REFERENCE_ROUNDS)
     if n <= 0:
         return 0.0
     p_free = float(hit_probability(attack.target))

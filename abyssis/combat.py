@@ -161,6 +161,7 @@ class Attack:
     crit_max: int = 3
     can_be_parried: bool = True
     can_be_dodged: bool = True
+    pm_cost: int = 0            # incantesimi: PM pagati all'avvio (I.5.3)
 
 
 @dataclass
@@ -177,6 +178,7 @@ class Combatant:
     living: bool = True
     ordinary_evocation: bool = False
     pf: int = -1
+    pm: int = 0                  # PM correnti (per gli attacchi magici)
     ap_left: int = 0
     offensive_used: int = 0
     turns_taken: int = 0
@@ -305,7 +307,10 @@ def perform_attack(att: Combatant, attack: Attack, tgt: Combatant, rng, current_
         raise RuntimeError("Quota offensiva esaurita (VI.2.4)")
     if att.ap_left < attack.ap:
         raise RuntimeError("AP insufficienti")
+    if att.pm < attack.pm_cost:
+        raise RuntimeError("PM insufficienti")
     att.ap_left -= attack.ap
+    att.pm -= attack.pm_cost
     att.offensive_used += 1
     Ta = attack.target + target_modifier(att, attack, tgt, melee)
     defense_res = None
@@ -367,8 +372,9 @@ def run_battle(combatants: Sequence[Combatant], rng, max_rounds: int = 30, targe
             c.start_turn()
             enemies = [e for e in combatants if e.side != c.side]
             while c.offensive_used < OFFENSIVE_QUOTA:
-                atk = max((a for a in c.attacks if a.ap <= c.ap_left - c.defense_reserve),
-                          key=lambda a: a.target, default=None)
+                usable = [a for a in c.attacks if a.ap <= c.ap_left - c.defense_reserve and a.pm_cost <= c.pm]
+                atk = max(usable, key=lambda a: (a.target + 2 * float(expected_net_damage(a.damage, 1)), -a.pm_cost),
+                          default=None)
                 if atk is None:
                     break
                 tgt = choose_target(c, enemies, target_policy)

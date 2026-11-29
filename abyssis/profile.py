@@ -49,7 +49,7 @@ class EngineProfile:
         "FAILURE": 0.0, "AUTO_FAILURE": 0.0, "FUMBLE": None})   # PM-41: None = rifiuto per 24 h
     markets_cumulative: bool = True                   # PM-42
     # --- Talenti e magia ---
-    equivalent_passives_stack: bool = False           # PM-50
+    equivalent_passives_stack: bool = True            # PM-50 (decisione 20: si sommano)
     distinct_phase_min_minutes: int = 10              # PM-51
     # --- PWR e incontri ---
     pwr_scope: str = "full_operational"               # PM-60
@@ -143,3 +143,27 @@ EFFORT_BY_TAG = {"riposo": "E0", "veglia": "E0", "marcia_lenta": "E0", "marcia":
 def effort_intensity(activity_tag: str) -> str:
     """PM-30: intensita' di sforzo dal tag dell'attivita' (default E1)."""
     return EFFORT_BY_TAG.get(activity_tag, "E1")
+
+
+def fabrication_target_modifier(fabrication_gate: int) -> int:
+    """LB2 XVI.6.4: −floor((Gate di fabbricazione − 11)/2), minimo 0."""
+    return -max(0, (fabrication_gate - 11) // 2)
+
+
+def weapon_ip_bonus(gate: int) -> int:
+    """LB2 XVI.6.1: armi di Gate pari +2 IP rispetto al Gate dispari precedente."""
+    return 2 if gate % 2 == 0 else 0
+
+
+def armor_pa(base_class_pa: int, series_gate: int) -> int:
+    """LB2 XVI.6.2: serie 15-18 +1 PA nella propria classe."""
+    return base_class_pa + (1 if series_gate >= 15 else 0)
+
+
+WIND_TABLE = {1: ("calmo", 0, 1.0), 2: ("calmo", 0, 1.0), 3: ("moderato", -1, 1.0), 4: ("moderato", -1, 1.0),
+              5: ("forte", -2, 2 / 3), 6: ("burrasca", -3, 0.5)}
+
+
+def wind(d6: int):
+    """LB2 XVI.2.4: (condizione, modificatore alla conduzione, moltiplicatore della crociera)."""
+    return WIND_TABLE[d6]

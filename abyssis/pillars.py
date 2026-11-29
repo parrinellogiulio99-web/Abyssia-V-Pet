@@ -185,6 +185,21 @@ def base_pm(p: Pillars) -> int:
     return scale_lookup(PM_SCALE, index_pm(p))
 
 
+def base_pm_caster(p: Pillars, school: Optional[str] = None) -> int:
+    """PM con la regola LB2 XVI.4.1: per le Scuole senza FAT nella coppia A/B (SCU-04)
+    l'indice usa il migliore fra FAT e il Pilastro A della Scuola."""
+    if school and school in SCHOOL_NODES:
+        a, b, _ = SCHOOL_NODES[school]
+        if "FAT" not in (a, b):
+            return scale_lookup(PM_SCALE, F(max(p.FAT, p[a]), 2) + 2)
+    return base_pm(p)
+
+
+def new_casting_level_start(previous_level_value: int, cap_new_level: int) -> int:
+    """LB2 XVI.3.5: un nuovo livello di Lancio parte dal precedente − 2 (minimo 7, entro il CAP)."""
+    return min(cap_new_level, max(7, previous_level_value - 2))
+
+
 def base_ap(p: Pillars) -> int:
     return scale_lookup(AP_SCALE, index_ap(p), below_first=AP_BELOW_FIRST)
 
