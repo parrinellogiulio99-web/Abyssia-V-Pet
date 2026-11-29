@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "source": "LB1 XV.2-XV.4 (schede e moduli), XV.1.2-1.3 (ID e campi comuni), X.1.2 e X.8.9 (registro di Sopravvivenza), XIV.10.3 (registro Condizione), XI.1.8 e XI.15 (registri Guida e Dossier), XIII.4 e XIII.15 (registro Faglia), Appendici operative A01-A32",
+    "counts": {"pillars": 9, "resources_tracked": 4, "entities": 9, "appendix_forms": 32},
+    "notes": "Proposta di schema dati (non e' testo del manuale). Tipi: int, num (frazione conservata), str, id, enum, list, obj, time (calendario interno in secondi dall'epoca di campagna), 'ND' ammesso dove indicato (XV.2.3: ND != 0). Base/bonus/Massimo/Corrente sempre separati (XV.3). Le chiavi seguono i campi del testo."
+  },
+  "conventions": {
+    "value_markers": {"0": "applicabile e pari a zero", "—": "non applicabile", "ND": "non determinato (non equivale a 0)"},
+    "type_vs_instance": "ogni elemento concreto ha type_id (record di catalogo) e instance_id (XV.2)",
+    "time": "un unico calendario interno; round = 6 s; nessuna conversione AP->secondi",
+    "grid": "1 casella = 1 m; distanza = max(dx,dy) + floor(min(dx,dy)/2)"
+  },
+  "entities": {
+    "Resource": {"base": "int", "bonus": "int", "max": "int", "current": "int"},
+    "PlayerCharacter": {
+      "ref": "XV.4.1 (fronte/retro), A01-A08",
+      "identity": {"name": "str", "pc_id": "id", "archetype": "id", "architecture": "id", "subclass_or_school": "id|null", "grade": "int(1..33)", "pexp_total": "int", "pexp_unspent": "int"},
+      "pillars": {"order": ["STR", "COO", "TAG", "VIT", "FAT", "INT", "EGO", "CAR", "COG"], "type": "int", "fields_each": ["permanent", "operative"]},
+      "resources": {"PF": "Resource", "PS": "Resource", "PM": "Resource", "PC": "int(0..15)"},
+      "ap": {"base": "int", "bonus": "int", "cycle_budget": "int", "residual": "int"},
+      "derived": {"initiative": "int", "free_move_m_per_round": "int", "sustained_speed_kmh": "num", "vision": "obj", "PP": "int", "SPELL": "int", "carry_capacity_kg": "int (floor(STR*TAG/4)+15)"},
+      "tactical_cycle": {"ap_residual": "int", "offensive_quota_used": "int(0..3)", "free_move_used_m": "int", "bought_move_m": "int", "diagonals_this_round": "int"},
+      "ready_methods": {"type": "list", "item": {"weapon_or_capability_id": "id", "macro": "id", "sub_competence": "id|null", "operative_value": "int", "ap_cost": "int", "damage": "str", "damage_type": "enum", "PEN": "int", "range": "obj{R,M}", "IP": "int|null", "ammo_or_charges": "int|null"}},
+      "defenses": {"type": "list", "item": {"kind": "enum(Schivata,Parata,altro)", "macro": "id", "sub_competence": "id|null", "operative_value": "int", "ap_cost": "int", "requires": "list"}},
+      "protections": {"type": "list", "item": {"zone": "str", "protection_id": "id", "PA": "int", "IP": "int", "state": "str"}},
+      "conditions": {"type": "list", "item": "ConditionInstance"},
+      "emergency": {"instability": "int(0..3)|null", "stabilized": "bool", "next_tick_at": "time|null", "distinct_traumas": "list", "treatment_in_progress": "obj|null"},
+      "macros": {"type": "list", "item": {"macro_id": "id", "name": "str", "source": "enum(Origine,Background,Religione/Dogma,Archetipo,acquisto)", "possession": "bool", "permanent_value": "int", "node": "str", "CAP": "int", "operative_value": "int", "sub_competences": "list<id>", "masteries": "list", "CR": "int(0..2)"}},
+      "talents": {"type": "list", "item": {"talent_id": "id", "source": "str", "progression_state": "str"}},
+      "progression": {"grade": "int", "pexp": "int", "markers": "obj{type:{gained,spent,left}}", "increments_granted": "list", "reserves_pending": "list"},
+      "inventory": {"type": "list", "item": {"type_id": "id", "instance_id": "id", "qty": "num", "unit_mass_kg": "num", "total_mass_kg": "num", "container_or_position": "str", "state": "enum(pronto,accessibile,stivato)", "IP": "int|null", "ammo_charges": "int|null"}},
+      "credits": "num",
+      "pwr": {"profile": "str", "configuration": "str", "structural": "num|ND", "operative": "num|ND", "potential_available": "num|ND", "prep_time": "time|null", "components": "obj"},
+      "recovery_windows": {"PF_interval_start": "time|null", "PS_interval_start": "time|null", "PM_interval_start": "time|null", "impediments": "list<cond_id>", "next_due": "time|null"},
+      "survival": "SurvivalRecord",
+      "magic": "MagicModule|null",
+      "reputation": {"type": "list", "item": {"relation": "str", "value": "int(-5..5)", "history": "list"}}
+    },
+    "SurvivalRecord": {
+      "ref": "X.1.2; X.8.9; XV.4.4; A16-A19",
+      "need_profile": "id",
+      "food": {"window_open_at": "time", "useful_N": "num", "F": "num", "grade": "int(0..3)"},
+      "water": {"window_open_at": "time", "Q_l": "num", "A_l": "num", "S": "num", "grade": "int(0..3)", "intense_hours_in_window": "num"},
+      "effort": {"B": "int", "U": "num", "fatigue": "int(0..3)"},
+      "sleep": {"W_h": "num", "consecutive_valid_sleep_h": "num", "wake_grade": "int(0..3)", "next_damage_at_W": "num"},
+      "climate": {"cold": "ClimateTrack", "heat": "ClimateTrack"},
+      "digestive_sources": {"type": "list", "item": {"lot_id": "id", "grade": "int(1..3)", "expires_at": "time"}},
+      "breathing": {"apnea_units_left": "int", "partial_s": "num", "next_due": "time|null"},
+      "corruption_retreat": {"valid_days": "int(0..7)", "today_valid": "bool", "last_pc_increment_at": "time|null"},
+      "next_deadlines": "list<obj{kind,at}>"
+    },
+    "ClimateTrack": {"ambient_intensity": "int(0..3)", "P": "int(0..3)", "e": "int(0..3)", "D": "num[0,1)", "grade": "int(0..3)", "zero_e_since": "time|null"},
+    "ConditionInstance": {
+      "ref": "XIV.10.3; A08",
+      "subject_id": "id", "body_profile": "id", "cond_id": "id(COND-001..034)", "part_or_function": "str|null",
+      "source_type_id": "id", "source_instance_id": "id", "state": "enum(active,suspended,concluded)",
+      "applied_at": "time", "tactical_window": "obj|null", "trigger": "str", "resistance_outcome": "enum|null",
+      "effect": {"targets": "list", "param_mods": "obj", "impediments": "list"},
+      "persistence": {"expires_at": "time|null", "next_pulse_at": "time|null", "pulses_left": "int|null", "counters": "obj"},
+      "suspension": {"cause": "str", "since": "time", "frozen_remaining_s": "num"},
+      "responses": {"retries": "obj|null", "treatments": "list", "immunity_until": "time|null", "refractory_until": "time|null"},
+      "closure": {"closed_at": "time|null", "reason": "str|null", "persisting": "list"}
+    },
+    "MagicModule": {"ref": "XV.4.3; A09-A11", "school": "id", "P3": "id|null", "launch_access": "list", "mgk_macros": "list", "archive": "list<id>", "repertoire": {"capacity_SPELL": "int", "slots": "list<obj{chain_id,bound}>", "last_change_at": "time|null"}, "books": "list<instance>", "controlled_presences": "list", "alchemy_lots": "list"},
+    "CampaignRecord": {"ref": "XI.1.8; XI.2; A20", "cam_id": "id", "title": "str", "theme": "str", "start_area": "str", "stakes": "str", "calendar_now": "time", "participants": "list<pc_id>", "D": "int", "failed_instances_counted": "list<id>", "adversary_identity": "id(AVV-*)", "reputation": "list", "persistent_consequences": "list", "external_calendar": "list"},
+    "DossierInstance": {"ref": "XI.3; XI.15; A21-A22", "model_id": "id(DOS)", "instance_id": "id", "state": "enum(Proposto,Attivo,Bloccato,Completato,Fallito)", "participants_initial": "list", "n_initial": "int", "late_joiners": "list", "length": "enum", "l_coef": "int", "L": "int", "difficulty": "enum", "d": "int", "C0": "int", "C": "int", "u_s": "int(0..599)", "thresholds": "list<obj{q,value,evt_id,fired,fired_at}>", "magic_rollback_used": "bool", "objective": "str", "mandatory": "list", "supplementary": "list<obj{id,done}>", "k": "int", "m": "int", "IC": "int|null", "faglia_instance": "id|null", "contract": "obj", "rewards_ledger": "list"},
+    "FagliaInstance": {"ref": "XIII.4; XIII.15; A25-A26", "type_id": "id(FAG-*)", "instance_id": "str (es. FAG-N04@DOS-07)", "band": "enum", "family": "id(AVV-*)", "state": "enum(Latente,Aperta,Contenuta,Chiusa)", "anchor": "obj{pos,reachable_1m,support,covers,tools}", "zone_F": "obj", "evt": "list<obj{id,q,flag,fired_at,radius_m,malus,suspended}>", "extension_state": "obj", "exposures": "list<obj{subject_id,ext,last_at,outcome,immunity_until,scene_ps_lost,ecor_partial_min}>", "operation": "obj{way,requirements,duration_min,test,result}"}
+  }
+}

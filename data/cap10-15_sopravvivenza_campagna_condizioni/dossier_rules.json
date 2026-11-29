@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "source": "LB1 Capitolo XI (XI.1-XI.15); raccordi XIII.6, XIII.13, III (tabella costi Gradi) per la verifica di XI.11.1",
+    "counts": {"dossier_states": 5, "lengths": 4, "difficulties": 3, "clock_triggers": 4, "pexp_matrix_cells": 9, "credit_matrix_cells": 9, "progression_milestones": 5, "prep_distribution_rows": 9, "debt_thresholds": 4, "guide_registers": 5},
+    "notes": "C=valore Orologio, C0=minimo da debito, L=capienza, u=residuo di stallo in secondi [0,600), D=debito di campagna. ℓ=coefficiente lunghezza, d=coefficiente difficolta'."
+  },
+  "modes": {"ref": "XI.2.1", "values": ["Sandbox", "Dossier"], "max_active_dossiers_per_group": 1, "sandbox_generates_segments": false},
+  "group_size": {"ref": "XI.2.3", "min_pg": 2, "max_pg": 6},
+  "campaign_initial_D": {"ref": "XI.2.7", "D": 0, "exception": "prosecuzione documentata"},
+  "dossier_states": {
+    "ref": "XI.3.1",
+    "states": ["Proposto", "Attivo", "Bloccato", "Completato", "Fallito"],
+    "terminal": ["Completato", "Fallito"],
+    "transitions": [
+      {"from": "Proposto", "to": "Attivo", "guard": "nessun altro Attivo; D < L (altrimenti fallimento di campagna)"},
+      {"from": "Proposto", "to": "Ritirato", "guard": "evento registrato", "note": "'ritirato dalla disponibilita'' non e' uno dei 5 stati"},
+      {"from": "Attivo", "to": "Bloccato", "guard": "decisione del gruppo"},
+      {"from": "Attivo", "to": "Completato", "guard": "obiettivo + requisiti obbligatori con C < L"},
+      {"from": "Attivo", "to": "Fallito", "guard": "C == L oppure condizione terminale dichiarata"},
+      {"from": "Bloccato", "to": "Attivo", "guard": "ripresa: D < L, poi C += ΔD, C0 = D; se C >= L -> Fallito"},
+      {"from": "Bloccato", "to": "Fallito", "guard": "condizione terminale applicabile o C >= L per evento esterno"}
+    ]
+  },
+  "lengths": [
+    {"name": "Breve", "l_coef": 1, "L": 16, "ref_sessions": "1"},
+    {"name": "Medio", "l_coef": 2, "L": 48, "ref_sessions": "2-4"},
+    {"name": "Lungo", "l_coef": 3, "L": 64, "ref_sessions": ">=5"},
+    {"name": "Lungo esteso", "l_coef": 3, "L": 80, "ref_sessions": ">=5"}
+  ],
+  "difficulties": [
+    {"name": "Bassa", "d": 1}, {"name": "Media", "d": 2}, {"name": "Alta", "d": 3}
+  ],
+  "difficulty_has_universal_target_mod": false,
+  "clock": {
+    "ref": "XI.5",
+    "thresholds": {"Q1": "L/4", "Q2": "L/2", "Q3": "3L/4", "Q4": "L"},
+    "threshold_table": {"16": [4, 8, 12, 16], "48": [12, 24, 36, 48], "64": [16, 32, 48, 64], "80": [20, 40, 60, 80]},
+    "increment": "C = min(L, C + inc); risolvere in ordine crescente le soglie non ancora flaggate; poi aggiornare stato; poi verificare fallimento; poi azione successiva",
+    "flags_persist_on_rollback": true,
+    "floor": "C >= C0",
+    "overflow_to_D": false,
+    "on_open": "C0 = D; C = C0; risolvere subito le soglie gia' raggiunte (ordine crescente, una volta)",
+    "on_resume": "ΔD = D - C0_conservato; C = C_conservato + ΔD; C0 = D; risolvere nuove soglie; check D>=L (campagna) poi C>=L (Dossier)",
+    "resume_example": {"C0": 4, "C": 9, "D_now": 6, "expect_C": 11, "expect_C0": 6},
+    "magic_rollback": {"id": "INC-BIA-DEC-05", "pm": 8, "time_min": 10, "anchor_range_m": 1, "formula": "C = max(C0, C - 4)", "max_successes_per_instance": 1, "shared_by_group": true, "failure_consumes_use": false, "example": {"C": 7, "C0": 5, "expect": 5}},
+    "register_fields": ["L", "C0", "C", "u", "Q1..Q4 flag", "eventi associati", "uso arretramento magico"]
+  },
+  "triggers": {
+    "ref": "XI.6.1",
+    "only_when": "Dossier Attivo e evento rilevante (obiettivo, pista, ancoraggio, ostacolo, difesa)",
+    "list": [
+      {"id": "MAGIC_FAIL", "inc": 1, "cond": "fallimento (anche automatico) di incantesimo/preparazione/rito realmente iniziato; Gate mancante non conta"},
+      {"id": "NAT_FUMBLE", "inc": 2, "cond": "Fumble naturale rilevante; sostituisce il +1 dello stesso evento"},
+      {"id": "STALL", "inc": 1, "cond": "ogni 600 s interni completi di stallo, residuo u unico di gruppo"},
+      {"id": "PREPARED_EVENT", "inc": "da record", "cond": "trigger, frequenza, stati dichiarati prima dell'apertura"}
+    ],
+    "same_cause_max_only": true,
+    "non_magic_failure_increment": 0
+  },
+  "stall": {
+    "ref": "XI.6.5-XI.6.14",
+    "segments": "floor((u + t)/600)",
+    "u_new": "(u + t) mod 600",
+    "example": {"u": 420, "t": 300, "segments": 1, "u_new": 120},
+    "reset_on_effective_progress": true,
+    "pertinent_attempt": "u conservato e non cresce; azzerato se produce avanzamento",
+    "necessary_travel_is_stall": false,
+    "shared_by_group": true,
+    "blocked_dossier": "u conservato, accumulo sospeso",
+    "chronological": "risolvere ogni scadenza da 10 min in ordine",
+    "classification": "NARRATIVE: la Guida classifica l'attivita' (stallo / pertinente) prima di far trascorrere il tempo"
+  },
+  "completion_index": {
+    "ref": "XI.9.3",
+    "rules": {"Proposto|Attivo|Bloccato": "non liquidabile", "Fallito": 0, "Completato_m0": 100, "Completato_m>0": "50 + floor(50*k/m)"}
+  },
+  "debt": {
+    "ref": "XI.9.9-11; XI.11.3",
+    "on_fail": "+2 una volta per istanza",
+    "on_success": 0,
+    "campaign_fail": "D >= L del Dossier da aprire/riprendere",
+    "thresholds": [{"D": 16, "blocks": "Breve"}, {"D": 48, "blocks": "Medio"}, {"D": 64, "blocks": "Lungo"}, {"D": 80, "blocks": "Lungo esteso"}],
+    "failures_to_reach_from_0": [8, 24, 32, 40]
+  },
+  "rewards": {
+    "ref": "XI.10",
+    "pexp_completion": "40 * l_coef * d per PG partecipante (individuale, una volta per istanza)",
+    "pexp_matrix": {"Breve": [40, 80, 120], "Medio": [80, 160, 240], "Lungo": [120, 240, 360]},
+    "personal_recognition_max": 40,
+    "failed_or_blocked_completion_pexp": 0,
+    "credits_per_initial_participant": {"Breve": [10, 20, 30], "Medio": [20, 40, 60], "Lungo": [30, 60, 90]},
+    "group_ceiling": "10 * l_coef * d * n Cr (n = partecipanti iniziali)",
+    "ceiling_example": {"l_coef": 2, "d": 3, "n": 4, "expect": 240},
+    "liquidation": "floor(plafond_microcr * IC / 100), 1 Cr = 100 microcrediti",
+    "liquidation_example": {"plafond": 240, "IC": 75, "expect_cr": 180},
+    "pexp_credit_conversion": false
+  },
+  "progression": {
+    "ref": "XI.11",
+    "total_pexp": 20000,
+    "reference_sessions": 55,
+    "per_session": 363.64,
+    "milestones": [
+      {"session": 11, "pexp": 4000, "grade": "XI", "spent": 3840, "left": 160},
+      {"session": 22, "pexp": 8000, "grade": "XVIII", "spent": 7680, "left": 320},
+      {"session": 33, "pexp": 12000, "grade": "XXIV", "spent": 11760, "left": 240},
+      {"session": 44, "pexp": 16000, "grade": "XXIX", "spent": 16000, "left": 0},
+      {"session": 55, "pexp": 20000, "grade": "XXXIII", "spent": 20000, "left": 0}
+    ],
+    "grade_cost_table_cap_III": [0, 320, 320, 320, 320, 400, 400, 400, 400, 480, 480, 480, 480, 560, 560, 560, 560, 640, 640, 640, 640, 720, 720, 720, 720, 880, 880, 880, 880, 1000, 1000, 1000, 1000],
+    "grade_cost_note": "Indice 0 = Grado I (costo 0), indice 32 = Grado XXXIII; cumulativo XXXIII = 20000 (III, tabella dei costi)",
+    "prep_distribution": [
+      {"length": "Breve", "difficulty": "Bassa", "dossiers": 7, "sessions_each": 1, "pexp_each": 40},
+      {"length": "Breve", "difficulty": "Media", "dossiers": 7, "sessions_each": 1, "pexp_each": 80},
+      {"length": "Breve", "difficulty": "Alta", "dossiers": 3, "sessions_each": 1, "pexp_each": 120},
+      {"length": "Medio", "difficulty": "Bassa", "dossiers": 2, "sessions_each": 2, "pexp_each": 80},
+      {"length": "Medio", "difficulty": "Media", "dossiers": 3, "sessions_each": 2, "pexp_each": 160},
+      {"length": "Medio", "difficulty": "Alta", "dossiers": 2, "sessions_each": 2, "pexp_each": 240},
+      {"length": "Lungo", "difficulty": "Bassa", "dossiers": 1, "sessions_each": 5, "pexp_each": 120},
+      {"length": "Lungo", "difficulty": "Media", "dossiers": 1, "sessions_each": 5, "pexp_each": 240},
+      {"length": "Lungo", "difficulty": "Alta", "dossiers": 1, "sessions_each": 5, "pexp_each": 360}
+    ],
+    "sandbox_sessions": 9,
+    "declared_totals": {"dossiers": 27, "dossier_sessions": 46, "sessions": 55, "completion_pexp": 3040, "remaining_pexp": 16960}
+  },
+  "downtime": {
+    "ref": "XI.12",
+    "training_access": {"cost": "2 R generici (SC) oppure 2 G generici (Sub-Qualita')", "hours": 8, "min_block_h": 1, "blocks_conserved": true, "max_accesses_per_8h": 1, "markers_consumed": "alla conclusione"},
+    "rest_instances": {"PF_h": 4, "PS_h": 1, "PM_h": 1},
+    "D_unchanged": true
+  },
+  "reputation": {"ref": "XI.13.1-2", "range": [-5, 5], "initial": 0, "delta_per_event": [-1, 1], "local": true, "universal_social_mod": false},
+  "investigation_time_units_min": {"ref": "XI.14.1", "evident_element": "tempo materiale", "area_or_trace": 10, "interview_core": 10, "documents_core": 30, "travel": "distanza/velocita' + soste"},
+  "clue_redundancy": {"ref": "XI.8.11", "min_paths_to_essential_node": 2},
+  "guide_registers": {"ref": "XI.1.8", "list": ["Campagna", "Dossier", "Tempo", "Incontri", "Ricompense"]},
+  "time_step_procedure": {"ref": "XI.14.2", "steps": ["registra attivita'", "individua prima scadenza", "avanza fino a essa", "applica consumi/protezioni gia' ottenuti", "risolvi esposizioni (Cap. X prima), contatori, eventi, incrementi Orologio, soglie, fallimenti", "danni poi recuperi validi", "concludi attivita' se possibile; completamento obiettivo; trigger dell'esito", "aggiorna stato"]}
+}

@@ -1,0 +1,1049 @@
+{
+ "_meta": {
+  "source": "LB1 Sezione 06, Capitolo X (X.1-X.9); raccordi XIV.6, XIV.9.2, II.5.1, II.6",
+  "counts": {
+   "survival_conditions": 7,
+   "source_profiles_FNT": 3,
+   "digestive_exposures_EXP_DIG": 2,
+   "supply_reference_rows": 6,
+   "protection_profiles": 7,
+   "travel_modes": 8,
+   "worked_examples": 9
+  },
+  "declared_counts": {
+   "survival_conditions": "X.7.1: 'le sette Condizioni' COND-011..017",
+   "FNT": "Registro revisione: tre profili FNT",
+   "EXP_DIG": "due EXP-DIG"
+  },
+  "notes": "Valori fedeli al testo. Le frazioni (F, S, U, W, D) si conservano senza arrotondamento (X.1.2, X.1.3). Tempo in ore salvo diversa unita'. 'NARRATIVE' indica decisioni lasciate alla Guida."
+ },
+ "time": {
+  "ref": "X.1.3",
+  "round_s": 6,
+  "rounds_per_minute": 10,
+  "minutes_per_hour": 60,
+  "rounds_per_hour": 600,
+  "ap_to_seconds": null,
+  "ap_to_seconds_note": "Nessuna conversione universale AP->secondi (X.1.3, XIV.2.3)"
+ },
+ "simultaneous_event_order": {
+  "ref": "X.1.5; XI.14.2",
+  "order": [
+   "consumi_e_protezioni_gia_ottenuti",
+   "esposizioni_e_contatori_maturati",
+   "danno",
+   "recuperi_ancora_validi",
+   "azioni_successive"
+  ],
+  "late_consumption_does_not_cancel": true
+ },
+ "grade_penalty": {
+  "ref": "X.1.6",
+  "I": -1,
+  "II": -2,
+  "III": -3,
+  "applies_to": "Target dei soli metodi indicati dalla Condizione"
+ },
+ "anti_stack": {
+  "ref": "X.1.7; I.1.5",
+  "rule": "stessa funzione: si applica solo la penalita' peggiore salvo cumulo espresso",
+  "example": {
+   "Fame II": -2,
+   "Fatica III": -3,
+   "result": -3
+  }
+ },
+ "imposed_tests": {
+  "ref": "X.1.9",
+  "ap_cost": 0,
+  "pm_cost": 0,
+  "allowed_with_zero_ap": true,
+  "auto_activates_talent": false
+ },
+ "initial_state": {
+  "ref": "X.1.2",
+  "F": 0,
+  "S": 0,
+  "U": 0,
+  "W": 0,
+  "grades": 0,
+  "exception": "Dossier con storia esplicita di privazione/esposizione"
+ },
+ "registry_fields_X_1_2": {
+  "identity": [
+   "subject_id",
+   "need_profile"
+  ],
+  "food": [
+   "window24_open_time",
+   "useful_quantity_consumed",
+   "F"
+  ],
+  "water": [
+   "window8_open_time",
+   "need_matured_Q",
+   "useful_litres_A",
+   "S"
+  ],
+  "effort": [
+   "B",
+   "U",
+   "fatigue_grade"
+  ],
+  "sleep": [
+   "W",
+   "consecutive_valid_sleep_h"
+  ],
+  "climate": [
+   "cold_or_heat",
+   "ambient_intensity",
+   "P",
+   "e",
+   "D",
+   "grade"
+  ],
+  "rest": [
+   "valid_interval_start_PF",
+   "valid_interval_start_PS",
+   "valid_interval_start_PM",
+   "valid_interval_start_fatigue"
+  ],
+  "inventory": [
+   "supplies",
+   "quantity",
+   "mass",
+   "containers",
+   "location"
+  ]
+ },
+ "food": {
+  "ref": "X.2.1-X.2.7",
+  "window_h": 24,
+  "need_portions_per_window": 3,
+  "ration_item": {
+   "id": "OGG-006",
+   "portions": 1,
+   "mass_kg": 0.3,
+   "price_cr": 0.5
+  },
+  "eat_time_min_per_portion": 10,
+  "N_formula": "N = min(3, porzioni_utili_consumate)",
+  "F_update": {
+   "complete": "F_new = max(0, F_old - 1)   # se N == 3",
+   "incomplete": "F_new = F_old + 1 - N/3     # se N < 3"
+  },
+  "non_human_N_ratio": "N/3 = quota del fabbisogno proprio coperta, max 1 (X.2.20)",
+  "grades": [
+   {
+    "grade": 0,
+    "min": 0,
+    "max_excl": 2,
+    "penalty": 0
+   },
+   {
+    "grade": 1,
+    "min": 2,
+    "max_excl": 4,
+    "penalty": -1
+   },
+   {
+    "grade": 2,
+    "min": 4,
+    "max_excl": 6,
+    "penalty": -2
+   },
+   {
+    "grade": 3,
+    "min": 6,
+    "max_excl": null,
+    "penalty": -3,
+    "blocks_natural_PF_recovery": true
+   }
+  ],
+  "penalty_scope": [
+   "corporeo_sforzo",
+   "lotta",
+   "movimento",
+   "resistenza"
+  ],
+  "damage": {
+   "ref": "X.2.7",
+   "rule": "alla chiusura: 1 PF diretto se la finestra e' iniziata a Fame III, e' incompleta e termina a Fame III",
+   "pf": 1,
+   "ignores_PA_PEN": true,
+   "first_entry_damage": false
+  },
+  "text_examples": [
+   {
+    "N": 3,
+    "delta": -1
+   },
+   {
+    "N": 2,
+    "delta": 0.333333
+   },
+   {
+    "N": 1.5,
+    "delta": 0.5
+   },
+   {
+    "N": 1,
+    "delta": 0.666667
+   },
+   {
+    "N": 0,
+    "delta": 1
+   }
+  ]
+ },
+ "water": {
+  "ref": "X.2.1-X.2.12",
+  "window_h": 8,
+  "rate_l_per_h": {
+   "ordinary": 0.125,
+   "intense_or_heat_e2_3": 0.1875
+  },
+  "Q_formula": "Q = ore_ordinarie*(1/8) + ore_intense_o_calde*(1.5/8)  # ogni ora contata una volta, tasso maggiore se coincidono",
+  "A_formula": "A = min(acqua_utile_bevuta, Q)",
+  "S_update": {
+   "complete": "S_new = max(0, S_old - 1)   # A == Q",
+   "incomplete": "S_new = S_old + 1 - A/Q   # A < Q"
+  },
+  "Q_zero_case": null,
+  "Q_zero_case_note": "Non definito: per soggetti privi di metabolismo vale il record (X.2.1); A/Q con Q=0 indefinito",
+  "non_human": {
+   "ref": "X.2.20",
+   "window8_need": "L24/3",
+   "rate_ordinary_per_h": "L24/24",
+   "rate_intense_per_h": "L24/16"
+  },
+  "grades": [
+   {
+    "grade": 0,
+    "min": 0,
+    "max_excl": 1,
+    "penalty": 0
+   },
+   {
+    "grade": 1,
+    "min": 1,
+    "max_excl": 2,
+    "penalty": -1
+   },
+   {
+    "grade": 2,
+    "min": 2,
+    "max_excl": 3,
+    "penalty": -2
+   },
+   {
+    "grade": 3,
+    "min": 3,
+    "max_excl": null,
+    "penalty": -3,
+    "blocks_natural_PF_recovery": true
+   }
+  ],
+  "penalty_scope": [
+   "corporeo",
+   "attenzione",
+   "memoria"
+  ],
+  "damage": {
+   "ref": "X.2.11",
+   "rule": "alla chiusura: 1 PF diretto se la finestra e' iniziata a Sete III, incompleta e termina a Sete III",
+   "pf": 1
+  },
+  "sip_in_combat": {
+   "ref": "X.2.12",
+   "max_l": 0.1,
+   "ap": 1,
+   "hands": 1
+  },
+  "water_item": {
+   "id": "OGG-005",
+   "mass_kg_per_l": 1.0,
+   "price_cr_per_l": 0.2
+  },
+  "text_examples_Q1": [
+   {
+    "A": 1.0,
+    "delta": -1
+   },
+   {
+    "A": 0.75,
+    "delta": 0.25
+   },
+   {
+    "A": 0.5,
+    "delta": 0.5
+   },
+   {
+    "A": 0.25,
+    "delta": 0.75
+   },
+   {
+    "A": 0,
+    "delta": 1
+   }
+  ],
+  "text_example_Q15": {
+   "Q": 1.5,
+   "A": 1.0,
+   "delta": 0.333333
+  },
+  "mixed_window_example": {
+   "ordinary_h": 4,
+   "intense_h": 4,
+   "Q": 1.25
+  }
+ },
+ "supplies": {
+  "ref": "X.2.15-X.2.17",
+  "portions": "3*n*d",
+  "water_l": "3*n*d",
+  "mass_kg": "3.9*n*d",
+  "cost_cr": "2.10*n*d",
+  "reference_table": [
+   {
+    "n": 1,
+    "d": 1,
+    "portions": 3,
+    "water_l": 3,
+    "mass_kg": 3.9,
+    "cost_cr": 2.1
+   },
+   {
+    "n": 1,
+    "d": 3,
+    "portions": 9,
+    "water_l": 9,
+    "mass_kg": 11.7,
+    "cost_cr": 6.3
+   },
+   {
+    "n": 1,
+    "d": 5,
+    "portions": 15,
+    "water_l": 15,
+    "mass_kg": 19.5,
+    "cost_cr": 10.5
+   },
+   {
+    "n": 4,
+    "d": 1,
+    "portions": 12,
+    "water_l": 12,
+    "mass_kg": 15.6,
+    "cost_cr": 8.4
+   },
+   {
+    "n": 4,
+    "d": 3,
+    "portions": 36,
+    "water_l": 36,
+    "mass_kg": 46.8,
+    "cost_cr": 25.2
+   },
+   {
+    "n": 4,
+    "d": 5,
+    "portions": 60,
+    "water_l": 60,
+    "mass_kg": 78.0,
+    "cost_cr": 42.0
+   }
+  ],
+  "containers": [
+   {
+    "id": "OGG-004",
+    "name": "Borraccia",
+    "capacity_l": 1,
+    "empty_kg": 0.2,
+    "full_water_kg": 1.2
+   },
+   {
+    "id": "OGG-070",
+    "name": "Tanica",
+    "capacity_l": 10,
+    "empty_kg": 0.6,
+    "full_water_kg": 10.6,
+    "full_fuel_OGG072_kg": 8.6
+   }
+  ],
+  "archetype_starting_kit": {
+   "ref": "X.2.19",
+   "OGG-005": 1,
+   "OGG-006": 2
+  },
+  "CMP-ACQ-01_price_cr_per_l": 0.1
+ },
+ "effort": {
+  "ref": "X.3",
+  "B_formula": "B = max(1, floor((STR + VIT)/4))",
+  "B_table": [
+   {
+    "sum_min": 14,
+    "sum_max": 15,
+    "B": 3
+   },
+   {
+    "sum_min": 16,
+    "sum_max": 19,
+    "B": 4
+   },
+   {
+    "sum_min": 20,
+    "sum_max": 23,
+    "B": 5
+   },
+   {
+    "sum_min": 24,
+    "sum_max": 27,
+    "B": 6
+   },
+   {
+    "sum_min": 28,
+    "sum_max": 31,
+    "B": 7
+   },
+   {
+    "sum_min": 32,
+    "sum_max": 35,
+    "B": 8
+   },
+   {
+    "sum_min": 36,
+    "sum_max": 36,
+    "B": 9
+   }
+  ],
+  "intensity": {
+   "E0": 0,
+   "E1": 1,
+   "E2": 2
+  },
+  "intensity_assignment": "NARRATIVE: la Guida assegna E0/E1/E2 prima del tratto (X.3.2)",
+  "combat_is": "E2",
+  "equivalent_time": "t_eq = t_effettivo * intensita",
+  "accumulate": "U += t_eq; while U >= B: U -= B; fatigue_block()",
+  "block": "if grade < 3: grade += 1 (nessun danno) else: PF -= 1 (diretto)",
+  "grades": [
+   {
+    "grade": 0,
+    "penalty": 0
+   },
+   {
+    "grade": 1,
+    "penalty": -1
+   },
+   {
+    "grade": 2,
+    "penalty": -2
+   },
+   {
+    "grade": 3,
+    "penalty": -3,
+    "sustained_speed_factor": 0.5,
+    "blocks_natural_PF_recovery": true
+   }
+  ],
+  "penalty_scope": [
+   "corporeo_pertinente"
+  ],
+  "rest": {
+   "ref": "X.3.11",
+   "per_full_consecutive_hour": "grade = max(0, grade-1); U = 0",
+   "fractions": "nessun effetto"
+  },
+  "B_recalc": {
+   "ref": "X.3.14",
+   "rule": "ricalcolo immediato conservando U; se U >= nuovo B risolvere subito i blocchi"
+  },
+  "travel_modes": [
+   {
+    "mode": "A piedi",
+    "E": "E1"
+   },
+   {
+    "mode": "Carretto spinto",
+    "E": "E1"
+   },
+   {
+    "mode": "Bicicletta",
+    "E": "E1"
+   },
+   {
+    "mode": "Barca a remi",
+    "E": "E1",
+    "note": "per rematore impegnato"
+   },
+   {
+    "mode": "Vela ordinaria",
+    "E": "E0"
+   },
+   {
+    "mode": "Motore conducente",
+    "E": "E0",
+    "note": "la Veglia prosegue; non e' riposo"
+   },
+   {
+    "mode": "Motore passeggero",
+    "E": "E0",
+    "note": "riposo da verificare"
+   },
+   {
+    "mode": "Animale/creatura da trasporto",
+    "E": "profilo proprio"
+   }
+  ]
+ },
+ "wakefulness": {
+  "ref": "X.4.1-X.4.6",
+  "grades": [
+   {
+    "grade": 0,
+    "min_h": 0,
+    "max_excl_h": 24,
+    "penalty": 0
+   },
+   {
+    "grade": 1,
+    "min_h": 24,
+    "max_excl_h": 32,
+    "penalty": -1
+   },
+   {
+    "grade": 2,
+    "min_h": 32,
+    "max_excl_h": 40,
+    "penalty": -2
+   },
+   {
+    "grade": 3,
+    "min_h": 40,
+    "max_excl_h": null,
+    "penalty": -3,
+    "blocks_natural_PF_recovery": true
+   }
+  ],
+  "penalty_scope": [
+   "corporeo",
+   "attenzione",
+   "memoria"
+  ],
+  "damage_thresholds_h": "48 + 8k (k>=0): 1 PF diretto a ogni soglia",
+  "reset": {
+   "consecutive_valid_sleep_h": 6,
+   "W_after": 0,
+   "W_during_sleep": "invariato (non cresce, non cala)"
+  },
+  "interrupted_sleep": "riavvia il conteggio del sonno consecutivo"
+ },
+ "natural_recovery": {
+  "ref": "X.4.8; II.5.1; XIV.9.2",
+  "PF": {
+   "interval_h": 4,
+   "amount": "floor((VIT+STR)/6)"
+  },
+  "PS": {
+   "interval_h": 1,
+   "amount": "floor((EGO+CAR)/6)"
+  },
+  "PM": {
+   "interval_h": 1,
+   "amount": "floor((COG+FAT)/6)"
+  },
+  "cap": "Massimo attuale",
+  "blocked_PF_by": [
+   "Fame III",
+   "Sete III",
+   "Fatica III",
+   "Veglia III",
+   "Freddo II",
+   "Freddo III",
+   "Caldo II",
+   "Caldo III",
+   "Malessere digestivo II",
+   "Malessere digestivo III"
+  ],
+  "restart_rule": "Alla cessazione dell'impedimento inizia un nuovo intervallo PF; nessun conteggio retroattivo (X.4.11)",
+  "example_8h": {
+   "PF_instances": 2,
+   "PS_instances": 8,
+   "PM_instances": 8
+  }
+ },
+ "climate": {
+  "ref": "X.5",
+  "intensity_dose_interval_min": {
+   "0": null,
+   "1": 240,
+   "2": 60,
+   "3": 10
+  },
+  "intensity_assignment": "NARRATIVE: la Guida assegna l'intensita' del luogo (X.5)",
+  "e_formula": "e = max(0, intensita_ambientale - P)",
+  "P_range": [
+   0,
+   3
+  ],
+  "P_stacking": "max delle P applicabili per la stessa esposizione",
+  "exposure_table": {
+   "0": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "1": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "3": [
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  "D_formula": "D += tempo / durata_dose(e); while D >= 1: test(); D -= 1",
+  "test": {
+   "macro": "M-3",
+   "use": "generale (base 6 entro CAP senza Possesso)",
+   "ap": 0,
+   "pm": 0,
+   "difficulty": "-e (e al completamento della dose)"
+  },
+  "outcomes": {
+   "success": {
+    "grade_delta": 0
+   },
+   "equal": {
+    "grade_delta": 0
+   },
+   "critical": {
+    "grade_delta": 0
+   },
+   "auto_success": {
+    "grade_delta": 0
+   },
+   "failure": {
+    "grade_delta": 1,
+    "pf_if_already_III": 1
+   },
+   "auto_failure": {
+    "grade_delta": 1,
+    "pf_if_already_III": 1
+   },
+   "fumble": {
+    "grade_delta": 2,
+    "pf_if_already_III": 2
+   }
+  },
+  "grade_max": 3,
+  "grades": [
+   {
+    "grade": 1,
+    "penalty": -1
+   },
+   {
+    "grade": 2,
+    "penalty": -2,
+    "blocks_natural_PF_recovery": true
+   },
+   {
+    "grade": 3,
+    "penalty": -3,
+    "blocks_natural_PF_recovery": true
+   }
+  ],
+  "penalty_scope": [
+   "corporeo",
+   "attenzione",
+   "memoria"
+  ],
+  "recovery": "ogni ora completa consecutiva a e=0: grade -= 1 (min 0), D = 0; interruzione: nessuna riduzione, D conservato",
+  "protections": [
+   {
+    "id": "OGG-061/OGG-062",
+    "name": "Abiti e calzature ordinarie",
+    "P_cold": 0,
+    "P_heat": 0
+   },
+   {
+    "id": "OGG-066",
+    "name": "Mantello termico",
+    "P_cold": {
+     "IP>=1": 1
+    },
+    "P_heat": 0
+   },
+   {
+    "id": "OGG-067",
+    "name": "Completo isolante",
+    "P_cold": {
+     "IP>=3": 2,
+     "IP1-2": 1,
+     "IP0": 0
+    },
+    "P_heat": 0
+   },
+   {
+    "id": "OGG-068",
+    "name": "Protezione solare ventilata",
+    "P_cold": 0,
+    "P_heat": {
+     "IP>=1": 1
+    }
+   },
+   {
+    "id": "OGG-069",
+    "name": "Tenda termica per due",
+    "P_cold": {
+     "IP>=3": 2,
+     "IP1-2": 1,
+     "IP0": 0
+    },
+    "P_heat": {
+     "IP>=3": 1,
+     "IP1-2": 0,
+     "IP0": 0
+    },
+    "max_occupants": 2,
+    "area_m2": 4
+   },
+   {
+    "id": "OGG-008",
+    "name": "Telo da campo",
+    "P_cold": 0,
+    "P_heat": {
+     "sole_diretto": 1
+    },
+    "max_occupants": 2
+   },
+   {
+    "id": "LOC-TEMP",
+    "name": "Locale temperato idoneo",
+    "P_cold": 3,
+    "P_heat": 3
+   }
+  ],
+  "worked_example_X_5_22": {
+   "ambient": 3,
+   "P_initial": 2,
+   "hours_at_e1": 2,
+   "D_after": 0.5,
+   "P_after_damage": 1,
+   "e_after": 2,
+   "minutes_to_complete": 30,
+   "test_difficulty": -2
+  },
+  "ip0_rule": "A IP 0 nessun oggetto fornisce protezione ambientale (X.5.7)"
+ },
+ "digestive": {
+  "ref": "X.6.8-X.6.16",
+  "severity": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "test_target_mod": "-C",
+  "exposures": [
+   {
+    "id": "EXP-DIG-01",
+    "name": "Acqua contaminata",
+    "test": "M-3 -> Acqua infetta",
+    "frequency": "una prova per lotto per finestra di 8 h"
+   },
+   {
+    "id": "EXP-DIG-02",
+    "name": "Alimento contaminato",
+    "test": "M-3 -> Cibo avariato",
+    "frequency": "una prova per pasto del medesimo lotto"
+   }
+  ],
+  "outcomes": {
+   "success_equal_critical_auto": "nessuna Condizione",
+   "failure_or_auto_failure": "COND-017 grado C per 8 h",
+   "fumble": "COND-017 grado min(3, C+1) per 8 h"
+  },
+  "duration_h": 8,
+  "overlap": "ogni fonte conserva scadenza; grado effettivo = max dei gradi ancora validi",
+  "damage_III": "ogni nuova esposizione che applica III: 1 PF diretto una volta",
+  "grades": [
+   {
+    "grade": 1,
+    "penalty": -1
+   },
+   {
+    "grade": 2,
+    "penalty": -2,
+    "blocks_natural_PF_recovery": true
+   },
+   {
+    "grade": 3,
+    "penalty": -3,
+    "blocks_natural_PF_recovery": true
+   }
+  ],
+  "penalty_scope": [
+   "corporeo"
+  ],
+  "treatments": [
+   {
+    "id": "OGG-071",
+    "name": "Filtro da campo",
+    "handles": [
+     "EXP-DIG-01 C1",
+     "EXP-DIG-01 C2"
+    ],
+    "min_per_l": 10,
+    "charge_l": 20,
+    "mass_kg": 0.4,
+    "IP_max": 3,
+    "yield": "1:1",
+    "hands": 2
+   },
+   {
+    "id": "OGG-074",
+    "name": "Bollitura",
+    "handles": [
+     "EXP-DIG-01 C1"
+    ],
+    "min_per_l": 10,
+    "capacity_l": 1,
+    "hands": 2
+   },
+   {
+    "id": "INC-BIA-PUR",
+    "name": "Acqua limpida (VII.13.13)",
+    "handles": [
+     "contaminazioni digestive ordinarie"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "FNT-ACQ-01",
+    "name": "Serbatoio potabile",
+    "content_l": 12,
+    "quality": "potabile",
+    "collect_min_per_l": 1
+   },
+   {
+    "id": "FNT-ALI-01",
+    "name": "Deposito alimentare",
+    "content": {
+     "OGG-006": 9
+    }
+   },
+   {
+    "id": "FNT-ACQ-02",
+    "name": "Pozza contaminata C1",
+    "content_l": 20,
+    "quality": "utile non potabile",
+    "contamination": "C1",
+    "collect_min_per_l": 1,
+    "exposure": "EXP-DIG-01"
+   }
+  ]
+ },
+ "van_rest": {
+  "ref": "X.4.19",
+  "vehicle": "VCL-007",
+  "base": {
+   "seats": 3,
+   "m3": 4
+  },
+  "per_bed": {
+   "seats": -1,
+   "m3": -1,
+   "requires": "OGG-007 x1"
+  },
+  "rows": [
+   {
+    "beds": 0,
+    "seats": 3,
+    "m3": 4
+   },
+   {
+    "beds": 1,
+    "seats": 2,
+    "m3": 3
+   },
+   {
+    "beds": 2,
+    "seats": 1,
+    "m3": 2
+   }
+  ]
+ },
+ "corruption_retreat": {
+  "ref": "X.9; II.6.5",
+  "id": "COR-REC-01",
+  "consecutive_valid_days": 7,
+  "reduction_pc": 1,
+  "reset_on_new_pc_increment": true,
+  "equivalent_hours_do_not_count": true
+ },
+ "worked_examples": [
+  {
+   "ref": "X.3.8",
+   "B": 3,
+   "fatigue": 2,
+   "U": 2,
+   "add_eq_h": 4,
+   "expect": {
+    "fatigue": 3,
+    "U": 0,
+    "pf_loss": 1
+   }
+  },
+  {
+   "ref": "X.3.11",
+   "fatigue": 3,
+   "U": 2,
+   "rest_h": 3,
+   "expect": {
+    "fatigue": 0,
+    "U": 0
+   }
+  },
+  {
+   "ref": "X.3.14",
+   "B_old": 5,
+   "U": 4,
+   "B_new": 3,
+   "fatigue": 0,
+   "expect": {
+    "blocks": 1,
+    "U": 1
+   }
+  },
+  {
+   "ref": "X.8.3",
+   "STR": 7,
+   "VIT": 7,
+   "Vs_kmh": 4,
+   "segments": [
+    {
+     "h": 6,
+     "E": 1
+    },
+    {
+     "h": 3,
+     "E": 1
+    },
+    {
+     "h": 3,
+     "E": 1
+    }
+   ],
+   "expect": {
+    "after_seg": [
+     {
+      "fatigue": 2,
+      "U": 0,
+      "km": 24
+     },
+     {
+      "fatigue": 3,
+      "U": 0,
+      "km": 36
+     },
+     {
+      "fatigue": 3,
+      "U": 0,
+      "km": 42,
+      "pf_loss": 1
+     }
+    ]
+   }
+  },
+  {
+   "ref": "X.8.4",
+   "F0": 0,
+   "windows_N": [
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    3
+   ],
+   "expect_F": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    1.0
+   ],
+   "expect_grade": [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "ref": "X.8.5",
+   "S0": 0,
+   "Q": 1,
+   "windows_A": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "expect_S_after_6": 3,
+   "expect_pf_loss_7th_incomplete": 1,
+   "alt_7th_complete_S": 2
+  },
+  {
+   "ref": "X.8.7",
+   "pillars_all": 7,
+   "hours": 8,
+   "expect": {
+    "PF": 4,
+    "PS": 16,
+    "PM": 16
+   }
+  },
+  {
+   "ref": "X.8.8",
+   "pillars_all": 7,
+   "hours": 8,
+   "start_fatigue": 3,
+   "expect": {
+    "PF": 2,
+    "first_PF_instance_at_h": 5
+   }
+  },
+  {
+   "ref": "X.8.2",
+   "n": 4,
+   "d": 3,
+   "expect": {
+    "ration_kg": 10.8,
+    "ration_cr": 18.0,
+    "water_kg": 36.0,
+    "water_cr": 7.2,
+    "extra_containers_kg": 3.6,
+    "with_new_containers_kg": 50.4,
+    "total_kg": 51.2
+   }
+  }
+ ]
+}
