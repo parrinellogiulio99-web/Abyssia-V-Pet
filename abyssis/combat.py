@@ -70,7 +70,6 @@ def hit_probability(Ta, Td=None, Ga: int = 0, Gd: int = 0, crit_a: int = 3, crit
 # ---------------------------------------------------------------------------
 # Danno (VI.6)
 # ---------------------------------------------------------------------------
-_DICE_RE = re.compile(r"^\s*(\d+)\s*[dD]\s*(\d+)\s*(?:([+-])\s*(\d+))?\s*$")
 
 
 @dataclass(frozen=True)
@@ -85,16 +84,23 @@ class DamageProfile:
 
     @classmethod
     def parse(cls, text: str, pen: int = 0, damage_type: str = "", admits_pa: bool = True) -> "DamageProfile":
-        """'2' -> fisso 2; '1D10' / '2D4+1' -> dadi."""
-        t = str(text).strip()
-        if re.fullmatch(r"\d+", t):
-            return cls((), int(t), pen, admits_pa, damage_type)
-        m = _DICE_RE.match(t)
-        if not m:
-            raise ValueError(f"Profilo di danno non riconosciuto: {text!r}")
-        n, s, sign, b = m.groups()
-        bonus = (int(b) if b else 0) * (-1 if sign == "-" else 1)
-        return cls(((int(n), int(s)),), bonus, pen, admits_pa, damage_type)
+        """'2' -> fisso 2; '1D10', '2D4+1', '1D2 + 1D3' -> somma di termini (dadi e costanti)."""
+        t = str(text).replace(" ", "").upper()
+        if not t:
+            raise ValueError("Profilo di danno vuoto")
+        dice, bonus = [], 0
+        for sign, term in re.findall(r"([+-]?)([^+-]+)", t):
+            k = -1 if sign == "-" else 1
+            m = re.fullmatch(r"(\d+)D(\d+)", term)
+            if m:
+                if k < 0:
+                    raise ValueError(f"Dadi sottratti non supportati: {text!r}")
+                dice.append((int(m.group(1)), int(m.group(2))))
+            elif term.isdigit():
+                bonus += k * int(term)
+            else:
+                raise ValueError(f"Profilo di danno non riconosciuto: {text!r}")
+        return cls(tuple(dice), bonus, pen, admits_pa, damage_type)
 
     def gross_distribution(self) -> Dict[int, Fraction]:
         dist = {self.bonus: Fraction(1)}
