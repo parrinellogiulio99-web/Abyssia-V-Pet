@@ -191,6 +191,7 @@ class Combatant:
     dead: bool = False
     ceased: bool = False
     defense_reserve: int = 0     # politica: AP da tenere per le Difese durante il proprio turno
+    pillars: Dict[str, int] = field(default_factory=dict)   # per la parita' d'Iniziativa (PM-01)
     log: List[str] = field(default_factory=list)
 
     def __post_init__(self):
@@ -326,15 +327,17 @@ def perform_attack(att: Combatant, attack: Attack, tgt: Combatant, rng, current_
 # ---------------------------------------------------------------------------
 # Scontro automatico (per simulazioni e IA di base)
 # ---------------------------------------------------------------------------
-def initiative_order(combatants: Sequence[Combatant], rng=None, tie_break: str = "random") -> List[Combatant]:
-    """Ordine decrescente d'Iniziativa. Le parita' sono della Guida (VI.1.2, issue VI-02):
-    politica del motore: 'random' (fissata una volta con l'RNG) oppure 'id'."""
+def initiative_order(combatants: Sequence[Combatant], rng=None, profile=None) -> List[Combatant]:
+    """Ordine decrescente d'Iniziativa (VI.1.2). Le parita' sono della Guida (issue VI-02):
+    il motore applica il Profilo PM-01 (COO, poi COG, poi seme fissato una volta)."""
+    from .profile import DEFAULT, initiative_key
+    profile = profile or DEFAULT
     keyed = []
     for c in combatants:
-        tb = rng.random() if (tie_break == "random" and rng is not None) else 0.0
-        keyed.append((-c.initiative, tb, c.id, c))
-    keyed.sort(key=lambda k: (k[0], k[1], k[2]))
-    return [k[3] for k in keyed]
+        seed_value = rng.random() if rng is not None else 0.0
+        keyed.append((initiative_key(c.initiative, c.pillars, seed_value, profile), c.id, c))
+    keyed.sort(key=lambda k: (k[0], k[1]))
+    return [k[2] for k in keyed]
 
 
 def choose_target(att: Combatant, enemies: Sequence[Combatant], policy: str = "focus") -> Optional[Combatant]:
