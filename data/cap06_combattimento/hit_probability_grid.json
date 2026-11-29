@@ -1,0 +1,6514 @@
+{
+"_meta": {
+"source": "Calcolo esatto (I.2-I.3, VI.4.3) - dati DERIVATI, non trascritti",
+"attack_targets": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"defense_targets": [
+null,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"G_attack": [
+-3,
+-2,
+-1,
+0,
+1,
+2,
+3
+],
+"defense_dice": "3D6 (G=0)",
+"crit": "solo R=3",
+"format": "frazione esatta + percentuale 4 decimali"
+},
+"rows": [
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": null,
+"p": "53/23328",
+"pct": 0.2272
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 6,
+"p": "21101/10077696",
+"pct": 0.2094
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 7,
+"p": "21101/10077696",
+"pct": 0.2094
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 8,
+"p": "19685/10077696",
+"pct": 0.1953
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 9,
+"p": "2209/1259712",
+"pct": 0.1754
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 10,
+"p": "15191/10077696",
+"pct": 0.1507
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 11,
+"p": "6217/5038848",
+"pct": 0.1234
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 12,
+"p": "9611/10077696",
+"pct": 0.0954
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 13,
+"p": "1733/2519424",
+"pct": 0.0688
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 14,
+"p": "4607/10077696",
+"pct": 0.0457
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 15,
+"p": "1423/5038848",
+"pct": 0.0282
+},
+{
+"G": -3,
+"attack_target": 6,
+"defense_target": 16,
+"p": "1625/10077696",
+"pct": 0.0161
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": null,
+"p": "313/46656",
+"pct": 0.6709
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 6,
+"p": "10433/1679616",
+"pct": 0.6212
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 7,
+"p": "7321/1259712",
+"pct": 0.5812
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 8,
+"p": "7321/1259712",
+"pct": 0.5812
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 9,
+"p": "52805/10077696",
+"pct": 0.524
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 10,
+"p": "45617/10077696",
+"pct": 0.4527
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 11,
+"p": "37547/10077696",
+"pct": 0.3726
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 12,
+"p": "29201/10077696",
+"pct": 0.2898
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 13,
+"p": "21203/10077696",
+"pct": 0.2104
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 14,
+"p": "14177/10077696",
+"pct": 0.1407
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 15,
+"p": "8747/10077696",
+"pct": 0.0868
+},
+{
+"G": -3,
+"attack_target": 7,
+"defense_target": 16,
+"p": "1229/2519424",
+"pct": 0.0488
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": null,
+"p": "95/5832",
+"pct": 1.6289
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 6,
+"p": "16979/1119744",
+"pct": 1.5163
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 7,
+"p": "5315/373248",
+"pct": 1.424
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 8,
+"p": "16261/1259712",
+"pct": 1.2909
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 9,
+"p": "16261/1259712",
+"pct": 1.2909
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 10,
+"p": "56575/5038848",
+"pct": 1.1228
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 11,
+"p": "93893/10077696",
+"pct": 0.9317
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 12,
+"p": "36877/5038848",
+"pct": 0.7319
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 13,
+"p": "54233/10077696",
+"pct": 0.5381
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 14,
+"p": "2303/629856",
+"pct": 0.3656
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 15,
+"p": "23117/10077696",
+"pct": 0.2294
+},
+{
+"G": -3,
+"attack_target": 8,
+"defense_target": 16,
+"p": "13217/10077696",
+"pct": 0.1312
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": null,
+"p": "31/864",
+"pct": 3.588
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 6,
+"p": "337901/10077696",
+"pct": 3.353
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 7,
+"p": "318245/10077696",
+"pct": 3.1579
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 8,
+"p": "289745/10077696",
+"pct": 2.8751
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 9,
+"p": "126739/5038848",
+"pct": 2.5152
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 10,
+"p": "126739/5038848",
+"pct": 2.5152
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 11,
+"p": "105931/5038848",
+"pct": 2.1023
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 12,
+"p": "167927/10077696",
+"pct": 1.6663
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 13,
+"p": "6941/559872",
+"pct": 1.2397
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 14,
+"p": "28741/3359232",
+"pct": 0.8556
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 15,
+"p": "2297/419904",
+"pct": 0.547
+},
+{
+"G": -3,
+"attack_target": 9,
+"defense_target": 16,
+"p": "32257/10077696",
+"pct": 0.3201
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": null,
+"p": "1117/15552",
+"pct": 7.1824
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 6,
+"p": "169759/2519424",
+"pct": 6.738
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 7,
+"p": "320719/5038848",
+"pct": 6.3649
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 8,
+"p": "586565/10077696",
+"pct": 5.8204
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 9,
+"p": "129035/2519424",
+"pct": 5.1216
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 10,
+"p": "217297/5038848",
+"pct": 4.3124
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 11,
+"p": "217297/5038848",
+"pct": 4.3124
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 12,
+"p": "347699/10077696",
+"pct": 3.4502
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 13,
+"p": "261839/10077696",
+"pct": 2.5982
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 14,
+"p": "61211/3359232",
+"pct": 1.8222
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 15,
+"p": "13307/1119744",
+"pct": 1.1884
+},
+{
+"G": -3,
+"attack_target": 10,
+"defense_target": 16,
+"p": "11983/1679616",
+"pct": 0.7134
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": null,
+"p": "673/5184",
+"pct": 12.9823
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 6,
+"p": "1233007/10077696",
+"pct": 12.235
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 7,
+"p": "584411/5038848",
+"pct": 11.5981
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 8,
+"p": "537199/5038848",
+"pct": 10.6611
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 9,
+"p": "951875/10077696",
+"pct": 9.4454
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 10,
+"p": "202097/2519424",
+"pct": 8.0216
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 11,
+"p": "163445/2519424",
+"pct": 6.4874
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 12,
+"p": "163445/2519424",
+"pct": 6.4874
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 13,
+"p": "499235/10077696",
+"pct": 4.9539
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 14,
+"p": "356549/10077696",
+"pct": 3.538
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 15,
+"p": "26417/1119744",
+"pct": 2.3592
+},
+{
+"G": -3,
+"attack_target": 11,
+"defense_target": 16,
+"p": "48941/3359232",
+"pct": 1.4569
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": null,
+"p": "637/2916",
+"pct": 21.845
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 6,
+"p": "2083331/10077696",
+"pct": 20.6727
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 7,
+"p": "990721/5038848",
+"pct": 19.6617
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 8,
+"p": "915211/5038848",
+"pct": 18.1631
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 9,
+"p": "1632623/10077696",
+"pct": 16.2004
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 10,
+"p": "1398455/10077696",
+"pct": 13.8767
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 11,
+"p": "1143323/10077696",
+"pct": 11.3451
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 12,
+"p": "221335/2519424",
+"pct": 8.7851
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 13,
+"p": "221335/2519424",
+"pct": 8.7851
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 14,
+"p": "80495/1259712",
+"pct": 6.39
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 15,
+"p": "439249/10077696",
+"pct": 4.3586
+},
+{
+"G": -3,
+"attack_target": 12,
+"defense_target": 16,
+"p": "279103/10077696",
+"pct": 2.7695
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": null,
+"p": "7919/23328",
+"pct": 33.9463
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 6,
+"p": "90349/279936",
+"pct": 32.2749
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 7,
+"p": "3105257/10077696",
+"pct": 30.8132
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 8,
+"p": "1442401/5038848",
+"pct": 28.6256
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 9,
+"p": "324079/1259712",
+"pct": 25.7264
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 10,
+"p": "2242391/10077696",
+"pct": 22.251
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 11,
+"p": "1855781/10077696",
+"pct": 18.4147
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 12,
+"p": "1459499/10077696",
+"pct": 14.4825
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 13,
+"p": "541475/5038848",
+"pct": 10.746
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 14,
+"p": "541475/5038848",
+"pct": 10.746
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 15,
+"p": "47305/629856",
+"pct": 7.5104
+},
+{
+"G": -3,
+"attack_target": 13,
+"defense_target": 16,
+"p": "495709/10077696",
+"pct": 4.9189
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": null,
+"p": "11447/23328",
+"pct": 49.0698
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 6,
+"p": "8203/17496",
+"pct": 46.885
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 7,
+"p": "125825/279936",
+"pct": 44.9478
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 8,
+"p": "4234217/10077696",
+"pct": 42.0157
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 9,
+"p": "1918681/5038848",
+"pct": 38.0778
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 10,
+"p": "419335/1259712",
+"pct": 33.2882
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 11,
+"p": "2813927/10077696",
+"pct": 27.9223
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 12,
+"p": "2250917/10077696",
+"pct": 22.3356
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 13,
+"p": "1706459/10077696",
+"pct": 16.933
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 14,
+"p": "612035/5038848",
+"pct": 12.1463
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 15,
+"p": "612035/5038848",
+"pct": 12.1463
+},
+{
+"G": -3,
+"attack_target": 14,
+"defense_target": 16,
+"p": "51715/629856",
+"pct": 8.2106
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": null,
+"p": "3833/5832",
+"pct": 65.7236
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 6,
+"p": "2121563/3359232",
+"pct": 63.1562
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 7,
+"p": "1021883/1679616",
+"pct": 60.8403
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 8,
+"p": "481075/839808",
+"pct": 57.2839
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 9,
+"p": "5283167/10077696",
+"pct": 52.4244
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 10,
+"p": "2338261/5038848",
+"pct": 46.4047
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 11,
+"p": "1992025/5038848",
+"pct": 39.5333
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 12,
+"p": "3249047/10077696",
+"pct": 32.24
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 13,
+"p": "2522867/10077696",
+"pct": 25.0342
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 14,
+"p": "1861859/10077696",
+"pct": 18.475
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 15,
+"p": "650885/5038848",
+"pct": 12.9173
+},
+{
+"G": -3,
+"attack_target": 15,
+"defense_target": 16,
+"p": "650885/5038848",
+"pct": 12.9173
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": null,
+"p": "38215/46656",
+"pct": 81.908
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 6,
+"p": "98539/124416",
+"pct": 79.2012
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 7,
+"p": "644285/839808",
+"pct": 76.7181
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 8,
+"p": "1223243/1679616",
+"pct": 72.8287
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 9,
+"p": "2264095/3359232",
+"pct": 67.3992
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 10,
+"p": "6098675/10077696",
+"pct": 60.5166
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 11,
+"p": "5288153/10077696",
+"pct": 52.4738
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 12,
+"p": "2203453/5038848",
+"pct": 43.7293
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 13,
+"p": "878333/2519424",
+"pct": 34.8625
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 14,
+"p": "2673887/10077696",
+"pct": 26.5327
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 15,
+"p": "1937369/10077696",
+"pct": 19.2243
+},
+{
+"G": -3,
+"attack_target": 16,
+"defense_target": 16,
+"p": "665987/5038848",
+"pct": 13.217
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": null,
+"p": "31/3888",
+"pct": 0.7973
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 6,
+"p": "12401/1679616",
+"pct": 0.7383
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 7,
+"p": "12401/1679616",
+"pct": 0.7383
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 8,
+"p": "5803/839808",
+"pct": 0.691
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 9,
+"p": "1745/279936",
+"pct": 0.6234
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 10,
+"p": "9055/1679616",
+"pct": 0.5391
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 11,
+"p": "1867/419904",
+"pct": 0.4446
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 12,
+"p": "5831/1679616",
+"pct": 0.3472
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 13,
+"p": "79/31104",
+"pct": 0.254
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 14,
+"p": "965/559872",
+"pct": 0.1724
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 15,
+"p": "115/104976",
+"pct": 0.1095
+},
+{
+"G": -2,
+"attack_target": 6,
+"defense_target": 16,
+"p": "275/419904",
+"pct": 0.0655
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": null,
+"p": "19/972",
+"pct": 1.9547
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 6,
+"p": "30557/1679616",
+"pct": 1.8193
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 7,
+"p": "28691/1679616",
+"pct": 1.7082
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 8,
+"p": "28691/1679616",
+"pct": 1.7082
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 9,
+"p": "13003/839808",
+"pct": 1.5483
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 10,
+"p": "1885/139968",
+"pct": 1.3467
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 11,
+"p": "18775/1679616",
+"pct": 1.1178
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 12,
+"p": "7379/839808",
+"pct": 0.8787
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 13,
+"p": "10871/1679616",
+"pct": 0.6472
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 14,
+"p": "103/23328",
+"pct": 0.4415
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 15,
+"p": "1565/559872",
+"pct": 0.2795
+},
+{
+"G": -2,
+"attack_target": 7,
+"defense_target": 16,
+"p": "685/419904",
+"pct": 0.1631
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": null,
+"p": "161/3888",
+"pct": 4.1409
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 6,
+"p": "16267/419904",
+"pct": 3.874
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 7,
+"p": "61327/1679616",
+"pct": 3.6513
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 8,
+"p": "55891/1679616",
+"pct": 3.3276
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 9,
+"p": "55891/1679616",
+"pct": 3.3276
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 10,
+"p": "12239/419904",
+"pct": 2.9147
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 11,
+"p": "3415/139968",
+"pct": 2.4398
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 12,
+"p": "32545/1679616",
+"pct": 1.9376
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 13,
+"p": "12139/839808",
+"pct": 1.4454
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 14,
+"p": "623/62208",
+"pct": 1.0015
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 15,
+"p": "169/26244",
+"pct": 0.644
+},
+{
+"G": -2,
+"attack_target": 8,
+"defense_target": 16,
+"p": "6395/1679616",
+"pct": 0.3807
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": null,
+"p": "103/1296",
+"pct": 7.9475
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 6,
+"p": "125447/1679616",
+"pct": 7.4688
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 7,
+"p": "9887/139968",
+"pct": 7.0638
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 8,
+"p": "36229/559872",
+"pct": 6.4709
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 9,
+"p": "95851/1679616",
+"pct": 5.7067
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 10,
+"p": "95851/1679616",
+"pct": 5.7067
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 11,
+"p": "20231/419904",
+"pct": 4.818
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 12,
+"p": "5413/139968",
+"pct": 3.8673
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 13,
+"p": "49121/1679616",
+"pct": 2.9245
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 14,
+"p": "5773/279936",
+"pct": 2.0623
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 15,
+"p": "22741/1679616",
+"pct": 1.3539
+},
+{
+"G": -2,
+"attack_target": 9,
+"defense_target": 16,
+"p": "287/34992",
+"pct": 0.8202
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": null,
+"p": "34/243",
+"pct": 13.9918
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 6,
+"p": "73939/559872",
+"pct": 13.2064
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 7,
+"p": "210517/1679616",
+"pct": 12.5336
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 8,
+"p": "48461/419904",
+"pct": 11.541
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 9,
+"p": "57379/559872",
+"pct": 10.2486
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 10,
+"p": "146611/1679616",
+"pct": 8.7288
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 11,
+"p": "146611/1679616",
+"pct": 8.7288
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 12,
+"p": "59497/839808",
+"pct": 7.0846
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 13,
+"p": "22819/419904",
+"pct": 5.4343
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 14,
+"p": "21857/559872",
+"pct": 3.9039
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 15,
+"p": "22019/839808",
+"pct": 2.6219
+},
+{
+"G": -2,
+"attack_target": 10,
+"defense_target": 16,
+"p": "3049/186624",
+"pct": 1.6338
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": null,
+"p": "1753/7776",
+"pct": 22.5437
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 6,
+"p": "359143/1679616",
+"pct": 21.3824
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 7,
+"p": "171091/839808",
+"pct": 20.3726
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 8,
+"p": "35213/186624",
+"pct": 18.8684
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 9,
+"p": "283619/1679616",
+"pct": 16.8859
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 10,
+"p": "81319/559872",
+"pct": 14.5246
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 11,
+"p": "50119/419904",
+"pct": 11.9358
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 12,
+"p": "50119/419904",
+"pct": 11.9358
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 13,
+"p": "26039/279936",
+"pct": 9.3018
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 14,
+"p": "114551/1679616",
+"pct": 6.8201
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 15,
+"p": "78871/1679616",
+"pct": 4.6958
+},
+{
+"G": -2,
+"attack_target": 11,
+"defense_target": 16,
+"p": "22/729",
+"pct": 3.0178
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": null,
+"p": "439/1296",
+"pct": 33.8735
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 6,
+"p": "542177/1679616",
+"pct": 32.2798
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 7,
+"p": "43217/139968",
+"pct": 30.8763
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 8,
+"p": "241571/839808",
+"pct": 28.765
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 9,
+"p": "12107/46656",
+"pct": 25.9495
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 10,
+"p": "378767/1679616",
+"pct": 22.5508
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 11,
+"p": "52553/279936",
+"pct": 18.7732
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 12,
+"p": "62453/419904",
+"pct": 14.8732
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 13,
+"p": "62453/419904",
+"pct": 14.8732
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 14,
+"p": "187069/1679616",
+"pct": 11.1376
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 15,
+"p": "44057/559872",
+"pct": 7.8691
+},
+{
+"G": -2,
+"attack_target": 12,
+"defense_target": 16,
+"p": "29227/559872",
+"pct": 5.2203
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": null,
+"p": "3689/7776",
+"pct": 47.4408
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 6,
+"p": "254389/559872",
+"pct": 45.437
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 7,
+"p": "183283/419904",
+"pct": 43.6488
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 8,
+"p": "171851/419904",
+"pct": 40.9263
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 9,
+"p": "625567/1679616",
+"pct": 37.2446
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 10,
+"p": "1909/5832",
+"pct": 32.7332
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 11,
+"p": "232111/839808",
+"pct": 27.6386
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 12,
+"p": "187199/839808",
+"pct": 22.2907
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 13,
+"p": "95579/559872",
+"pct": 17.0716
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 14,
+"p": "95579/559872",
+"pct": 17.0716
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 15,
+"p": "208169/1679616",
+"pct": 12.3938
+},
+{
+"G": -2,
+"attack_target": 13,
+"defense_target": 16,
+"p": "142721/1679616",
+"pct": 8.4972
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": null,
+"p": "1211/1944",
+"pct": 62.2942
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 6,
+"p": "503689/839808",
+"pct": 59.9767
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 7,
+"p": "162037/279936",
+"pct": 57.8836
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 8,
+"p": "229483/419904",
+"pct": 54.6513
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 9,
+"p": "843329/1679616",
+"pct": 50.2096
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 10,
+"p": "750307/1679616",
+"pct": 44.6713
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 11,
+"p": "71483/186624",
+"pct": 38.3032
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 12,
+"p": "264451/839808",
+"pct": 31.4895
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 13,
+"p": "414823/1679616",
+"pct": 24.6975
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 14,
+"p": "103279/559872",
+"pct": 18.4469
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 15,
+"p": "103279/559872",
+"pct": 18.4469
+},
+{
+"G": -2,
+"attack_target": 14,
+"defense_target": 16,
+"p": "219719/1679616",
+"pct": 13.0815
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": null,
+"p": "1985/2592",
+"pct": 76.5818
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 6,
+"p": "415219/559872",
+"pct": 74.1632
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 7,
+"p": "402823/559872",
+"pct": 71.9491
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 8,
+"p": "574991/839808",
+"pct": 68.467
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 9,
+"p": "1067917/1679616",
+"pct": 63.581
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 10,
+"p": "963317/1679616",
+"pct": 57.3534
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 11,
+"p": "420149/839808",
+"pct": 50.0292
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 12,
+"p": "705563/1679616",
+"pct": 42.0074
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 13,
+"p": "567787/1679616",
+"pct": 33.8046
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 14,
+"p": "145681/559872",
+"pct": 26.0204
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 15,
+"p": "320947/1679616",
+"pct": 19.1084
+},
+{
+"G": -2,
+"attack_target": 15,
+"defense_target": 16,
+"p": "320947/1679616",
+"pct": 19.1084
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": null,
+"p": "3445/3888",
+"pct": 88.606
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 6,
+"p": "241687/279936",
+"pct": 86.3365
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 7,
+"p": "353723/419904",
+"pct": 84.239
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 8,
+"p": "1358069/1679616",
+"pct": 80.8559
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 9,
+"p": "1276207/1679616",
+"pct": 75.9821
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 10,
+"p": "1168897/1679616",
+"pct": 69.5931
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 11,
+"p": "259763/419904",
+"pct": 61.8625
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 12,
+"p": "446329/839808",
+"pct": 53.1466
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 13,
+"p": "1709/3888",
+"pct": 43.9558
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 14,
+"p": "586487/1679616",
+"pct": 34.9179
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 15,
+"p": "446393/1679616",
+"pct": 26.5771
+},
+{
+"G": -2,
+"attack_target": 16,
+"defense_target": 16,
+"p": "108229/559872",
+"pct": 19.331
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": null,
+"p": "1/36",
+"pct": 2.7778
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 6,
+"p": "2413/93312",
+"pct": 2.5859
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 7,
+"p": "2413/93312",
+"pct": 2.5859
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 8,
+"p": "425/17496",
+"pct": 2.4291
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 9,
+"p": "6169/279936",
+"pct": 2.2037
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 10,
+"p": "2687/139968",
+"pct": 1.9197
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 11,
+"p": "497/31104",
+"pct": 1.5979
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 12,
+"p": "221/17496",
+"pct": 1.2631
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 13,
+"p": "2633/279936",
+"pct": 0.9406
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 14,
+"p": "917/139968",
+"pct": 0.6551
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 15,
+"p": "403/93312",
+"pct": 0.4319
+},
+{
+"G": -1,
+"attack_target": 6,
+"defense_target": 16,
+"p": "85/31104",
+"pct": 0.2733
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": null,
+"p": "37/648",
+"pct": 5.7099
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 6,
+"p": "2495/46656",
+"pct": 5.3477
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 7,
+"p": "14117/279936",
+"pct": 5.0429
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 8,
+"p": "14117/279936",
+"pct": 5.0429
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 9,
+"p": "805/17496",
+"pct": 4.6011
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 10,
+"p": "11299/279936",
+"pct": 4.0363
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 11,
+"p": "4739/139968",
+"pct": 3.3858
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 12,
+"p": "839/31104",
+"pct": 2.6974
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 13,
+"p": "59/2916",
+"pct": 2.0233
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 14,
+"p": "1321/93312",
+"pct": 1.4157
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 15,
+"p": "1297/139968",
+"pct": 0.9266
+},
+{
+"G": -1,
+"attack_target": 7,
+"defense_target": 16,
+"p": "1589/279936",
+"pct": 0.5676
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": null,
+"p": "17/162",
+"pct": 10.4938
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 6,
+"p": "13829/139968",
+"pct": 9.8801
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 7,
+"p": "1637/17496",
+"pct": 9.3564
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 8,
+"p": "24037/279936",
+"pct": 8.5866
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 9,
+"p": "24037/279936",
+"pct": 8.5866
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 10,
+"p": "10625/139968",
+"pct": 7.591
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 11,
+"p": "17995/279936",
+"pct": 6.4283
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 12,
+"p": "3625/69984",
+"pct": 5.1798
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 13,
+"p": "11023/279936",
+"pct": 3.9377
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 14,
+"p": "3917/139968",
+"pct": 2.7985
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 15,
+"p": "5203/279936",
+"pct": 1.8586
+},
+{
+"G": -1,
+"attack_target": 8,
+"defense_target": 16,
+"p": "1607/139968",
+"pct": 1.1481
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": null,
+"p": "227/1296",
+"pct": 17.5154
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 6,
+"p": "46405/279936",
+"pct": 16.577
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 7,
+"p": "44129/279936",
+"pct": 15.764
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 8,
+"p": "283/1944",
+"pct": 14.5576
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 9,
+"p": "18161/139968",
+"pct": 12.9751
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 10,
+"p": "18161/139968",
+"pct": 12.9751
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 11,
+"p": "15539/139968",
+"pct": 11.1018
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 12,
+"p": "12683/139968",
+"pct": 9.0614
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 13,
+"p": "1633/23328",
+"pct": 7.0002
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 14,
+"p": "37/729",
+"pct": 5.0754
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 15,
+"p": "1609/46656",
+"pct": 3.4486
+},
+{
+"G": -1,
+"attack_target": 9,
+"defense_target": 16,
+"p": "6113/279936",
+"pct": 2.1837
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": null,
+"p": "349/1296",
+"pct": 26.929
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 6,
+"p": "71713/279936",
+"pct": 25.6176
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 7,
+"p": "22829/93312",
+"pct": 24.4652
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 8,
+"p": "63649/279936",
+"pct": 22.737
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 9,
+"p": "3179/15552",
+"pct": 20.4411
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 10,
+"p": "24749/139968",
+"pct": 17.6819
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 11,
+"p": "24749/139968",
+"pct": 17.6819
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 12,
+"p": "320/2187",
+"pct": 14.6319
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 13,
+"p": "16099/139968",
+"pct": 11.5019
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 14,
+"p": "11933/139968",
+"pct": 8.5255
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 15,
+"p": "2081/34992",
+"pct": 5.9471
+},
+{
+"G": -1,
+"attack_target": 10,
+"defense_target": 16,
+"p": "5437/139968",
+"pct": 3.8845
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": null,
+"p": "497/1296",
+"pct": 38.3488
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 6,
+"p": "102673/279936",
+"pct": 36.6773
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 7,
+"p": "98501/279936",
+"pct": 35.187
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 8,
+"p": "92167/279936",
+"pct": 32.9243
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 9,
+"p": "83629/279936",
+"pct": 29.8743
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 10,
+"p": "4067/15552",
+"pct": 26.151
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 11,
+"p": "30743/139968",
+"pct": 21.9643
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 12,
+"p": "30743/139968",
+"pct": 21.9643
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 13,
+"p": "19/108",
+"pct": 17.5926
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 14,
+"p": "18689/139968",
+"pct": 13.3523
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 15,
+"p": "4471/46656",
+"pct": 9.5829
+},
+{
+"G": -1,
+"attack_target": 11,
+"defense_target": 16,
+"p": "1133/17496",
+"pct": 6.4758
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": null,
+"p": "83/162",
+"pct": 51.2346
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 6,
+"p": "68945/139968",
+"pct": 49.2577
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 7,
+"p": "11075/23328",
+"pct": 47.4751
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 8,
+"p": "125221/279936",
+"pct": 44.732
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 9,
+"p": "14339/34992",
+"pct": 40.9779
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 10,
+"p": "101665/279936",
+"pct": 36.3172
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 11,
+"p": "9637/31104",
+"pct": 30.9832
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 12,
+"p": "35419/139968",
+"pct": 25.3051
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 13,
+"p": "35419/139968",
+"pct": 25.3051
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 14,
+"p": "55093/279936",
+"pct": 19.6806
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 15,
+"p": "20359/139968",
+"pct": 14.5455
+},
+{
+"G": -1,
+"attack_target": 12,
+"defense_target": 16,
+"p": "1781/17496",
+"pct": 10.1795
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": null,
+"p": "209/324",
+"pct": 64.5062
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 6,
+"p": "87263/139968",
+"pct": 62.345
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 7,
+"p": "84511/139968",
+"pct": 60.3788
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 8,
+"p": "40105/69984",
+"pct": 57.306
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 9,
+"p": "148441/279936",
+"pct": 53.0268
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 10,
+"p": "16661/34992",
+"pct": 47.6137
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 11,
+"p": "115597/279936",
+"pct": 41.2941
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 12,
+"p": "96365/279936",
+"pct": 34.4239
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 13,
+"p": "38429/139968",
+"pct": 27.4556
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 14,
+"p": "38429/139968",
+"pct": 27.4556
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 15,
+"p": "19511/93312",
+"pct": 20.9094
+},
+{
+"G": -1,
+"attack_target": 13,
+"defense_target": 16,
+"p": "7073/46656",
+"pct": 15.1599
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": null,
+"p": "83/108",
+"pct": 76.8519
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 6,
+"p": "5807/7776",
+"pct": 74.6785
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 7,
+"p": "101743/139968",
+"pct": 72.6902
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 8,
+"p": "32437/46656",
+"pct": 69.5237
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 9,
+"p": "45505/69984",
+"pct": 65.022
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 10,
+"p": "165721/279936",
+"pct": 59.1996
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 11,
+"p": "18281/34992",
+"pct": 52.2434
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 12,
+"p": "41519/93312",
+"pct": 44.4948
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 13,
+"p": "101965/279936",
+"pct": 36.4244
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 14,
+"p": "13343/46656",
+"pct": 28.5987
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 15,
+"p": "13343/46656",
+"pct": 28.5987
+},
+{
+"G": -1,
+"attack_target": 14,
+"defense_target": 16,
+"p": "60133/279936",
+"pct": 21.481
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": null,
+"p": "1127/1296",
+"pct": 86.9599
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 6,
+"p": "26429/31104",
+"pct": 84.9698
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 7,
+"p": "232763/279936",
+"pct": 83.1486
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 8,
+"p": "112223/139968",
+"pct": 80.1776
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 9,
+"p": "70769/93312",
+"pct": 75.8413
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 10,
+"p": "24521/34992",
+"pct": 70.076
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 11,
+"p": "44083/69984",
+"pct": 62.9901
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 12,
+"p": "9599/17496",
+"pct": 54.864
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 13,
+"p": "64571/139968",
+"pct": 46.1327
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 14,
+"p": "104585/279936",
+"pct": 37.3603
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 15,
+"p": "10171/34992",
+"pct": 29.0666
+},
+{
+"G": -1,
+"attack_target": 15,
+"defense_target": 16,
+"p": "10171/34992",
+"pct": 29.0666
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": null,
+"p": "407/432",
+"pct": 94.213
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 6,
+"p": "86357/93312",
+"pct": 92.5465
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 7,
+"p": "254875/279936",
+"pct": 91.0476
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 8,
+"p": "82601/93312",
+"pct": 88.5213
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 9,
+"p": "14821/17496",
+"pct": 84.7108
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 10,
+"p": "74153/93312",
+"pct": 79.4678
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 11,
+"p": "101891/139968",
+"pct": 72.7959
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 12,
+"p": "15133/23328",
+"pct": 64.8705
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 13,
+"p": "78437/139968",
+"pct": 56.0392
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 14,
+"p": "7279/15552",
+"pct": 46.8043
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 15,
+"p": "11725/31104",
+"pct": 37.6961
+},
+{
+"G": -1,
+"attack_target": 16,
+"defense_target": 16,
+"p": "1703/5832",
+"pct": 29.201
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": null,
+"p": "5/54",
+"pct": 9.2593
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 6,
+"p": "1349/15552",
+"pct": 8.6741
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 7,
+"p": "1349/15552",
+"pct": 8.6741
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 8,
+"p": "1273/15552",
+"pct": 8.1854
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 9,
+"p": "1163/15552",
+"pct": 7.4781
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 10,
+"p": "767/11664",
+"pct": 6.5758
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 11,
+"p": "2585/46656",
+"pct": 5.5406
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 12,
+"p": "1039/23328",
+"pct": 4.4539
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 13,
+"p": "1585/46656",
+"pct": 3.3972
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 14,
+"p": "143/5832",
+"pct": 2.452
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 15,
+"p": "793/46656",
+"pct": 1.6997
+},
+{
+"G": 0,
+"attack_target": 6,
+"defense_target": 16,
+"p": "5/432",
+"pct": 1.1574
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": null,
+"p": "35/216",
+"pct": 16.2037
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 6,
+"p": "7133/46656",
+"pct": 15.2885
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 7,
+"p": "1127/7776",
+"pct": 14.4933
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 8,
+"p": "1127/7776",
+"pct": 14.4933
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 9,
+"p": "691/5184",
+"pct": 13.3295
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 10,
+"p": "919/7776",
+"pct": 11.8184
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 11,
+"p": "293/2916",
+"pct": 10.048
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 12,
+"p": "475/5832",
+"pct": 8.1447
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 13,
+"p": "1459/23328",
+"pct": 6.2543
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 14,
+"p": "1055/23328",
+"pct": 4.5225
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 15,
+"p": "361/11664",
+"pct": 3.095
+},
+{
+"G": 0,
+"attack_target": 7,
+"defense_target": 16,
+"p": "943/46656",
+"pct": 2.0212
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": null,
+"p": "7/27",
+"pct": 25.9259
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 6,
+"p": "11477/46656",
+"pct": 24.5992
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 7,
+"p": "5467/23328",
+"pct": 23.4354
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 8,
+"p": "1687/7776",
+"pct": 21.695
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 9,
+"p": "1687/7776",
+"pct": 21.695
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 10,
+"p": "503/2592",
+"pct": 19.4059
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 11,
+"p": "1297/7776",
+"pct": 16.6795
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 12,
+"p": "6389/46656",
+"pct": 13.6938
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 13,
+"p": "311/2916",
+"pct": 10.6653
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 14,
+"p": "3653/46656",
+"pct": 7.8296
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 15,
+"p": "1265/23328",
+"pct": 5.4227
+},
+{
+"G": 0,
+"attack_target": 8,
+"defense_target": 16,
+"p": "827/23328",
+"pct": 3.5451
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": null,
+"p": "3/8",
+"pct": 37.5
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 6,
+"p": "5569/15552",
+"pct": 35.8089
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 7,
+"p": "889/2592",
+"pct": 34.2978
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 8,
+"p": "2489/7776",
+"pct": 32.0087
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 9,
+"p": "4499/15552",
+"pct": 28.9288
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 10,
+"p": "4499/15552",
+"pct": 28.9288
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 11,
+"p": "653/2592",
+"pct": 25.1929
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 12,
+"p": "3269/15552",
+"pct": 21.0198
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 13,
+"p": "7789/46656",
+"pct": 16.6945
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 14,
+"p": "5851/46656",
+"pct": 12.5407
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 15,
+"p": "4153/46656",
+"pct": 8.9013
+},
+{
+"G": 0,
+"attack_target": 9,
+"defense_target": 16,
+"p": "695/11664",
+"pct": 5.9585
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": null,
+"p": "1/2",
+"pct": 50.0
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 6,
+"p": "5605/11664",
+"pct": 48.0538
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 7,
+"p": "3599/7776",
+"pct": 46.2834
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 8,
+"p": "1129/2592",
+"pct": 43.5571
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 9,
+"p": "6193/15552",
+"pct": 39.8212
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 10,
+"p": "5471/15552",
+"pct": 35.1788
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 11,
+"p": "5471/15552",
+"pct": 35.1788
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 12,
+"p": "1549/5184",
+"pct": 29.8804
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 13,
+"p": "3773/15552",
+"pct": 24.2605
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 14,
+"p": "4367/23328",
+"pct": 18.72
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 15,
+"p": "6391/46656",
+"pct": 13.6981
+},
+{
+"G": 0,
+"attack_target": 10,
+"defense_target": 16,
+"p": "4423/46656",
+"pct": 9.48
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": null,
+"p": "5/8",
+"pct": 62.5
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 6,
+"p": "28195/46656",
+"pct": 60.4317
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 7,
+"p": "27307/46656",
+"pct": 58.5284
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 8,
+"p": "4319/7776",
+"pct": 55.5427
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 9,
+"p": "2663/5184",
+"pct": 51.3696
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 10,
+"p": "7165/15552",
+"pct": 46.0712
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 11,
+"p": "775/1944",
+"pct": 39.8663
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 12,
+"p": "775/1944",
+"pct": 39.8663
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 13,
+"p": "1717/5184",
+"pct": 33.1211
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 14,
+"p": "511/1944",
+"pct": 26.286
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 15,
+"p": "4637/23328",
+"pct": 19.8774
+},
+{
+"G": 0,
+"attack_target": 11,
+"defense_target": 16,
+"p": "6661/46656",
+"pct": 14.2768
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": null,
+"p": "20/27",
+"pct": 74.0741
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 6,
+"p": "16801/23328",
+"pct": 72.0207
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 7,
+"p": "2045/2916",
+"pct": 70.1303
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 8,
+"p": "31307/46656",
+"pct": 67.1018
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 9,
+"p": "9763/15552",
+"pct": 62.7765
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 10,
+"p": "2963/5184",
+"pct": 57.1566
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 11,
+"p": "245/486",
+"pct": 50.4115
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 12,
+"p": "625/1458",
+"pct": 42.8669
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 13,
+"p": "625/1458",
+"pct": 42.8669
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 14,
+"p": "2041/5832",
+"pct": 34.9966
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 15,
+"p": "3191/11664",
+"pct": 27.3577
+},
+{
+"G": 0,
+"attack_target": 12,
+"defense_target": 16,
+"p": "2381/11664",
+"pct": 20.4132
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": null,
+"p": "181/216",
+"pct": 83.7963
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 6,
+"p": "12737/15552",
+"pct": 81.8994
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 7,
+"p": "37403/46656",
+"pct": 80.1676
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 8,
+"p": "2255/2916",
+"pct": 77.332
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 9,
+"p": "17071/23328",
+"pct": 73.1782
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 10,
+"p": "10519/15552",
+"pct": 67.6376
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 11,
+"p": "197/324",
+"pct": 60.8025
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 12,
+"p": "343/648",
+"pct": 52.9321
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 13,
+"p": "20735/46656",
+"pct": 44.4423
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 14,
+"p": "20735/46656",
+"pct": 44.4423
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 15,
+"p": "4187/11664",
+"pct": 35.8968
+},
+{
+"G": 0,
+"attack_target": 13,
+"defense_target": 16,
+"p": "6487/23328",
+"pct": 27.8078
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": null,
+"p": "49/54",
+"pct": 90.7407
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 6,
+"p": "1733/1944",
+"pct": 89.1461
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 7,
+"p": "6821/7776",
+"pct": 87.7186
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 8,
+"p": "39803/46656",
+"pct": 85.3116
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 9,
+"p": "38105/46656",
+"pct": 81.6722
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 10,
+"p": "17881/23328",
+"pct": 76.6504
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 11,
+"p": "2731/3888",
+"pct": 70.2418
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 12,
+"p": "1217/1944",
+"pct": 62.6029
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 13,
+"p": "8407/15552",
+"pct": 54.0574
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 14,
+"p": "21035/46656",
+"pct": 45.0853
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 15,
+"p": "21035/46656",
+"pct": 45.0853
+},
+{
+"G": 0,
+"attack_target": 14,
+"defense_target": 16,
+"p": "8449/23328",
+"pct": 36.2183
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": null,
+"p": "103/108",
+"pct": 95.3704
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 6,
+"p": "43903/46656",
+"pct": 94.0994
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 7,
+"p": "21701/23328",
+"pct": 93.0255
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 8,
+"p": "21263/23328",
+"pct": 91.148
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 9,
+"p": "41153/46656",
+"pct": 88.2052
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 10,
+"p": "39185/46656",
+"pct": 83.9871
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 11,
+"p": "9143/11664",
+"pct": 78.3865
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 12,
+"p": "8333/11664",
+"pct": 71.442
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 13,
+"p": "14779/23328",
+"pct": 63.3531
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 14,
+"p": "25421/46656",
+"pct": 54.486
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 15,
+"p": "7045/15552",
+"pct": 45.2996
+},
+{
+"G": 0,
+"attack_target": 15,
+"defense_target": 16,
+"p": "7045/15552",
+"pct": 45.2996
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": null,
+"p": "53/54",
+"pct": 98.1481
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 6,
+"p": "11333/11664",
+"pct": 97.1622
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 7,
+"p": "44989/46656",
+"pct": 96.427
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 8,
+"p": "22181/23328",
+"pct": 95.0832
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 9,
+"p": "5417/5832",
+"pct": 92.8841
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 10,
+"p": "41801/46656",
+"pct": 89.5941
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 11,
+"p": "39671/46656",
+"pct": 85.0287
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 12,
+"p": "9227/11664",
+"pct": 79.1067
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 13,
+"p": "16771/23328",
+"pct": 71.8921
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 14,
+"p": "14839/23328",
+"pct": 63.6103
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 15,
+"p": "25481/46656",
+"pct": 54.6146
+},
+{
+"G": 0,
+"attack_target": 16,
+"defense_target": 16,
+"p": "2351/5184",
+"pct": 45.3511
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": null,
+"p": "25/108",
+"pct": 23.1481
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 6,
+"p": "61003/279936",
+"pct": 21.7918
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 7,
+"p": "61003/279936",
+"pct": 21.7918
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 8,
+"p": "9629/46656",
+"pct": 20.6383
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 9,
+"p": "5897/31104",
+"pct": 18.959
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 10,
+"p": "23507/139968",
+"pct": 16.7946
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 11,
+"p": "13331/93312",
+"pct": 14.2865
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 12,
+"p": "1357/11664",
+"pct": 11.6341
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 13,
+"p": "25297/279936",
+"pct": 9.0367
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 14,
+"p": "347/5184",
+"pct": 6.6937
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 15,
+"p": "4483/93312",
+"pct": 4.8043
+},
+{
+"G": 1,
+"attack_target": 6,
+"defense_target": 16,
+"p": "9595/279936",
+"pct": 3.4276
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": null,
+"p": "115/324",
+"pct": 35.4938
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 6,
+"p": "23605/69984",
+"pct": 33.7291
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 7,
+"p": "89963/279936",
+"pct": 32.137
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 8,
+"p": "89963/279936",
+"pct": 32.137
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 9,
+"p": "41687/139968",
+"pct": 29.7832
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 10,
+"p": "8297/31104",
+"pct": 26.675
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 11,
+"p": "32147/139968",
+"pct": 22.9674
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 12,
+"p": "17651/93312",
+"pct": 18.9161
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 13,
+"p": "5191/34992",
+"pct": 14.8348
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 14,
+"p": "3433/31104",
+"pct": 11.0372
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 15,
+"p": "10969/139968",
+"pct": 7.8368
+},
+{
+"G": 1,
+"attack_target": 7,
+"defense_target": 16,
+"p": "15049/279936",
+"pct": 5.3759
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": null,
+"p": "79/162",
+"pct": 48.7654
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 6,
+"p": "2725/5832",
+"pct": 46.725
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 7,
+"p": "7847/17496",
+"pct": 44.8503
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 8,
+"p": "39161/93312",
+"pct": 41.9678
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 9,
+"p": "39161/93312",
+"pct": 41.9678
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 10,
+"p": "53297/139968",
+"pct": 38.078
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 11,
+"p": "10361/31104",
+"pct": 33.3108
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 12,
+"p": "39113/139968",
+"pct": 27.9442
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 13,
+"p": "62585/279936",
+"pct": 22.3569
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 14,
+"p": "11887/69984",
+"pct": 16.9853
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 15,
+"p": "34337/279936",
+"pct": 12.266
+},
+{
+"G": 1,
+"attack_target": 8,
+"defense_target": 16,
+"p": "3943/46656",
+"pct": 8.4512
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": null,
+"p": "799/1296",
+"pct": 61.6512
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 6,
+"p": "55535/93312",
+"pct": 59.5154
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 7,
+"p": "161027/279936",
+"pct": 57.5228
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 8,
+"p": "9517/17496",
+"pct": 54.3953
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 9,
+"p": "11669/23328",
+"pct": 50.0214
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 10,
+"p": "11669/23328",
+"pct": 50.0214
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 11,
+"p": "62315/139968",
+"pct": 44.5209
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 12,
+"p": "1483/3888",
+"pct": 38.143
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 13,
+"p": "43789/139968",
+"pct": 31.285
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 14,
+"p": "11405/46656",
+"pct": 24.4449
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 15,
+"p": "6361/34992",
+"pct": 18.1784
+},
+{
+"G": 1,
+"attack_target": 9,
+"defense_target": 16,
+"p": "36007/279936",
+"pct": 12.8626
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": null,
+"p": "947/1296",
+"pct": 73.071
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 6,
+"p": "66265/93312",
+"pct": 71.0144
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 7,
+"p": "193393/279936",
+"pct": 69.0847
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 8,
+"p": "6841/10368",
+"pct": 65.9819
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 9,
+"p": "43063/69984",
+"pct": 61.5326
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 10,
+"p": "13001/23328",
+"pct": 55.7313
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 11,
+"p": "13001/23328",
+"pct": 55.7313
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 12,
+"p": "68309/139968",
+"pct": 48.8033
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 13,
+"p": "14383/34992",
+"pct": 41.1037
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 14,
+"p": "46379/139968",
+"pct": 33.1354
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 15,
+"p": "35695/139968",
+"pct": 25.5023
+},
+{
+"G": 1,
+"attack_target": 10,
+"defense_target": 16,
+"p": "1091/5832",
+"pct": 18.7071
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": null,
+"p": "1069/1296",
+"pct": 82.4846
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 6,
+"p": "75235/93312",
+"pct": 80.6274
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 7,
+"p": "220877/279936",
+"pct": 78.9027
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 8,
+"p": "23657/31104",
+"pct": 76.0577
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 9,
+"p": "7451/10368",
+"pct": 71.8654
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 10,
+"p": "46357/69984",
+"pct": 66.2394
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 11,
+"p": "27649/46656",
+"pct": 59.2614
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 12,
+"p": "27649/46656",
+"pct": 59.2614
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 13,
+"p": "71725/139968",
+"pct": 51.2439
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 14,
+"p": "19889/46656",
+"pct": 42.629
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 15,
+"p": "47599/139968",
+"pct": 34.0071
+},
+{
+"G": 1,
+"attack_target": 11,
+"defense_target": 16,
+"p": "36305/139968",
+"pct": 25.9381
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": null,
+"p": "145/162",
+"pct": 89.5062
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 6,
+"p": "13675/15552",
+"pct": 87.9308
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 7,
+"p": "1892/2187",
+"pct": 86.5112
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 8,
+"p": "78479/93312",
+"pct": 84.1039
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 9,
+"p": "12511/15552",
+"pct": 80.4462
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 10,
+"p": "2605/3456",
+"pct": 75.3762
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 11,
+"p": "192799/279936",
+"pct": 68.8725
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 12,
+"p": "85495/139968",
+"pct": 61.0818
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 13,
+"p": "85495/139968",
+"pct": 61.0818
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 14,
+"p": "146635/279936",
+"pct": 52.3816
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 15,
+"p": "60577/139968",
+"pct": 43.2792
+},
+{
+"G": 1,
+"attack_target": 12,
+"defense_target": 16,
+"p": "8009/23328",
+"pct": 34.3321
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": null,
+"p": "611/648",
+"pct": 94.2901
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 6,
+"p": "2411/2592",
+"pct": 93.017
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 7,
+"p": "64343/69984",
+"pct": 91.9396
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 8,
+"p": "1313/1458",
+"pct": 90.0549
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 9,
+"p": "81269/93312",
+"pct": 87.0938
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 10,
+"p": "12883/15552",
+"pct": 82.8382
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 11,
+"p": "889/1152",
+"pct": 77.1701
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 12,
+"p": "196271/279936",
+"pct": 70.1128
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 13,
+"p": "2405/3888",
+"pct": 61.857
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 14,
+"p": "2405/3888",
+"pct": 61.857
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 15,
+"p": "147875/279936",
+"pct": 52.8246
+},
+{
+"G": 1,
+"attack_target": 13,
+"defense_target": 16,
+"p": "60887/139968",
+"pct": 43.5007
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": null,
+"p": "35/36",
+"pct": 97.2222
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 6,
+"p": "33671/34992",
+"pct": 96.2249
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 7,
+"p": "133633/139968",
+"pct": 95.474
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 8,
+"p": "65863/69984",
+"pct": 94.1115
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 9,
+"p": "42871/46656",
+"pct": 91.8874
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 10,
+"p": "82637/93312",
+"pct": 88.5599
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 11,
+"p": "6527/7776",
+"pct": 83.9378
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 12,
+"p": "218155/279936",
+"pct": 77.9303
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 13,
+"p": "65867/93312",
+"pct": 70.5879
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 14,
+"p": "5435/8748",
+"pct": 62.1285
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 15,
+"p": "5435/8748",
+"pct": 62.1285
+},
+{
+"G": 1,
+"attack_target": 14,
+"defense_target": 16,
+"p": "148255/279936",
+"pct": 52.9603
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": null,
+"p": "427/432",
+"pct": 98.8426
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 6,
+"p": "3389/3456",
+"pct": 98.0613
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 7,
+"p": "273169/279936",
+"pct": 97.5827
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 8,
+"p": "135313/139968",
+"pct": 96.6742
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 9,
+"p": "266287/279936",
+"pct": 95.1242
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 10,
+"p": "43249/46656",
+"pct": 92.6976
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 11,
+"p": "20801/23328",
+"pct": 89.1675
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 12,
+"p": "19679/23328",
+"pct": 84.3579
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 13,
+"p": "109445/139968",
+"pct": 78.1929
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 14,
+"p": "66007/93312",
+"pct": 70.738
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 15,
+"p": "87065/139968",
+"pct": 62.2035
+},
+{
+"G": 1,
+"attack_target": 15,
+"defense_target": 16,
+"p": "87065/139968",
+"pct": 62.2035
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": null,
+"p": "1291/1296",
+"pct": 99.6142
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 6,
+"p": "277093/279936",
+"pct": 98.9844
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 7,
+"p": "276319/279936",
+"pct": 98.7079
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 8,
+"p": "274769/279936",
+"pct": 98.1542
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 9,
+"p": "33997/34992",
+"pct": 97.1565
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 10,
+"p": "267367/279936",
+"pct": 95.51
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 11,
+"p": "5423/5832",
+"pct": 92.987
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 12,
+"p": "62543/69984",
+"pct": 89.3676
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 13,
+"p": "118249/139968",
+"pct": 84.4829
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 14,
+"p": "36515/46656",
+"pct": 78.2643
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 15,
+"p": "198121/279936",
+"pct": 70.7737
+},
+{
+"G": 1,
+"attack_target": 16,
+"defense_target": 16,
+"p": "87085/139968",
+"pct": 62.2178
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": null,
+"p": "733/1944",
+"pct": 37.7058
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 6,
+"p": "299513/839808",
+"pct": 35.6645
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 7,
+"p": "299513/839808",
+"pct": 35.6645
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 8,
+"p": "569351/1679616",
+"pct": 33.8977
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 9,
+"p": "525895/1679616",
+"pct": 31.3104
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 10,
+"p": "156445/559872",
+"pct": 27.943
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 11,
+"p": "403153/1679616",
+"pct": 24.0027
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 12,
+"p": "110887/559872",
+"pct": 19.8058
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 13,
+"p": "263171/1679616",
+"pct": 15.6685
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 14,
+"p": "66665/559872",
+"pct": 11.9072
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 15,
+"p": "148445/1679616",
+"pct": 8.838
+},
+{
+"G": 2,
+"attack_target": 6,
+"defense_target": 16,
+"p": "27625/419904",
+"pct": 6.5789
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": null,
+"p": "4087/7776",
+"pct": 52.5592
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 6,
+"p": "105529/209952",
+"pct": 50.2634
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 7,
+"p": "808081/1679616",
+"pct": 48.1111
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 8,
+"p": "808081/1679616",
+"pct": 48.1111
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 9,
+"p": "754151/1679616",
+"pct": 44.9002
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 10,
+"p": "170455/419904",
+"pct": 40.5938
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 11,
+"p": "198025/559872",
+"pct": 35.3697
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 12,
+"p": "124177/419904",
+"pct": 29.5727
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 13,
+"p": "44149/186624",
+"pct": 23.6567
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 14,
+"p": "75899/419904",
+"pct": 18.0753
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 15,
+"p": "74365/559872",
+"pct": 13.2825
+},
+{
+"G": 2,
+"attack_target": 7,
+"defense_target": 16,
+"p": "159995/1679616",
+"pct": 9.5257
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": null,
+"p": "857/1296",
+"pct": 66.1265
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 6,
+"p": "1072033/1679616",
+"pct": 63.8261
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 7,
+"p": "1035187/1679616",
+"pct": 61.6324
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 8,
+"p": "325627/559872",
+"pct": 58.161
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 9,
+"p": "325627/559872",
+"pct": 58.161
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 10,
+"p": "14009/26244",
+"pct": 53.3798
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 11,
+"p": "49735/104976",
+"pct": 47.3775
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 12,
+"p": "113255/279936",
+"pct": 40.4575
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 13,
+"p": "138947/419904",
+"pct": 33.0902
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 14,
+"p": "217133/839808",
+"pct": 25.8551
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 15,
+"p": "13529/69984",
+"pct": 19.3316
+},
+{
+"G": 2,
+"attack_target": 8,
+"defense_target": 16,
+"p": "233645/1679616",
+"pct": 13.9106
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": null,
+"p": "6023/7776",
+"pct": 77.4563
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 6,
+"p": "632761/839808",
+"pct": 75.3459
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 7,
+"p": "205249/279936",
+"pct": 73.32
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 8,
+"p": "43561/62208",
+"pct": 70.0248
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 9,
+"p": "45659/69984",
+"pct": 65.2421
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 10,
+"p": "45659/69984",
+"pct": 65.2421
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 11,
+"p": "247931/419904",
+"pct": 59.0447
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 12,
+"p": "867121/1679616",
+"pct": 51.6261
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 13,
+"p": "364433/839808",
+"pct": 43.3948
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 14,
+"p": "195541/559872",
+"pct": 34.926
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 15,
+"p": "225943/839808",
+"pct": 26.9041
+},
+{
+"G": 2,
+"attack_target": 9,
+"defense_target": 16,
+"p": "166753/839808",
+"pct": 19.8561
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": null,
+"p": "209/243",
+"pct": 86.0082
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 6,
+"p": "157163/186624",
+"pct": 84.2137
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 7,
+"p": "1385887/1679616",
+"pct": 82.5121
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 8,
+"p": "668947/839808",
+"pct": 79.6548
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 9,
+"p": "23443/31104",
+"pct": 75.3697
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 10,
+"p": "97303/139968",
+"pct": 69.518
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 11,
+"p": "97303/139968",
+"pct": 69.518
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 12,
+"p": "1045589/1679616",
+"pct": 62.2517
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 13,
+"p": "904361/1679616",
+"pct": 53.8433
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 14,
+"p": "752141/1679616",
+"pct": 44.7805
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 15,
+"p": "599923/1679616",
+"pct": 35.7179
+},
+{
+"G": 2,
+"attack_target": 10,
+"defense_target": 16,
+"p": "57317/209952",
+"pct": 27.3
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": null,
+"p": "1193/1296",
+"pct": 92.0525
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 6,
+"p": "190211/209952",
+"pct": 90.5974
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 7,
+"p": "1499537/1679616",
+"pct": 89.2786
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 8,
+"p": "162343/186624",
+"pct": 86.9893
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 9,
+"p": "5474/6561",
+"pct": 83.4324
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 10,
+"p": "24383/31104",
+"pct": 78.3918
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 11,
+"p": "200951/279936",
+"pct": 71.7846
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 12,
+"p": "200951/279936",
+"pct": 71.7846
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 13,
+"p": "119101/186624",
+"pct": 63.8187
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 14,
+"p": "306937/559872",
+"pct": 54.8227
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 15,
+"p": "253847/559872",
+"pct": 45.3402
+},
+{
+"G": 2,
+"attack_target": 11,
+"defense_target": 16,
+"p": "201541/559872",
+"pct": 35.9977
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": null,
+"p": "3727/3888",
+"pct": 95.8591
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 6,
+"p": "1591037/1679616",
+"pct": 94.7262
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 7,
+"p": "16409/17496",
+"pct": 93.7872
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 8,
+"p": "1546897/1679616",
+"pct": 92.0983
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 9,
+"p": "166783/186624",
+"pct": 89.3685
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 10,
+"p": "44791/52488",
+"pct": 85.3357
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 11,
+"p": "24827/31104",
+"pct": 79.8193
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 12,
+"p": "611141/839808",
+"pct": 72.7715
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 13,
+"p": "611141/839808",
+"pct": 72.7715
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 14,
+"p": "1082269/1679616",
+"pct": 64.4355
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 15,
+"p": "926731/1679616",
+"pct": 55.1752
+},
+{
+"G": 2,
+"attack_target": 12,
+"defense_target": 16,
+"p": "764501/1679616",
+"pct": 45.5164
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": null,
+"p": "953/972",
+"pct": 98.0453
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 6,
+"p": "45337/46656",
+"pct": 97.1729
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 7,
+"p": "1621807/1679616",
+"pct": 96.5582
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 8,
+"p": "50077/52488",
+"pct": 95.4066
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 9,
+"p": "1569847/1679616",
+"pct": 93.4646
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 10,
+"p": "168823/186624",
+"pct": 90.4616
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 11,
+"p": "723541/839808",
+"pct": 86.1555
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 12,
+"p": "675089/839808",
+"pct": 80.3861
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 13,
+"p": "153529/209952",
+"pct": 73.1258
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 14,
+"p": "153529/209952",
+"pct": 73.1258
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 15,
+"p": "1085669/1679616",
+"pct": 64.6379
+},
+{
+"G": 2,
+"attack_target": 13,
+"defense_target": 16,
+"p": "103159/186624",
+"pct": 55.2764
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": null,
+"p": "3857/3888",
+"pct": 99.2027
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 6,
+"p": "827329/839808",
+"pct": 98.5141
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 7,
+"p": "91579/93312",
+"pct": 98.1428
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 8,
+"p": "1636207/1679616",
+"pct": 97.4155
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 9,
+"p": "807307/839808",
+"pct": 96.1299
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 10,
+"p": "1579567/1679616",
+"pct": 94.0433
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 11,
+"p": "169633/186624",
+"pct": 90.8956
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 12,
+"p": "726061/839808",
+"pct": 86.4556
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 13,
+"p": "84583/104976",
+"pct": 80.5737
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 14,
+"p": "76877/104976",
+"pct": 73.2329
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 15,
+"p": "76877/104976",
+"pct": 73.2329
+},
+{
+"G": 2,
+"attack_target": 14,
+"defense_target": 16,
+"p": "1086569/1679616",
+"pct": 64.6915
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": null,
+"p": "2585/2592",
+"pct": 99.7299
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 6,
+"p": "832751/839808",
+"pct": 99.1597
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 7,
+"p": "1662079/1679616",
+"pct": 98.9559
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 8,
+"p": "827491/839808",
+"pct": 98.5334
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 9,
+"p": "820871/839808",
+"pct": 97.7451
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 10,
+"p": "809521/839808",
+"pct": 96.3936
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 11,
+"p": "197861/209952",
+"pct": 94.2411
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 12,
+"p": "1528993/1679616",
+"pct": 91.0323
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 13,
+"p": "484519/559872",
+"pct": 86.541
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 14,
+"p": "338537/419904",
+"pct": 80.6225
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 15,
+"p": "615221/839808",
+"pct": 73.2573
+},
+{
+"G": 2,
+"attack_target": 15,
+"defense_target": 16,
+"p": "615221/839808",
+"pct": 73.2573
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": null,
+"p": "1295/1296",
+"pct": 99.9228
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 6,
+"p": "278317/279936",
+"pct": 99.4217
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 7,
+"p": "1668217/1679616",
+"pct": 99.3213
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 8,
+"p": "1664479/1679616",
+"pct": 99.0988
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 9,
+"p": "1657007/1679616",
+"pct": 98.6539
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 10,
+"p": "821681/839808",
+"pct": 97.8415
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 11,
+"p": "1620257/1679616",
+"pct": 96.4659
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 12,
+"p": "98983/104976",
+"pct": 94.2911
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 13,
+"p": "764759/839808",
+"pct": 91.0636
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 14,
+"p": "484619/559872",
+"pct": 86.5589
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 15,
+"p": "677149/839808",
+"pct": 80.6314
+},
+{
+"G": 2,
+"attack_target": 16,
+"defense_target": 16,
+"p": "615251/839808",
+"pct": 73.2609
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": null,
+"p": "11881/23328",
+"pct": 50.9302
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 6,
+"p": "1219159/2519424",
+"pct": 48.3904
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 7,
+"p": "1219159/2519424",
+"pct": 48.3904
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 8,
+"p": "2325683/5038848",
+"pct": 46.1551
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 9,
+"p": "4319581/10077696",
+"pct": 42.8628
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 10,
+"p": "3883735/10077696",
+"pct": 38.5379
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 11,
+"p": "3368935/10077696",
+"pct": 33.4296
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 12,
+"p": "2816893/10077696",
+"pct": 27.9518
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 13,
+"p": "2269321/10077696",
+"pct": 22.5183
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 14,
+"p": "1767931/10077696",
+"pct": 17.543
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 15,
+"p": "1354435/10077696",
+"pct": 13.4399
+},
+{
+"G": 3,
+"attack_target": 6,
+"defense_target": 16,
+"p": "1047235/10077696",
+"pct": 10.3916
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": null,
+"p": "15409/23328",
+"pct": 66.0537
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 6,
+"p": "2134043/3359232",
+"pct": 63.5277
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 7,
+"p": "1538443/2519424",
+"pct": 61.0633
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 8,
+"p": "1538443/2519424",
+"pct": 61.0633
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 9,
+"p": "2890163/5038848",
+"pct": 57.3576
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 10,
+"p": "5272141/10077696",
+"pct": 52.3149
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 11,
+"p": "4645783/10077696",
+"pct": 46.0997
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 12,
+"p": "3940471/10077696",
+"pct": 39.1009
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 13,
+"p": "3212029/10077696",
+"pct": 31.8727
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 14,
+"p": "2516281/10077696",
+"pct": 24.9688
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 15,
+"p": "1909051/10077696",
+"pct": 18.9433
+},
+{
+"G": 3,
+"attack_target": 7,
+"defense_target": 16,
+"p": "1424995/10077696",
+"pct": 14.1401
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": null,
+"p": "2279/2916",
+"pct": 78.155
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 6,
+"p": "424921/559872",
+"pct": 75.8961
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 7,
+"p": "91655/124416",
+"pct": 73.6682
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 8,
+"p": "1764283/2519424",
+"pct": 70.0272
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 9,
+"p": "1764283/2519424",
+"pct": 70.0272
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 10,
+"p": "817817/1259712",
+"pct": 64.921
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 11,
+"p": "5881909/10077696",
+"pct": 58.3656
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 12,
+"p": "5103109/10077696",
+"pct": 50.6377
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 13,
+"p": "4256647/10077696",
+"pct": 42.2383
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 14,
+"p": "3409639/10077696",
+"pct": 33.8335
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 15,
+"p": "2629201/10077696",
+"pct": 26.0893
+},
+{
+"G": 3,
+"attack_target": 8,
+"defense_target": 16,
+"p": "1965511/10077696",
+"pct": 19.5036
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": null,
+"p": "4511/5184",
+"pct": 87.0177
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 6,
+"p": "1072643/1259712",
+"pct": 85.1499
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 7,
+"p": "8397013/10077696",
+"pct": 83.3227
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 8,
+"p": "8085655/10077696",
+"pct": 80.2332
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 9,
+"p": "7615357/10077696",
+"pct": 75.5664
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 10,
+"p": "7615357/10077696",
+"pct": 75.5664
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 11,
+"p": "1747279/2519424",
+"pct": 69.3523
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 12,
+"p": "1554211/2519424",
+"pct": 61.6891
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 13,
+"p": "592741/1119744",
+"pct": 52.9354
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 14,
+"p": "366781/839808",
+"pct": 43.6744
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 15,
+"p": "1164113/3359232",
+"pct": 34.6541
+},
+{
+"G": 3,
+"attack_target": 9,
+"defense_target": 16,
+"p": "2670551/10077696",
+"pct": 26.4996
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": null,
+"p": "14435/15552",
+"pct": 92.8176
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 6,
+"p": "4603957/5038848",
+"pct": 91.3692
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 7,
+"p": "4535465/5038848",
+"pct": 90.01
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 8,
+"p": "8829973/10077696",
+"pct": 87.619
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 9,
+"p": "8450965/10077696",
+"pct": 83.8581
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 10,
+"p": "7907605/10077696",
+"pct": 78.4664
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 11,
+"p": "7907605/10077696",
+"pct": 78.4664
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 12,
+"p": "3604151/5038848",
+"pct": 71.5273
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 13,
+"p": "1592095/2519424",
+"pct": 63.1928
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 14,
+"p": "1809793/3359232",
+"pct": 53.8752
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 15,
+"p": "371291/839808",
+"pct": 44.2114
+},
+{
+"G": 3,
+"attack_target": 10,
+"defense_target": 16,
+"p": "1173133/3359232",
+"pct": 34.9227
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": null,
+"p": "833/864",
+"pct": 96.412
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 6,
+"p": "4802707/5038848",
+"pct": 95.3136
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 7,
+"p": "9511451/10077696",
+"pct": 94.3812
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 8,
+"p": "4669625/5038848",
+"pct": 92.6725
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 9,
+"p": "566023/629856",
+"pct": 89.8655
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 10,
+"p": "8632081/10077696",
+"pct": 85.6553
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 11,
+"p": "4021721/5038848",
+"pct": 79.8143
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 12,
+"p": "4021721/5038848",
+"pct": 79.8143
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 13,
+"p": "3651107/5038848",
+"pct": 72.4592
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 14,
+"p": "6427075/10077696",
+"pct": 63.7752
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 15,
+"p": "606991/1119744",
+"pct": 54.208
+},
+{
+"G": 3,
+"attack_target": 11,
+"defense_target": 16,
+"p": "248459/559872",
+"pct": 44.3778
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": null,
+"p": "5737/5832",
+"pct": 98.3711
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 6,
+"p": "9829969/10077696",
+"pct": 97.5418
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 7,
+"p": "305339/314928",
+"pct": 96.9552
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 8,
+"p": "9657691/10077696",
+"pct": 95.8323
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 9,
+"p": "591415/629856",
+"pct": 93.8969
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 10,
+"p": "1144385/1259712",
+"pct": 90.845
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 11,
+"p": "8706115/10077696",
+"pct": 86.3899
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 12,
+"p": "4047313/5038848",
+"pct": 80.3222
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 13,
+"p": "4047313/5038848",
+"pct": 80.3222
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 14,
+"p": "1833551/2519424",
+"pct": 72.7766
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 15,
+"p": "6445355/10077696",
+"pct": 63.9566
+},
+{
+"G": 3,
+"attack_target": 12,
+"defense_target": 16,
+"p": "5472059/10077696",
+"pct": 54.2987
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": null,
+"p": "46343/46656",
+"pct": 99.3291
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 6,
+"p": "1104989/1119744",
+"pct": 98.6823
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 7,
+"p": "2477719/2519424",
+"pct": 98.3447
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 8,
+"p": "153787/157464",
+"pct": 97.6649
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 9,
+"p": "2429509/2519424",
+"pct": 96.4311
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 10,
+"p": "2377729/2519424",
+"pct": 94.3759
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 11,
+"p": "9191287/10077696",
+"pct": 91.2042
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 12,
+"p": "8731147/10077696",
+"pct": 86.6383
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 13,
+"p": "8110271/10077696",
+"pct": 80.4774
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 14,
+"p": "8110271/10077696",
+"pct": 80.4774
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 15,
+"p": "917893/1259712",
+"pct": 72.8653
+},
+{
+"G": 3,
+"attack_target": 13,
+"defense_target": 16,
+"p": "6449825/10077696",
+"pct": 64.001
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": null,
+"p": "23275/23328",
+"pct": 99.7728
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 6,
+"p": "555581/559872",
+"pct": 99.2336
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 7,
+"p": "34661/34992",
+"pct": 99.0541
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 8,
+"p": "2485999/2519424",
+"pct": 98.6733
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 9,
+"p": "9870313/10077696",
+"pct": 97.9422
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 10,
+"p": "1217549/1259712",
+"pct": 96.653
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 11,
+"p": "9527683/10077696",
+"pct": 94.5423
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 12,
+"p": "9202879/10077696",
+"pct": 91.3193
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 13,
+"p": "1092299/1259712",
+"pct": 86.7102
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 14,
+"p": "8114411/10077696",
+"pct": 80.5185
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 15,
+"p": "8114411/10077696",
+"pct": 80.5185
+},
+{
+"G": 3,
+"attack_target": 14,
+"defense_target": 16,
+"p": "3672607/5038848",
+"pct": 72.8858
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": null,
+"p": "11657/11664",
+"pct": 99.94
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 6,
+"p": "417635/419904",
+"pct": 99.4596
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 7,
+"p": "208637/209952",
+"pct": 99.3737
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 8,
+"p": "104113/104976",
+"pct": 99.1779
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 9,
+"p": "4977263/5038848",
+"pct": 98.7778
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 10,
+"p": "9878737/10077696",
+"pct": 98.0257
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 11,
+"p": "4873355/5038848",
+"pct": 96.7157
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 12,
+"p": "9532051/10077696",
+"pct": 94.5856
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 13,
+"p": "9205609/10077696",
+"pct": 91.3464
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 14,
+"p": "546247/629856",
+"pct": 86.7257
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 15,
+"p": "8115191/10077696",
+"pct": 80.5263
+},
+{
+"G": 3,
+"attack_target": 15,
+"defense_target": 16,
+"p": "8115191/10077696",
+"pct": 80.5263
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": null,
+"p": "46649/46656",
+"pct": 99.985
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 6,
+"p": "3343573/3359232",
+"pct": 99.5339
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 7,
+"p": "3342347/3359232",
+"pct": 99.4974
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 8,
+"p": "69569/69984",
+"pct": 99.407
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 9,
+"p": "3332561/3359232",
+"pct": 99.206
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 10,
+"p": "4978397/5038848",
+"pct": 98.8003
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 11,
+"p": "4940219/5038848",
+"pct": 98.0426
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 12,
+"p": "4873943/5038848",
+"pct": 96.7273
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 13,
+"p": "4766393/5038848",
+"pct": 94.5929
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 14,
+"p": "9206029/10077696",
+"pct": 91.3505
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 15,
+"p": "4370081/5038848",
+"pct": 86.7278
+},
+{
+"G": 3,
+"attack_target": 16,
+"defense_target": 16,
+"p": "8115275/10077696",
+"pct": 80.5271
+}
+]
+}

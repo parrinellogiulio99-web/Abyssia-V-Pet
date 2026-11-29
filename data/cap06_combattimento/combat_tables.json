@@ -1,0 +1,936 @@
+{
+ "_meta": {
+  "source": "LB1 16/10/2026, 3D6_ABYSSIS_Sezione_02_Capitoli_V_VI, Capitolo VI",
+  "notes": [
+   "Valori trascritti; le percentuali sono quelle stampate (2 decimali, virgola convertita in punto).",
+   "weapon_ref_VIII contiene dati di VIII (Sezione_04) necessari a ricostruire VI.15.3: non sono regole del Cap. VI."
+  ],
+  "counts": {
+   "falls_rows": 6,
+   "jump_rows": 6,
+   "cover_rows": 5,
+   "hit_rows": 5,
+   "extended_rows": 7,
+   "damage_rows": 8,
+   "cycle_rows": 12
+  }
+ },
+ "time": {
+  "round_seconds": 6,
+  "turns_per_round": 1,
+  "section": "VI.1.1"
+ },
+ "grid": {
+  "cell_m": 1,
+  "diagonal_rule": "lecita se almeno una laterale (x+sx,y),(x,y+sy) attraversabile; due laterali bloccate la vietano",
+  "section": "VI.3.1"
+ },
+ "diagonal_cost": {
+  "formula_cumulative": "floor(3*N/2)",
+  "formula_incremental": "floor(3*(K+N)/2) - floor(3*K/2)",
+  "sequence": "1,2,1,2,... per round (K azzerato a inizio round)",
+  "section": "VI.3.2"
+ },
+ "distance": {
+  "formula": "max(dx,dy) + floor(min(dx,dy)/2)",
+  "uses_K": false,
+  "section": "VI.3.3"
+ },
+ "terrain_step_costs": {
+  "section": "VI.3.3",
+  "rows": [
+   {
+    "step": "ortogonale",
+    "ordinary_m": 1,
+    "difficult_m": 2
+   },
+   {
+    "step": "diagonale_dispari",
+    "ordinary_m": 1,
+    "difficult_m": 2
+   },
+   {
+    "step": "diagonale_pari",
+    "ordinary_m": 2,
+    "difficult_m": 4
+   }
+  ]
+ },
+ "movement_purchase": {
+  "section": "VI.3.4",
+  "formula": "E = max(0, C - G - P); AP = ceil(E/2); 1 AP = fino a 2 m",
+  "rows": [
+   {
+    "E_min": 0,
+    "E_max": 0,
+    "ap": 0,
+    "quota_m": 0
+   },
+   {
+    "E_min": 1,
+    "E_max": 2,
+    "ap": 1,
+    "quota_m": 2
+   },
+   {
+    "E_min": 3,
+    "E_max": 4,
+    "ap": 2,
+    "quota_m": 4
+   },
+   {
+    "E_min": 5,
+    "E_max": 6,
+    "ap": 3,
+    "quota_m": 6
+   }
+  ]
+ },
+ "movement_factors": {
+  "section": "VI.3.5-VI.3.11, VI.14.3",
+  "rows": [
+   {
+    "factor": "Prono (terrestre)",
+    "mult": 2
+   },
+   {
+    "factor": "Terreno difficile (passo d'ingresso)",
+    "mult": 2
+   },
+   {
+    "factor": "Prono + terreno difficile",
+    "mult": 4
+   },
+   {
+    "factor": "Movimento furtivo (costo base)",
+    "mult": 2
+   },
+   {
+    "factor": "Sovraccarico moderato COND-007",
+    "mult": 2
+   },
+   {
+    "factor": "Nuoto (costo base)",
+    "mult": 2
+   },
+   {
+    "factor": "Arrampicata: per metro verticale",
+    "m_per_m": 2
+   },
+   {
+    "factor": "Carretto a mano (movimento personale)",
+    "mult": 2
+   },
+   {
+    "factor": "COND-008",
+    "mult": null,
+    "effect": "movimento volontario ordinario indisponibile"
+   }
+  ],
+  "order": "costo diagonale (K) prima dei fattori; ciascun fattore una sola volta"
+ },
+ "run": {
+  "section": "VI.3.6",
+  "R_m": 4
+ },
+ "jump": {
+  "section": "VI.3.9-10",
+  "formulas": {
+   "long_run": "floor(CAP_bio_M1/2)",
+   "long_standing": "floor(long_run/2)",
+   "ledge_max": "floor(CAP_bio_M1/8)",
+   "ledge_budget": "2*h + costo passo orizzontale"
+  },
+  "min_runup_m": 2,
+  "fumble_extra_gross": 2,
+  "rows": [
+   {
+    "cap_bio_m1": 7,
+    "long_standing_m": 1,
+    "long_run_m": 3,
+    "ledge_m": 0
+   },
+   {
+    "cap_bio_m1": 8,
+    "long_standing_m": 2,
+    "long_run_m": 4,
+    "ledge_m": 1
+   },
+   {
+    "cap_bio_m1": 11,
+    "long_standing_m": 2,
+    "long_run_m": 5,
+    "ledge_m": 1
+   },
+   {
+    "cap_bio_m1": 15,
+    "long_standing_m": 3,
+    "long_run_m": 7,
+    "ledge_m": 1
+   },
+   {
+    "cap_bio_m1": 16,
+    "long_standing_m": 4,
+    "long_run_m": 8,
+    "ledge_m": 2
+   },
+   {
+    "cap_bio_m1": 18,
+    "long_standing_m": 4,
+    "long_run_m": 9,
+    "ledge_m": 2
+   }
+  ]
+ },
+ "range": {
+  "section": "VI.5.2",
+  "rows": [
+   {
+    "band": "<= R",
+    "penalty": 0
+   },
+   {
+    "band": "> R e <= M",
+    "penalty": -2
+   },
+   {
+    "band": "> M",
+    "penalty": null,
+    "available": false
+   }
+  ]
+ },
+ "cover": {
+  "section": "VI.8.1",
+  "rows": [
+   {
+    "id": "COV-000",
+    "covered_pct": 0,
+    "target": 0
+   },
+   {
+    "id": "COV-003",
+    "covered_pct": 25,
+    "target": -1
+   },
+   {
+    "id": "COV-001",
+    "covered_pct": 50,
+    "target": -2
+   },
+   {
+    "id": "COV-004",
+    "covered_pct": 75,
+    "target": -3
+   },
+   {
+    "id": "COV-002",
+    "covered_pct": 100,
+    "target": null,
+    "available": false
+   }
+  ]
+ },
+ "distance_cover": {
+  "section": "VI.8.2",
+  "formula": "p = r + c (poi Anti-Stacking con le altre penalità)",
+  "rows": [
+   {
+    "id": "COV-000",
+    "within_R": 0,
+    "R_to_M": -2
+   },
+   {
+    "id": "COV-003",
+    "within_R": -1,
+    "R_to_M": -3
+   },
+   {
+    "id": "COV-001",
+    "within_R": -2,
+    "R_to_M": -4
+   },
+   {
+    "id": "COV-004",
+    "within_R": -3,
+    "R_to_M": -5
+   },
+   {
+    "id": "COV-002",
+    "within_R": null,
+    "R_to_M": null
+   }
+  ]
+ },
+ "damage": {
+  "section": "VI.6.1-2",
+  "formulas": [
+   "PA_eff = max(0, PA - PEN)",
+   "Abs = min(PA_eff, floor(lordo/2))",
+   "dopo_PA = max(0, lordo - Abs)",
+   "PF_persi = min(PF_correnti, netto)"
+  ],
+  "fixed_damage_values": [
+   1,
+   2
+  ],
+  "grid": [
+   {
+    "gross": 2,
+    "PA": 3,
+    "PEN": 0,
+    "PA_eff": 3,
+    "abs": 1,
+    "after": 1
+   },
+   {
+    "gross": 5,
+    "PA": 3,
+    "PEN": 1,
+    "PA_eff": 2,
+    "abs": 2,
+    "after": 3
+   },
+   {
+    "gross": 5,
+    "PA": 3,
+    "PEN": 3,
+    "PA_eff": 0,
+    "abs": 0,
+    "after": 5
+   },
+   {
+    "gross": 5,
+    "PA": 3,
+    "PEN": 5,
+    "PA_eff": 0,
+    "abs": 0,
+    "after": 5
+   }
+  ]
+ },
+ "structural": {
+  "section": "VI.6.5",
+  "formulas": [
+   "netto = max(0, lordo - max(0, PA_strutt - PEN))",
+   "IP_persi = min(IP_correnti, floor(netto/2))"
+  ]
+ },
+ "explosion": {
+  "section": "VI.6.4",
+  "rule": "Schivata riuscita (anche Critico): lordo personale = floor(lordo/2), poi PEN/PA individuali con limite sul lordo ridotto"
+ },
+ "falls": {
+  "section": "VI.8.4",
+  "formula": "lordo = 2*max(0, H-1); controllato riuscito: H' = max(0, H-2)",
+  "pen": 0,
+  "type": "Contundente",
+  "rows": [
+   {
+    "H_m": 1,
+    "gross": 0,
+    "gross_controlled": 0,
+    "prone_from_impact": "evitabile"
+   },
+   {
+    "H_m": 2,
+    "gross": 2,
+    "gross_controlled": 0,
+    "prone_from_impact": "evitabile"
+   },
+   {
+    "H_m": 3,
+    "gross": 4,
+    "gross_controlled": 0,
+    "prone_from_impact": "rimane"
+   },
+   {
+    "H_m": 4,
+    "gross": 6,
+    "gross_controlled": 2,
+    "prone_from_impact": "rimane"
+   },
+   {
+    "H_m": 5,
+    "gross": 8,
+    "gross_controlled": 4,
+    "prone_from_impact": "rimane"
+   },
+   {
+    "H_m": 10,
+    "gross": 18,
+    "gross_controlled": 14,
+    "prone_from_impact": "rimane"
+   }
+  ]
+ },
+ "belay_chain": {
+  "section": "VI.8.5",
+  "arrest_below_m": 1,
+  "min_ip_new_arrest": 3,
+  "ip_loss_per_arrest": 1,
+  "static_only_ip": [
+   1,
+   2
+  ],
+  "max_TAG": 18
+ },
+ "apnea": {
+  "section": "VI.8.6",
+  "capacity": "max(1, floor(VIT_corrente/2))",
+  "unit_seconds": 6,
+  "damage_event": "REF-RESP-01: 2 PF diretti per intervallo completo non protetto",
+  "recharge": "6 s continui di aria utile"
+ },
+ "instability": {
+  "section": "VI.11",
+  "initial": 3,
+  "periodic": "-1 a fine di ogni round completo successivo (fuori scontro ogni 6 s)",
+  "new_positive_event": -1,
+  "stabilized_hit": "riparte da 3 e -1 => 2"
+ },
+ "mounted": {
+  "section": "VI.13.4",
+  "ranged_after_mount_moved": -1
+ },
+ "vehicle_cruise": {
+  "section": "VI.14.3",
+  "formula": "B_crociera = floor(5*v/3)  (v in km/h, round 6 s)"
+ },
+ "vehicle_conduction_mods": {
+  "section": "VI.14.3",
+  "rows": [
+   {
+    "situation": "Strettoia praticabile o fondo difficile",
+    "target": -1
+   },
+   {
+    "situation": "Emergenza",
+    "target": -2
+   },
+   {
+    "situation": "Condizioni estreme ancora possibili",
+    "target": -3
+   }
+  ],
+  "cruise_stop_target": -2,
+  "avoid_accident_target": -2
+ },
+ "vehicle_fire_stability": {
+  "section": "VI.14.4",
+  "rows": [
+   {
+    "state": "Fermato e stabile",
+    "target": 0
+   },
+   {
+    "state": "In manovra",
+    "target": -1
+   },
+   {
+    "state": "In crociera",
+    "target": -2
+   }
+  ]
+ },
+ "vehicle_integrity": {
+  "section": "VI.14.5",
+  "rows": [
+   {
+    "cond": "I > floor(Imax/3)",
+    "effect": "prestazioni registrate"
+   },
+   {
+    "cond": "1 <= I <= floor(Imax/3)",
+    "effect": "velocità e budget di manovra x1/2; -1 alle prove di conduzione"
+   },
+   {
+    "cond": "I = 0",
+    "effect": "fuori servizio"
+   }
+  ]
+ },
+ "vehicle_incidents": {
+  "section": "VI.14.6",
+  "fumble": "+1 grado (max III)",
+  "rows": [
+   {
+    "grade": 0,
+    "gross_per_occupant": 0,
+    "ip_lost": 0,
+    "ref": "Operazione fallita su spazio libero, arresto sicuro possibile"
+   },
+   {
+    "grade": 1,
+    "gross_per_occupant": 2,
+    "ip_lost": 1,
+    "ref": "Urto in manovra contro ostacolo ordinario"
+   },
+   {
+    "grade": 2,
+    "gross_per_occupant": 4,
+    "ip_lost": 2,
+    "ref": "Urto in crociera o rovesciamento terrestre"
+   },
+   {
+    "grade": 3,
+    "gross_per_occupant": 8,
+    "ip_lost": 4,
+    "ref": "Urto grave o traiettoria senza arresto sicuro"
+   }
+  ]
+ },
+ "regimes_VI_12_2": [
+  {
+   "regime": "Soggetto autonomo",
+   "trait": "bilancio d'azione indipendente",
+   "consequence": "proprie capacità e risorse"
+  },
+  {
+   "regime": "Presenza controllata",
+   "trait": "usa il bilancio del controllore entro limiti nominali",
+   "consequence": "nessun secondo bilancio"
+  },
+  {
+   "regime": "Dispositivo autonomo",
+   "trait": "innesco/procedura propria",
+   "consequence": "solo funzioni previste, nessun turno completo"
+  }
+ ],
+ "budget_regimes_VI_15_5": [
+  {
+   "subject": "PG o PNG autonomo, compreso animale",
+   "budget": "proprio budget e turno; reazioni autorizzate",
+   "offensive": "max 3 per ciclo AP",
+   "free_move": "per round"
+  },
+  {
+   "subject": "Presenza controllata",
+   "budget": "finestra del controllore; costi dedotti da AP controllore e residuo nominale",
+   "offensive": "max 3 condivise",
+   "free_move": "per ciclo AP del controllore"
+  },
+  {
+   "subject": "Cavalcatura autonoma",
+   "budget": "budget e turno propri",
+   "offensive": "quota propria",
+   "free_move": "per round"
+  },
+  {
+   "subject": "Mezzo",
+   "budget": "operatori nelle proprie finestre con propri AP",
+   "offensive": "quota dell'esecutore",
+   "free_move": "una quota di distanza per round"
+  }
+ ],
+ "example_VI_15_5": {
+  "A_budget": 2,
+  "B_budget": 2,
+  "A_attacks": 2,
+  "B_defenses": 2,
+  "B_first_turn_AP_expected": 0
+ },
+ "hit_single_VI_15_1": {
+  "assumptions": "216 esiti, Critico solo 3, Fumble 18, nessun Dado Esteso",
+  "defense_targets": [
+   6,
+   9,
+   12,
+   15,
+   18
+  ],
+  "rows": [
+   {
+    "attack_target": 6,
+    "no_defense": 9.26,
+    "vs_defense": [
+     8.67,
+     7.48,
+     4.45,
+     1.7,
+     0.6
+    ]
+   },
+   {
+    "attack_target": 9,
+    "no_defense": 37.5,
+    "vs_defense": [
+     35.81,
+     28.93,
+     21.02,
+     8.9,
+     2.25
+    ]
+   },
+   {
+    "attack_target": 12,
+    "no_defense": 74.07,
+    "vs_defense": [
+     72.02,
+     62.78,
+     42.87,
+     27.36,
+     9.77
+    ]
+   },
+   {
+    "attack_target": 15,
+    "no_defense": 95.37,
+    "vs_defense": [
+     94.1,
+     88.21,
+     71.44,
+     45.3,
+     27.96
+    ]
+   },
+   {
+    "attack_target": 18,
+    "no_defense": 99.54,
+    "vs_defense": [
+     98.98,
+     97.46,
+     90.11,
+     72.02,
+     45.36
+    ]
+   }
+  ]
+ },
+ "extended_VI_15_2": {
+  "assumptions": "Target 12 vs 12; Difesa 3D6; dadi estesi solo all'Attacco; CR solo Attacco",
+  "rows": [
+   {
+    "config": "Svantaggio III",
+    "G": -3,
+    "hit_cr3": 8.79,
+    "hit_cr3_4": 8.79,
+    "hit_cr3_5": 8.79,
+    "natural_3": 0.0
+   },
+   {
+    "config": "Svantaggio II",
+    "G": -2,
+    "hit_cr3": 14.87,
+    "hit_cr3_4": 14.87,
+    "hit_cr3_5": 14.88,
+    "natural_3": 0.01
+   },
+   {
+    "config": "Svantaggio I",
+    "G": -1,
+    "hit_cr3": 25.31,
+    "hit_cr3_4": 25.31,
+    "hit_cr3_5": 25.34,
+    "natural_3": 0.08
+   },
+   {
+    "config": "Ordinario",
+    "G": 0,
+    "hit_cr3": 42.87,
+    "hit_cr3_4": 42.89,
+    "hit_cr3_5": 43.0,
+    "natural_3": 0.46
+   },
+   {
+    "config": "Vantaggio I",
+    "G": 1,
+    "hit_cr3": 61.08,
+    "hit_cr3_4": 61.14,
+    "hit_cr3_5": 61.44,
+    "natural_3": 1.62
+   },
+   {
+    "config": "Vantaggio II",
+    "G": 2,
+    "hit_cr3": 72.77,
+    "hit_cr3_4": 72.88,
+    "hit_cr3_5": 73.38,
+    "natural_3": 3.55
+   },
+   {
+    "config": "Vantaggio III",
+    "G": 3,
+    "hit_cr3": 80.32,
+    "hit_cr3_4": 80.49,
+    "hit_cr3_5": 81.16,
+    "natural_3": 6.23
+   }
+  ]
+ },
+ "damage_cycle_VI_15_3": {
+  "assumptions": "PA 3; danno condizionato al colpo",
+  "rows": [
+   {
+    "profile": "WM-PUG-18",
+    "gross": "1D4",
+    "dice": [
+     [
+      1,
+      4
+     ]
+    ],
+    "PEN": 0,
+    "ap_hit": 1,
+    "ap_cycle": "1",
+    "net_mean": 1.5,
+    "net_per_ap": 1.5
+   },
+   {
+    "profile": "WM-MAZ-18",
+    "gross": "2D3",
+    "dice": [
+     [
+      2,
+      3
+     ]
+    ],
+    "PEN": 0,
+    "ap_hit": 1,
+    "ap_cycle": "1",
+    "net_mean": 2.222,
+    "net_per_ap": 2.222
+   },
+   {
+    "profile": "WD-ARL-18",
+    "gross": "1D8",
+    "dice": [
+     [
+      1,
+      8
+     ]
+    ],
+    "PEN": 0,
+    "ap_hit": 1,
+    "ap_cycle": "1",
+    "net_mean": 2.625,
+    "net_per_ap": 2.625
+   },
+   {
+    "profile": "WD-BAL-18",
+    "gross": "2D4",
+    "dice": [
+     [
+      2,
+      4
+     ]
+    ],
+    "PEN": 1,
+    "ap_hit": 1,
+    "ap_cycle": "2",
+    "net_mean": 3.188,
+    "net_per_ap": 1.594
+   },
+   {
+    "profile": "WD-BAH-18",
+    "gross": "2D5",
+    "dice": [
+     [
+      2,
+      5
+     ]
+    ],
+    "PEN": 2,
+    "ap_hit": 1,
+    "ap_cycle": "3",
+    "net_mean": 5.0,
+    "net_per_ap": 1.667
+   },
+   {
+    "profile": "WF-PRE-18",
+    "gross": "1D12",
+    "dice": [
+     [
+      1,
+      12
+     ]
+    ],
+    "PEN": 2,
+    "ap_hit": 2,
+    "ap_cycle": "12/5",
+    "net_mean": 5.583,
+    "net_per_ap": 2.326
+   },
+   {
+    "profile": "WF-FAS-18",
+    "gross": "1D10",
+    "dice": [
+     [
+      1,
+      10
+     ]
+    ],
+    "PEN": 2,
+    "ap_hit": 1,
+    "ap_cycle": "11/10",
+    "net_mean": 4.6,
+    "net_per_ap": 4.182
+   },
+   {
+    "profile": "WF-FAS-18 raffica",
+    "gross": "3D4",
+    "dice": [
+     [
+      3,
+      4
+     ]
+    ],
+    "PEN": 2,
+    "ap_hit": 2,
+    "ap_cycle": "7/3",
+    "net_mean": 6.5,
+    "net_per_ap": 2.786
+   }
+  ]
+ },
+ "weapon_ref_VIII": {
+  "WM-PUG-18": {
+   "attack_ap": 1,
+   "reload": null,
+   "src": "VIII riga WM-PUG-18"
+  },
+  "WM-MAZ-18": {
+   "attack_ap": 1,
+   "reload": null
+  },
+  "WD-ARL-18": {
+   "attack_ap": 1,
+   "reload": "incluso (VI.5.3 Arco)"
+  },
+  "WD-BAL-18": {
+   "attack_ap": 1,
+   "reload_ap_per_shot": 1,
+   "src": "VI.5.3 CAT-D07"
+  },
+  "WD-BAH-18": {
+   "attack_ap": 1,
+   "reload_ap_per_shot": 2,
+   "src": "VI.5.3 CAT-D08"
+  },
+  "WF-PRE-18": {
+   "attack_ap": 2,
+   "capacity": 5,
+   "mag_swap_ap": 2,
+   "src": "VIII.2.25 CAT-F06: 2 mani; 2 AP; Capacità 5; caricatore 2 AP"
+  },
+  "WF-FAS-18": {
+   "attack_ap": 1,
+   "capacity": 20,
+   "mag_swap_ap": 2,
+   "burst_ap": 2,
+   "burst_rounds": 3,
+   "src": "VIII.2.27 CAT-F08: 1 AP; Capacità 20; caricatore 2 AP; VI.5.2 raffica 2 AP/3 cartucce"
+  }
+ },
+ "cycle_VI_15_4": {
+  "assumptions": "WF-FAS-18; Attacco 15 vs Schivata 15; PA 3; 30 PF; difensore difende i primi attacchi finché ha AP; stop a 0 PF",
+  "rows": [
+   {
+    "ap_attacker": 2,
+    "ap_defender": 0,
+    "mode": "Singoli",
+    "actions": 2,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 8.774
+   },
+   {
+    "ap_attacker": 2,
+    "ap_defender": 0,
+    "mode": "Raffiche",
+    "actions": 1,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 6.199
+   },
+   {
+    "ap_attacker": 2,
+    "ap_defender": 2,
+    "mode": "Singoli",
+    "actions": 2,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 4.168
+   },
+   {
+    "ap_attacker": 2,
+    "ap_defender": 2,
+    "mode": "Raffiche",
+    "actions": 1,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 2.944
+   },
+   {
+    "ap_attacker": 2,
+    "ap_defender": 9,
+    "mode": "Singoli",
+    "actions": 2,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 4.168
+   },
+   {
+    "ap_attacker": 2,
+    "ap_defender": 9,
+    "mode": "Raffiche",
+    "actions": 1,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 2.944
+   },
+   {
+    "ap_attacker": "9 o 15",
+    "ap_defender": 0,
+    "mode": "Singoli",
+    "actions": 3,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 13.161
+   },
+   {
+    "ap_attacker": "9 o 15",
+    "ap_defender": 0,
+    "mode": "Raffiche",
+    "actions": 3,
+    "zero_pf_pct": 0.07,
+    "pf_lost_mean": 18.597
+   },
+   {
+    "ap_attacker": "9 o 15",
+    "ap_defender": 2,
+    "mode": "Singoli",
+    "actions": 3,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 8.555
+   },
+   {
+    "ap_attacker": "9 o 15",
+    "ap_defender": 2,
+    "mode": "Raffiche",
+    "actions": 3,
+    "zero_pf_pct": 0.02,
+    "pf_lost_mean": 12.088
+   },
+   {
+    "ap_attacker": "9 o 15",
+    "ap_defender": 9,
+    "mode": "Singoli",
+    "actions": 3,
+    "zero_pf_pct": 0.0,
+    "pf_lost_mean": 6.251
+   },
+   {
+    "ap_attacker": "9 o 15",
+    "ap_defender": 9,
+    "mode": "Raffiche",
+    "actions": 3,
+    "zero_pf_pct": 0.01,
+    "pf_lost_mean": 8.833
+   }
+  ]
+ },
+ "contribution_types_VI_10_4": [
+  "Diretto",
+  "Indiretto"
+ ],
+ "info_states_VI_10_7": [
+  "Indizio acquisito",
+  "Ipotesi",
+  "Informazione verificata",
+  "Non determinata"
+ ]
+}

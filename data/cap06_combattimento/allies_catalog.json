@@ -1,0 +1,1977 @@
+{
+ "_meta": {
+  "source": "LB1 16/10/2026, 3D6_ABYSSIS_Sezione_02_Capitoli_V_VI, Capitolo VI",
+  "section": "VI.16",
+  "declared_counts": {
+   "npc_civili": 10,
+   "fam_models": 6,
+   "evo_bodies": 20,
+   "cav": 5,
+   "mount_setups": 12,
+   "barding_combos": 10
+  },
+  "counts": {
+   "npc_civili": 10,
+   "fam_models": 6,
+   "evo_bodies": 20,
+   "cav": 5,
+   "mount_setups": 12,
+   "barding_combos": 10
+  },
+  "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+  "notes": [
+   "FAM: macro nell'ordine M-1/M-5/M-14/M-31/M-39; EVO: M-5/M-6/M-14/M-31/M-39.",
+   "PWR intrinseco = 3*somma Pilastri>=7 + somma Macro>=7 (VI.16.7, VI.16.9.3).",
+   "Prezzi e E delle dotazioni rinviano a VIII (non verificabili qui)."
+  ]
+ },
+ "controlled_common_VI_16_1": {
+  "command_range_m": 5,
+  "extended_range_m": {
+   "CAP-SCU06-04-1": 10,
+   "CAP-SCU06-04-2": 20
+  },
+  "general_use_value": "min(6, CAP attuale) conservando i mezzi punti",
+  "one_active_presence": true
+ },
+ "familiar_common": {
+  "PA": 0,
+  "PEN": 0,
+  "attack": {
+   "ap": 1,
+   "macro": "M-5",
+   "gross": 1,
+   "type": "Contundente",
+   "reach_m": 1
+  },
+  "macro_ids": [
+   "M-1",
+   "M-5",
+   "M-14",
+   "M-31",
+   "M-39"
+  ],
+  "load_rule": "Carico utile = massa/4; non trasporta PG o creature",
+  "auto_ap_own": "come ap_nominal (VI.16.8)",
+  "GDR": [
+   "Rilevatore",
+   "DPS fisico"
+  ]
+ },
+ "familiars": [
+  {
+   "id": "FAM-COR",
+   "name": "Corvo",
+   "TAG": 2,
+   "pillars": [
+    3,
+    9,
+    2,
+    6,
+    7,
+    4,
+    5,
+    6,
+    8
+   ],
+   "PF": 4,
+   "PS": 5,
+   "ap_nominal": 2,
+   "move_m": 4,
+   "mass_kg": 0.15,
+   "load_kg": 0.0375,
+   "macro": [
+    4,
+    4,
+    5,
+    6,
+    6
+   ],
+   "food_portions": 0.25,
+   "water_L": 0.25,
+   "locomotion": "Cammina; volo ordinario gratuito di 5 m, alternativo alla quota terrestre",
+   "auto_ini": 8,
+   "auto_pwr": 72
+  },
+  {
+   "id": "FAM-GAT",
+   "name": "Gatto",
+   "TAG": 3,
+   "pillars": [
+    4,
+    10,
+    3,
+    7,
+    7,
+    4,
+    6,
+    6,
+    8
+   ],
+   "PF": 5,
+   "PS": 6,
+   "ap_nominal": 2,
+   "move_m": 5,
+   "mass_kg": 0.8,
+   "load_kg": 0.2,
+   "macro": [
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "food_portions": 0.25,
+   "water_L": 0.25,
+   "locomotion": "Cammina; nessuna visione al buio implicita",
+   "auto_ini": 9,
+   "auto_pwr": 96
+  },
+  {
+   "id": "FAM-RAT",
+   "name": "Ratto",
+   "TAG": 1,
+   "pillars": [
+    2,
+    9,
+    1,
+    6,
+    7,
+    3,
+    4,
+    5,
+    8
+   ],
+   "PF": 4,
+   "PS": 5,
+   "ap_nominal": 2,
+   "move_m": 4,
+   "mass_kg": 0.1,
+   "load_kg": 0.025,
+   "macro": [
+    4,
+    4,
+    4,
+    6,
+    5
+   ],
+   "food_portions": 0.25,
+   "water_L": 0.25,
+   "locomotion": "Cammina; passaggi larghi almeno 0,15 m",
+   "auto_ini": 8,
+   "auto_pwr": 72
+  },
+  {
+   "id": "FAM-SER",
+   "name": "Serpe",
+   "TAG": 3,
+   "pillars": [
+    4,
+    8,
+    3,
+    7,
+    7,
+    3,
+    5,
+    4,
+    8
+   ],
+   "PF": 5,
+   "PS": 5,
+   "ap_nominal": 1,
+   "move_m": 4,
+   "mass_kg": 0.7,
+   "load_kg": 0.175,
+   "macro": [
+    5,
+    5,
+    5,
+    5,
+    6
+   ],
+   "food_portions": 0.25,
+   "water_L": 0.25,
+   "locomotion": "Striscia; nessun veleno o strangolamento implicito",
+   "auto_ini": 8,
+   "auto_pwr": 90
+  },
+  {
+   "id": "FAM-CAN",
+   "name": "Cane",
+   "TAG": 6,
+   "pillars": [
+    6,
+    9,
+    6,
+    8,
+    7,
+    4,
+    6,
+    8,
+    8
+   ],
+   "PF": 6,
+   "PS": 7,
+   "ap_nominal": 2,
+   "move_m": 5,
+   "mass_kg": 5,
+   "load_kg": 1.25,
+   "macro": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "food_portions": 0.5,
+   "water_L": 0.5,
+   "locomotion": "Cammina; non da sella o da tiro",
+   "auto_ini": 8,
+   "auto_pwr": 120
+  },
+  {
+   "id": "FAM-ROS",
+   "name": "Rospo",
+   "TAG": 1,
+   "pillars": [
+    2,
+    7,
+    1,
+    6,
+    7,
+    3,
+    4,
+    5,
+    7
+   ],
+   "PF": 4,
+   "PS": 5,
+   "ap_nominal": 1,
+   "move_m": 4,
+   "mass_kg": 0.1,
+   "load_kg": 0.025,
+   "macro": [
+    4,
+    4,
+    4,
+    5,
+    5
+   ],
+   "food_portions": 0.25,
+   "water_L": 0.25,
+   "locomotion": "Cammina e nuota in superficie; nessuna respirazione subacquea",
+   "auto_ini": 7,
+   "auto_pwr": 63
+  }
+ ],
+ "evo_common": {
+  "PA": 0,
+  "PEN": 0,
+  "terrestrial": true,
+  "macro_ids": [
+   "M-5",
+   "M-6",
+   "M-14",
+   "M-31",
+   "M-39"
+  ],
+  "attack_ap": 1,
+  "ritual": "MAG-RIT 10 min fuori combattimento, CMP-RIT-01 x1; PM e componente all'avvio, prova al termine",
+  "cessation": "a 0 PF, scadenza, congedo o cessazione del controllo: termina senza Instabilità né bottino",
+  "no_rest": true
+ },
+ "evo_families": [
+  {
+   "family": "Custode celeste",
+   "ids": "EVO-CEL-01..05",
+   "mother": "INC-BIA-EVO",
+   "school": "SCU-01 Bianca",
+   "damage": "Luce",
+   "trait": "Luce",
+   "GDR": [
+    "Summoner",
+    "Guardian / Guardiano"
+   ],
+   "sinc_lines": [
+    "SINC-BIA-EVO-SC01-01..08",
+    "SINC-BIA-EVO-SC02-01..08"
+   ],
+   "sc01": "Custodia: seguire, sorvegliare, parare per sé; SINC: una Parata nativa M-6 per round, +1 locali I-III, +2 IV-VIII",
+   "sc02": "Intervento: attaccare o soccorrere/trasportare; SINC: un Attacco nativo M-5 per round, +1 locali I-IV, +2 V-VIII"
+  },
+  {
+   "family": "Ombra servitrice",
+   "ids": "EVO-DEM-01..05",
+   "mother": "INC-NER-EVO",
+   "school": "SCU-02 Nera",
+   "damage": "Oscurità",
+   "trait": "Oscurità",
+   "GDR": [
+    "Summoner",
+    "Controller"
+   ],
+   "sinc_lines": [
+    "SINC-NER-EVO-SC01-01..08",
+    "SINC-NER-EVO-SC02-01..08"
+   ],
+   "sc01": "Sorveglianza; SINC: una prova nativa M-14 per round o fase",
+   "sc02": "Conflitto; SINC: un Attacco nativo M-5 per round",
+   "bonus": "+1 locali I-III, +2 IV-VIII"
+  },
+  {
+   "family": "Servo delle ossa",
+   "ids": "EVO-OSS-01..05",
+   "mother": "INC-NER-OSS",
+   "school": "SCU-02 Nera",
+   "damage": "Magico standard",
+   "trait": "Nessuno",
+   "GDR": [
+    "Summoner",
+    "Controller"
+   ],
+   "sinc_lines": [
+    "SINC-NER-OSS-SC01-01..08",
+    "SINC-NER-OSS-SC02-01..08"
+   ],
+   "requires": "corpo inerte reale TAG 5-11 entro 1 m",
+   "sc01": "Trasporto",
+   "sc02": "Conflitto; un Attacco nativo M-5 per round",
+   "bonus": "+1 locali I-III, +2 IV-VIII"
+  },
+  {
+   "family": "Forma elementare",
+   "ids": "EVO-ELM-01..05",
+   "mother": "INC-ELE-EVO",
+   "school": "SCU-03 Elementare",
+   "damage": "Primaria Elementare autorizzata",
+   "trait": "Stessa primaria",
+   "GDR": [
+    "SupportoMagico",
+    "GridController"
+   ],
+   "sinc_lines": [
+    "SINC-ELE-EVO-SC01-01..08",
+    "SINC-ELE-EVO-SC02-01..08"
+   ],
+   "requires": ">=0,1 m3 di materia primaria; focus Elementare",
+   "sc01": "Trasporto",
+   "sc02": "Conflitto",
+   "bonus": "+1 locali I-III, +2 IV-VIII",
+   "immunity": "primaria e tre sotto-elementi (VII.5.2)"
+  }
+ ],
+ "evo_bodies": [
+  {
+   "body": 1,
+   "pillars": [
+    7,
+    7,
+    6,
+    8,
+    7,
+    4,
+    5,
+    4,
+    7
+   ],
+   "PF": 7,
+   "PS": 5,
+   "ap_nominal": 1,
+   "ini_nominal": 7,
+   "move_m": 5,
+   "load_kg": 25,
+   "mass_kg": 30,
+   "gross": "1",
+   "dice": [],
+   "flat": 1,
+   "macro": [
+    7,
+    6,
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "body": 2,
+   "pillars": [
+    7,
+    8,
+    7,
+    9,
+    7,
+    4,
+    5,
+    4,
+    8
+   ],
+   "PF": 7,
+   "PS": 5,
+   "ap_nominal": 2,
+   "ini_nominal": 8,
+   "move_m": 5,
+   "load_kg": 27,
+   "mass_kg": 35,
+   "gross": "1D3",
+   "dice": [
+    [
+     1,
+     3
+    ]
+   ],
+   "flat": 0,
+   "macro": [
+    8,
+    7,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "body": 3,
+   "pillars": [
+    7,
+    8,
+    8,
+    10,
+    7,
+    4,
+    5,
+    4,
+    8
+   ],
+   "PF": 8,
+   "PS": 5,
+   "ap_nominal": 2,
+   "ini_nominal": 8,
+   "move_m": 6,
+   "load_kg": 29,
+   "mass_kg": 40,
+   "gross": "1D4",
+   "dice": [
+    [
+     1,
+     4
+    ]
+   ],
+   "flat": 0,
+   "macro": [
+    8,
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "body": 4,
+   "pillars": [
+    7,
+    9,
+    9,
+    11,
+    7,
+    4,
+    5,
+    4,
+    9
+   ],
+   "PF": 9,
+   "PS": 5,
+   "ap_nominal": 2,
+   "ini_nominal": 9,
+   "move_m": 6,
+   "load_kg": 30,
+   "mass_kg": 45,
+   "gross": "1D4+1",
+   "dice": [
+    [
+     1,
+     4
+    ]
+   ],
+   "flat": 1,
+   "macro": [
+    9,
+    8,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "body": 5,
+   "pillars": [
+    7,
+    9,
+    10,
+    12,
+    7,
+    4,
+    5,
+    4,
+    9
+   ],
+   "PF": 9,
+   "PS": 5,
+   "ap_nominal": 2,
+   "ini_nominal": 9,
+   "move_m": 6,
+   "load_kg": 32,
+   "mass_kg": 50,
+   "gross": "1D6",
+   "dice": [
+    [
+     1,
+     6
+    ]
+   ],
+   "flat": 0,
+   "macro": [
+    9,
+    8,
+    8,
+    6,
+    6
+   ]
+  }
+ ],
+ "recall_grades_VI_16_4": [
+  {
+   "grade": 1,
+   "kind": "Principale e locale",
+   "cap_magic_min": 11,
+   "body": 1,
+   "pm": 4,
+   "duration_min": 1,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 2,
+   "kind": "Principale e locale",
+   "cap_magic_min": 12,
+   "body": 1,
+   "pm": 5,
+   "duration_min": 2,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 3,
+   "kind": "Principale e locale",
+   "cap_magic_min": 13,
+   "body": 2,
+   "pm": 6,
+   "duration_min": 2,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 4,
+   "kind": "Principale e locale",
+   "cap_magic_min": 14,
+   "body": 2,
+   "pm": 7,
+   "duration_min": 3,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 5,
+   "kind": "Principale e locale",
+   "cap_magic_min": 15,
+   "body": 3,
+   "pm": 9,
+   "duration_min": 3,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 6,
+   "kind": "Solo locale",
+   "cap_magic_min": 16,
+   "body": 4,
+   "pm": 11,
+   "duration_min": 5,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 7,
+   "kind": "Solo locale",
+   "cap_magic_min": 17,
+   "body": 4,
+   "pm": 13,
+   "duration_min": 7,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  },
+  {
+   "grade": 8,
+   "kind": "Solo locale",
+   "cap_magic_min": 18,
+   "body": 5,
+   "pm": 15,
+   "duration_min": 10,
+   "pwr": 5,
+   "buy": "1 G + 1 Conoscenza"
+  }
+ ],
+ "pact_grades_VI_16_5": [
+  {
+   "grade": 1,
+   "kind": "Principale e locale",
+   "cap_scu06_min": 11,
+   "tag_max": 3,
+   "pm": 3,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 2,
+   "kind": "Principale e locale",
+   "cap_scu06_min": 12,
+   "tag_max": 4,
+   "pm": 4,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 3,
+   "kind": "Principale e locale",
+   "cap_scu06_min": 13,
+   "tag_max": 5,
+   "pm": 5,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 4,
+   "kind": "Principale e locale",
+   "cap_scu06_min": 14,
+   "tag_max": 6,
+   "pm": 6,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 5,
+   "kind": "Principale e locale",
+   "cap_scu06_min": 15,
+   "tag_max": 7,
+   "pm": 8,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 6,
+   "kind": "Solo locale",
+   "cap_scu06_min": 16,
+   "tag_max": 7,
+   "pm": 10,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 7,
+   "kind": "Solo locale",
+   "cap_scu06_min": 17,
+   "tag_max": 8,
+   "pm": 12,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  },
+  {
+   "grade": 8,
+   "kind": "Solo locale",
+   "cap_scu06_min": 18,
+   "tag_max": 8,
+   "pm": 14,
+   "ritual_min": 30,
+   "consumes": "OGG-006 x1",
+   "pwr": 5
+  }
+ ],
+ "pwr_lines_VI_16_6": {
+  "principal_grades": 5,
+  "local_grades": 8,
+  "pwr_per_grade": 5,
+  "declared_total": 65
+ },
+ "custom_familiar_VI_16_5": {
+  "talent": "TAL-P-MAG-FAM",
+  "req_mean_FAT_CAR_VIT": 13,
+  "max_transfer_points": 2,
+  "pillar_delta_max": 2,
+  "pillar_range": [
+   1,
+   11
+  ],
+  "macro_rule": "min(6, floor(media Pilastri del nodo))",
+  "pm_extra": 2,
+  "ritual_min": 30
+ },
+ "npc_common": {
+  "relation": "Neutra",
+  "dodge_ap": 1,
+  "REF-NU": {
+   "ap": 1,
+   "reach_m": 1,
+   "gross": 2,
+   "PEN": 0
+  },
+  "PA": 0,
+  "reward_pexp": 0,
+  "ip_start": {
+   "OGG": 3,
+   "WM-01": 6,
+   "ARM-001": 6
+  }
+ },
+ "npcs": [
+  {
+   "id": "PNG-N01",
+   "name": "Testimone locale",
+   "pillars": [
+    7,
+    7,
+    7,
+    8,
+    7,
+    7,
+    8,
+    8,
+    7
+   ],
+   "PF": 7,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 7,
+   "move_m": 5,
+   "vs_kmh": 4,
+   "vision_m": 8,
+   "PP": 7,
+   "SPELL": 3,
+   "load_kg": 27,
+   "GDR": [
+    "Comunicatore"
+   ],
+   "macros": {
+    "M-14": 7,
+    "M-37": 7,
+    "M-38": 7,
+    "M-39": 7,
+    "M-47": 7,
+    "M-31": 7
+   },
+   "kit": {
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 198,
+    "macro": 42,
+    "dev": 0,
+    "I": 240,
+    "E": 1,
+    "total": 241,
+    "quota_I_pct": 99.59,
+    "quota_E_pct": 0.41
+   }
+  },
+  {
+   "id": "PNG-N02",
+   "name": "Custode degli accessi",
+   "pillars": [
+    10,
+    9,
+    10,
+    10,
+    7,
+    8,
+    8,
+    7,
+    8
+   ],
+   "PF": 10,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 8,
+   "move_m": 6,
+   "vs_kmh": 5,
+   "vision_m": 9,
+   "PP": 7,
+   "SPELL": 3,
+   "load_kg": 40,
+   "GDR": [
+    "Tank fisico",
+    "Rilevatore"
+   ],
+   "macros": {
+    "M-5": 10,
+    "M-6": 10,
+    "M-8": 10,
+    "M-14": 9,
+    "M-31": 8,
+    "M-39": 7,
+    "M-45": 8
+   },
+   "kit": {
+    "WM-01": 1,
+    "ARM-001": 1,
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 1,
+   "pwr": {
+    "pillars": 231,
+    "macro": 62,
+    "dev": 0,
+    "I": 293,
+    "E": 20,
+    "total": 313,
+    "quota_I_pct": 93.61,
+    "quota_E_pct": 6.39
+   },
+   "weapon": "WM-01 randello: M-5 10, 1 AP, 2 Contundente, PEN 0, portata 1 m; Parata M-6 10"
+  },
+  {
+   "id": "PNG-N03",
+   "name": "Soccorritore di zona",
+   "pillars": [
+    7,
+    8,
+    7,
+    10,
+    7,
+    9,
+    8,
+    8,
+    10
+   ],
+   "PF": 7,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 5,
+   "vs_kmh": 5,
+   "vision_m": 10,
+   "PP": 8,
+   "SPELL": 4,
+   "load_kg": 27,
+   "GDR": [
+    "Curatore"
+   ],
+   "macros": {
+    "M-9": 10,
+    "M-10": 9,
+    "M-14": 9,
+    "M-20": 10,
+    "M-31": 8,
+    "M-39": 7,
+    "M-38": 8
+   },
+   "kit": {
+    "OGG-002": 1,
+    "OGG-029": 1,
+    "OGG-030": 4,
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 222,
+    "macro": 61,
+    "dev": 0,
+    "I": 283,
+    "E": 3,
+    "total": 286,
+    "quota_I_pct": 98.95,
+    "quota_E_pct": 1.05
+   }
+  },
+  {
+   "id": "PNG-N04",
+   "name": "Archivista",
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    8,
+    10,
+    10,
+    8,
+    11
+   ],
+   "PF": 7,
+   "PS": 8,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 5,
+   "vs_kmh": 4,
+   "vision_m": 11,
+   "PP": 9,
+   "SPELL": 4,
+   "load_kg": 27,
+   "GDR": [
+    "Archivista",
+    "Analista"
+   ],
+   "macros": {
+    "M-13": 10,
+    "M-16": 10,
+    "M-17": 10,
+    "M-21": 9,
+    "M-24": 10,
+    "M-31": 8,
+    "M-39": 9
+   },
+   "kit": {
+    "OGG-021": 1,
+    "OGG-022": 1,
+    "OGG-026": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 225,
+    "macro": 66,
+    "dev": 0,
+    "I": 291,
+    "E": 2,
+    "total": 293,
+    "quota_I_pct": 99.32,
+    "quota_E_pct": 0.68
+   }
+  },
+  {
+   "id": "PNG-N05",
+   "name": "Tecnico di manutenzione",
+   "pillars": [
+    8,
+    11,
+    7,
+    8,
+    7,
+    9,
+    7,
+    7,
+    10
+   ],
+   "PF": 7,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 10,
+   "move_m": 6,
+   "vs_kmh": 5,
+   "vision_m": 10,
+   "PP": 8,
+   "SPELL": 4,
+   "load_kg": 29,
+   "GDR": [
+    "Diagnosta",
+    "Riparatore"
+   ],
+   "macros": {
+    "M-25": 9,
+    "M-32": 10,
+    "M-33": 10,
+    "M-36": 10,
+    "M-23": 9,
+    "M-31": 10,
+    "M-39": 7
+   },
+   "kit": {
+    "OGG-035": 1,
+    "OGG-036": 1,
+    "OGG-038": 1,
+    "OGG-042": 1,
+    "OGG-037": 2
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 222,
+    "macro": 65,
+    "dev": 0,
+    "I": 287,
+    "E": 3,
+    "total": 290,
+    "quota_I_pct": 98.97,
+    "quota_E_pct": 1.03
+   }
+  },
+  {
+   "id": "PNG-N06",
+   "name": "Guida del territorio",
+   "pillars": [
+    8,
+    9,
+    8,
+    9,
+    8,
+    10,
+    8,
+    7,
+    9
+   ],
+   "PF": 8,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 6,
+   "vs_kmh": 5,
+   "vision_m": 10,
+   "PP": 8,
+   "SPELL": 4,
+   "load_kg": 31,
+   "GDR": [
+    "Navigatore",
+    "Scout"
+   ],
+   "macros": {
+    "M-1": 8,
+    "M-3": 9,
+    "M-11": 9,
+    "M-14": 9,
+    "M-30": 9,
+    "M-31": 9,
+    "M-39": 8
+   },
+   "kit": {
+    "OGG-023": 1,
+    "OGG-024": 1,
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 228,
+    "macro": 61,
+    "dev": 0,
+    "I": 289,
+    "E": 3,
+    "total": 292,
+    "quota_I_pct": 98.97,
+    "quota_E_pct": 1.03
+   }
+  },
+  {
+   "id": "PNG-N07",
+   "name": "Mediatore indipendente",
+   "pillars": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    9,
+    11,
+    11,
+    9
+   ],
+   "PF": 7,
+   "PS": 11,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 8,
+   "move_m": 5,
+   "vs_kmh": 4,
+   "vision_m": 10,
+   "PP": 10,
+   "SPELL": 4,
+   "load_kg": 27,
+   "GDR": [
+    "Mediatore"
+   ],
+   "macros": {
+    "M-37": 10,
+    "M-38": 10,
+    "M-39": 9,
+    "M-40": 11,
+    "M-45": 9,
+    "M-47": 10,
+    "M-31": 8
+   },
+   "kit": {
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 231,
+    "macro": 67,
+    "dev": 0,
+    "I": 298,
+    "E": 1,
+    "total": 299,
+    "quota_I_pct": 99.67,
+    "quota_E_pct": 0.33
+   }
+  },
+  {
+   "id": "PNG-N08",
+   "name": "Intermediario dei bassifondi",
+   "pillars": [
+    8,
+    10,
+    7,
+    8,
+    7,
+    10,
+    9,
+    10,
+    8
+   ],
+   "PF": 7,
+   "PS": 9,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 6,
+   "vs_kmh": 5,
+   "vision_m": 10,
+   "PP": 9,
+   "SPELL": 4,
+   "load_kg": 29,
+   "GDR": [
+    "Comunicatore",
+    "Negoziatore"
+   ],
+   "macros": {
+    "M-30": 10,
+    "M-31": 10,
+    "M-37": 9,
+    "M-39": 8,
+    "M-40": 9,
+    "M-42": 9,
+    "M-46": 10
+   },
+   "kit": {
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 231,
+    "macro": 65,
+    "dev": 0,
+    "I": 296,
+    "E": 1,
+    "total": 297,
+    "quota_I_pct": 99.66,
+    "quota_E_pct": 0.34
+   }
+  },
+  {
+   "id": "PNG-N09",
+   "name": "Osservatore delle anomalie",
+   "pillars": [
+    7,
+    8,
+    7,
+    8,
+    11,
+    11,
+    10,
+    9,
+    10
+   ],
+   "PF": 7,
+   "PS": 9,
+   "PM": 9,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 5,
+   "vs_kmh": 5,
+   "vision_m": 11,
+   "PP": 10,
+   "SPELL": 5,
+   "load_kg": 27,
+   "GDR": [
+    "Rilevatore",
+    "Analista"
+   ],
+   "macros": {
+    "M-14": 9,
+    "M-39": 10,
+    "M-49": 10,
+    "M-50": 10,
+    "M-51": 11,
+    "M-52": 9,
+    "M-53": 11,
+    "M-31": 9
+   },
+   "kit": {
+    "OGG-026": 1,
+    "OGG-021": 1,
+    "OGG-022": 1,
+    "OGG-032": 2
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 243,
+    "macro": 79,
+    "dev": 0,
+    "I": 322,
+    "E": 3,
+    "total": 325,
+    "quota_I_pct": 99.08,
+    "quota_E_pct": 0.92
+   }
+  },
+  {
+   "id": "PNG-N10",
+   "name": "Sorvegliante itinerante",
+   "pillars": [
+    9,
+    11,
+    9,
+    9,
+    7,
+    10,
+    8,
+    8,
+    10
+   ],
+   "PF": 9,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 10,
+   "move_m": 7,
+   "vs_kmh": 6,
+   "vision_m": 11,
+   "PP": 9,
+   "SPELL": 4,
+   "load_kg": 35,
+   "GDR": [
+    "Scout"
+   ],
+   "macros": {
+    "M-14": 9,
+    "M-22": 9,
+    "M-29": 10,
+    "M-30": 10,
+    "M-31": 10,
+    "M-39": 7,
+    "M-11": 10
+   },
+   "kit": {
+    "OGG-025": 1,
+    "OGG-023": 1,
+    "OGG-021": 1,
+    "OGG-022": 1
+   },
+   "PA": 0,
+   "pwr": {
+    "pillars": 243,
+    "macro": 65,
+    "dev": 0,
+    "I": 308,
+    "E": 3,
+    "total": 311,
+    "quota_I_pct": 99.04,
+    "quota_E_pct": 0.96
+   }
+  }
+ ],
+ "mounts": [
+  {
+   "id": "CAV-001",
+   "name": "Asino",
+   "role": "Basto e monta leggera",
+   "pillars": [
+    12,
+    9,
+    10,
+    12,
+    7,
+    4,
+    8,
+    6,
+    8
+   ],
+   "PF": 12,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 8,
+   "move_m": 6,
+   "vs_kmh": 6,
+   "vision_m": 7,
+   "PP": 6,
+   "SPELL": 3,
+   "macros": {
+    "M-1": 10,
+    "M-3": 9,
+    "M-5": 6,
+    "M-14": 6,
+    "M-26": 9,
+    "M-31": 6,
+    "M-39": 7
+   },
+   "mass_kg": 250,
+   "silhouette_m": [
+    1.8,
+    0.7,
+    1.5
+   ],
+   "C_kg": 62.5,
+   "seats": 1,
+   "T_kg": 0,
+   "PA": 0,
+   "kick": {
+    "macro": "M-5",
+    "value": 6,
+    "ap": 1,
+    "gross": "2",
+    "dice": [],
+    "flat": 2,
+    "type": "Contundente",
+    "PEN": 0,
+    "reach_m": 1
+   },
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "ap": 1
+   },
+   "forage_kg_24h": 5,
+   "water_L_24h": 20,
+   "water_hot_L_24h": 30.0,
+   "recovery": {
+    "PF_per_4h": 4,
+    "PS_per_h": 2,
+    "PM_per_h": 2
+   },
+   "pwr": {
+    "pillars": 198,
+    "macro": 35,
+    "dev": 0,
+    "I": 233,
+    "E": 0,
+    "total": 233
+   }
+  },
+  {
+   "id": "CAV-002",
+   "name": "Pony",
+   "role": "Monta leggera e piccoli carichi",
+   "pillars": [
+    11,
+    11,
+    10,
+    11,
+    7,
+    4,
+    7,
+    6,
+    8
+   ],
+   "PF": 11,
+   "PS": 6,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 7,
+   "vs_kmh": 6,
+   "vision_m": 7,
+   "PP": 6,
+   "SPELL": 3,
+   "macros": {
+    "M-1": 9,
+    "M-3": 8,
+    "M-5": 6,
+    "M-14": 6,
+    "M-26": 10,
+    "M-31": 7,
+    "M-39": 7
+   },
+   "mass_kg": 300,
+   "silhouette_m": [
+    2,
+    0.8,
+    1.6
+   ],
+   "C_kg": 75,
+   "seats": 1,
+   "T_kg": 0,
+   "PA": 0,
+   "kick": {
+    "macro": "M-5",
+    "value": 6,
+    "ap": 1,
+    "gross": "2",
+    "dice": [],
+    "flat": 2,
+    "type": "Contundente",
+    "PEN": 0,
+    "reach_m": 1
+   },
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "ap": 1
+   },
+   "forage_kg_24h": 6,
+   "water_L_24h": 25,
+   "water_hot_L_24h": 37.5,
+   "recovery": {
+    "PF_per_4h": 3,
+    "PS_per_h": 2,
+    "PM_per_h": 2
+   },
+   "pwr": {
+    "pillars": 195,
+    "macro": 41,
+    "dev": 0,
+    "I": 236,
+    "E": 0,
+    "total": 236
+   }
+  },
+  {
+   "id": "CAV-003",
+   "name": "Mulo",
+   "role": "Basto monta e traino leggero",
+   "pillars": [
+    14,
+    10,
+    12,
+    14,
+    7,
+    4,
+    8,
+    6,
+    8
+   ],
+   "PF": 16,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 7,
+   "vs_kmh": 7,
+   "vision_m": 7,
+   "PP": 6,
+   "SPELL": 3,
+   "macros": {
+    "M-1": 11,
+    "M-3": 10,
+    "M-5": 7,
+    "M-14": 7,
+    "M-26": 10,
+    "M-31": 7,
+    "M-39": 7
+   },
+   "mass_kg": 400,
+   "silhouette_m": [
+    2.4,
+    0.9,
+    1.8
+   ],
+   "C_kg": 100,
+   "seats": 1,
+   "T_kg": 250,
+   "PA": 0,
+   "kick": {
+    "macro": "M-5",
+    "value": 7,
+    "ap": 1,
+    "gross": "1D3",
+    "dice": [
+     [
+      1,
+      3
+     ]
+    ],
+    "flat": 0,
+    "type": "Contundente",
+    "PEN": 0,
+    "reach_m": 1
+   },
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "ap": 1
+   },
+   "forage_kg_24h": 8,
+   "water_L_24h": 30,
+   "water_hot_L_24h": 45.0,
+   "recovery": {
+    "PF_per_4h": 4,
+    "PS_per_h": 2,
+    "PM_per_h": 2
+   },
+   "pwr": {
+    "pillars": 219,
+    "macro": 59,
+    "dev": 0,
+    "I": 278,
+    "E": 0,
+    "total": 278
+   }
+  },
+  {
+   "id": "CAV-004",
+   "name": "Cavallo da sella",
+   "role": "Monta e spostamento del cavaliere",
+   "pillars": [
+    13,
+    14,
+    13,
+    14,
+    7,
+    4,
+    7,
+    7,
+    9
+   ],
+   "PF": 16,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 11,
+   "move_m": 8,
+   "vs_kmh": 8,
+   "vision_m": 7,
+   "PP": 6,
+   "SPELL": 3,
+   "macros": {
+    "M-1": 10,
+    "M-3": 10,
+    "M-5": 7,
+    "M-14": 7,
+    "M-26": 13,
+    "M-31": 9,
+    "M-39": 7
+   },
+   "mass_kg": 500,
+   "silhouette_m": [
+    2.5,
+    1,
+    1.9
+   ],
+   "C_kg": 125,
+   "seats": 1,
+   "T_kg": 0,
+   "PA": 0,
+   "kick": {
+    "macro": "M-5",
+    "value": 7,
+    "ap": 1,
+    "gross": "1D3",
+    "dice": [
+     [
+      1,
+      3
+     ]
+    ],
+    "flat": 0,
+    "type": "Contundente",
+    "PEN": 0,
+    "reach_m": 1
+   },
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "ap": 1
+   },
+   "forage_kg_24h": 10,
+   "water_L_24h": 35,
+   "water_hot_L_24h": 52.5,
+   "recovery": {
+    "PF_per_4h": 4,
+    "PS_per_h": 2,
+    "PM_per_h": 2
+   },
+   "pwr": {
+    "pillars": 252,
+    "macro": 63,
+    "dev": 0,
+    "I": 315,
+    "E": 0,
+    "total": 315
+   }
+  },
+  {
+   "id": "CAV-005",
+   "name": "Cavallo da tiro",
+   "role": "Traino pesante basto e monta compatibile",
+   "pillars": [
+    16,
+    10,
+    15,
+    15,
+    7,
+    4,
+    8,
+    6,
+    8
+   ],
+   "PF": 21,
+   "PS": 7,
+   "PM": 7,
+   "AP": 2,
+   "initiative": 9,
+   "move_m": 8,
+   "vs_kmh": 7,
+   "vision_m": 7,
+   "PP": 6,
+   "SPELL": 3,
+   "macros": {
+    "M-1": 12,
+    "M-3": 11,
+    "M-5": 8,
+    "M-14": 7,
+    "M-26": 11,
+    "M-31": 7,
+    "M-39": 7
+   },
+   "mass_kg": 700,
+   "silhouette_m": [
+    2.8,
+    1.1,
+    2.1
+   ],
+   "C_kg": 175,
+   "seats": 1,
+   "T_kg": 500,
+   "PA": 0,
+   "kick": {
+    "macro": "M-5",
+    "value": 8,
+    "ap": 1,
+    "gross": "1D4",
+    "dice": [
+     [
+      1,
+      4
+     ]
+    ],
+    "flat": 0,
+    "type": "Contundente",
+    "PEN": 0,
+    "reach_m": 1
+   },
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "ap": 1
+   },
+   "forage_kg_24h": 14,
+   "water_L_24h": 45,
+   "water_hot_L_24h": 67.5,
+   "recovery": {
+    "PF_per_4h": 5,
+    "PS_per_h": 2,
+    "PM_per_h": 2
+   },
+   "pwr": {
+    "pillars": 237,
+    "macro": 63,
+    "dev": 0,
+    "I": 300,
+    "E": 0,
+    "total": 300
+   }
+  }
+ ],
+ "mount_setups_VI_16_9_4": [
+  {
+   "cav": "CAV-001",
+   "mode": "Monta",
+   "harness_kg": 4.5,
+   "cap_kg": 58,
+   "price_cr": 46.0,
+   "E": 2,
+   "total": 235
+  },
+  {
+   "cav": "CAV-001",
+   "mode": "Basto",
+   "harness_kg": 3,
+   "cap_kg": 59.5,
+   "price_cr": 38.0,
+   "E": 1,
+   "total": 234
+  },
+  {
+   "cav": "CAV-002",
+   "mode": "Monta",
+   "harness_kg": 4.5,
+   "cap_kg": 70.5,
+   "price_cr": 76.0,
+   "E": 2,
+   "total": 238
+  },
+  {
+   "cav": "CAV-002",
+   "mode": "Basto",
+   "harness_kg": 3,
+   "cap_kg": 72,
+   "price_cr": 68.0,
+   "E": 1,
+   "total": 237
+  },
+  {
+   "cav": "CAV-003",
+   "mode": "Monta",
+   "harness_kg": 4.5,
+   "cap_kg": 95.5,
+   "price_cr": 106.0,
+   "E": 2,
+   "total": 280
+  },
+  {
+   "cav": "CAV-003",
+   "mode": "Basto",
+   "harness_kg": 3,
+   "cap_kg": 97,
+   "price_cr": 98.0,
+   "E": 1,
+   "total": 279
+  },
+  {
+   "cav": "CAV-003",
+   "mode": "Tiro",
+   "harness_kg": 5,
+   "vehicle": "VCL-012",
+   "vehicle_kg": 80,
+   "cargo_kg": 170,
+   "vehicle_loaded_max_kg": 250,
+   "price_cr": 255.0,
+   "E_cav": 1,
+   "E_vcl": 5,
+   "total": 284
+  },
+  {
+   "cav": "CAV-004",
+   "mode": "Monta",
+   "harness_kg": 4.5,
+   "cap_kg": 120.5,
+   "price_cr": 136.0,
+   "E": 2,
+   "total": 317
+  },
+  {
+   "cav": "CAV-004",
+   "mode": "Basto",
+   "harness_kg": 3,
+   "cap_kg": 122,
+   "price_cr": 128.0,
+   "E": 1,
+   "total": 316
+  },
+  {
+   "cav": "CAV-005",
+   "mode": "Monta",
+   "harness_kg": 4.5,
+   "cap_kg": 170.5,
+   "price_cr": 196.0,
+   "E": 2,
+   "total": 302
+  },
+  {
+   "cav": "CAV-005",
+   "mode": "Basto",
+   "harness_kg": 3,
+   "cap_kg": 172,
+   "price_cr": 188.0,
+   "E": 1,
+   "total": 301
+  },
+  {
+   "cav": "CAV-005",
+   "mode": "Tiro",
+   "harness_kg": 5,
+   "vehicle": "VCL-012",
+   "vehicle_kg": 80,
+   "cargo_kg": 250,
+   "vehicle_loaded_max_kg": 330,
+   "price_cr": 345.0,
+   "E_cav": 1,
+   "E_vcl": 5,
+   "total": 306
+  }
+ ],
+ "trailer_performance": [
+  {
+   "cav": "CAV-003",
+   "ip_band_full": "6-3",
+   "vs_full": 5.25,
+   "move_full": 5,
+   "ip_band_low": "2-1",
+   "vs_low": 2.625,
+   "move_low": 2,
+   "low_mod_M43": -1,
+   "silhouette_m": [
+    5.9,
+    1.4,
+    1.8
+   ],
+   "link_m": 1
+  },
+  {
+   "cav": "CAV-005",
+   "ip_band_full": "6-3",
+   "vs_full": 5.25,
+   "move_full": 6,
+   "ip_band_low": "2-1",
+   "vs_low": 2.625,
+   "move_low": 3,
+   "low_mod_M43": -1,
+   "silhouette_m": [
+    6.3,
+    1.4,
+    2.1
+   ],
+   "link_m": 1
+  }
+ ],
+ "trailer_rule": "Movimento = floor(Mov*3/4); a IP 2-1 floor(Mov*3/4*1/2); Vs = Vs*3/4 (o *3/8) esatta",
+ "bardings": {
+  "BAR-001": {
+   "mass_kg": 6,
+   "pwr": 7
+  },
+  "BAR-002": {
+   "mass_kg": 12,
+   "pwr": 10
+  }
+ },
+ "barding_combos_VI_16_9_5": [
+  {
+   "cav": "CAV-001",
+   "bar": "BAR-001",
+   "monta_cap": 52,
+   "monta_cr": 76.0,
+   "monta_pwr": 242,
+   "basto_cap": 53.5,
+   "basto_cr": 68.0,
+   "basto_pwr": 241
+  },
+  {
+   "cav": "CAV-001",
+   "bar": "BAR-002",
+   "monta_cap": 46,
+   "monta_cr": 106.0,
+   "monta_pwr": 245,
+   "basto_cap": 47.5,
+   "basto_cr": 98.0,
+   "basto_pwr": 244
+  },
+  {
+   "cav": "CAV-002",
+   "bar": "BAR-001",
+   "monta_cap": 64.5,
+   "monta_cr": 106.0,
+   "monta_pwr": 245,
+   "basto_cap": 66,
+   "basto_cr": 98.0,
+   "basto_pwr": 244
+  },
+  {
+   "cav": "CAV-002",
+   "bar": "BAR-002",
+   "monta_cap": 58.5,
+   "monta_cr": 136.0,
+   "monta_pwr": 248,
+   "basto_cap": 60,
+   "basto_cr": 128.0,
+   "basto_pwr": 247
+  },
+  {
+   "cav": "CAV-003",
+   "bar": "BAR-001",
+   "monta_cap": 89.5,
+   "monta_cr": 136.0,
+   "monta_pwr": 287,
+   "basto_cap": 91,
+   "basto_cr": 128.0,
+   "basto_pwr": 286,
+   "tiro_body_kg": 11,
+   "tiro_cargo": 170,
+   "tiro_cr": 285.0,
+   "tiro_pwr": 291
+  },
+  {
+   "cav": "CAV-003",
+   "bar": "BAR-002",
+   "monta_cap": 83.5,
+   "monta_cr": 166.0,
+   "monta_pwr": 290,
+   "basto_cap": 85,
+   "basto_cr": 158.0,
+   "basto_pwr": 289,
+   "tiro_body_kg": 17,
+   "tiro_cargo": 170,
+   "tiro_cr": 315.0,
+   "tiro_pwr": 294
+  },
+  {
+   "cav": "CAV-004",
+   "bar": "BAR-001",
+   "monta_cap": 114.5,
+   "monta_cr": 166.0,
+   "monta_pwr": 324,
+   "basto_cap": 116,
+   "basto_cr": 158.0,
+   "basto_pwr": 323
+  },
+  {
+   "cav": "CAV-004",
+   "bar": "BAR-002",
+   "monta_cap": 108.5,
+   "monta_cr": 196.0,
+   "monta_pwr": 327,
+   "basto_cap": 110,
+   "basto_cr": 188.0,
+   "basto_pwr": 326
+  },
+  {
+   "cav": "CAV-005",
+   "bar": "BAR-001",
+   "monta_cap": 164.5,
+   "monta_cr": 226.0,
+   "monta_pwr": 309,
+   "basto_cap": 166,
+   "basto_cr": 218.0,
+   "basto_pwr": 308,
+   "tiro_body_kg": 11,
+   "tiro_cargo": 250,
+   "tiro_cr": 375.0,
+   "tiro_pwr": 313
+  },
+  {
+   "cav": "CAV-005",
+   "bar": "BAR-002",
+   "monta_cap": 158.5,
+   "monta_cr": 256.0,
+   "monta_pwr": 312,
+   "basto_cap": 160,
+   "basto_cr": 248.0,
+   "basto_pwr": 311,
+   "tiro_body_kg": 17,
+   "tiro_cargo": 250,
+   "tiro_cr": 405.0,
+   "tiro_pwr": 316
+  }
+ ]
+}

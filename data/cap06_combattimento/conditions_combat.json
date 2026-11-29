@@ -1,0 +1,264 @@
+{
+ "_meta": {
+  "source": "LB1 16/10/2026, 3D6_ABYSSIS_Sezione_02_Capitoli_V_VI, Capitolo VI",
+  "count_conditions": 15,
+  "count_hazards": 9,
+  "declared": "VI.9.9: COND-001-004 (VI.11), 005-006 (VI.7), 007-008 (VI.3.5), 009-010 (VI.8.6), 018-022 (VI.9.2-7) => 15 condizioni",
+  "notes": [
+   "COND-011..017 sono in X; stati ulteriori in XIV (fuori ambito)."
+  ]
+ },
+ "conditions": [
+  {
+   "id": "COND-001",
+   "name": "Incosciente",
+   "section": "VI.11.1",
+   "trigger": "vivente portato a 0 PF dal danno",
+   "effects": [
+    "nessuna azione volontaria, movimento o Difesa ordinaria anche con AP residui",
+    "prova imposta solo se il metodo ammette l'Incoscienza",
+    "protezione d'apnea a 0 (VI.8.6)",
+    "interrompe evocazioni; sospende azioni volontarie del famiglio (VI.12.6)"
+   ],
+   "ends": "recupero legale ad almeno 1 PF"
+  },
+  {
+   "id": "COND-002",
+   "name": "Instabile",
+   "section": "VI.11.1-3",
+   "counter_initial": 3,
+   "periodic": "-1 a fine di ogni round completo successivo a quello dell'applicazione; fuori scontro ogni 6 s",
+   "on_positive_event": -1,
+   "at_zero": "COND-004",
+   "ends": "Stabilizzazione o >=1 PF"
+  },
+  {
+   "id": "COND-003",
+   "name": "Stabilizzato",
+   "section": "VI.11.4",
+   "effects": [
+    "contatore fermo",
+    "PF 0 e Incoscienza permangono"
+   ],
+   "on_positive_event": "torna Instabile: 3 poi -1 => 2"
+  },
+  {
+   "id": "COND-004",
+   "name": "Morto",
+   "section": "VI.11.2",
+   "trigger": "Instabilità 0",
+   "effects": [
+    "non reversibile con mezzi ordinari"
+   ]
+  },
+  {
+   "id": "COND-005",
+   "name": "Trattenuto da Presa",
+   "section": "VI.7.3",
+   "effects": [
+    "sospende movimento volontario ordinario di entrambi",
+    "controllore impegna la mano della Presa"
+   ],
+   "ends": "Svincolamento, rilascio, mancato mantenimento, incoscienza/morte del controllore, separazione >1 m, perdita mano/contatto"
+  },
+  {
+   "id": "COND-006",
+   "name": "Prono",
+   "section": "VI.7.1",
+   "modifiers": {
+    "own_physical_attacks": -1,
+    "melee_attacks_against": 1,
+    "ranged_attacks_against": -1,
+    "own_dodge": -1
+   },
+   "movement_mult": 2,
+   "ends": "Rialzarsi 1 AP"
+  },
+  {
+   "id": "COND-007",
+   "name": "Sovraccarico moderato",
+   "section": "VI.3.5",
+   "movement_mult": 2,
+   "modifiers": {
+    "M-1, M-26, M-31, M-30 Movimento furtivo (metodi corporei)": -2
+   },
+   "note": "esclusi attacchi, Parata, Occultamento stazionario, riparazioni; soglie in VIII (XIV.4.1: C < L <= 1,5C)"
+  },
+  {
+   "id": "COND-008",
+   "name": "Oltre il limite di spostamento",
+   "section": "VI.3.5",
+   "effects": [
+    "movimento volontario ordinario indisponibile prima del pagamento"
+   ],
+   "note": "XIV.4.1: L > 1,5C"
+  },
+  {
+   "id": "COND-009",
+   "name": "Respirazione impedita",
+   "section": "VI.8.6",
+   "effects": [
+    "consuma riserva d'apnea a intervalli di 6 s"
+   ]
+  },
+  {
+   "id": "COND-010",
+   "name": "Apnea esaurita",
+   "section": "VI.8.6",
+   "effects": [
+    "REF-RESP-01 a ogni intervallo completo non protetto"
+   ]
+  },
+  {
+   "id": "COND-018",
+   "name": "Emorragia",
+   "section": "VI.9.2",
+   "pulses": "1-3 (dalla fonte)",
+   "pulse_damage": "1 PF diretto",
+   "first_pulse": "fine del successivo turno del soggetto, poi ogni suo turno; fuori scontro ogni 6 s",
+   "merge": "si conserva il maggior numero di pulsazioni residue",
+   "ignores": [
+    "PA",
+    "PEN",
+    "rapporti elementari"
+   ]
+  },
+  {
+   "id": "COND-019",
+   "name": "Stordimento",
+   "section": "VI.9.3",
+   "modifiers": {
+    "voluntary_actions": -2
+   },
+   "free_move": "dimezzato per difetto",
+   "duration": "fine del prossimo turno del soggetto (se già cominciato, alla sua fine); fuori scontro 6 s",
+   "refractory": "un proprio turno completo o 6 s",
+   "unchanged": [
+    "AP",
+    "Iniziativa",
+    "Difese",
+    "prove imposte",
+    "Gate"
+   ]
+  },
+  {
+   "id": "COND-020",
+   "name": "Paura",
+   "section": "VI.9.4",
+   "modifiers": {
+    "voluntary_actions_against_source": -2
+   },
+   "duration_max": "1 minuto",
+   "resist": "M-39 all'applicazione; riprova a fine di ogni proprio turno",
+   "immunity": "24 h stessa fonte se superata",
+   "excluded": [
+    "Difese",
+    "prove imposte",
+    "fuga",
+    "cure",
+    "aiuto ad altri"
+   ]
+  },
+  {
+   "id": "COND-021",
+   "name": "Avvelenamento",
+   "section": "VI.9.5",
+   "requires": "veleno identificato con via, dose, resistenza, latenza, effetto, durata, trattamento"
+  },
+  {
+   "id": "COND-022",
+   "name": "Sovraccarico psichico",
+   "section": "VI.9.7",
+   "trigger": "PS correnti 0",
+   "modifiers": {
+    "M-12..M-24, M-37..M-53, Lanci (volontarie)": -2
+   },
+   "excluded": [
+    "Difese",
+    "prove imposte",
+    "M-9"
+   ],
+   "ends": "PS >= 1 con recupero legale"
+  }
+ ],
+ "hazards": [
+  {
+   "id": "VEN-ORD-01",
+   "name": "Tossina debilitante",
+   "section": "VI.9.5",
+   "route": "ingestione",
+   "resist": "M-3 → Veleni, 0 AP",
+   "latency_min": 1,
+   "pulses": 5,
+   "pulse_damage": "1 PF diretto ogni minuto",
+   "re_resist": "non entro 1 ora per la stessa fonte"
+  },
+  {
+   "id": "STR-PS-01",
+   "name": "Minaccia letale senza uscita",
+   "section": "VI.9.6",
+   "ps_on_fail": 1
+  },
+  {
+   "id": "STR-PS-02",
+   "name": "Perdita o prima manifestazione",
+   "section": "VI.9.6",
+   "ps_on_fail": 2
+  },
+  {
+   "id": "STR-PS-03",
+   "name": "Manifestazione ostile intensa",
+   "section": "VI.9.6",
+   "ps_on_fail": 3
+  },
+  {
+   "id": "LAC-01",
+   "name": "Passaggio lacerante",
+   "section": "VI.9.8",
+   "resist": "M-26 → Equilibrio, 0 AP",
+   "on_fail": "lordo 2 Taglio PEN 0 (PA valida); se netto > 0 Emorragia 3 pulsazioni"
+  },
+  {
+   "id": "STN-01",
+   "name": "Impulso disorientante",
+   "section": "VI.9.8",
+   "resist": "M-20 → Concentrazione, 0 AP",
+   "on_fail": "Stordimento",
+   "once": true
+  },
+  {
+   "id": "PAU-01",
+   "name": "Apparizione minacciosa",
+   "section": "VI.9.8",
+   "trigger": "prima percezione diretta entro 10 m",
+   "on_fail": "Paura (VI.9.4)"
+  },
+  {
+   "id": "REF-RESP-01",
+   "name": "Asfissia",
+   "section": "VI.8.6",
+   "damage": "2 PF diretti, senza PA/PEN/Difesa"
+  },
+  {
+   "id": "REF-CAD-01",
+   "name": "Caduta (REG-CAD-01)",
+   "section": "VI.8.4",
+   "damage": "2*max(0,H-1) Contundente PEN 0, PA una volta"
+  }
+ ],
+ "stress_rules_VI_9_6": {
+  "fumble_extra": 1,
+  "max_per_event": 4,
+  "max_per_scene_person": 6,
+  "same_source_cooldown_h": 24,
+  "scene_end": "10 minuti consecutivi al riparo"
+ },
+ "cross_refs_VI_9_9": {
+  "COND-001..004": "VI.11",
+  "COND-005..006": "VI.7",
+  "COND-007..008": "VI.3.5",
+  "COND-009..010": "VI.8.6",
+  "COND-018..022": "VI.9.2-7",
+  "COND-011..017": "X"
+ }
+}
