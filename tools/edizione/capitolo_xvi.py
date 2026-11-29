@@ -19,19 +19,19 @@ Le probabilità, le scale e le matrici del motore sono state verificate con oltr
 """
 
 CAPITOLO_XVI = r"""
-# Capitolo XVI Revisione LB2: regole aggiornate e bilanciamento
+Capitolo XVI Revisione LB2: regole aggiornate e bilanciamento
 
 Questo capitolo raccoglie le regole introdotte dall'edizione LB2. Prevale sui capitoli precedenti in caso di differenza. Le modifiche puntuali ai record (incantesimi, armi, armature, talenti) sono già riportate nei rispettivi cataloghi.
 
-## XVI.1 Principi della revisione
+# XVI.1 Principi della revisione
 
 XVI.1.1 Le regole di questo capitolo derivano dalle decisioni dell'autore del 29 novembre 2026, prese dopo la verifica matematica completa del sistema e la simulazione degli scontri.
 
 XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il testo lasciava interamente alla Guida. La Guida resta arbitro della narrazione e dei casi che queste procedure non prevedono; quando le applica, gioco al tavolo e versione digitale producono gli stessi esiti.
 
-## XVI.2 Procedure ufficiali per le decisioni della Guida
+# XVI.2 Procedure ufficiali per le decisioni della Guida
 
-### XVI.2.1 Prove e combattimento
+## XVI.2.1 Prove e combattimento
 
 **Spareggio delle contrapposte (I.3.3).** A parità di categoria e di Margine prevale il Target Finale più alto; a parità anche di Target si ha stallo. In Attacco contro Difesa lo stallo favorisce il Difensore (VI.4.3). La matrice VI.15.1 aggiornata è in XVI.7.
 
@@ -61,7 +61,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 **Margine con Target frazionario (I.7.6).** MdS = parte intera inferiore di (T − R).
 
-### XVI.2.2 Progressione e campagna
+## XVI.2.2 Progressione e campagna
 
 **Premio del Critico naturale (III.3.6).** È significativa una prova richiesta da una procedura il cui esito modifica lo stato di gioco. Si assegna al massimo un premio per Sub-Competenza per Scena.
 
@@ -81,7 +81,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 **Reputazione (XI.13.2).** Varia solo per eventi dichiarati con la variazione esplicita.
 
-### XVI.2.3 Sopravvivenza
+## XVI.2.3 Sopravvivenza
 
 **Intensità di sforzo (X.3.2).** E0: riposo, veglia, marcia lenta. E1: marcia, lavoro ordinario. E2: corsa, nuoto, arrampicata, combattimento, trasporto pesante.
 
@@ -97,7 +97,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 **Percezione.** Un canale è libero se c'è linea di vista oppure se il suono non incontra barriere solide entro 10 m.
 
-### XVI.2.4 Economia
+## XVI.2.4 Economia
 
 **Rivendita (VIII.8.2).** Un bene si rivende alla metà del prezzo, arrotondata per difetto. Un bene autoprodotto si rivende al massimo per il costo dei materiali più il compenso di lavoro (1 microcredito al minuto).
 
@@ -107,7 +107,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 **Vento e fondale (VIII.11).** Una volta al giorno si tira 1D6. 1-2 calmo (nessun modificatore); 3-4 moderato (−1 alla conduzione di mezzi a vela o leggeri); 5 forte (−2 e velocità di crociera ridotta di un terzo); 6 burrasca (−3, crociera dimezzata, uscita sconsigliata). Lo stesso tiro determina il fondale, con le stesse fasce di difficoltà.
 
-### XVI.2.5 Talenti e magia
+## XVI.2.5 Talenti e magia
 
 **Fase distinta (V.2.6).** È un evento procedurale con proprio inizio e fine; fra due usi della stessa abilità passano almeno 10 minuti di gioco.
 
@@ -115,7 +115,7 @@ XVI.1.2 Le regole di XVI.2 trasformano in procedure ufficiali le scelte che il t
 
 **Predicati del mondo («realmente», «pertinente», «effettivo»).** Sono soddisfatti se l'elemento della scena possiede la caratteristica richiesta dal record.
 
-## XVI.3 Creazione e progressione
+# XVI.3 Creazione e progressione
 
 XVI.3.1 **Destinazioni di P e M (III.3.2).** I punti P e M concessi da Classe e Sottoclasse si assegnano liberamente fra i Pilastri e le Macro citati dal modulo o dal percorso, oppure appartenenti al suo Polo. Se il modulo non ne cita, la destinazione è libera entro il CAP.
 
@@ -140,7 +140,7 @@ Quando un elemento ha più di due funzioni, si scelgono le due sostenute dal PWR
 
 XVI.3.9 **Nomi delle Sub-Competenze.** Sono canonici i nomi di IV.3. Gli ID restano invariati.
 
-## XVI.4 Magia
+# XVI.4 Magia
 
 XVI.4.1 **PM dei lanciatori senza FAT nella coppia della Scuola (II.2.4, VII.1).** Per l'Occulto Innato (SCU-04) l'indice PM usa il migliore fra FAT e CAR: Indice PM = max(FAT, CAR)/2 + 2, letto nella stessa scala. Le altre Scuole hanno FAT nella coppia A/B e restano invariate.
 
@@ -160,7 +160,7 @@ XVI.4.6 **Contromisure estese.** Cerchio di avversione protegge da tutte le evoc
 
 XVI.4.7 **Cadenza dei Gradi alti.** I Gradi VIII restano colpi decisivi: circa un lancio per riserva piena.
 
-## XVI.5 PWR, IPC e difficoltà degli incontri
+# XVI.5 PWR, IPC e difficoltà degli incontri
 
 XVI.5.1 **Ruolo del PWR.** Il PWR misura lo sviluppo: progressione, fasce, quote e Definizioni GDR. Il contributo di Pilastri e Macro diventa continuo: c(Pilastro) = 3 × valore e c(Macro posseduta) = valore, per ogni valore da 1 in su. Scompare il salto a 7; i personaggi creati secondo il Capitolo III non cambiano.
 
@@ -184,7 +184,7 @@ XVI.5.4 **Budget d'incontro.** Budget IPC = ρ nominale del Grado desiderato × 
 
 XVI.5.5 **Premi.** PExp = 40 × (B + parte intera di (g − 1)/4), con B di classe invariato (XII.15) e g = Grado d'Incontro IPC.
 
-## XVI.6 Equipaggiamento e fabbricazione
+# XVI.6 Equipaggiamento e fabbricazione
 
 XVI.6.1 **Armi di Gate pari.** Rispetto al Gate dispari precedente hanno +2 IP massimi, oltre alla massa ridotta del 10%.
 
@@ -196,7 +196,7 @@ XVI.6.4 **Difficoltà di fabbricazione (VIII.9).** Target della prova di fabbric
 
 XVI.6.5 **Gate di LAV-TRA.** Le lavorazioni di trasferimento non hanno Gate di fabbricazione («—»).
 
-## XVI.7 Matrice VI.15.1 aggiornata
+# XVI.7 Matrice VI.15.1 aggiornata
 
 Probabilità di colpo in %, con lo spareggio di XVI.2.1, Critico solo su 3 e nessun Dado Esteso.
 
@@ -208,7 +208,7 @@ Probabilità di colpo in %, con lo spareggio di XVI.2.1, Critico solo su 3 e nes
 | 15 | 95,37 | 94,64 | 91,15 | 78,39 | 45,30 | 20,65 |
 | 18 | 99,54 | 99,06 | 98,33 | 93,58 | 79,33 | 45,36 |
 
-## XVI.8 Appendice non normativa: enigmi e minigiochi
+# XVI.8 Appendice non normativa: enigmi e minigiochi
 
 XVI.8.1 La sezione «Tecniche della guida» che segue XV.7 è un'appendice non normativa di suggerimenti per la Guida. Le sue meccaniche si leggono così:
 - ogni confronto fra giocatori è una prova contrapposta di I.3 (roll-under): prevale chi ottiene la categoria migliore e, a parità, il Margine maggiore;

@@ -1,6 +1,6 @@
 # Profilo motore ufficiale — 3D6 ABYSSIS
 
-**Versione PM-1 (29/11/2026).** Si applica a videogiochi e ad altre applicazioni automatiche. Al tavolo il manuale LB1, con l'errata E1, resta invariato e le decisioni restano alla Guida.
+**Versione PM-1.1 (29/11/2026).** Dalla revisione LB2 queste procedure sono anche **regole ufficiali al tavolo** (Capitolo XVI, decisione 2). Si applica a videogiochi e ad altre applicazioni automatiche. Al tavolo il manuale LB1, con l'errata E1, resta invariato e le decisioni restano alla Guida.
 
 Ogni volta che LB1 affida una scelta alla Guida, il motore applica il default indicato qui. Tutti i valori sono campi di `abyssis.profile.EngineProfile` e possono essere sovrascritti dal singolo gioco.
 
@@ -65,7 +65,7 @@ Le voci segnate **(proposta)** introducono numeri che il manuale non contiene. I
 
 | Codice | Decisione della Guida | Default del motore | Motivo |
 |---|---|---|---|
-| PM-50 | Cumulo di passivi equivalenti (V.4) | Si applica solo il maggiore (Anti-Stacking letterale); l'interfaccia avvisa al momento dell'acquisto | V-01 |
+| PM-50 | Cumulo di passivi equivalenti (V.4) | Si sommano: fonti diverse sono funzioni diverse (decisione 20, LB2 XVI.3.6) | V-01 |
 | PM-51 | «Fase distinta» (V.2.6) | Evento procedurale con un proprio ID; tra due usi passano almeno 10 minuti di gioco | V-06 |
 | PM-52 | Durata fuori combattimento di un costo in AP (V.2.4) | 6 s per ogni ciclo di budget AP necessario a pagarlo | V-07. `profile.out_of_combat_seconds` |
 | PM-53 | Predicati di finzione («realmente», «pertinente», «effettivo») | Sono veri se l'entità di gioco porta il tag richiesto dal record | V-09, VII-15 |

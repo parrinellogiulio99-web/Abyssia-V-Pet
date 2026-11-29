@@ -1,0 +1,369 @@
+{
+ "_meta": {
+  "source": "Decisioni dell'autore 29/11/2026 (reports/DECISIONI_PRESE.md), Capitolo XVI LB2",
+  "use": "Sovrascrive i dati estratti da LB1 in data/<area>/; applicare per ID.",
+  "count_spells": 63
+ },
+ "spells": [
+  {
+   "id": "INC-UNI-DAR-01",
+   "damage": "1D4+1"
+  },
+  {
+   "id": "INC-ALI-IMP-01",
+   "damage": "1D4+1"
+  },
+  {
+   "id": "INC-UNI-DAR-02",
+   "damage": "1D6+1"
+  },
+  {
+   "id": "INC-ALI-IMP-02",
+   "damage": "1D6+1"
+  },
+  {
+   "id": "INC-UNI-DAR-03",
+   "damage": "2D4+1"
+  },
+  {
+   "id": "INC-ALI-IMP-03",
+   "damage": "2D4+1"
+  },
+  {
+   "id": "INC-UNI-DAR-04",
+   "damage": "2D6"
+  },
+  {
+   "id": "INC-ALI-IMP-04",
+   "damage": "2D6"
+  },
+  {
+   "id": "INC-UNI-DAR-05",
+   "damage": "2D6+2"
+  },
+  {
+   "id": "INC-ALI-IMP-05",
+   "damage": "2D6+2"
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-01",
+   "damage": "1D4+1",
+   "pm": 3,
+   "ap": 1
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-02",
+   "damage": "1D6+1",
+   "pm": 4,
+   "ap": 1
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-03",
+   "damage": "2D4+1",
+   "pm": 5,
+   "ap": 1
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-04",
+   "damage": "2D6",
+   "pm": 6,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-05",
+   "damage": "2D6+2",
+   "pm": 7,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-06",
+   "damage": "3D6",
+   "pm": 8,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-07",
+   "damage": "3D6+2",
+   "pm": 10,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC01-08",
+   "damage": "4D6",
+   "pm": 11,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-01",
+   "damage": "1D4+1",
+   "pm": 3,
+   "ap": 1
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-02",
+   "damage": "1D6+1",
+   "pm": 4,
+   "ap": 1
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-03",
+   "damage": "2D4+1",
+   "pm": 5,
+   "ap": 1
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-04",
+   "damage": "2D6",
+   "pm": 6,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-05",
+   "damage": "2D6+2",
+   "pm": 7,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-06",
+   "damage": "3D6",
+   "pm": 8,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-07",
+   "damage": "3D6+2",
+   "pm": 10,
+   "ap": 2
+  },
+  {
+   "id": "SINC-UNI-DAR-SC02-08",
+   "damage": "4D6",
+   "pm": 11,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-01",
+   "damage": "1D4+1",
+   "pm": 3,
+   "ap": 1
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-02",
+   "damage": "1D6+1",
+   "pm": 4,
+   "ap": 1
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-03",
+   "damage": "2D4+1",
+   "pm": 5,
+   "ap": 1
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-04",
+   "damage": "2D6",
+   "pm": 6,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-05",
+   "damage": "2D6+2",
+   "pm": 7,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-06",
+   "damage": "3D6",
+   "pm": 8,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-07",
+   "damage": "3D6+2",
+   "pm": 10,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC01-08",
+   "damage": "4D6",
+   "pm": 11,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-01",
+   "damage": "1D4+1",
+   "pm": 3,
+   "ap": 1
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-02",
+   "damage": "1D6+1",
+   "pm": 4,
+   "ap": 1
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-03",
+   "damage": "2D4+1",
+   "pm": 5,
+   "ap": 1
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-04",
+   "damage": "2D6",
+   "pm": 6,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-05",
+   "damage": "2D6+2",
+   "pm": 7,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-06",
+   "damage": "3D6",
+   "pm": 8,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-07",
+   "damage": "3D6+2",
+   "pm": 10,
+   "ap": 2
+  },
+  {
+   "id": "SINC-ALI-IMP-SC02-08",
+   "damage": "4D6",
+   "pm": 11,
+   "ap": 2
+  },
+  {
+   "id": "INC-ANI-ART-01",
+   "damage": "2",
+   "note": "+1 lordo (XVI.4.4)"
+  },
+  {
+   "id": "INC-ANI-ART-02",
+   "damage": "1D3+1",
+   "note": "+1 lordo (XVI.4.4)"
+  },
+  {
+   "id": "INC-ANI-ART-03",
+   "damage": "1D4+1",
+   "note": "+1 lordo (XVI.4.4)"
+  },
+  {
+   "id": "INC-ANI-ART-04",
+   "damage": "1D4+2",
+   "note": "+1 lordo (XVI.4.4)"
+  },
+  {
+   "id": "INC-ANI-ART-05",
+   "damage": "1D6+1",
+   "note": "+1 lordo (XVI.4.4)"
+  },
+  {
+   "id": "SINC-ANI-ART-*",
+   "note": "+1 lordo a ogni Grado (XVI.4.4)"
+  },
+  {
+   "id": "INC-BIA-MAN-01",
+   "absorb": 1
+  },
+  {
+   "id": "INC-BIA-MAN-02",
+   "absorb": 2
+  },
+  {
+   "id": "INC-BIA-MAN-03",
+   "absorb": 3
+  },
+  {
+   "id": "INC-BIA-MAN-04",
+   "absorb": 4
+  },
+  {
+   "id": "INC-BIA-MAN-05",
+   "absorb": 5
+  },
+  {
+   "id": "INC-ALI-SCH-01",
+   "reduction_per_event": 1
+  },
+  {
+   "id": "INC-ALI-SCH-02",
+   "reduction_per_event": 1
+  },
+  {
+   "id": "INC-ALI-SCH-03",
+   "reduction_per_event": 2
+  },
+  {
+   "id": "INC-ALI-SCH-04",
+   "reduction_per_event": 2
+  },
+  {
+   "id": "INC-ALI-SCH-05",
+   "reduction_per_event": 3
+  },
+  {
+   "id": "INC-NER-VEL-05",
+   "target_malus": -3
+  },
+  {
+   "id": "INC-NER-MEM-05",
+   "effect_minutes": 10
+  },
+  {
+   "id": "SINC-BIA-DEC-SC01-06",
+   "pc": -3
+  },
+  {
+   "id": "SINC-BIA-DEC-SC02-06",
+   "pc": -3
+  },
+  {
+   "id": "SINC-ALI-LEN-SC02-0n",
+   "duration_rounds": "= Grado"
+  }
+ ],
+ "weapons": [
+  {
+   "id": "WM-PUG-11",
+   "damage": "1D2+1"
+  },
+  {
+   "id": "WM-PUG-12",
+   "damage": "1D2+1"
+  },
+  {
+   "rule": "Gate pari: ip_max +2 rispetto al Gate dispari precedente",
+   "ref": "XVI.6.1"
+  }
+ ],
+ "armor": [
+  {
+   "rule": "Serie con Gate CAP M-6 15-18: PA integra +1",
+   "ref": "XVI.6.2"
+  }
+ ],
+ "rules": {
+  "pm_index_school_without_fat": "SCU-04: max(FAT, CAR)/2+2",
+  "new_casting_level_start": "prev-2, min 7, <= CAP",
+  "fabrication_modifier": "-floor((Gate_fab-11)/2), min 0",
+  "resale_self_made": "materiali + lavoro (1 µCr/min)",
+  "negotiation": {
+   "CRITICAL": -0.2,
+   "SUCCESS": -0.1,
+   "EQUAL": -0.05,
+   "FAILURE": 0,
+   "FUMBLE": "rifiuto 24 h"
+  },
+  "passives_equivalent_stack": true,
+  "preparations": "max 1 B e 1 C attive per linea",
+  "lancio_window_pair": "migliore coppia fra A, B, C",
+  "excess_bound_G": "generici a Conoscenza piena",
+  "H_without_casting": "valgono come S",
+  "tiebreak": "Target piu' alto"
+ }
+}

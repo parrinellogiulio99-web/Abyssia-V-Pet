@@ -1,0 +1,43 @@
+"""Regole introdotte dalla revisione LB2 (Capitolo XVI)."""
+import random
+from abyssis import pillars as P
+from abyssis import profile as PM
+from abyssis.pillars import Pillars
+from abyssis.combat import Attack, Combatant, DamageProfile, perform_attack
+import pytest
+
+
+def test_pm_occulto_XVI_4_1():
+    p = Pillars(FAT=7, CAR=13, EGO=12)
+    assert P.base_pm(p) == 7                       # LB1: solo FAT
+    assert P.base_pm_caster(p, "SCU-04") == 10     # LB2: max(FAT, CAR)/2+2 = 8.5 -> 10
+    assert P.base_pm_caster(p, "SCU-01") == 7      # Scuole con FAT nella coppia: invariate
+
+
+def test_nuovo_lancio_XVI_3_5():
+    assert P.new_casting_level_start(12, 14) == 10
+    assert P.new_casting_level_start(8, 14) == 7
+    assert P.new_casting_level_start(16, 13) == 13
+
+
+def test_fabbricazione_armi_armature_XVI_6():
+    assert [PM.fabrication_target_modifier(g) for g in (9, 11, 12, 13, 15, 17)] == [0, 0, 0, -1, -2, -3]
+    assert PM.weapon_ip_bonus(12) == 2 and PM.weapon_ip_bonus(13) == 0
+    assert PM.armor_pa(3, 15) == 4 and PM.armor_pa(1, 14) == 1
+
+
+def test_vento_e_passivi():
+    assert PM.wind(1)[1] == 0 and PM.wind(6)[2] == 0.5
+    assert PM.DEFAULT.equivalent_passives_stack is True
+
+
+def test_pm_degli_incantesimi_in_scontro():
+    rng = random.Random(0)
+    mage = Combatant("m", "A", 7, 3, 10, [Attack("Dardo", 10, DamageProfile.parse("1D4+1"), pm_cost=2)])
+    mage.pm = 3
+    tgt = Combatant("t", "B", 50, 0, 5, [])
+    mage.enter_combat(); tgt.enter_combat(); mage.start_turn()
+    perform_attack(mage, mage.attacks[0], tgt, rng, 1)
+    assert mage.pm == 1
+    with pytest.raises(RuntimeError):
+        perform_attack(mage, mage.attacks[0], tgt, rng, 1)
