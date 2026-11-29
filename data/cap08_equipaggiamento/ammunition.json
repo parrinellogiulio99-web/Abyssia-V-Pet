@@ -1,0 +1,256 @@
+{
+ "_meta": {
+  "source": "LB1 Cap. VIII VIII.2.29–VIII.2.30",
+  "count": 14,
+  "notes": "Munizioni: massa per colpo, prezzo per lotto di 10. Caricatori: 3 IP, PWR 0."
+ },
+ "ammunition": [
+  {
+   "id": "AMM-FRE-01",
+   "name": "Freccia standard",
+   "mass_per_round_kg": 0.05,
+   "price_per_lot_cr": 1.0,
+   "price_per_lot_micro": 100,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-D05",
+    "CAT-D06"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-FRE-01",
+   "line": 1213
+  },
+  {
+   "id": "AMM-DAR-01",
+   "name": "Dardo leggero",
+   "mass_per_round_kg": 0.06,
+   "price_per_lot_cr": 1.5,
+   "price_per_lot_micro": 150,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-D07",
+    "DEV-TRM-04"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-DAR-01",
+   "line": 1217
+  },
+  {
+   "id": "AMM-DAR-02",
+   "name": "Dardo pesante",
+   "mass_per_round_kg": 0.1,
+   "price_per_lot_cr": 2.0,
+   "price_per_lot_micro": 200,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-D08"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-DAR-02",
+   "line": 1221
+  },
+  {
+   "id": "AMM-003",
+   "name": "Cartuccia per pistola",
+   "mass_per_round_kg": 0.012,
+   "price_per_lot_cr": 2.0,
+   "price_per_lot_micro": 200,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-F01",
+    "CAT-F02",
+    "CAT-F07"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-003",
+   "line": 1225
+  },
+  {
+   "id": "AMM-REV-01",
+   "name": "Cartuccia per revolver",
+   "mass_per_round_kg": 0.018,
+   "price_per_lot_cr": 3.0,
+   "price_per_lot_micro": 300,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-F03"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-REV-01",
+   "line": 1229
+  },
+  {
+   "id": "AMM-LIS-01",
+   "name": "Cartuccia a proiettile unico per canna liscia",
+   "mass_per_round_kg": 0.04,
+   "price_per_lot_cr": 4.0,
+   "price_per_lot_micro": 400,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-F04"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-LIS-01",
+   "line": 1233
+  },
+  {
+   "id": "AMM-004",
+   "name": "Cartuccia per arma lunga",
+   "mass_per_round_kg": 0.02,
+   "price_per_lot_cr": 3.0,
+   "price_per_lot_micro": 300,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-F05",
+    "CAT-F08"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-004",
+   "line": 1237
+  },
+  {
+   "id": "AMM-PRE-01",
+   "name": "Cartuccia per precisione",
+   "mass_per_round_kg": 0.03,
+   "price_per_lot_cr": 5.0,
+   "price_per_lot_micro": 500,
+   "lot_size": 10,
+   "compatibility": [
+    "CAT-F06"
+   ],
+   "price_unit_text": "lotto di 10",
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-AMM-PRE-01",
+   "line": 1241
+  }
+ ],
+ "magazines": [
+  {
+   "id": "CMG-001",
+   "mass_kg": 0.05,
+   "price_cr": 2.0,
+   "price_micro": 200,
+   "capacity": 6,
+   "ammo": "AMM-003",
+   "category": "CAT-F01",
+   "ip_max": 3,
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-CMG-001",
+   "line": 1251
+  },
+  {
+   "id": "CMG-F02",
+   "mass_kg": 0.08,
+   "price_cr": 3.0,
+   "price_micro": 300,
+   "capacity": 12,
+   "ammo": "AMM-003",
+   "category": "CAT-F02",
+   "ip_max": 3,
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-CMG-F02",
+   "line": 1255
+  },
+  {
+   "id": "CMG-002",
+   "mass_kg": 0.12,
+   "price_cr": 4.0,
+   "price_micro": 400,
+   "capacity": 10,
+   "ammo": "AMM-004",
+   "category": "CAT-F05",
+   "ip_max": 3,
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-CMG-002",
+   "line": 1259
+  },
+  {
+   "id": "CMG-F06",
+   "mass_kg": 0.1,
+   "price_cr": 5.0,
+   "price_micro": 500,
+   "capacity": 5,
+   "ammo": "AMM-PRE-01",
+   "category": "CAT-F06",
+   "ip_max": 3,
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-CMG-F06",
+   "line": 1263
+  },
+  {
+   "id": "CMG-F07",
+   "mass_kg": 0.12,
+   "price_cr": 5.0,
+   "price_micro": 500,
+   "capacity": 20,
+   "ammo": "AMM-003",
+   "category": "CAT-F07",
+   "ip_max": 3,
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-CMG-F07",
+   "line": 1267
+  },
+  {
+   "id": "CMG-F08",
+   "mass_kg": 0.18,
+   "price_cr": 6.0,
+   "price_micro": 600,
+   "capacity": 20,
+   "ammo": "AMM-004",
+   "category": "CAT-F08",
+   "ip_max": 3,
+   "pwr_base": 0,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 0,
+   "recipe_id": "RCF-CMG-F08",
+   "line": 1271
+  }
+ ]
+}

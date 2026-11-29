@@ -1,0 +1,3314 @@
+{
+ "_meta": {
+  "source": "LB1 V.5 (Sez. 02 righe 1281-1650); formule CAP da II.1.4 (Sez. 01)",
+  "counts": {
+   "schools": 7,
+   "lancio_matrix": 8,
+   "lancio_access": 56,
+   "secondary_access_matrix": 4,
+   "hybridizations": 42,
+   "elemental_hybridizations": 12,
+   "elemental_successor_matrix": 4,
+   "elemental_successors": 48,
+   "subelements": 12,
+   "specialist_passives": 5,
+   "mastery_sources": 3
+  },
+  "declared": {
+   "lancio_access": 56,
+   "hybridizations": 42,
+   "elemental_hybridizations": 12,
+   "subelements": 12,
+   "specialist_passives": 5,
+   "mastery_sources": 3,
+   "elemental_successors": 48
+  },
+  "note": "Ogni voce 1 T, 0 AP/PM/PF/PS. Accessi secondari II-V di altra Scuola riusano gli ID TAL-LAN (nessun ID aggiuntivo). Il Talento sblocca la Macro M-MGKn a valore permanente 7 solo se nuova."
+ },
+ "schools": [
+  {
+   "code": "SCU-01",
+   "name": "Bianca",
+   "A": "FAT",
+   "B": "INT",
+   "C": "EGO",
+   "src_line": 1299
+  },
+  {
+   "code": "SCU-02",
+   "name": "Nera",
+   "A": "EGO",
+   "B": "FAT",
+   "C": "INT",
+   "src_line": 1301
+  },
+  {
+   "code": "SCU-03",
+   "name": "Elementare e Ancestrale",
+   "A": "INT",
+   "B": "FAT",
+   "C": "VIT",
+   "src_line": 1303
+  },
+  {
+   "code": "SCU-04",
+   "name": "Occulto Innato",
+   "A": "CAR",
+   "B": "EGO",
+   "C": "FAT",
+   "src_line": 1305
+  },
+  {
+   "code": "SCU-05",
+   "name": "Tecnologia Aliena",
+   "A": "COG",
+   "B": "FAT",
+   "C": "INT",
+   "src_line": 1307
+  },
+  {
+   "code": "SCU-06",
+   "name": "Animalista",
+   "A": "FAT",
+   "B": "CAR",
+   "C": "VIT",
+   "src_line": 1309
+  },
+  {
+   "code": "SCU-07",
+   "name": "Alchimista",
+   "A": "FAT",
+   "B": "COG",
+   "C": "COO",
+   "src_line": 1311
+  }
+ ],
+ "lancio_matrix": [
+  {
+   "lancio": 1,
+   "macro": "M-MGK1",
+   "cap_min": 11,
+   "char_grade_min": 1,
+   "predecessor_text": "—",
+   "src_line": 1321
+  },
+  {
+   "lancio": 2,
+   "macro": "M-MGK2",
+   "cap_min": 12,
+   "char_grade_min": 5,
+   "predecessor_text": "Accesso I della stessa Scuola",
+   "src_line": 1323
+  },
+  {
+   "lancio": 3,
+   "macro": "M-MGK3",
+   "cap_min": 13,
+   "char_grade_min": 9,
+   "predecessor_text": "Accessi I–II della stessa Scuola",
+   "src_line": 1325
+  },
+  {
+   "lancio": 4,
+   "macro": "M-MGK4",
+   "cap_min": 14,
+   "char_grade_min": 13,
+   "predecessor_text": "Accessi I–III della stessa Scuola",
+   "src_line": 1327
+  },
+  {
+   "lancio": 5,
+   "macro": "M-MGK5",
+   "cap_min": 15,
+   "char_grade_min": 17,
+   "predecessor_text": "Accessi I–IV della stessa Scuola",
+   "src_line": 1329
+  },
+  {
+   "lancio": 6,
+   "macro": "M-MGK6",
+   "cap_min": 16,
+   "char_grade_min": 21,
+   "predecessor_text": "Accessi I–V della stessa Scuola",
+   "src_line": 1331
+  },
+  {
+   "lancio": 7,
+   "macro": "M-MGK7",
+   "cap_min": 17,
+   "char_grade_min": 26,
+   "predecessor_text": "Accessi I–VI della stessa Scuola",
+   "src_line": 1333
+  },
+  {
+   "lancio": 8,
+   "macro": "M-MGK8",
+   "cap_min": 18,
+   "char_grade_min": 31,
+   "predecessor_text": "Accessi I–VII della stessa Scuola; nessuna rinuncia da ibridazione",
+   "src_line": 1335
+  }
+ ],
+ "lancio_access": [
+  {
+   "id": "TAL-LAN-SCU01-01",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 1,
+   "src_line": 1353,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU01-02",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 2,
+   "src_line": 1353,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU01-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU01-03",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 3,
+   "src_line": 1353,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU01-01",
+     "TAL-LAN-SCU01-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU01-04",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 4,
+   "src_line": 1353,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU01-01",
+     "TAL-LAN-SCU01-02",
+     "TAL-LAN-SCU01-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU02-01",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 1,
+   "src_line": 1355,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU02-02",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 2,
+   "src_line": 1355,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU02-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU02-03",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 3,
+   "src_line": 1355,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU02-01",
+     "TAL-LAN-SCU02-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU02-04",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 4,
+   "src_line": 1355,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU02-01",
+     "TAL-LAN-SCU02-02",
+     "TAL-LAN-SCU02-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU03-01",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 1,
+   "src_line": 1357,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU03-02",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 2,
+   "src_line": 1357,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU03-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU03-03",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 3,
+   "src_line": 1357,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU03-01",
+     "TAL-LAN-SCU03-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU03-04",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 4,
+   "src_line": 1357,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU03-01",
+     "TAL-LAN-SCU03-02",
+     "TAL-LAN-SCU03-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU04-01",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 1,
+   "src_line": 1359,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU04-02",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 2,
+   "src_line": 1359,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU04-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU04-03",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 3,
+   "src_line": 1359,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU04-01",
+     "TAL-LAN-SCU04-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU04-04",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 4,
+   "src_line": 1359,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU04-01",
+     "TAL-LAN-SCU04-02",
+     "TAL-LAN-SCU04-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU05-01",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 1,
+   "src_line": 1361,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU05-02",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 2,
+   "src_line": 1361,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU05-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU05-03",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 3,
+   "src_line": 1361,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU05-01",
+     "TAL-LAN-SCU05-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU05-04",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 4,
+   "src_line": 1361,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU05-01",
+     "TAL-LAN-SCU05-02",
+     "TAL-LAN-SCU05-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU06-01",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 1,
+   "src_line": 1363,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU06-02",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 2,
+   "src_line": 1363,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU06-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU06-03",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 3,
+   "src_line": 1363,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU06-01",
+     "TAL-LAN-SCU06-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU06-04",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 4,
+   "src_line": 1363,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU06-01",
+     "TAL-LAN-SCU06-02",
+     "TAL-LAN-SCU06-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU07-01",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 1,
+   "src_line": 1365,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 11,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 1,
+    "predecessors": [],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK1"
+  },
+  {
+   "id": "TAL-LAN-SCU07-02",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 2,
+   "src_line": 1365,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 12,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 5,
+    "predecessors": [
+     "TAL-LAN-SCU07-01"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK2"
+  },
+  {
+   "id": "TAL-LAN-SCU07-03",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 3,
+   "src_line": 1365,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 13,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 9,
+    "predecessors": [
+     "TAL-LAN-SCU07-01",
+     "TAL-LAN-SCU07-02"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK3"
+  },
+  {
+   "id": "TAL-LAN-SCU07-04",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 4,
+   "src_line": 1365,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 14,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 13,
+    "predecessors": [
+     "TAL-LAN-SCU07-01",
+     "TAL-LAN-SCU07-02",
+     "TAL-LAN-SCU07-03"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK4"
+  },
+  {
+   "id": "TAL-LAN-SCU01-05",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 5,
+   "src_line": 1369,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU01-01",
+     "TAL-LAN-SCU01-02",
+     "TAL-LAN-SCU01-03",
+     "TAL-LAN-SCU01-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU01-06",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 6,
+   "src_line": 1369,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU01-01",
+     "TAL-LAN-SCU01-02",
+     "TAL-LAN-SCU01-03",
+     "TAL-LAN-SCU01-04",
+     "TAL-LAN-SCU01-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU01-07",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 7,
+   "src_line": 1369,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU01-01",
+     "TAL-LAN-SCU01-02",
+     "TAL-LAN-SCU01-03",
+     "TAL-LAN-SCU01-04",
+     "TAL-LAN-SCU01-05",
+     "TAL-LAN-SCU01-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU01-08",
+   "school": "SCU-01",
+   "school_row_label": "Bianca",
+   "lancio": 8,
+   "src_line": 1369,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU01-01",
+     "TAL-LAN-SCU01-02",
+     "TAL-LAN-SCU01-03",
+     "TAL-LAN-SCU01-04",
+     "TAL-LAN-SCU01-05",
+     "TAL-LAN-SCU01-06",
+     "TAL-LAN-SCU01-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  },
+  {
+   "id": "TAL-LAN-SCU02-05",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 5,
+   "src_line": 1371,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU02-01",
+     "TAL-LAN-SCU02-02",
+     "TAL-LAN-SCU02-03",
+     "TAL-LAN-SCU02-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU02-06",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 6,
+   "src_line": 1371,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU02-01",
+     "TAL-LAN-SCU02-02",
+     "TAL-LAN-SCU02-03",
+     "TAL-LAN-SCU02-04",
+     "TAL-LAN-SCU02-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU02-07",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 7,
+   "src_line": 1371,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU02-01",
+     "TAL-LAN-SCU02-02",
+     "TAL-LAN-SCU02-03",
+     "TAL-LAN-SCU02-04",
+     "TAL-LAN-SCU02-05",
+     "TAL-LAN-SCU02-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU02-08",
+   "school": "SCU-02",
+   "school_row_label": "Nera",
+   "lancio": 8,
+   "src_line": 1371,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU02-01",
+     "TAL-LAN-SCU02-02",
+     "TAL-LAN-SCU02-03",
+     "TAL-LAN-SCU02-04",
+     "TAL-LAN-SCU02-05",
+     "TAL-LAN-SCU02-06",
+     "TAL-LAN-SCU02-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  },
+  {
+   "id": "TAL-LAN-SCU03-05",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 5,
+   "src_line": 1373,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU03-01",
+     "TAL-LAN-SCU03-02",
+     "TAL-LAN-SCU03-03",
+     "TAL-LAN-SCU03-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU03-06",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 6,
+   "src_line": 1373,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU03-01",
+     "TAL-LAN-SCU03-02",
+     "TAL-LAN-SCU03-03",
+     "TAL-LAN-SCU03-04",
+     "TAL-LAN-SCU03-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU03-07",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 7,
+   "src_line": 1373,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU03-01",
+     "TAL-LAN-SCU03-02",
+     "TAL-LAN-SCU03-03",
+     "TAL-LAN-SCU03-04",
+     "TAL-LAN-SCU03-05",
+     "TAL-LAN-SCU03-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU03-08",
+   "school": "SCU-03",
+   "school_row_label": "Elementare",
+   "lancio": 8,
+   "src_line": 1373,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU03-01",
+     "TAL-LAN-SCU03-02",
+     "TAL-LAN-SCU03-03",
+     "TAL-LAN-SCU03-04",
+     "TAL-LAN-SCU03-05",
+     "TAL-LAN-SCU03-06",
+     "TAL-LAN-SCU03-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  },
+  {
+   "id": "TAL-LAN-SCU04-05",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 5,
+   "src_line": 1375,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU04-01",
+     "TAL-LAN-SCU04-02",
+     "TAL-LAN-SCU04-03",
+     "TAL-LAN-SCU04-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU04-06",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 6,
+   "src_line": 1375,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU04-01",
+     "TAL-LAN-SCU04-02",
+     "TAL-LAN-SCU04-03",
+     "TAL-LAN-SCU04-04",
+     "TAL-LAN-SCU04-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU04-07",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 7,
+   "src_line": 1375,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU04-01",
+     "TAL-LAN-SCU04-02",
+     "TAL-LAN-SCU04-03",
+     "TAL-LAN-SCU04-04",
+     "TAL-LAN-SCU04-05",
+     "TAL-LAN-SCU04-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU04-08",
+   "school": "SCU-04",
+   "school_row_label": "Occulto",
+   "lancio": 8,
+   "src_line": 1375,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU04-01",
+     "TAL-LAN-SCU04-02",
+     "TAL-LAN-SCU04-03",
+     "TAL-LAN-SCU04-04",
+     "TAL-LAN-SCU04-05",
+     "TAL-LAN-SCU04-06",
+     "TAL-LAN-SCU04-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  },
+  {
+   "id": "TAL-LAN-SCU05-05",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 5,
+   "src_line": 1377,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU05-01",
+     "TAL-LAN-SCU05-02",
+     "TAL-LAN-SCU05-03",
+     "TAL-LAN-SCU05-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU05-06",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 6,
+   "src_line": 1377,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU05-01",
+     "TAL-LAN-SCU05-02",
+     "TAL-LAN-SCU05-03",
+     "TAL-LAN-SCU05-04",
+     "TAL-LAN-SCU05-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU05-07",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 7,
+   "src_line": 1377,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU05-01",
+     "TAL-LAN-SCU05-02",
+     "TAL-LAN-SCU05-03",
+     "TAL-LAN-SCU05-04",
+     "TAL-LAN-SCU05-05",
+     "TAL-LAN-SCU05-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU05-08",
+   "school": "SCU-05",
+   "school_row_label": "Aliena",
+   "lancio": 8,
+   "src_line": 1377,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU05-01",
+     "TAL-LAN-SCU05-02",
+     "TAL-LAN-SCU05-03",
+     "TAL-LAN-SCU05-04",
+     "TAL-LAN-SCU05-05",
+     "TAL-LAN-SCU05-06",
+     "TAL-LAN-SCU05-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  },
+  {
+   "id": "TAL-LAN-SCU06-05",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 5,
+   "src_line": 1379,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU06-01",
+     "TAL-LAN-SCU06-02",
+     "TAL-LAN-SCU06-03",
+     "TAL-LAN-SCU06-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU06-06",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 6,
+   "src_line": 1379,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU06-01",
+     "TAL-LAN-SCU06-02",
+     "TAL-LAN-SCU06-03",
+     "TAL-LAN-SCU06-04",
+     "TAL-LAN-SCU06-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU06-07",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 7,
+   "src_line": 1379,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU06-01",
+     "TAL-LAN-SCU06-02",
+     "TAL-LAN-SCU06-03",
+     "TAL-LAN-SCU06-04",
+     "TAL-LAN-SCU06-05",
+     "TAL-LAN-SCU06-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU06-08",
+   "school": "SCU-06",
+   "school_row_label": "Animalista",
+   "lancio": 8,
+   "src_line": 1379,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU06-01",
+     "TAL-LAN-SCU06-02",
+     "TAL-LAN-SCU06-03",
+     "TAL-LAN-SCU06-04",
+     "TAL-LAN-SCU06-05",
+     "TAL-LAN-SCU06-06",
+     "TAL-LAN-SCU06-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  },
+  {
+   "id": "TAL-LAN-SCU07-05",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 5,
+   "src_line": 1381,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 15,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 17,
+    "predecessors": [
+     "TAL-LAN-SCU07-01",
+     "TAL-LAN-SCU07-02",
+     "TAL-LAN-SCU07-03",
+     "TAL-LAN-SCU07-04"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK5"
+  },
+  {
+   "id": "TAL-LAN-SCU07-06",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 6,
+   "src_line": 1381,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 16,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 21,
+    "predecessors": [
+     "TAL-LAN-SCU07-01",
+     "TAL-LAN-SCU07-02",
+     "TAL-LAN-SCU07-03",
+     "TAL-LAN-SCU07-04",
+     "TAL-LAN-SCU07-05"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK6"
+  },
+  {
+   "id": "TAL-LAN-SCU07-07",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 7,
+   "src_line": 1381,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 17,
+    "cap_formula": "floor((A+B)/2)",
+    "char_grade_min": 26,
+    "predecessors": [
+     "TAL-LAN-SCU07-01",
+     "TAL-LAN-SCU07-02",
+     "TAL-LAN-SCU07-03",
+     "TAL-LAN-SCU07-04",
+     "TAL-LAN-SCU07-05",
+     "TAL-LAN-SCU07-06"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK7"
+  },
+  {
+   "id": "TAL-LAN-SCU07-08",
+   "school": "SCU-07",
+   "school_row_label": "Alchimista",
+   "lancio": 8,
+   "src_line": 1381,
+   "cost_t": 1,
+   "requirements_primary": {
+    "cap_min": 18,
+    "cap_formula": "min(18, floor((A+B+C)/3)+2)",
+    "char_grade_min": 31,
+    "predecessors": [
+     "TAL-LAN-SCU07-01",
+     "TAL-LAN-SCU07-02",
+     "TAL-LAN-SCU07-03",
+     "TAL-LAN-SCU07-04",
+     "TAL-LAN-SCU07-05",
+     "TAL-LAN-SCU07-06",
+     "TAL-LAN-SCU07-07"
+    ],
+    "architecture": "I-IV ammesse fino a Lancio V; V fino a VIII"
+   },
+   "macro": "M-MGK8"
+  }
+ ],
+ "secondary_access_matrix": [
+  {
+   "lancio": 2,
+   "secondary_cap_min": 12,
+   "char_grade_min": 21,
+   "predecessor_text": "I secondario incluso nell’ibridazione",
+   "src_line": 1469
+  },
+  {
+   "lancio": 3,
+   "secondary_cap_min": 13,
+   "char_grade_min": 21,
+   "predecessor_text": "II secondario",
+   "src_line": 1471
+  },
+  {
+   "lancio": 4,
+   "secondary_cap_min": 14,
+   "char_grade_min": 21,
+   "predecessor_text": "III secondario",
+   "src_line": 1473
+  },
+  {
+   "lancio": 5,
+   "secondary_cap_min": 15,
+   "char_grade_min": 21,
+   "predecessor_text": "IV secondario",
+   "src_line": 1475
+  }
+ ],
+ "hybridizations": [
+  {
+   "id": "TAL-IBR-01-02",
+   "primary": "SCU-01",
+   "secondary": "SCU-02",
+   "row_label": "Bianca",
+   "col_label": "Nera",
+   "src_line": 1433,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU01-06"
+   },
+   "grants": "Lancio I secondario SCU-02",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-01-03",
+   "primary": "SCU-01",
+   "secondary": "SCU-03",
+   "row_label": "Bianca",
+   "col_label": "Elementare",
+   "src_line": 1433,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU01-06"
+   },
+   "grants": "Lancio I secondario SCU-03",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-02-01",
+   "primary": "SCU-02",
+   "secondary": "SCU-01",
+   "row_label": "Nera",
+   "col_label": "Bianca",
+   "src_line": 1435,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU02-06"
+   },
+   "grants": "Lancio I secondario SCU-01",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-02-03",
+   "primary": "SCU-02",
+   "secondary": "SCU-03",
+   "row_label": "Nera",
+   "col_label": "Elementare",
+   "src_line": 1435,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU02-06"
+   },
+   "grants": "Lancio I secondario SCU-03",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-03-01",
+   "primary": "SCU-03",
+   "secondary": "SCU-01",
+   "row_label": "Elementare",
+   "col_label": "Bianca",
+   "src_line": 1437,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU03-06"
+   },
+   "grants": "Lancio I secondario SCU-01",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-03-02",
+   "primary": "SCU-03",
+   "secondary": "SCU-02",
+   "row_label": "Elementare",
+   "col_label": "Nera",
+   "src_line": 1437,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU03-06"
+   },
+   "grants": "Lancio I secondario SCU-02",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-04-01",
+   "primary": "SCU-04",
+   "secondary": "SCU-01",
+   "row_label": "Occulto",
+   "col_label": "Bianca",
+   "src_line": 1439,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU04-06"
+   },
+   "grants": "Lancio I secondario SCU-01",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-04-02",
+   "primary": "SCU-04",
+   "secondary": "SCU-02",
+   "row_label": "Occulto",
+   "col_label": "Nera",
+   "src_line": 1439,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU04-06"
+   },
+   "grants": "Lancio I secondario SCU-02",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-04-03",
+   "primary": "SCU-04",
+   "secondary": "SCU-03",
+   "row_label": "Occulto",
+   "col_label": "Elementare",
+   "src_line": 1439,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU04-06"
+   },
+   "grants": "Lancio I secondario SCU-03",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-05-01",
+   "primary": "SCU-05",
+   "secondary": "SCU-01",
+   "row_label": "Aliena",
+   "col_label": "Bianca",
+   "src_line": 1441,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU05-06"
+   },
+   "grants": "Lancio I secondario SCU-01",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-05-02",
+   "primary": "SCU-05",
+   "secondary": "SCU-02",
+   "row_label": "Aliena",
+   "col_label": "Nera",
+   "src_line": 1441,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU05-06"
+   },
+   "grants": "Lancio I secondario SCU-02",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-05-03",
+   "primary": "SCU-05",
+   "secondary": "SCU-03",
+   "row_label": "Aliena",
+   "col_label": "Elementare",
+   "src_line": 1441,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU05-06"
+   },
+   "grants": "Lancio I secondario SCU-03",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-06-01",
+   "primary": "SCU-06",
+   "secondary": "SCU-01",
+   "row_label": "Animalista",
+   "col_label": "Bianca",
+   "src_line": 1443,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU06-06"
+   },
+   "grants": "Lancio I secondario SCU-01",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-06-02",
+   "primary": "SCU-06",
+   "secondary": "SCU-02",
+   "row_label": "Animalista",
+   "col_label": "Nera",
+   "src_line": 1443,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU06-06"
+   },
+   "grants": "Lancio I secondario SCU-02",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-06-03",
+   "primary": "SCU-06",
+   "secondary": "SCU-03",
+   "row_label": "Animalista",
+   "col_label": "Elementare",
+   "src_line": 1443,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU06-06"
+   },
+   "grants": "Lancio I secondario SCU-03",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-07-01",
+   "primary": "SCU-07",
+   "secondary": "SCU-01",
+   "row_label": "Alchimista",
+   "col_label": "Bianca",
+   "src_line": 1445,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU07-06"
+   },
+   "grants": "Lancio I secondario SCU-01",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-07-02",
+   "primary": "SCU-07",
+   "secondary": "SCU-02",
+   "row_label": "Alchimista",
+   "col_label": "Nera",
+   "src_line": 1445,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU07-06"
+   },
+   "grants": "Lancio I secondario SCU-02",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-07-03",
+   "primary": "SCU-07",
+   "secondary": "SCU-03",
+   "row_label": "Alchimista",
+   "col_label": "Elementare",
+   "src_line": 1445,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU07-06"
+   },
+   "grants": "Lancio I secondario SCU-03",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-01-04",
+   "primary": "SCU-01",
+   "secondary": "SCU-04",
+   "row_label": "Bianca",
+   "col_label": "Occulto",
+   "src_line": 1449,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU01-06"
+   },
+   "grants": "Lancio I secondario SCU-04",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-01-05",
+   "primary": "SCU-01",
+   "secondary": "SCU-05",
+   "row_label": "Bianca",
+   "col_label": "Aliena",
+   "src_line": 1449,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU01-06"
+   },
+   "grants": "Lancio I secondario SCU-05",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-01-06",
+   "primary": "SCU-01",
+   "secondary": "SCU-06",
+   "row_label": "Bianca",
+   "col_label": "Animalista",
+   "src_line": 1449,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU01-06"
+   },
+   "grants": "Lancio I secondario SCU-06",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-01-07",
+   "primary": "SCU-01",
+   "secondary": "SCU-07",
+   "row_label": "Bianca",
+   "col_label": "Alchimista",
+   "src_line": 1449,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU01-06"
+   },
+   "grants": "Lancio I secondario SCU-07",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-02-04",
+   "primary": "SCU-02",
+   "secondary": "SCU-04",
+   "row_label": "Nera",
+   "col_label": "Occulto",
+   "src_line": 1451,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU02-06"
+   },
+   "grants": "Lancio I secondario SCU-04",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-02-05",
+   "primary": "SCU-02",
+   "secondary": "SCU-05",
+   "row_label": "Nera",
+   "col_label": "Aliena",
+   "src_line": 1451,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU02-06"
+   },
+   "grants": "Lancio I secondario SCU-05",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-02-06",
+   "primary": "SCU-02",
+   "secondary": "SCU-06",
+   "row_label": "Nera",
+   "col_label": "Animalista",
+   "src_line": 1451,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU02-06"
+   },
+   "grants": "Lancio I secondario SCU-06",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-02-07",
+   "primary": "SCU-02",
+   "secondary": "SCU-07",
+   "row_label": "Nera",
+   "col_label": "Alchimista",
+   "src_line": 1451,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU02-06"
+   },
+   "grants": "Lancio I secondario SCU-07",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-03-04",
+   "primary": "SCU-03",
+   "secondary": "SCU-04",
+   "row_label": "Elementare",
+   "col_label": "Occulto",
+   "src_line": 1453,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU03-06"
+   },
+   "grants": "Lancio I secondario SCU-04",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-03-05",
+   "primary": "SCU-03",
+   "secondary": "SCU-05",
+   "row_label": "Elementare",
+   "col_label": "Aliena",
+   "src_line": 1453,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU03-06"
+   },
+   "grants": "Lancio I secondario SCU-05",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-03-06",
+   "primary": "SCU-03",
+   "secondary": "SCU-06",
+   "row_label": "Elementare",
+   "col_label": "Animalista",
+   "src_line": 1453,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU03-06"
+   },
+   "grants": "Lancio I secondario SCU-06",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-03-07",
+   "primary": "SCU-03",
+   "secondary": "SCU-07",
+   "row_label": "Elementare",
+   "col_label": "Alchimista",
+   "src_line": 1453,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU03-06"
+   },
+   "grants": "Lancio I secondario SCU-07",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-04-05",
+   "primary": "SCU-04",
+   "secondary": "SCU-05",
+   "row_label": "Occulto",
+   "col_label": "Aliena",
+   "src_line": 1455,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU04-06"
+   },
+   "grants": "Lancio I secondario SCU-05",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-04-06",
+   "primary": "SCU-04",
+   "secondary": "SCU-06",
+   "row_label": "Occulto",
+   "col_label": "Animalista",
+   "src_line": 1455,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU04-06"
+   },
+   "grants": "Lancio I secondario SCU-06",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-04-07",
+   "primary": "SCU-04",
+   "secondary": "SCU-07",
+   "row_label": "Occulto",
+   "col_label": "Alchimista",
+   "src_line": 1455,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU04-06"
+   },
+   "grants": "Lancio I secondario SCU-07",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-05-04",
+   "primary": "SCU-05",
+   "secondary": "SCU-04",
+   "row_label": "Aliena",
+   "col_label": "Occulto",
+   "src_line": 1457,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU05-06"
+   },
+   "grants": "Lancio I secondario SCU-04",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-05-06",
+   "primary": "SCU-05",
+   "secondary": "SCU-06",
+   "row_label": "Aliena",
+   "col_label": "Animalista",
+   "src_line": 1457,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU05-06"
+   },
+   "grants": "Lancio I secondario SCU-06",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-05-07",
+   "primary": "SCU-05",
+   "secondary": "SCU-07",
+   "row_label": "Aliena",
+   "col_label": "Alchimista",
+   "src_line": 1457,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU05-06"
+   },
+   "grants": "Lancio I secondario SCU-07",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-06-04",
+   "primary": "SCU-06",
+   "secondary": "SCU-04",
+   "row_label": "Animalista",
+   "col_label": "Occulto",
+   "src_line": 1459,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU06-06"
+   },
+   "grants": "Lancio I secondario SCU-04",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-06-05",
+   "primary": "SCU-06",
+   "secondary": "SCU-05",
+   "row_label": "Animalista",
+   "col_label": "Aliena",
+   "src_line": 1459,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU06-06"
+   },
+   "grants": "Lancio I secondario SCU-05",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-06-07",
+   "primary": "SCU-06",
+   "secondary": "SCU-07",
+   "row_label": "Animalista",
+   "col_label": "Alchimista",
+   "src_line": 1459,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU06-06"
+   },
+   "grants": "Lancio I secondario SCU-07",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-07-04",
+   "primary": "SCU-07",
+   "secondary": "SCU-04",
+   "row_label": "Alchimista",
+   "col_label": "Occulto",
+   "src_line": 1461,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU07-06"
+   },
+   "grants": "Lancio I secondario SCU-04",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-07-05",
+   "primary": "SCU-07",
+   "secondary": "SCU-05",
+   "row_label": "Alchimista",
+   "col_label": "Aliena",
+   "src_line": 1461,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU07-06"
+   },
+   "grants": "Lancio I secondario SCU-05",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  },
+  {
+   "id": "TAL-IBR-07-06",
+   "primary": "SCU-07",
+   "secondary": "SCU-06",
+   "row_label": "Alchimista",
+   "col_label": "Animalista",
+   "src_line": 1461,
+   "cost_t": 1,
+   "requirements": {
+    "architecture": 5,
+    "char_grade_min": 21,
+    "primary_lancio_VI": true,
+    "primary_cap_ab_min": 16,
+    "secondary_cap_ab_min": 11,
+    "no_previous_hybridization": true,
+    "no_lancio_VIII": true,
+    "predecessor": "TAL-LAN-SCU07-06"
+   },
+   "grants": "Lancio I secondario SCU-06",
+   "permanent_renounce": "Lancio VIII primario; secondaria max V"
+  }
+ ],
+ "elemental_hybridizations": [
+  {
+   "id": "TAL-IBR-ELE-12",
+   "primary_affinity": "Acqua",
+   "secondary_affinity": "Terra",
+   "p_idx": 1,
+   "s_idx": 2,
+   "src_line": 1485,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-13",
+   "primary_affinity": "Acqua",
+   "secondary_affinity": "Fuoco",
+   "p_idx": 1,
+   "s_idx": 3,
+   "src_line": 1485,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-14",
+   "primary_affinity": "Acqua",
+   "secondary_affinity": "Aria",
+   "p_idx": 1,
+   "s_idx": 4,
+   "src_line": 1485,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-21",
+   "primary_affinity": "Terra",
+   "secondary_affinity": "Acqua",
+   "p_idx": 2,
+   "s_idx": 1,
+   "src_line": 1487,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-23",
+   "primary_affinity": "Terra",
+   "secondary_affinity": "Fuoco",
+   "p_idx": 2,
+   "s_idx": 3,
+   "src_line": 1487,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-24",
+   "primary_affinity": "Terra",
+   "secondary_affinity": "Aria",
+   "p_idx": 2,
+   "s_idx": 4,
+   "src_line": 1487,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-31",
+   "primary_affinity": "Fuoco",
+   "secondary_affinity": "Acqua",
+   "p_idx": 3,
+   "s_idx": 1,
+   "src_line": 1489,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-32",
+   "primary_affinity": "Fuoco",
+   "secondary_affinity": "Terra",
+   "p_idx": 3,
+   "s_idx": 2,
+   "src_line": 1489,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-34",
+   "primary_affinity": "Fuoco",
+   "secondary_affinity": "Aria",
+   "p_idx": 3,
+   "s_idx": 4,
+   "src_line": 1489,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-41",
+   "primary_affinity": "Aria",
+   "secondary_affinity": "Acqua",
+   "p_idx": 4,
+   "s_idx": 1,
+   "src_line": 1491,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-42",
+   "primary_affinity": "Aria",
+   "secondary_affinity": "Terra",
+   "p_idx": 4,
+   "s_idx": 2,
+   "src_line": 1491,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  },
+  {
+   "id": "TAL-IBR-ELE-43",
+   "primary_affinity": "Aria",
+   "secondary_affinity": "Fuoco",
+   "p_idx": 4,
+   "s_idx": 3,
+   "src_line": 1491,
+   "cost_t": 1,
+   "requirements": "come V.5.5 (stessa Scuola Elementare, nodo Elementare per entrambe)",
+   "predecessor": "TAL-LAN-SCU03-06"
+  }
+ ],
+ "elemental_successor_matrix": [
+  {
+   "level": 2,
+   "macro": "M-MGK2",
+   "elemental_cap_min": 12,
+   "char_grade_min": 21,
+   "predecessor_text": "Talento d’ibridazione",
+   "src_line": 1555
+  },
+  {
+   "level": 3,
+   "macro": "M-MGK3",
+   "elemental_cap_min": 13,
+   "char_grade_min": 21,
+   "predecessor_text": "L02",
+   "src_line": 1557
+  },
+  {
+   "level": 4,
+   "macro": "M-MGK4",
+   "elemental_cap_min": 14,
+   "char_grade_min": 21,
+   "predecessor_text": "L03",
+   "src_line": 1559
+  },
+  {
+   "level": 5,
+   "macro": "M-MGK5",
+   "elemental_cap_min": 15,
+   "char_grade_min": 21,
+   "predecessor_text": "L04",
+   "src_line": 1561
+  }
+ ],
+ "elemental_successors": [
+  {
+   "id": "TAL-IBR-ELE-12-L02",
+   "hybridization": "TAL-IBR-ELE-12",
+   "level": 2,
+   "src_line": 1501,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-12"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-12-L03",
+   "hybridization": "TAL-IBR-ELE-12",
+   "level": 3,
+   "src_line": 1501,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-12-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-13-L02",
+   "hybridization": "TAL-IBR-ELE-13",
+   "level": 2,
+   "src_line": 1503,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-13"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-13-L03",
+   "hybridization": "TAL-IBR-ELE-13",
+   "level": 3,
+   "src_line": 1503,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-13-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-14-L02",
+   "hybridization": "TAL-IBR-ELE-14",
+   "level": 2,
+   "src_line": 1505,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-14"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-14-L03",
+   "hybridization": "TAL-IBR-ELE-14",
+   "level": 3,
+   "src_line": 1505,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-14-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-21-L02",
+   "hybridization": "TAL-IBR-ELE-21",
+   "level": 2,
+   "src_line": 1507,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-21"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-21-L03",
+   "hybridization": "TAL-IBR-ELE-21",
+   "level": 3,
+   "src_line": 1507,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-21-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-23-L02",
+   "hybridization": "TAL-IBR-ELE-23",
+   "level": 2,
+   "src_line": 1509,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-23"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-23-L03",
+   "hybridization": "TAL-IBR-ELE-23",
+   "level": 3,
+   "src_line": 1509,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-23-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-24-L02",
+   "hybridization": "TAL-IBR-ELE-24",
+   "level": 2,
+   "src_line": 1511,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-24"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-24-L03",
+   "hybridization": "TAL-IBR-ELE-24",
+   "level": 3,
+   "src_line": 1511,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-24-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-31-L02",
+   "hybridization": "TAL-IBR-ELE-31",
+   "level": 2,
+   "src_line": 1513,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-31"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-31-L03",
+   "hybridization": "TAL-IBR-ELE-31",
+   "level": 3,
+   "src_line": 1513,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-31-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-32-L02",
+   "hybridization": "TAL-IBR-ELE-32",
+   "level": 2,
+   "src_line": 1515,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-32"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-32-L03",
+   "hybridization": "TAL-IBR-ELE-32",
+   "level": 3,
+   "src_line": 1515,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-32-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-34-L02",
+   "hybridization": "TAL-IBR-ELE-34",
+   "level": 2,
+   "src_line": 1517,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-34"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-34-L03",
+   "hybridization": "TAL-IBR-ELE-34",
+   "level": 3,
+   "src_line": 1517,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-34-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-41-L02",
+   "hybridization": "TAL-IBR-ELE-41",
+   "level": 2,
+   "src_line": 1519,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-41"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-41-L03",
+   "hybridization": "TAL-IBR-ELE-41",
+   "level": 3,
+   "src_line": 1519,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-41-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-42-L02",
+   "hybridization": "TAL-IBR-ELE-42",
+   "level": 2,
+   "src_line": 1521,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-42"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-42-L03",
+   "hybridization": "TAL-IBR-ELE-42",
+   "level": 3,
+   "src_line": 1521,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-42-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-43-L02",
+   "hybridization": "TAL-IBR-ELE-43",
+   "level": 2,
+   "src_line": 1523,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK2",
+    "elemental_cap_min": 12,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-43"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-43-L03",
+   "hybridization": "TAL-IBR-ELE-43",
+   "level": 3,
+   "src_line": 1523,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK3",
+    "elemental_cap_min": 13,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-43-L02"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-12-L04",
+   "hybridization": "TAL-IBR-ELE-12",
+   "level": 4,
+   "src_line": 1527,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-12-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-12-L05",
+   "hybridization": "TAL-IBR-ELE-12",
+   "level": 5,
+   "src_line": 1527,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-12-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-13-L04",
+   "hybridization": "TAL-IBR-ELE-13",
+   "level": 4,
+   "src_line": 1529,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-13-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-13-L05",
+   "hybridization": "TAL-IBR-ELE-13",
+   "level": 5,
+   "src_line": 1529,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-13-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-14-L04",
+   "hybridization": "TAL-IBR-ELE-14",
+   "level": 4,
+   "src_line": 1531,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-14-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-14-L05",
+   "hybridization": "TAL-IBR-ELE-14",
+   "level": 5,
+   "src_line": 1531,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-14-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-21-L04",
+   "hybridization": "TAL-IBR-ELE-21",
+   "level": 4,
+   "src_line": 1533,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-21-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-21-L05",
+   "hybridization": "TAL-IBR-ELE-21",
+   "level": 5,
+   "src_line": 1533,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-21-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-23-L04",
+   "hybridization": "TAL-IBR-ELE-23",
+   "level": 4,
+   "src_line": 1535,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-23-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-23-L05",
+   "hybridization": "TAL-IBR-ELE-23",
+   "level": 5,
+   "src_line": 1535,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-23-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-24-L04",
+   "hybridization": "TAL-IBR-ELE-24",
+   "level": 4,
+   "src_line": 1537,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-24-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-24-L05",
+   "hybridization": "TAL-IBR-ELE-24",
+   "level": 5,
+   "src_line": 1537,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-24-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-31-L04",
+   "hybridization": "TAL-IBR-ELE-31",
+   "level": 4,
+   "src_line": 1539,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-31-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-31-L05",
+   "hybridization": "TAL-IBR-ELE-31",
+   "level": 5,
+   "src_line": 1539,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-31-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-32-L04",
+   "hybridization": "TAL-IBR-ELE-32",
+   "level": 4,
+   "src_line": 1541,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-32-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-32-L05",
+   "hybridization": "TAL-IBR-ELE-32",
+   "level": 5,
+   "src_line": 1541,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-32-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-34-L04",
+   "hybridization": "TAL-IBR-ELE-34",
+   "level": 4,
+   "src_line": 1543,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-34-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-34-L05",
+   "hybridization": "TAL-IBR-ELE-34",
+   "level": 5,
+   "src_line": 1543,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-34-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-41-L04",
+   "hybridization": "TAL-IBR-ELE-41",
+   "level": 4,
+   "src_line": 1545,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-41-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-41-L05",
+   "hybridization": "TAL-IBR-ELE-41",
+   "level": 5,
+   "src_line": 1545,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-41-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-42-L04",
+   "hybridization": "TAL-IBR-ELE-42",
+   "level": 4,
+   "src_line": 1547,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-42-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-42-L05",
+   "hybridization": "TAL-IBR-ELE-42",
+   "level": 5,
+   "src_line": 1547,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-42-L04"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-43-L04",
+   "hybridization": "TAL-IBR-ELE-43",
+   "level": 4,
+   "src_line": 1549,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK4",
+    "elemental_cap_min": 14,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-43-L03"
+   }
+  },
+  {
+   "id": "TAL-IBR-ELE-43-L05",
+   "hybridization": "TAL-IBR-ELE-43",
+   "level": 5,
+   "src_line": 1549,
+   "cost_t": 1,
+   "requirements": {
+    "macro": "M-MGK5",
+    "elemental_cap_min": 15,
+    "char_grade_min": 21,
+    "predecessor": "TAL-IBR-ELE-43-L04"
+   }
+  }
+ ],
+ "subelements": [
+  {
+   "id": "TAL-ELE-SUB-11",
+   "affinity": "Acqua",
+   "subelement": "Ghiaccio",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Acqua",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1579
+  },
+  {
+   "id": "TAL-ELE-SUB-12",
+   "affinity": "Acqua",
+   "subelement": "Nebbia",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Acqua",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1581
+  },
+  {
+   "id": "TAL-ELE-SUB-13",
+   "affinity": "Acqua",
+   "subelement": "Vapore",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Acqua",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1583
+  },
+  {
+   "id": "TAL-ELE-SUB-21",
+   "affinity": "Terra",
+   "subelement": "Metallo",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Terra",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1585
+  },
+  {
+   "id": "TAL-ELE-SUB-22",
+   "affinity": "Terra",
+   "subelement": "Sabbia",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Terra",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1587
+  },
+  {
+   "id": "TAL-ELE-SUB-23",
+   "affinity": "Terra",
+   "subelement": "Cristallo",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Terra",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1589
+  },
+  {
+   "id": "TAL-ELE-SUB-31",
+   "affinity": "Fuoco",
+   "subelement": "Calore",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Fuoco",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1591
+  },
+  {
+   "id": "TAL-ELE-SUB-32",
+   "affinity": "Fuoco",
+   "subelement": "Fiamma",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Fuoco",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1593
+  },
+  {
+   "id": "TAL-ELE-SUB-33",
+   "affinity": "Fuoco",
+   "subelement": "Fumo",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Fuoco",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1595
+  },
+  {
+   "id": "TAL-ELE-SUB-41",
+   "affinity": "Aria",
+   "subelement": "Suono",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Aria",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1597
+  },
+  {
+   "id": "TAL-ELE-SUB-42",
+   "affinity": "Aria",
+   "subelement": "Pressione",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Aria",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1599
+  },
+  {
+   "id": "TAL-ELE-SUB-43",
+   "affinity": "Aria",
+   "subelement": "Elettricità",
+   "cost_t": 1,
+   "requirements": {
+    "affinity_acquired": "Aria",
+    "elemental_cap_ab_min": 13,
+    "lancio_min": 3,
+    "predecessor_primary": "TAL-LAN-SCU03-03",
+    "predecessor_second_affinity": "L03 della direzione",
+    "predecessor_secondary_school": "accesso III secondario"
+   },
+   "src_line": 1601
+  }
+ ],
+ "specialist_passives": [
+  {
+   "id": "TAL-P-MAG-INC",
+   "name": "Arte dell’incantamento",
+   "cost_t": 1,
+   "requirement_bio": {
+    "pillars": [
+     "INT",
+     "FAT"
+    ],
+    "divisor": 2,
+    "min": 13,
+    "raw": "(INT+FAT)/2 ≥ 13"
+   },
+   "other_requirements": "Lancio III legale; M-49 posseduta, Incantamento di oggetti accessibile e CAP M-49 ≥ 13",
+   "gdr": "Artigiano / Ritualista",
+   "effect_text": "Autorizza le procedure ENCH e OBJ-MAG di VII, con ricetta e tutti i requisiti.",
+   "src_line": 1613
+  },
+  {
+   "id": "TAL-P-MAG-SIG",
+   "name": "Arte dei sigilli",
+   "cost_t": 1,
+   "requirement_bio": {
+    "pillars": [
+     "INT",
+     "FAT"
+    ],
+    "divisor": 2,
+    "min": 14,
+    "raw": "(INT+FAT)/2 ≥ 14"
+   },
+   "other_requirements": "TAL-P-MAG-INC; M-49 posseduta, Incisione di sigilli accessibile e CAP M-49 ≥ 14",
+   "gdr": "Ritualista / Grid Controller",
+   "effect_text": "Autorizza le procedure SIG di VII. Il contributo magico richiede anche il Lancio IV previsto dalla procedura.",
+   "src_line": 1615
+  },
+  {
+   "id": "TAL-P-MAG-CUS",
+   "name": "Ricerca di risonanza",
+   "cost_t": 1,
+   "requirement_bio": {
+    "pillars": [
+     "INT",
+     "FAT",
+     "COG"
+    ],
+    "divisor": 3,
+    "min": 13,
+    "raw": "(INT+FAT+COG)/3 ≥ 13"
+   },
+   "other_requirements": "Lancio III legale; M-49 → Interpretazione simbolica accessibile",
+   "gdr": "Erudito / Ritualista",
+   "effect_text": "Autorizza il protocollo di ricerca Custom di VII.",
+   "src_line": 1617
+  },
+  {
+   "id": "TAL-P-MAG-FAM",
+   "name": "Patto modellato",
+   "cost_t": 1,
+   "requirement_bio": {
+    "pillars": [
+     "FAT",
+     "CAR",
+     "VIT"
+    ],
+    "divisor": 3,
+    "min": 13,
+    "raw": "(FAT+CAR+VIT)/3 ≥ 13"
+   },
+   "other_requirements": "Lancio III Animalista; primo Grado di Patto del famiglio acquisito",
+   "gdr": "Supporto Magico",
+   "effect_text": "Autorizza un progetto Custom di famiglio nei limiti della matrice e del protocollo di VII.",
+   "src_line": 1619
+  },
+  {
+   "id": "TAL-P-MAG-ALI",
+   "name": "Ricostruzione d’interfaccia",
+   "cost_t": 1,
+   "requirement_bio": {
+    "pillars": [
+     "FAT",
+     "COG"
+    ],
+    "divisor": 2,
+    "min": 13,
+    "raw": "(FAT+COG)/2 ≥ 13"
+   },
+   "other_requirements": "Lancio III Aliena; accessi tecnici e CAP richiesti dal protocollo pertinente",
+   "gdr": "Supporto Tecnico / Artigiano",
+   "effect_text": "Autorizza RCF-ALI-01 e DIS-ALI-01 secondo VII.",
+   "src_line": 1621
+  }
+ ],
+ "mastery_sources": [
+  {
+   "id": "TAL-P-FAT-03",
+   "name": "Padronanza magica",
+   "cost_t": 1,
+   "requirement": {
+    "FAT_min": 11,
+    "lancio_min": 1
+   },
+   "grants_H": 1,
+   "src_line": 1635
+  },
+  {
+   "id": "TAL-P-FAT-04",
+   "name": "Studio magico selettivo",
+   "cost_t": 1,
+   "requirement": {
+    "FAT_min": 14,
+    "lancio_min": 3
+   },
+   "grants_H": 2,
+   "src_line": 1637
+  },
+  {
+   "id": "TAL-P-FAT-05",
+   "name": "Padronanza magica avanzata",
+   "cost_t": 1,
+   "requirement": {
+    "FAT_min": 17,
+    "lancio_min": 7
+   },
+   "grants_H": 3,
+   "src_line": 1639
+  }
+ ]
+}

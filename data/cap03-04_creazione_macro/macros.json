@@ -1,0 +1,1685 @@
+{
+ "_meta": {
+  "source": "LB1 IV intro, IV.3.1-IV.3.5 (3D6_ABYSSIS_Sezione_01_Capitoli_I_IV.txt r.2947-4025); Lanci IV.4.1",
+  "count": 61,
+  "count_ordinary": 53,
+  "count_lanci": 8,
+  "declared": {
+   "total": 61,
+   "general": 44,
+   "combat": 9,
+   "lanci": 8,
+   "ordinary": 53,
+   "roots": 49,
+   "or_destinations": 4
+  },
+  "notes": "CAP ordinario = (A+B)/2 senza arrotondamento (II.1.3). node = coppia biologica. prerequisite.type root|or. boundary = confine operativo (prima riga descrittiva); raccordo = impieghi nominati dei Talenti (Cap. V); Lanci: nodo della Scuola (II.1.4), CAP floor((A+B)/2) per I-VII, min(18, floor((A+B+C)/3)+2) per VIII. tipo: category general|combat|lancio."
+ },
+ "ordinary": [
+  {
+   "id": "M-1",
+   "num": 1,
+   "name": "Atletica e Sforzo",
+   "category": "general",
+   "polo": 1,
+   "node": [
+    "STR",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 6,
+   "boundary": "Sforzo fisico. Sport estremi non sostituisce gli ambiti specifici; nessun aumento automatico di Movimento o AP.",
+   "raccordo": "Raccordo — Impulso atletico: A: 01–04; B: 01.",
+   "notes": [
+    "L’acquisto di TAL-A-M001-01 concede uno degli accessi 01–04, scelto e registrato. TAL-A-M001-03 concede Arrampicarsi secondo il proprio record. Un accesso già posseduto non viene sostituito con un’altra concessione.",
+    "Sport estremi non permette di utilizzare le proprie Maestrie al posto di Arrampicarsi, Correre, Saltare, Nuotare o di una diversa conduzione prevista dal catalogo. Disciplina e strumenti vengono registrati."
+   ],
+   "line": 2955,
+   "sc_ids": [
+    "SC-M001-01",
+    "SC-M001-02",
+    "SC-M001-03",
+    "SC-M001-04",
+    "SC-M001-05",
+    "SC-M001-06"
+   ]
+  },
+  {
+   "id": "M-2",
+   "num": 2,
+   "name": "Artigianato e Fabbricazione",
+   "category": "general",
+   "polo": 1,
+   "node": [
+    "STR",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 9,
+   "boundary": "Fabbricazione pratica di supporti e prodotti ordinari; ricetta, materiali e postazione di VIII obbligatori. Sistemi complessi M-32, circuiti M-33 e precisione M-36. La preparazione materiale non concede effetti magici.",
+   "raccordo": "Raccordo — Lavorazione controllata: A e B: tutte le voci, entro le produzioni e riparazioni autorizzate.",
+   "notes": [
+    "B conserva il limite alle riparazioni ordinarie pertinenti. Impianti meccanici complessi, circuiti, congegni di precisione ed effetti magici mantengono i propri metodi."
+   ],
+   "line": 2979,
+   "sc_ids": [
+    "SC-M002-01",
+    "SC-M002-02",
+    "SC-M002-03",
+    "SC-M002-04",
+    "SC-M002-05",
+    "SC-M002-06",
+    "SC-M002-07",
+    "SC-M002-08",
+    "SC-M002-09"
+   ]
+  },
+  {
+   "id": "M-3",
+   "num": 3,
+   "name": "Resistenza e Sopravvivenza",
+   "category": "general",
+   "polo": 1,
+   "node": [
+    "VIT",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Resistenza alle esposizioni. Non identifica sostanze e non concede immunità; l’uso generale è in IV.1.3.",
+   "raccordo": "Raccordo — Contenimento dell’esposizione: A: tutte; B: 04 e 05.",
+   "notes": [
+    "L’estensione di A alla prova generica climatica prevista dal grado V resta una concessione del Talento. Non crea una Sub-Competenza climatica e non trasferisce a quella prova i benefici delle cinque destinazioni qui elencate."
+   ],
+   "line": 3007,
+   "sc_ids": [
+    "SC-M003-01",
+    "SC-M003-02",
+    "SC-M003-03",
+    "SC-M003-04",
+    "SC-M003-05"
+   ]
+  },
+  {
+   "id": "M-4",
+   "num": 4,
+   "name": "Combattimento armi due mani",
+   "category": "combat",
+   "polo": 1,
+   "node": [
+    "STR",
+    "TAG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Impugnatura a due mani consentita dal record dell’arma; requisiti ed effetti in VI/VIII.",
+   "raccordo": "Raccordo — Pressione d’impatto: A e B: tutte.",
+   "notes": [
+    "L’assetto a due mani di CAT-M07 utilizza esclusivamente questa madre e la destinazione 03. Il cambio d’assetto segue la procedura prevista per l’arma."
+   ],
+   "line": 3027,
+   "sc_ids": [
+    "SC-M004-01",
+    "SC-M004-02",
+    "SC-M004-03",
+    "SC-M004-04"
+   ]
+  },
+  {
+   "id": "M-5",
+   "num": 5,
+   "name": "Combattimento a Mani Nude",
+   "category": "combat",
+   "polo": 1,
+   "node": [
+    "STR",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Colpi non marziali e oggetti improvvisati. Metodo dichiarato distingue M-5, M-8 e M-28.",
+   "raccordo": "Raccordo — Colpi concatenati: A: tutte, per attacchi legali M-5; B: 01 e 02.",
+   "notes": [
+    "La voce 04 non concede artigli, morsi, veleni o altre parti corporee. Gli attacchi naturali e quelli resi disponibili da una capacità conservano il proprio profilo. Gli attacchi ordinari già autorizzati da VI non ricevono un nuovo obbligo di accesso locale."
+   ],
+   "line": 3045,
+   "sc_ids": [
+    "SC-M005-01",
+    "SC-M005-02",
+    "SC-M005-03",
+    "SC-M005-04"
+   ]
+  },
+  {
+   "id": "M-6",
+   "num": 6,
+   "name": "Difesa da Combattimento",
+   "category": "combat",
+   "polo": 1,
+   "node": [
+    "TAG",
+    "STR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 7,
+   "boundary": "Parata, spinta difensiva e impiego protettivo dello scudo soltanto nelle finestre consentite da VI e VIII. Protezione con scudo non concede reazioni o difese gratuite.",
+   "raccordo": "Raccordo — Guardia e deviazione: A e B: 01 e 02.",
+   "notes": [
+    "La concessione di Parata all’acquisto di TAL-A-M006-01 apre uno solo degli accessi 01 o 02, scelto e registrato.",
+    "Le voci 05–07 non introducono un requisito aggiuntivo per indossare un’armatura e non concedono PA. Le tecniche locali sono definite dai rispettivi Sub-Talenti nel Capitolo V.",
+    "La voce 04 non concede automaticamente una difesa per un alleato. Un simile impiego richiede un profilo che specifichi destinatario, finestra, distanza, AP ed effetto."
+   ],
+   "line": 3063,
+   "sc_ids": [
+    "SC-M006-01",
+    "SC-M006-02",
+    "SC-M006-03",
+    "SC-M006-04",
+    "SC-M006-05",
+    "SC-M006-06",
+    "SC-M006-07"
+   ]
+  },
+  {
+   "id": "M-7",
+   "num": 7,
+   "name": "Combattimento armi una mano",
+   "category": "combat",
+   "polo": 1,
+   "node": [
+    "STR",
+    "COO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 7,
+   "boundary": "Impugnatura a una mano consentita dal record. Nessuna sostituzione dell’ambito dopo il tiro.",
+   "raccordo": "Raccordo — Affondo controllato: A: tutte; B: 03 e 07, con attacco da punta autorizzato.",
+   "notes": [
+    "Il nome o la forma di un’arma non modificano il tipo del suo evento. La classificazione di CAT-M01 non viene cambiata per rendere applicabile B."
+   ],
+   "line": 3091,
+   "sc_ids": [
+    "SC-M007-01",
+    "SC-M007-02",
+    "SC-M007-03",
+    "SC-M007-04",
+    "SC-M007-05",
+    "SC-M007-06",
+    "SC-M007-07"
+   ]
+  },
+  {
+   "id": "M-8",
+   "num": 8,
+   "name": "Controllo della lotta",
+   "category": "combat",
+   "polo": 1,
+   "node": [
+    "TAG",
+    "STR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Controllo fisico secondo VI. Stabilità muscolare e resistenza all’atterramento sono casi della stessa Sub-Competenza; lo spintone difensivo resta M-6.",
+   "raccordo": "Raccordo — Controllo della presa: A: 01, 03 e 05; B: 02.",
+   "notes": [
+    "La resistenza all’atterramento mantiene il proprio metodo difensivo. L’accesso non concede immunità a Prono, stabilità automatica o un’azione aggiuntiva."
+   ],
+   "line": 3115,
+   "sc_ids": [
+    "SC-M008-01",
+    "SC-M008-02",
+    "SC-M008-03",
+    "SC-M008-04",
+    "SC-M008-05"
+   ]
+  },
+  {
+   "id": "M-9",
+   "num": 9,
+   "name": "Medicina e Chirurgia",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Procedure cliniche. Recuperi, strumenti e tempi richiedono i record sanitari; distinta da M-24.",
+   "raccordo": "Raccordo — Soccorso preciso: A: 02 e 05; dal grado V anche 03 e 04, per prove cliniche pertinenti. B: 02.",
+   "notes": [
+    "Stabilizzare non equivale a restituire PF. L’accesso non introduce guarigioni, recuperi di PS, rianimazioni o trattamenti privi di una procedura disponibile."
+   ],
+   "line": 3137,
+   "sc_ids": [
+    "SC-M009-01",
+    "SC-M009-02",
+    "SC-M009-03",
+    "SC-M009-04",
+    "SC-M009-05"
+   ]
+  },
+  {
+   "id": "M-10",
+   "num": 10,
+   "name": "Tossicologia e Composti",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "VIT",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Studio e preparazione. Prodotti utilizzabili richiedono ricette, dosi, strumenti e materiali di VIII.",
+   "raccordo": "Raccordo — Dosaggio selettivo: A: tutte; B: 05.",
+   "notes": [
+    "La resistenza a una sostanza usa il metodo previsto dall’esposizione, normalmente M-3. La preparazione magica o alchemica conserva i propri accessi e requisiti di VII."
+   ],
+   "line": 3157,
+   "sc_ids": [
+    "SC-M010-01",
+    "SC-M010-02",
+    "SC-M010-03",
+    "SC-M010-04",
+    "SC-M010-05"
+   ]
+  },
+  {
+   "id": "M-11",
+   "num": 11,
+   "name": "Orientamento e Navigazione",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 8,
+   "boundary": "Scelta e lettura della rotta; boschi, pianure e colline sono riuniti. Condurre il mezzo è M-35; sopravvivere alle esposizioni è M-3.",
+   "raccordo": "Raccordo — Lettura della rotta: A e B: tutte.",
+   "notes": [
+    "Determinare una rotta non conduce il mezzo. Pilotaggio, conduzione in sella e attraversamento materiale mantengono i propri metodi. L’accesso non fornisce mappe di luoghi sconosciuti."
+   ],
+   "line": 3177,
+   "sc_ids": [
+    "SC-M011-01",
+    "SC-M011-02",
+    "SC-M011-03",
+    "SC-M011-04",
+    "SC-M011-05",
+    "SC-M011-06",
+    "SC-M011-07",
+    "SC-M011-08"
+   ]
+  },
+  {
+   "id": "M-12",
+   "num": 12,
+   "name": "Scienze Esatte e Naturali",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 6,
+   "boundary": "Conoscenza e analisi scientifica. Interventi materiali nella Macro applicativa.",
+   "raccordo": "Raccordo — Modello sperimentale: A: tutte.",
+   "notes": [
+    "Le conoscenze scientifiche non concedono un intervento tecnico, un trattamento sanitario o un controllo dei fenomeni. Una previsione conserva dati, precisione e incertezza propri."
+   ],
+   "line": 3203,
+   "sc_ids": [
+    "SC-M012-01",
+    "SC-M012-02",
+    "SC-M012-03",
+    "SC-M012-04",
+    "SC-M012-05",
+    "SC-M012-06"
+   ]
+  },
+  {
+   "id": "M-13",
+   "num": 13,
+   "name": "Erudizione e Accademia",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "EGO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Studio culturale e linguistico. Lingue conosciute registrate separatamente; comunicazione M-37, decifrazione M-17.",
+   "raccordo": "Raccordo — Confronto culturale: A: tutte.",
+   "notes": [
+    "L’acquisizione della voce 03 non attribuisce conoscenza automatica di tutte le lingue. Le lingue effettivamente apprese vengono registrate; il loro uso comunicativo segue M-37. Il Possesso di M-13 non concede autonomamente Erudizione."
+   ],
+   "line": 3225,
+   "sc_ids": [
+    "SC-M013-01",
+    "SC-M013-02",
+    "SC-M013-03",
+    "SC-M013-04"
+   ]
+  },
+  {
+   "id": "M-14",
+   "num": 14,
+   "name": "Percezione e Allerta",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 6,
+   "boundary": "Osservazione attiva di dettagli e pericoli rilevabili. La Percezione Passiva è il parametro di II; non concede un secondo tiro automatico.",
+   "raccordo": "Raccordo — Focalizzazione dei segnali: A: tutte; B: 03.",
+   "notes": [
+    "Vigilanza non elimina le limitazioni del canale utilizzato. Oscurità, rumore e altri impedimenti interessano le prove che dipendono da quel canale.",
+    "Reattività non aumenta l’Iniziativa e non concede reazioni. Le Sub-Competenze non aggiungono una seconda prova alla Percezione Passiva né permettono di percepire elementi inaccessibili."
+   ],
+   "line": 3243,
+   "sc_ids": [
+    "SC-M014-01",
+    "SC-M014-02",
+    "SC-M014-03",
+    "SC-M014-04",
+    "SC-M014-05",
+    "SC-M014-06"
+   ]
+  },
+  {
+   "id": "M-15",
+   "num": 15,
+   "name": "Indagine e Analisi Forense",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "COO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Tracce e ipotesi sostenute dalle evidenze. Non concede un’indagine passiva; i reperti medico-biologici appartengono a M-9.",
+   "raccordo": "Raccordo — Ricostruzione e verifica: A, B e C: 02.",
+   "notes": [
+    "TAL-A-M015-01 concede Formulazione di ipotesi secondo il proprio record. Le altre voci non ricevono automaticamente le capacità di quella linea.",
+    "Gli esami clinici appartengono a M-9. Individuare una traccia, raccoglierla e interpretarla rimangono operazioni distinte quando richiedono metodi differenti."
+   ],
+   "line": 3267,
+   "sc_ids": [
+    "SC-M015-01",
+    "SC-M015-02",
+    "SC-M015-03",
+    "SC-M015-04",
+    "SC-M015-05"
+   ]
+  },
+  {
+   "id": "M-16",
+   "num": 16,
+   "name": "Ricerca Documentale",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "EGO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Fonti accessibili, digitali o archivistiche. Credenziali e accesso materiale restano obbligatori; violare protezioni digitali richiede la procedura tecnica pertinente.",
+   "raccordo": "Raccordo — Ricerca incrociata: A: tutte.",
+   "notes": [
+    "La ricerca digitale non supera autonomamente credenziali, protezioni o barriere informatiche. La disponibilità di una fonte non garantisce la verità del suo contenuto."
+   ],
+   "line": 3289,
+   "sc_ids": [
+    "SC-M016-01",
+    "SC-M016-02",
+    "SC-M016-03",
+    "SC-M016-04"
+   ]
+  },
+  {
+   "id": "M-17",
+   "num": 17,
+   "name": "Crittografia e Decifrazione",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "EGO"
+   ],
+   "prerequisite": {
+    "type": "or",
+    "any_of": [
+     "M-13",
+     "M-16"
+    ]
+   },
+   "declared_sc_count": 4,
+   "boundary": "Decifrazione da campioni e indizi. Non concede lingue parlate o interpretazioni specialistiche automatiche.",
+   "raccordo": "Raccordo — Scomposizione dei codici: A: tutte.",
+   "notes": [
+    "Restano i prerequisiti della Macro riferiti a M-13 o M-16. Decifrare un campione non concede automaticamente padronanza comunicativa della lingua né accesso al sistema che lo conserva."
+   ],
+   "line": 3307,
+   "sc_ids": [
+    "SC-M017-01",
+    "SC-M017-02",
+    "SC-M017-03",
+    "SC-M017-04"
+   ]
+  },
+  {
+   "id": "M-18",
+   "num": 18,
+   "name": "Valutazione e Autenticazione",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "CAR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 6,
+   "boundary": "Stima e autenticazione entro le verifiche disponibili. Oggetti vari è residuale.",
+   "raccordo": "Raccordo — Autenticazione comparata: A e B: tutte.",
+   "notes": [
+    "Oggetti vari è una destinazione residuale: non sostituisce le altre cinque. Una valutazione non rivela automaticamente incantamenti, capacità non manifestate o PWR."
+   ],
+   "line": 3325,
+   "sc_ids": [
+    "SC-M018-01",
+    "SC-M018-02",
+    "SC-M018-03",
+    "SC-M018-04",
+    "SC-M018-05",
+    "SC-M018-06"
+   ]
+  },
+  {
+   "id": "M-19",
+   "num": 19,
+   "name": "Logistica e Gestione delle Risorse",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "EGO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Organizzazione di risorse esistenti; non crea scorte, mezzi, crediti o capacità di carico.",
+   "raccordo": "Raccordo — Riallocazione delle risorse: A: tutte; B: 03.",
+   "notes": [
+    "Pianificazione e distribuzione non creano scorte, capacità di carico, consegne o lavorazioni simultanee. Allestimenti e trasferimenti devono essere realmente eseguiti."
+   ],
+   "line": 3347,
+   "sc_ids": [
+    "SC-M019-01",
+    "SC-M019-02",
+    "SC-M019-03",
+    "SC-M019-04",
+    "SC-M019-05"
+   ]
+  },
+  {
+   "id": "M-20",
+   "num": 20,
+   "name": "Tenuta cognitiva",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Richiamo di informazioni, astrazione e concentrazione cognitiva. Non ripristina PS né sostituisce la resistenza emotiva di M-39.",
+   "raccordo": "Raccordo — Focalizzazione cognitiva: A: tutte; B: 03.",
+   "notes": [
+    "Memoria non attribuisce conoscenze mai acquisite. Concentrazione non sostituisce le resistenze di M-39 e non restituisce PS."
+   ],
+   "line": 3367,
+   "sc_ids": [
+    "SC-M020-01",
+    "SC-M020-02",
+    "SC-M020-03"
+   ]
+  },
+  {
+   "id": "M-21",
+   "num": 21,
+   "name": "Amministrazione e Burocrazia",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "COG",
+    "CAR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Leggi, pratiche, registri e gestione amministrativa. Non produce denaro, autorità o permessi automatici.",
+   "raccordo": "Raccordo — Iter controllato: A: tutte.",
+   "notes": [
+    "La competenza non attribuisce autorità, licenze, capitale, firme altrui o approvazioni automatiche."
+   ],
+   "line": 3383,
+   "sc_ids": [
+    "SC-M021-01",
+    "SC-M021-02",
+    "SC-M021-03"
+   ]
+  },
+  {
+   "id": "M-22",
+   "num": 22,
+   "name": "Tattica di Combattimento",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "STR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 6,
+   "boundary": "Analisi tattica. Nessun bonus automatico ad Attacco, Difesa, Iniziativa o AP.",
+   "raccordo": "Raccordo — Lettura tattica: A: tutte; B: 02.",
+   "notes": [
+    "Coordinamento delle unità riguarda il piano. Trasmettere ordini, ottenere adesione ed eseguire azioni mantengono i metodi e i costi pertinenti.",
+    "Studio del nemico e Analisi degli scontri non rivelano automaticamente schede, PWR, risorse, Macro o capacità non manifestate. Le informazioni seguono Capitolo VI."
+   ],
+   "line": 3399,
+   "sc_ids": [
+    "SC-M022-01",
+    "SC-M022-02",
+    "SC-M022-03",
+    "SC-M022-04",
+    "SC-M022-05",
+    "SC-M022-06"
+   ]
+  },
+  {
+   "id": "M-23",
+   "num": 23,
+   "name": "Materiali e Tecnologie",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 13,
+   "boundary": "Identificazione e proprietà dei materiali; tessili inclusi. Lavorazioni nelle Macro applicative; riconoscere un materiale non identifica automaticamente un incantamento.",
+   "raccordo": "Raccordo — Esame strutturale: A: tutte.",
+   "notes": [
+    "L’esame di un materiale non fabbrica, ripara o incanta l’oggetto. Una massa identificata non diventa automaticamente un componente funzionale utilizzabile in una ricetta."
+   ],
+   "line": 3423,
+   "sc_ids": [
+    "SC-M023-01",
+    "SC-M023-02",
+    "SC-M023-03",
+    "SC-M023-04",
+    "SC-M023-05",
+    "SC-M023-06",
+    "SC-M023-07",
+    "SC-M023-08",
+    "SC-M023-09",
+    "SC-M023-10",
+    "SC-M023-11",
+    "SC-M023-12",
+    "SC-M023-13"
+   ]
+  },
+  {
+   "id": "M-24",
+   "num": 24,
+   "name": "Psicologia e Profilazione",
+   "category": "general",
+   "polo": 2,
+   "node": [
+    "INT",
+    "EGO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Interpretazione comportamentale. Psicoanalisi distinta da Psichiatria; nessun recupero PS o diagnosi clinica automatica.",
+   "raccordo": "Raccordo — Profilazione verificabile: A: tutte; B: 01.",
+   "notes": [
+    "Le inferenze non leggono pensieri, non certificano intenzioni e non obbligano il soggetto a seguire la previsione. Gli interventi clinici appartengono a M-9."
+   ],
+   "line": 3459,
+   "sc_ids": [
+    "SC-M024-01",
+    "SC-M024-02",
+    "SC-M024-03",
+    "SC-M024-04"
+   ]
+  },
+  {
+   "id": "M-25",
+   "num": 25,
+   "name": "Manipolazione e Manualità",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "STR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "",
+   "raccordo": "Raccordo — Gesto sotto pressione: A: tutte; B: 02.",
+   "notes": [
+    "La manualità non sostituisce una riparazione, uno scasso o un disinnesco specialistico. Legature e assicurazioni mantengono portata, resistenza, tempi e limiti dei materiali utilizzati."
+   ],
+   "line": 3479,
+   "sc_ids": [
+    "SC-M025-01",
+    "SC-M025-02",
+    "SC-M025-03",
+    "SC-M025-04"
+   ]
+  },
+  {
+   "id": "M-26",
+   "num": 26,
+   "name": "Coordinazione e Controllo Corporeo",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Controllo corporeo. Schivata, movimento aggiuntivo e rimozione di Prono richiedono procedure proprie.",
+   "raccordo": "Raccordo — Riassetto corporeo: A: tutte; B: 02, nella finestra di atterraggio prevista dal Talento.",
+   "notes": [
+    "Il metodo non sostituisce Schivata e non concede movimento, rialzata da Prono o reazioni gratuite."
+   ],
+   "line": 3495,
+   "sc_ids": [
+    "SC-M026-01",
+    "SC-M026-02",
+    "SC-M026-03"
+   ]
+  },
+  {
+   "id": "M-27",
+   "num": 27,
+   "name": "Armi da Fuoco",
+   "category": "combat",
+   "polo": 3,
+   "node": [
+    "COO",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 8,
+   "boundary": "Armi da fuoco secondo la famiglia del record, nelle procedure dei Capitoli VI e VIII.",
+   "raccordo": "Raccordo — Controllo del tiro: A: tutte; B: 01–06, per i singoli attacchi ammessi dal suo record.",
+   "notes": [
+    "CAT-F07 e CAT-F08 rimangono famiglie automatiche anche quando effettuano un tiro singolo. La scelta di quella modalità non rende applicabile B.",
+    "Munizioni, cadenze, ricariche, Burst, portate e malfunzionamenti seguono il profilo dell’arma."
+   ],
+   "line": 3511,
+   "sc_ids": [
+    "SC-M027-01",
+    "SC-M027-02",
+    "SC-M027-03",
+    "SC-M027-04",
+    "SC-M027-05",
+    "SC-M027-06",
+    "SC-M027-07",
+    "SC-M027-08"
+   ]
+  },
+  {
+   "id": "M-28",
+   "num": 28,
+   "name": "Arti Marziali",
+   "category": "combat",
+   "polo": 3,
+   "node": [
+    "COO",
+    "TAG"
+   ],
+   "prerequisite": {
+    "type": "or",
+    "any_of": [
+     "M-5",
+     "M-26"
+    ]
+   },
+   "declared_sc_count": 3,
+   "boundary": "Tecniche marziali a mani nude. Manovre ed effetti richiedono record di V e risoluzione VI.",
+   "raccordo": "Raccordo — Tecnica marziale: A: tutte; B: 01, per il colpo diretto previsto.",
+   "notes": [
+    "Restano i prerequisiti della Macro riferiti a M-5 o M-26. Il nome della Sub-Competenza non crea una manovra: ogni tecnica deve avere una procedura disponibile con costi, prove, bersagli ed effetti definiti."
+   ],
+   "line": 3539,
+   "sc_ids": [
+    "SC-M028-01",
+    "SC-M028-02",
+    "SC-M028-03"
+   ]
+  },
+  {
+   "id": "M-29",
+   "num": 29,
+   "name": "Armi a Distanza",
+   "category": "combat",
+   "polo": 3,
+   "node": [
+    "COO",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 9,
+   "boundary": "Armi progettate per il lancio. Oggetti improvvisati e armi da fuoco seguono i propri record.",
+   "raccordo": "Raccordo — Rilascio controllato: A e B: tutte, soltanto quando la procedura e l’effetto dell’abilità sono compatibili.",
+   "notes": [
+    "Per la voce 09 rimane vincolante il profilo del dispositivo. Il raccordo non aggiunge un danno d’arma, PEN o altri campi assenti dal suo evento.",
+    "Lanciare un dispositivo già pronto non richiede automaticamente la competenza necessaria a fabbricarlo o posarlo."
+   ],
+   "line": 3555,
+   "sc_ids": [
+    "SC-M029-01",
+    "SC-M029-02",
+    "SC-M029-03",
+    "SC-M029-04",
+    "SC-M029-05",
+    "SC-M029-06",
+    "SC-M029-07",
+    "SC-M029-08",
+    "SC-M029-09"
+   ]
+  },
+  {
+   "id": "M-30",
+   "num": 30,
+   "name": "Furtività e Infiltrazione",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Nascondersi, muoversi e sottrarre oggetti senza essere notati. Serrature M-36; allarmi secondo il dispositivo.",
+   "raccordo": "Raccordo — Transizione discreta: A: tutte; B: 02.",
+   "notes": [
+    "Occultamento richiede condizioni utili a nascondersi. Serrature, protezioni informatiche e dispositivi mantengono i propri metodi specialistici."
+   ],
+   "line": 3585,
+   "sc_ids": [
+    "SC-M030-01",
+    "SC-M030-02",
+    "SC-M030-03",
+    "SC-M030-04"
+   ]
+  },
+  {
+   "id": "M-31",
+   "num": 31,
+   "name": "Schivata",
+   "category": "combat",
+   "polo": 3,
+   "node": [
+    "COO",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Una Schivata è disponibile soltanto quando VI o il record del pericolo la autorizza. Gli ambiti distinguono la fonte del pericolo e non creano nuove finestre di difesa.",
+   "raccordo": "Raccordo — Evasione e riassetto: A e B: tutte.",
+   "notes": [
+    "La Sub-Competenza non apre una finestra difensiva contro eventi che non ammettono Schivata. Eventuali riposizionamenti o altri effetti richiedono la capacità che li concede."
+   ],
+   "line": 3603,
+   "sc_ids": [
+    "SC-M031-01",
+    "SC-M031-02",
+    "SC-M031-03"
+   ]
+  },
+  {
+   "id": "M-32",
+   "num": 32,
+   "name": "Ingegneria e Meccanica",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Diagnosi, progetto, fabbricazione e riparazione di sistemi meccanici con ricetta e strumenti adeguati.",
+   "raccordo": "Raccordo — Intervento meccanico: A: tutte; B: 02, per riparazioni ordinarie autorizzate.",
+   "notes": [
+    "Lo smontaggio conserva rese, scarti, strumenti e requisiti del record. Non trasforma automaticamente ogni parte recuperata in un componente funzionale."
+   ],
+   "line": 3619,
+   "sc_ids": [
+    "SC-M032-01",
+    "SC-M032-02",
+    "SC-M032-03",
+    "SC-M032-04",
+    "SC-M032-05"
+   ]
+  },
+  {
+   "id": "M-33",
+   "num": 33,
+   "name": "Elettrotecnica e Segnali",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Hardware, circuiti, segnali e software mediante strumenti e accessi adeguati. Intervento informatico non concede credenziali, dati protetti o intrusioni senza procedura; codici e cifrari M-17.",
+   "raccordo": "Raccordo — Isolamento del guasto: A: tutte; B: 02, per riparazioni ordinarie autorizzate.",
+   "notes": [
+    "Le procedure aliene o magiche che richiedono Intervento elettrico conservano SC-M033-02 anche quando comprendono smontaggio. La nuova voce 05 non sostituisce quei requisiti speciali.",
+    "Analisi dei segnali non rende accessibile un canale privo di strumenti o una comunicazione protetta senza il relativo metodo."
+   ],
+   "line": 3639,
+   "sc_ids": [
+    "SC-M033-01",
+    "SC-M033-02",
+    "SC-M033-03",
+    "SC-M033-04",
+    "SC-M033-05"
+   ]
+  },
+  {
+   "id": "M-34",
+   "num": 34,
+   "name": "Demolizioni e Trappole",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "or",
+    "any_of": [
+     "M-32",
+     "M-33"
+    ]
+   },
+   "declared_sc_count": 5,
+   "boundary": "Demolizioni, individuazione, posa e disinnesco di trappole secondo VIII. Possesso richiesto quando previsto dal dispositivo. Una Maestria per la posa non si estende al disinnesco.",
+   "raccordo": "Raccordo — Controllo del dispositivo: A: tutte; B: 03.",
+   "notes": [
+    "Restano i prerequisiti della Macro riferiti a M-32 o M-33.",
+    "La preparazione viene assegnata al metodo effettivo: demolizione, trappola meccanica oppure dispositivo esplosivo o fumogeno. Questa distinzione non modifica Gate, tempi, componenti, trigger o conseguenze del fallimento.",
+    "Il lancio di un dispositivo segue M-29 quando così stabilito dal suo profilo."
+   ],
+   "line": 3661,
+   "sc_ids": [
+    "SC-M034-01",
+    "SC-M034-02",
+    "SC-M034-03",
+    "SC-M034-04",
+    "SC-M034-05"
+   ]
+  },
+  {
+   "id": "M-35",
+   "num": 35,
+   "name": "Pilotaggio e Conduzione",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 9,
+   "boundary": "Controllo del mezzo. Rotta M-11; riparazioni nelle Macro tecniche.",
+   "raccordo": "Raccordo — Recupero dell’assetto: A e B: tutte, per le manovre previste dal mezzo.",
+   "notes": [
+    "Restano gli usi generali senza Possesso espressamente ammessi dai profili, compresi quelli applicabili a bicicletta e barca a remi.",
+    "VCL-001, carretto a mano, utilizza movimentazione e trasporto pertinenti. VCL-012, rimorchio, segue il trainante e non possiede una conduzione o un budget di movimento autonomi.",
+    "La conduzione in sella appartiene a M-43. Determinare una rotta appartiene a M-11."
+   ],
+   "line": 3685,
+   "sc_ids": [
+    "SC-M035-01",
+    "SC-M035-02",
+    "SC-M035-03",
+    "SC-M035-04",
+    "SC-M035-05",
+    "SC-M035-06",
+    "SC-M035-07",
+    "SC-M035-08",
+    "SC-M035-09"
+   ]
+  },
+  {
+   "id": "M-36",
+   "num": 36,
+   "name": "Meccanismi di Precisione",
+   "category": "general",
+   "polo": 3,
+   "node": [
+    "COO",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "or",
+    "any_of": [
+     "M-25",
+     "M-32"
+    ]
+   },
+   "declared_sc_count": 4,
+   "boundary": "Serrature, congegni minuti, realizzazione e interventi di precisione.",
+   "raccordo": "Raccordo — Intervento di precisione: A: tutte; B: 03, per riparazioni ordinarie autorizzate.",
+   "notes": [
+    "Restano i prerequisiti della Macro riferiti a M-25 o M-32. Il metodo non rende apribile una serratura senza gli strumenti e i requisiti richiesti."
+   ],
+   "line": 3717,
+   "sc_ids": [
+    "SC-M036-01",
+    "SC-M036-02",
+    "SC-M036-03",
+    "SC-M036-04"
+   ]
+  },
+  {
+   "id": "M-37",
+   "num": 37,
+   "name": "Comunicazioni e Linguaggi",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Uso delle lingue conosciute, registrate separatamente. Persuasione M-40.",
+   "raccordo": "Raccordo — Messaggio verificato: A: tutte; B: 03.",
+   "notes": [
+    "L’accesso non attribuisce nuove lingue. Trasmettere un messaggio non ne certifica il contenuto e non trasferisce Maestrie o capacità personali al destinatario."
+   ],
+   "line": 3737,
+   "sc_ids": [
+    "SC-M037-01",
+    "SC-M037-02",
+    "SC-M037-03"
+   ]
+  },
+  {
+   "id": "M-38",
+   "num": 38,
+   "name": "Empatia e Cinesica",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Segnali emotivi e corporei osservabili; non dà lettura mentale o certezza automatica di menzogna.",
+   "raccordo": "Raccordo — Lettura dei segnali: A: tutte; B: 03.",
+   "notes": [
+    "Un’incongruenza non dimostra da sola una menzogna. Il metodo non legge pensieri e non rivela automaticamente intenzioni nascoste."
+   ],
+   "line": 3753,
+   "sc_ids": [
+    "SC-M038-01",
+    "SC-M038-02",
+    "SC-M038-03"
+   ]
+  },
+  {
+   "id": "M-39",
+   "num": 39,
+   "name": "Tenuta Mentale e Autocontrollo",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "EGO",
+    "FAT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Resistenza psicologica richiesta dalla procedura; nessun recupero PS o seconda prova automatica.",
+   "raccordo": "Raccordo — Riassetto emotivo: A: tutte; B: 01 e 03, entro le condizioni trattate dal suo profilo.",
+   "notes": [
+    "La voce 03 comprende il precedente riferimento a Tenuta alle influenze. Non introduce una resistenza universale alla magia e non restituisce automaticamente PS."
+   ],
+   "line": 3769,
+   "sc_ids": [
+    "SC-M039-01",
+    "SC-M039-02",
+    "SC-M039-03"
+   ]
+  },
+  {
+   "id": "M-40",
+   "num": 40,
+   "name": "Persuasione e Diplomazia",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "EGO",
+    "CAR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Esiti compatibili con interessi, possibilità e requisiti degli interlocutori.",
+   "raccordo": "Raccordo — Mediazione circostanziata: A: tutte; B: 02.",
+   "notes": [
+    "Le risposte conservano interessi, possibilità e vincoli degli interlocutori. Il metodo non impone adesione e non attribuisce sconti automatici."
+   ],
+   "line": 3785,
+   "sc_ids": [
+    "SC-M040-01",
+    "SC-M040-02",
+    "SC-M040-03"
+   ]
+  },
+  {
+   "id": "M-41",
+   "num": 41,
+   "name": "Aspetto e Presenza",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Presentazione di sé. Spettacolo M-44; identità ingannevole M-42.",
+   "raccordo": "Raccordo — Presenza gestita: A: tutte; B: 01.",
+   "notes": [
+    "La presentazione non attribuisce un’identità falsa, autorità o capacità d’intrattenimento ulteriori rispetto al metodo impiegato."
+   ],
+   "line": 3801,
+   "sc_ids": [
+    "SC-M041-01",
+    "SC-M041-02",
+    "SC-M041-03"
+   ]
+  },
+  {
+   "id": "M-42",
+   "num": 42,
+   "name": "Inganno e Dissimulazione",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "EGO",
+    "CAR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Falsità e identità simulate. Abiti, documenti e credenziali restano requisiti separati.",
+   "raccordo": "Raccordo — Copertura coerente: A: tutte; B: 01 e 02.",
+   "notes": [
+    "Una falsificazione non crea un’autorizzazione autentica, una registrazione esterna o credenziali digitali valide. Le eventuali lavorazioni tecniche mantengono i propri requisiti."
+   ],
+   "line": 3817,
+   "sc_ids": [
+    "SC-M042-01",
+    "SC-M042-02",
+    "SC-M042-03",
+    "SC-M042-04"
+   ]
+  },
+  {
+   "id": "M-43",
+   "num": 43,
+   "name": "Addestrare e Comunicare con Animali",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 4,
+   "boundary": "Segnali e comportamenti praticabili. Addestramento richiede tempo e condizioni; comandi appresi registrati.",
+   "raccordo": "Raccordo — Segnale addestrato: A: tutte, per prove M-43 pertinenti; B: 02, per i comandi ammessi dal suo record.",
+   "notes": [
+    "I profili CAV-001–CAV-005 utilizzano la voce 04 quando autorizzano effettivamente la conduzione in sella.",
+    "Addestrare o impartire un comando non crea un turno, rinnova AP o trasforma un animale autonomo in una presenza controllata. Anatomia, carico, equipaggiamento e budget seguono il contratto dell’animale e le regole dei Capitoli VI VIII IX e XII."
+   ],
+   "line": 3835,
+   "sc_ids": [
+    "SC-M043-01",
+    "SC-M043-02",
+    "SC-M043-03",
+    "SC-M043-04"
+   ]
+  },
+  {
+   "id": "M-44",
+   "num": 44,
+   "name": "Intrattenimento ed Esibizione",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "COO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Performance davanti al pubblico; non concede impersonificazione credibile fuori dallo spettacolo.",
+   "raccordo": "Raccordo — Esecuzione e coinvolgimento: A e B: tutte.",
+   "notes": [
+    "La performance non impone emozioni, comportamenti o recuperi agli spettatori senza una capacità che lo autorizzi."
+   ],
+   "line": 3855,
+   "sc_ids": [
+    "SC-M044-01",
+    "SC-M044-02",
+    "SC-M044-03"
+   ]
+  },
+  {
+   "id": "M-45",
+   "num": 45,
+   "name": "Intimidazione e Comando",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "STR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Minacce credibili, istruzioni e disciplina; non crea autorità, subordinati, AP o bonus tattici.",
+   "raccordo": "Raccordo — Direttiva praticabile: A: tutte; B: 02.",
+   "notes": [
+    "La Sub-Competenza non crea autorità, obbedienza obbligatoria o azioni aggiuntive. Gli alleati conservano il proprio contratto e i propri limiti."
+   ],
+   "line": 3871,
+   "sc_ids": [
+    "SC-M045-01",
+    "SC-M045-02",
+    "SC-M045-03"
+   ]
+  },
+  {
+   "id": "M-46",
+   "num": 46,
+   "name": "Bassifondi e Malavita",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Conoscenze e contatti possibili; collaborazione, favori e merci dipendono dalle condizioni effettive.",
+   "raccordo": "Raccordo — Rete informale: A: tutte; B: 02.",
+   "notes": [
+    "L’accesso non crea un contatto, un favore o una disponibilità di beni. I rapporti mantengono condizioni, rischi e richieste proprie."
+   ],
+   "line": 3887,
+   "sc_ids": [
+    "SC-M046-01",
+    "SC-M046-02",
+    "SC-M046-03"
+   ]
+  },
+  {
+   "id": "M-47",
+   "num": 47,
+   "name": "Cultura, Etichetta e Società",
+   "category": "general",
+   "polo": 4,
+   "node": [
+    "CAR",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Convenzioni e gerarchie conosciute o documentate; non attribuisce status o appartenenza.",
+   "raccordo": "Raccordo — Protocollo sociale: A: tutte.",
+   "notes": [
+    "La conoscenza di una gerarchia non attribuisce rango, appartenenza o accesso a informazioni riservate.",
+    "Le sei Macro seguenti appartengono al registro ordinario. I Lanci MGK e le Sub-Qualità degli incantesimi mantengono il proprio registro magico."
+   ],
+   "line": 3903,
+   "sc_ids": [
+    "SC-M047-01",
+    "SC-M047-02",
+    "SC-M047-03"
+   ]
+  },
+  {
+   "id": "M-48",
+   "num": 48,
+   "name": "Probabilità e Gestione del Rischio",
+   "category": "general",
+   "polo": 5,
+   "node": [
+    "FAT",
+    "COG"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Analisi dai dati disponibili; non modifica dadi, Vantaggio o ritiri.",
+   "raccordo": "Raccordo — Analisi del rischio: A: tutte; B: 03.",
+   "notes": [
+    "Il metodo non modifica i dadi, rende favorevoli gli eventi o determina con certezza un futuro non conoscibile."
+   ],
+   "line": 3923,
+   "sc_ids": [
+    "SC-M048-01",
+    "SC-M048-02",
+    "SC-M048-03"
+   ]
+  },
+  {
+   "id": "M-49",
+   "num": 49,
+   "name": "Simbologia",
+   "category": "general",
+   "polo": 5,
+   "node": [
+    "FAT",
+    "CAR"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 5,
+   "boundary": "Analisi simbolica ordinaria. Per sigilli e incantamenti operativi occorrono Possesso di M-49 e le procedure di IV.7.2; queste non sostituiscono gli accessi magici di VII.",
+   "raccordo": "Raccordo — Tracciato simbolico: A: 01–03; B: 04 e 05, per le sole fasi che utilizzano M-49.",
+   "notes": [
+    "Le voci 04 e 05 non concedono capacità magiche. Talenti specialistici, Lanci, formule, componenti, ricette e altri requisiti rimangono necessari.",
+    "Un beneficio applicato alla fase M-49 non si trasferisce automaticamente alla separata prova di Lancio."
+   ],
+   "line": 3939,
+   "sc_ids": [
+    "SC-M049-01",
+    "SC-M049-02",
+    "SC-M049-03",
+    "SC-M049-04",
+    "SC-M049-05"
+   ]
+  },
+  {
+   "id": "M-50",
+   "num": 50,
+   "name": "Religioni e Tradizioni",
+   "category": "general",
+   "polo": 5,
+   "node": [
+    "FAT",
+    "EGO"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Conoscenza; appartenenza, segreti, autorità e accesso magico restano separati.",
+   "raccordo": "Raccordo — Confronto delle tradizioni: A: tutte.",
+   "notes": [
+    "Eseguire un rito ordinario non concede un incantesimo, una Scuola o un effetto magico. I procedimenti magici conservano i propri accessi."
+   ],
+   "line": 3961,
+   "sc_ids": [
+    "SC-M050-01",
+    "SC-M050-02",
+    "SC-M050-03"
+   ]
+  },
+  {
+   "id": "M-51",
+   "num": 51,
+   "name": "Analisi delle Anomalie",
+   "category": "general",
+   "polo": 5,
+   "node": [
+    "FAT",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Analisi di fenomeni rilevati. Rilevamento M-53; contenimento e neutralizzazione richiedono procedure proprie.",
+   "raccordo": "Raccordo — Caratterizzazione delle anomalie: A: tutte; B: 02.",
+   "notes": [
+    "L’analisi non rileva automaticamente una manifestazione nascosta, non ne determina ogni proprietà e non la contiene o neutralizza."
+   ],
+   "line": 3977,
+   "sc_ids": [
+    "SC-M051-01",
+    "SC-M051-02",
+    "SC-M051-03"
+   ]
+  },
+  {
+   "id": "M-52",
+   "num": 52,
+   "name": "Sincronicità",
+   "category": "general",
+   "polo": 5,
+   "node": [
+    "FAT",
+    "VIT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Studio delle coincidenze osservate; non provoca eventi favorevoli o previsioni certe.",
+   "raccordo": "Raccordo — Correlazione verificabile: A: tutte; B: 03.",
+   "notes": [
+    "Una correlazione non dimostra automaticamente causalità. La competenza non provoca coincidenze, modifica probabilità o assicura previsioni."
+   ],
+   "line": 3993,
+   "sc_ids": [
+    "SC-M052-01",
+    "SC-M052-02",
+    "SC-M052-03"
+   ]
+  },
+  {
+   "id": "M-53",
+   "num": 53,
+   "name": "Percezione paranormale",
+   "category": "general",
+   "polo": 5,
+   "node": [
+    "FAT",
+    "INT"
+   ],
+   "prerequisite": {
+    "type": "root",
+    "any_of": []
+   },
+   "declared_sc_count": 3,
+   "boundary": "Ricerca attiva di segnali paranormali rilevabili; nessun senso passivo o secondo controllo automatico.",
+   "raccordo": "Raccordo — Rilevamento focalizzato: A: tutte; B: 02.",
+   "notes": [
+    "L’accesso non amplia automaticamente la Percezione Passiva, non rivela ogni presenza e non attribuisce conoscenza completa della fonte. Localizzazione e distinzione conservano portata, ostacoli e precisione previsti."
+   ],
+   "line": 4009,
+   "sc_ids": [
+    "SC-M053-01",
+    "SC-M053-02",
+    "SC-M053-03"
+   ]
+  }
+ ],
+ "lanci": [
+  {
+   "id": "M-MGK1",
+   "level": 1,
+   "name": "Lancio I",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": null,
+   "line": 4031,
+   "min_grade": "I",
+   "min_grade_num": 1,
+   "cap_threshold": 11,
+   "window_predecessor_text": "—"
+  },
+  {
+   "id": "M-MGK2",
+   "level": 2,
+   "name": "Lancio II",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK1",
+   "line": 4033,
+   "min_grade": "V",
+   "min_grade_num": 5,
+   "cap_threshold": 12,
+   "window_predecessor_text": "Lancio I"
+  },
+  {
+   "id": "M-MGK3",
+   "level": 3,
+   "name": "Lancio III",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK2",
+   "line": 4035,
+   "min_grade": "IX",
+   "min_grade_num": 9,
+   "cap_threshold": 13,
+   "window_predecessor_text": "Lancio II"
+  },
+  {
+   "id": "M-MGK4",
+   "level": 4,
+   "name": "Lancio IV",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK3",
+   "line": 4037,
+   "min_grade": "XIII",
+   "min_grade_num": 13,
+   "cap_threshold": 14,
+   "window_predecessor_text": "Lancio III"
+  },
+  {
+   "id": "M-MGK5",
+   "level": 5,
+   "name": "Lancio V",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK4",
+   "line": 4039,
+   "min_grade": "XVII",
+   "min_grade_num": 17,
+   "cap_threshold": 15,
+   "window_predecessor_text": "Lancio IV"
+  },
+  {
+   "id": "M-MGK6",
+   "level": 6,
+   "name": "Lancio VI",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK5",
+   "line": 4041,
+   "min_grade": "XXI",
+   "min_grade_num": 21,
+   "cap_threshold": 16,
+   "window_predecessor_text": "Lancio V"
+  },
+  {
+   "id": "M-MGK7",
+   "level": 7,
+   "name": "Lancio VII",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK6",
+   "line": 4043,
+   "min_grade": "XXVI",
+   "min_grade_num": 26,
+   "cap_threshold": 17,
+   "window_predecessor_text": "Lancio VI"
+  },
+  {
+   "id": "M-MGK8",
+   "level": 8,
+   "name": "Lancio VIII",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK7",
+   "line": 4045,
+   "min_grade": "XXXI",
+   "min_grade_num": 31,
+   "cap_threshold": 18,
+   "window_predecessor_text": "Lancio VII della stessa Scuola"
+  }
+ ]
+}

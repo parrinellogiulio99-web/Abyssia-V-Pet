@@ -1,0 +1,285 @@
+{
+ "_meta": {
+  "source": "LB1 IV.7.4-IV.7.6",
+  "count": 59,
+  "notes": "Destinazioni obbligate dei metodi, famiglie di materiali (M-23), Macro informative sui nemici, conversione ambiti precedenti."
+ },
+ "method_destinations": [
+  {
+   "case": "Spada lunga versatile CAT-M07",
+   "destination": "SC-M007-07 a una mano; SC-M004-03 a due mani",
+   "note": "Una sola destinazione per l’assetto dell’evento."
+  },
+  {
+   "case": "Parata con scudo CATS-01",
+   "destination": "SC-M006-02",
+   "note": "Le protezioni ulteriori richiedono un proprio profilo."
+  },
+  {
+   "case": "Tecniche locali in armatura",
+   "destination": "SC-M006-05, 06 oppure 07",
+   "note": "La categoria dell’armatura determina la destinazione; indossarla segue il suo record."
+  },
+  {
+   "case": "Armi improvvisate",
+   "destination": "SC-M005-03",
+   "note": "Il profilo dell’oggetto determina se l’impiego offensivo è ammesso."
+  },
+  {
+   "case": "Attacchi naturali",
+   "destination": "SC-M005-04",
+   "note": "Solo quando l’attacco disponibile utilizza M-5."
+  },
+  {
+   "case": "Lancio di DEV-TRX-04 e DEV-TRX-05",
+   "destination": "SC-M029-09",
+   "note": "Conserva la procedura del dispositivo; non richiede automaticamente M-34."
+  },
+  {
+   "case": "Preparazione e posa di dispositivi esplosivi o fumogeni",
+   "destination": "SC-M034-05",
+   "note": "Ricetta, stato pronto e trigger rimangono distinti dal lancio."
+  },
+  {
+   "case": "Riparazione di lavorazioni materiali ordinarie",
+   "destination": "Sub pertinente di M-2",
+   "note": "Il materiale e il record RIP determinano la lavorazione."
+  },
+  {
+   "case": "Riparazione meccanica",
+   "destination": "SC-M032-02",
+   "note": "Conserva requisiti, componenti e resa RIP."
+  },
+  {
+   "case": "Riparazione elettrica",
+   "destination": "SC-M033-02",
+   "note": "Conserva requisiti, componenti e resa RIP."
+  },
+  {
+   "case": "Riparazione di precisione",
+   "destination": "SC-M036-03",
+   "note": "Si applica ai congegni minuti previsti dal record."
+  },
+  {
+   "case": "Smontaggio meccanico ordinario",
+   "destination": "SC-M032-05",
+   "note": "Recupero e scarto dipendono dalla procedura DIS."
+  },
+  {
+   "case": "Smontaggio elettrico ordinario",
+   "destination": "SC-M033-05",
+   "note": "Le procedure speciali conservano i propri requisiti nominativi."
+  },
+  {
+   "case": "Stabilizzazione e soccorso sanitario urgente",
+   "destination": "SC-M009-02",
+   "note": "Restano AP, strumenti, bersagli ed esiti della procedura sanitaria."
+  },
+  {
+   "case": "Conduzione in sella",
+   "destination": "SC-M043-04",
+   "note": "Richiede una cavalcatura e un impiego autorizzati."
+  },
+  {
+   "case": "Rotta di un mezzo o di una cavalcatura",
+   "destination": "Sub ambientale pertinente di M-11",
+   "note": "La navigazione non sostituisce la conduzione."
+  }
+ ],
+ "material_families": [
+  {
+   "family": "MAT-MET",
+   "name": "Metalli",
+   "destination": "SC-M023-03 o SC-M023-04 secondo il metallo; SC-M023-05 per l’esame specifico della maglia."
+  },
+  {
+   "family": "MAT-BAL",
+   "name": "Leghe e bilanciamenti",
+   "destination": "SC-M023-06."
+  },
+  {
+   "family": "MAT-MEC",
+   "name": "Componenti meccanici",
+   "destination": "SC-M023-07."
+  },
+  {
+   "family": "MAT-ELE",
+   "name": "Componenti elettrici",
+   "destination": "SC-M023-08."
+  },
+  {
+   "family": "MAT-STR",
+   "name": "Fibre, strutture e tessili",
+   "destination": "SC-M023-01, 02 o 11 secondo il supporto effettivo."
+  },
+  {
+   "family": "MAT-VET",
+   "name": "Vetro e materiali trasparenti",
+   "destination": "SC-M023-09."
+  },
+  {
+   "family": "MAT-TES",
+   "name": "Tessuti e materiali trattati",
+   "destination": "SC-M023-02."
+  },
+  {
+   "family": "MAT-CHI",
+   "name": "Materiali chimici e reagenti",
+   "destination": "SC-M023-10; l’analisi della sostanza utilizza M-10 quando richiesta."
+  },
+  {
+   "family": "MAT-MIN",
+   "name": "Minerali e cristalli",
+   "destination": "SC-M023-11."
+  },
+  {
+   "family": "MAT-ETH",
+   "name": "Materiali eterici o anomali",
+   "destination": "SC-M023-12."
+  },
+  {
+   "family": "MAT-ALI",
+   "name": "Alimenti e componenti alimentari o rituali",
+   "destination": "SC-M023-13, secondo l’utilità del record."
+  }
+ ],
+ "enemy_info_macros": [
+  {
+   "macro": "M-14",
+   "name": "Percezione e Allerta",
+   "use": "Acquisire segnali attraverso i canali disponibili."
+  },
+  {
+   "macro": "M-15",
+   "name": "Indagine e Analisi Forense",
+   "use": "Raccogliere evidenze e ricostruire fatti o percorsi."
+  },
+  {
+   "macro": "M-16",
+   "name": "Ricerca Documentale",
+   "use": "Reperire informazioni e confrontare fonti accessibili."
+  },
+  {
+   "macro": "M-22",
+   "name": "Tattica di Combattimento",
+   "use": "Interpretare manifestazioni operative, terreno e sviluppi degli scontri."
+  },
+  {
+   "macro": "M-24",
+   "name": "Psicologia e Profilazione",
+   "use": "Interpretare comportamenti e formulare inferenze circostanziate."
+  },
+  {
+   "macro": "M-51",
+   "name": "Analisi delle Anomalie",
+   "use": "Documentare e interpretare fenomeni anomali accessibili."
+  },
+  {
+   "macro": "M-53",
+   "name": "Percezione paranormale",
+   "use": "Acquisire manifestazioni rilevabili attraverso il metodo paranormale autorizzato."
+  }
+ ],
+ "legacy_conversions": [
+  {
+   "legacy": "Ceramica e muratura",
+   "new": "SC-M002-02 oppure SC-M002-03."
+  },
+  {
+   "legacy": "Lavorazione tessile e pelle",
+   "new": "SC-M002-06 oppure SC-M002-07."
+  },
+  {
+   "legacy": "Grandi lame",
+   "new": "SC-M004-01 oppure SC-M004-02."
+  },
+  {
+   "legacy": "Armi lunghe da taglio",
+   "new": "SC-M004-03, per CAT-M07 a due mani."
+  },
+  {
+   "legacy": "Armi pesanti d’impatto",
+   "new": "SC-M004-04."
+  },
+  {
+   "legacy": "Parata",
+   "new": "SC-M006-01 oppure SC-M006-02."
+  },
+  {
+   "legacy": "Spintone difensivo",
+   "new": "SC-M006-03."
+  },
+  {
+   "legacy": "Protezione con scudo",
+   "new": "SC-M006-04."
+  },
+  {
+   "legacy": "Lame corte",
+   "new": "SC-M007-01 oppure SC-M007-02."
+  },
+  {
+   "legacy": "Armi da punta",
+   "new": "SC-M007-03 oppure SC-M007-07, secondo l’arma."
+  },
+  {
+   "legacy": "Contundenti a una mano",
+   "new": "SC-M007-04, 05 oppure 06."
+  },
+  {
+   "legacy": "Navigazione in mare",
+   "new": "SC-M011-05."
+  },
+  {
+   "legacy": "Pistole",
+   "new": "SC-M027-01, 02 oppure 03."
+  },
+  {
+   "legacy": "Armi lunghe da fuoco",
+   "new": "SC-M027-04, 05 oppure 06."
+  },
+  {
+   "legacy": "Armi automatiche",
+   "new": "SC-M027-07 oppure SC-M027-08."
+  },
+  {
+   "legacy": "Colpi marziali, Prese marziali, Sbilanciamenti marziali",
+   "new": "SC-M028-01, 02 e 03 rispettivamente."
+  },
+  {
+   "legacy": "Armi da lancio",
+   "new": "SC-M029-01–04 secondo la famiglia; 09 soltanto per dispositivi autorizzati."
+  },
+  {
+   "legacy": "Archi",
+   "new": "SC-M029-05 oppure SC-M029-06."
+  },
+  {
+   "legacy": "Balestre",
+   "new": "SC-M029-07 oppure SC-M029-08."
+  },
+  {
+   "legacy": "Costruzione e posa di trappole",
+   "new": "SC-M034-04 oppure SC-M034-05 secondo il dispositivo."
+  },
+  {
+   "legacy": "Preparazione di demolizioni",
+   "new": "SC-M034-01; preparazioni di altre famiglie seguono 04 o 05 secondo il record."
+  },
+  {
+   "legacy": "Conduzione terrestre",
+   "new": "SC-M035-01–04 secondo il mezzo."
+  },
+  {
+   "legacy": "Conduzione acquatica",
+   "new": "SC-M035-05–07 secondo il mezzo."
+  },
+  {
+   "legacy": "Pilotaggio di velivoli",
+   "new": "SC-M035-08 oppure SC-M035-09."
+  },
+  {
+   "legacy": "Tenuta alle influenze",
+   "new": "SC-M039-03."
+  }
+ ]
+}

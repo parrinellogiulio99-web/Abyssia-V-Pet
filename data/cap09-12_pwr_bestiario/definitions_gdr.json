@@ -1,0 +1,994 @@
+{
+ "_meta": {
+  "source": "LB1 Cap. IX.10 (righe 995-1401), IX.10.10 catalogo",
+  "count": 61,
+  "per_domain": {
+   "combattimento": 13,
+   "indagine": 12,
+   "relazione": 12,
+   "tecnica": 12,
+   "spedizione": 12
+  },
+  "composite_count": 25,
+  "notes": "Il manuale non dichiara un conteggio numerico delle voci. ID GDR-xxx-nn sono assegnati da questo estrattore (non originali). Ortografia originale conservata (es. \"Negozziatore\")."
+ },
+ "max_definitions_per_profile": 2,
+ "positions": [
+  "primaria",
+  "secondaria",
+  "coprimaria"
+ ],
+ "availability_states": [
+  "Disponibile",
+  "Condizionata",
+  "Sospesa",
+  "Nessun ruolo operativo",
+  "vocazione(non effettiva)"
+ ],
+ "depth_dimensions": [
+  "Efficacia",
+  "Affidabilita",
+  "Sostenibilita",
+  "Alternative e limiti"
+ ],
+ "qualifiers": [
+  "metodo",
+  "portata",
+  "cadenza",
+  "copertura",
+  "risorse/supporti/preparazioni"
+ ],
+ "coverage_qualifiers": [
+  "Specialista",
+  "Generalista"
+ ],
+ "assignment_table_IX_10_2": [
+  {
+   "recognized_functions": "Nessuna, con valutazione completa",
+   "assignment": "Nessuna definizione assegnabile"
+  },
+  {
+   "recognized_functions": "Una",
+   "assignment": "Una definizione"
+  },
+  {
+   "recognized_functions": "Due",
+   "assignment": "Due definizioni"
+  },
+  {
+   "recognized_functions": "Più di due",
+   "assignment": "Selezione delle due più rappresentative"
+  },
+  {
+   "recognized_functions": "Dati insufficienti per classificare",
+   "assignment": "Attribuzione ND o provvisoria, indicando la lacuna"
+  }
+ ],
+ "sheet_format": "ID | Definizione 1 | Definizione 2 | Ambiti | Qualificatori | Stato",
+ "definitions": [
+  {
+   "id": "GDR-COM-01",
+   "domain": "combattimento",
+   "name": "DPS",
+   "synonyms": [],
+   "function": "Offensiva continuativa",
+   "description": "Esercita pressione attraverso impieghi offensivi ripetibili.",
+   "advantage": "Può mantenere la minaccia su bersagli raggiungibili durante più finestre operative.",
+   "limits": "Dipende da precisione, danno utile, accesso ai bersagli, risorse e frequenza consentita. La ripetibilità non implica disponibilità illimitata.",
+   "synergies": "Un Buffer aiuta se il beneficio migliora l’attacco utilizzato; un Guardian può proteggerne l’esecuzione. Un Controller lo limita quando impedisce un’azione necessaria al suo metodo offensivo.",
+   "line": 1177
+  },
+  {
+   "id": "GDR-COM-02",
+   "domain": "combattimento",
+   "name": "Nuker",
+   "synonyms": [],
+   "function": "Offensiva concentrata",
+   "description": "Concentra l’offensiva in una breve finestra.",
+   "advantage": "Può neutralizzare una minaccia prima che questa riceva cure, recuperi risorse o completi una preparazione.",
+   "limits": "Può richiedere preparazione, consumi elevati o recupero. Il nome non implica danno ad area, natura magica o una soglia numerica universale.",
+   "synergies": "Un Grid Controller aiuta quando rende raggiungibili i bersagli. Un Disrupter può contrastarlo se possiede un’interferenza valida nella finestra necessaria; le protezioni devono coprire l’effetto prodotto.",
+   "line": 1179
+  },
+  {
+   "id": "GDR-COM-03",
+   "domain": "combattimento",
+   "name": "Tank",
+   "synonyms": [],
+   "function": "Tenuta personale",
+   "description": "Sostiene l’esposizione alle minacce coperte dalle proprie difese.",
+   "advantage": "Può restare operativo sotto pressione e mantenere una posizione importante.",
+   "limits": "Dipende dal tipo di minaccia, dalle risorse e dalla durata delle difese. La resistenza personale non obbliga gli avversari ad attaccarlo e non protegge automaticamente gli alleati.",
+   "synergies": "Un Healer può prolungarne la tenuta. Un controllo del movimento può renderlo meno utile se gli impedisce di raggiungere la posizione da difendere.",
+   "line": 1181
+  },
+  {
+   "id": "GDR-COM-04",
+   "domain": "combattimento",
+   "name": "Guardian",
+   "synonyms": [
+    "Guardiano"
+   ],
+   "function": "Protezione altrui",
+   "description": "Riduce, intercetta o impedisce minacce rivolte ad altri mediante procedure autorizzate.",
+   "advantage": "Può sostenere soggetti vulnerabili o preservare una funzione decisiva del gruppo.",
+   "limits": "Copertura, distanza, destinatari, frequenza e risorse delimitano la protezione. Una difesa personale non basta ad attribuire questa funzione.",
+   "synergies": "Protegge DPS, Healer o Buffer quando l’intervento è applicabile. Attacchi su più bersagli possono superare una copertura limitata; un Disrupter può neutralizzare soltanto protezioni effettivamente vulnerabili al suo metodo.",
+   "line": 1183
+  },
+  {
+   "id": "GDR-COM-05",
+   "domain": "combattimento",
+   "name": "Grid Controller",
+   "synonyms": [
+    "Ground Controller"
+   ],
+   "function": "Controllo dello spazio",
+   "description": "Modifica accessi, percorsi, zone o posizioni.",
+   "advantage": "Può separare minacce, difendere passaggi e creare condizioni favorevoli all’impiego di altre capacità.",
+   "limits": "Dipende da geometria, estensione, durata e modalità di attraversamento. Può ostacolare anche gli alleati; percorsi alternativi o rimozioni pertinenti possono limitarlo.",
+   "synergies": "Favorisce l’offensiva a distanza quando conserva linee utili. Apripista e mobilità appropriata possono superare ostacoli specifici. L’interazione con trappole richiede un innesco compatibile.",
+   "line": 1185
+  },
+  {
+   "id": "GDR-COM-06",
+   "domain": "combattimento",
+   "name": "Controller",
+   "synonyms": [],
+   "function": "Controllo delle azioni",
+   "description": "Limita azioni, scelte operative o possibilità di agire mediante effetti espliciti.",
+   "advantage": "Può impedire l’esecuzione di una funzione avversaria nella finestra decisiva.",
+   "limits": "Agisce soltanto sulle attività indicate dall’effetto. Bersagli, resistenze, immunità e durata ne delimitano l’efficacia; le attività non coinvolte restano disponibili.",
+   "synergies": "Può proteggere una preparazione alleata impedendo un intervento avversario. Un Cleanser lo contrasta quando può rimuovere la specifica Condizione applicata.",
+   "line": 1187
+  },
+  {
+   "id": "GDR-COM-07",
+   "domain": "combattimento",
+   "name": "Nerfer",
+   "synonyms": [
+    "Debuffer"
+   ],
+   "function": "Riduzione delle prestazioni",
+   "description": "Applica penalità a valori o prestazioni determinate.",
+   "advantage": "Può rendere meno affidabile, intenso o sostenibile un metodo avversario.",
+   "limits": "Una penalità non equivale automaticamente a un divieto d’azione. Si applicano copertura, resistenze, durata e Anti-Stack pertinenti.",
+   "synergies": "Un DPS può sfruttare una riduzione difensiva applicabile. Un Buffer può compensare un valore senza rimuovere la penalità; un Cleanser può eliminarla soltanto quando il suo effetto lo consente.",
+   "line": 1189
+  },
+  {
+   "id": "GDR-COM-08",
+   "domain": "combattimento",
+   "name": "Disrupter",
+   "synonyms": [],
+   "function": "Interferenza sulle procedure",
+   "description": "Interrompe, interdice o neutralizza procedure ed effetti specifici.",
+   "advantage": "Può impedire il completamento di un impiego o rimuovere un sostegno già attivo.",
+   "limits": "Richiede bersaglio, momento e metodo compatibili. Non annulla retroattivamente qualunque effetto concluso e non sospende le capacità indipendenti dalla procedura colpita.",
+   "synergies": "Contrasta preparazioni o benefici vulnerabili alla propria interferenza. Metodi alternativi possono conservare la funzione avversaria se sono realmente disponibili e non condividono la dipendenza neutralizzata.",
+   "line": 1191
+  },
+  {
+   "id": "GDR-COM-09",
+   "domain": "combattimento",
+   "name": "Healer",
+   "synonyms": [],
+   "function": "Ripristino della salute",
+   "description": "Recupera PF o salute attraverso effetti autorizzati.",
+   "advantage": "Può prolungare la permanenza operativa di soggetti che hanno subito danni.",
+   "limits": "Richiede un deficit recuperabile, un bersaglio valido e un intervento tempestivo. Frequenza e risorse limitano il recupero; la funzione non implica resurrezione.",
+   "synergies": "Sostiene Tank e altri soggetti esposti. Un Cleanser può rimuovere una Condizione che la cura non tratta. Un danno decisivo precedente alla cura può impedirne l’utilità.",
+   "line": 1193
+  },
+  {
+   "id": "GDR-COM-10",
+   "domain": "combattimento",
+   "name": "Cleanser",
+   "synonyms": [],
+   "function": "Rimozione delle afflizioni",
+   "description": "Rimuove Condizioni o effetti negativi espressamente trattabili.",
+   "advantage": "Può restituire accesso ad attività limitate da un’afflizione.",
+   "limits": "Ogni rimozione ha un proprio ambito. Non ripristina automaticamente PF, non concede immunità e non impedisce una nuova applicazione.",
+   "synergies": "Completa un Healer quando cura e rimozione risolvono problemi differenti. Contrasta Controller e Debuffer soltanto per gli effetti che può effettivamente trattare.",
+   "line": 1195
+  },
+  {
+   "id": "GDR-COM-11",
+   "domain": "combattimento",
+   "name": "Buffer",
+   "synonyms": [],
+   "function": "Miglioramento delle prestazioni",
+   "description": "Fornisce benefici meccanici espliciti.",
+   "advantage": "Può migliorare l’impiego di una funzione già disponibile.",
+   "limits": "Il beneficio deve essere compatibile con il metodo utilizzato. Durata, mantenimento, destinatari e Anti-Stack ne limitano l’applicazione.",
+   "synergies": "Sostiene la funzione sulla quale il beneficio opera realmente. Un Disrupter può rimuoverlo quando l’effetto è vulnerabile; la sospensione del metodo beneficiato può renderlo temporaneamente inutile.",
+   "line": 1197
+  },
+  {
+   "id": "GDR-COM-12",
+   "domain": "combattimento",
+   "name": "Resource Support",
+   "synonyms": [],
+   "function": "Sostegno delle risorse",
+   "description": "Ripristina risorse, riduce costi o fornisce consumabili mediante procedure autorizzate.",
+   "advantage": "Può prolungare l’impiego di funzioni limitate dai consumi.",
+   "limits": "Si rispettano risorse trasferibili, quantità, intervalli, scorte e condizioni del metodo. Non genera trasferimenti o cicli di recupero impliciti.",
+   "synergies": "Aiuta una funzione quando sostiene la risorsa che ne limita l’impiego. L’interdizione dell’accesso alle scorte o della procedura di sostegno può interrompere la sinergia.",
+   "line": 1199
+  },
+  {
+   "id": "GDR-COM-13",
+   "domain": "combattimento",
+   "name": "Scout",
+   "synonyms": [],
+   "function": "Ricognizione tattica",
+   "description": "Acquisisce osservazioni su posizioni, minacce e percorsi.",
+   "advantage": "Può consentire preparazioni e scelte fondate su informazioni tempestive.",
+   "limits": "Dipende da sensi, strumenti, copertura, esposizione e possibilità di comunicare. Le informazioni possono diventare obsolete.",
+   "synergies": "Aiuta il posizionamento e la selezione dei bersagli. Occultamento e inganno lo contrastano soltanto quando interessano il canale osservativo utilizzato; l’osservazione non concede bonus automatici.",
+   "line": 1201
+  },
+  {
+   "id": "GDR-IND-01",
+   "domain": "indagine",
+   "name": "Rilevatore",
+   "synonyms": [],
+   "function": "Individuazione dei segnali",
+   "description": "Rileva tracce, presenze o anomalie attraverso un canale pertinente.",
+   "advantage": "Può rendere disponibili elementi altrimenti non individuati.",
+   "limits": "Il metodo delimita segnali rilevabili, copertura e precisione. Individuare un elemento non significa comprenderlo o autenticarlo.",
+   "synergies": "Fornisce materiale a Repertatore e Analista. Occultamenti o falsi segnali lo contrastano quando possono influire sul canale utilizzato.",
+   "line": 1209
+  },
+  {
+   "id": "GDR-IND-02",
+   "domain": "indagine",
+   "name": "Ricercatore",
+   "synonyms": [],
+   "function": "Consultazione delle fonti",
+   "description": "Cerca informazioni in archivi, repertori e altre fonti accessibili.",
+   "advantage": "Può ampliare i dati disponibili e recuperare riferimenti pertinenti.",
+   "limits": "Dipende da accessi, linguaggi, strumenti e tempo. Una fonte trovata può essere incompleta, superata o falsa.",
+   "synergies": "Erudito e Decifratore possono rendere utilizzabile una fonte; Analista e Verificatore ne valutano il contenuto. Accessi negati o archivi mancanti limitano la ricerca concreta.",
+   "line": 1211
+  },
+  {
+   "id": "GDR-IND-03",
+   "domain": "indagine",
+   "name": "Repertatore",
+   "synonyms": [],
+   "function": "Raccolta e conservazione degli elementi",
+   "description": "Recupera e preserva reperti e relative provenienze.",
+   "advantage": "Può consentire esami successivi mantenendo informazioni sul contesto di raccolta.",
+   "limits": "Richiede strumenti, tempo e procedure adeguate. Contaminazione, perdita o alterazione possono ridurre l’utilità; la raccolta non prova autenticità.",
+   "synergies": "Sostiene Analista e Verificatore. Un Controinvestigatore può contrastarlo attraverso manipolazioni realmente praticabili sui reperti o sulla loro provenienza.",
+   "line": 1213
+  },
+  {
+   "id": "GDR-IND-04",
+   "domain": "indagine",
+   "name": "Intervistatore",
+   "synonyms": [],
+   "function": "Acquisizione delle testimonianze",
+   "description": "Raccoglie informazioni mediante interlocuzione.",
+   "advantage": "Può accedere a esperienze, conoscenze e versioni degli eventi possedute da altri.",
+   "limits": "Dipende da conoscenza, memoria, disponibilità e comprensione dell’interlocutore. Una risposta ottenuta non è necessariamente vera.",
+   "synergies": "Un Profilatore può orientare le domande; un Verificatore confronta riscontri indipendenti. Inganno, reticenza e ricordi errati restano possibili secondo le procedure applicabili.",
+   "line": 1215
+  },
+  {
+   "id": "GDR-IND-05",
+   "domain": "indagine",
+   "name": "Analista",
+   "synonyms": [],
+   "function": "Interpretazione delle informazioni",
+   "description": "Collega elementi e costruisce ipotesi o ricostruzioni.",
+   "advantage": "Può trasformare dati separati in spiegazioni utili alle decisioni.",
+   "limits": "Dipende da qualità e sufficienza dei dati. Una ricostruzione può restare provvisoria o risultare errata.",
+   "synergies": "Rilevatore, Ricercatore e Repertatore forniscono elementi. Un Verificatore può confermare o contraddire le premesse; dati manipolati incidono quando entrano effettivamente nell’analisi.",
+   "line": 1217
+  },
+  {
+   "id": "GDR-IND-06",
+   "domain": "indagine",
+   "name": "Esperto",
+   "synonyms": [
+    "Erudito"
+   ],
+   "function": "Competenza specialistica",
+   "description": "Apporta conoscenze pertinenti a un settore.",
+   "advantage": "Può riconoscere riferimenti e distinguere aspetti rilevanti del problema.",
+   "limits": "La competenza ha un ambito concreto. Non concede accesso universale alle fonti né capacità operative in ogni disciplina collegata.",
+   "synergies": "Sostiene ricerca, decifrazione e analisi quando il settore coincide. Informazioni esterne alla specializzazione richiedono altre fonti o metodi.",
+   "line": 1219
+  },
+  {
+   "id": "GDR-IND-07",
+   "domain": "indagine",
+   "name": "Decifratore",
+   "synonyms": [],
+   "function": "Interpretazione delle rappresentazioni",
+   "description": "Interpreta codici, notazioni o sistemi di rappresentazione pertinenti.",
+   "advantage": "Può rendere leggibile un contenuto precedentemente inutilizzabile.",
+   "limits": "Dipende da campioni, chiavi, conoscenze e strumenti richiesti. Decifrare non autentica il contenuto e non concede automaticamente una nuova lingua.",
+   "synergies": "Ricercatore ed Erudito possono fornire riferimenti. Chiavi mancanti, campioni insufficienti o sistemi estranei limitano il metodo effettivo.",
+   "line": 1221
+  },
+  {
+   "id": "GDR-IND-08",
+   "domain": "indagine",
+   "name": "Profilatore",
+   "synonyms": [],
+   "function": "Inferenza comportamentale",
+   "description": "Formula ipotesi su comportamenti e tendenze attraverso elementi osservabili.",
+   "advantage": "Può orientare domande, verifiche e previsioni circoscritte.",
+   "limits": "Dipende da contesto e qualità delle osservazioni. Non implica lettura del pensiero o certezza sulla sincerità.",
+   "synergies": "Sostiene Intervistatore e Analista. Dissimulazione e contesti fuorvianti possono limitarlo; verifiche indipendenti aiutano a distinguere ipotesi concorrenti.",
+   "line": 1223
+  },
+  {
+   "id": "GDR-IND-09",
+   "domain": "indagine",
+   "name": "Verificatore",
+   "synonyms": [
+    "Autenticatore"
+   ],
+   "function": "Controllo dell’attendibilità",
+   "description": "Esamina autenticità, coerenza o affidabilità di elementi determinati.",
+   "advantage": "Può individuare errori, contraddizioni o manipolazioni riconoscibili dal metodo.",
+   "limits": "La verifica copre soltanto gli aspetti esaminati. Un documento autentico può contenere falsità; controlli sulla stessa fonte non diventano indipendenti.",
+   "synergies": "Rafforza analisi e testimonianze quando verifica premesse decisive. Contrasta l’inganno soltanto se dispone di un riscontro capace di distinguerlo.",
+   "line": 1225
+  },
+  {
+   "id": "GDR-IND-10",
+   "domain": "indagine",
+   "name": "Archivista",
+   "synonyms": [],
+   "function": "Organizzazione delle informazioni",
+   "description": "Conserva, ordina e rende reperibili dati disponibili.",
+   "advantage": "Può sostenere continuità, consultazione e confronto durante un’indagine.",
+   "limits": "Dipende da supporti, accessi e procedure. Non concede memoria perfetta, autenticità o sicurezza assoluta.",
+   "synergies": "Aiuta Ricercatore e Coordinatore d’indagine. Perdita o indisponibilità dei supporti può impedire la consultazione, senza cancellare automaticamente conoscenze già apprese.",
+   "line": 1227
+  },
+  {
+   "id": "GDR-IND-11",
+   "domain": "indagine",
+   "name": "Coordinatore d’indagine",
+   "synonyms": [],
+   "function": "Organizzazione delle verifiche",
+   "description": "Ordina piste, compiti e dipendenze informative.",
+   "advantage": "Può rendere praticabile una sequenza di accertamenti con le risorse disponibili.",
+   "limits": "Non crea indizi, competenze, tempo o azioni aggiuntive. Una premessa comune errata può condizionare più verifiche.",
+   "synergies": "Collega funzioni investigative realmente disponibili. Il confronto fra fonti indipendenti può limitare la propagazione di un errore condiviso.",
+   "line": 1229
+  },
+  {
+   "id": "GDR-IND-12",
+   "domain": "indagine",
+   "name": "Controinvestigatore",
+   "synonyms": [],
+   "function": "Protezione o alterazione delle informazioni",
+   "description": "Ostacola un’indagine mediante metodi reali di occultamento, manipolazione o disinformazione.",
+   "advantage": "Può rendere più difficile acquisire o interpretare elementi pertinenti.",
+   "limits": "Richiede accesso, occasione e mezzi adeguati. Non riscrive retroattivamente i fatti; gli interventi possono lasciare tracce.",
+   "synergies": "Può sostenere un Ingannatore. Rilevatore e Verificatore lo contrastano quando possono riconoscere gli effetti del metodo impiegato.",
+   "line": 1231
+  },
+  {
+   "id": "GDR-REL-01",
+   "domain": "relazione",
+   "name": "Comunicatore",
+   "synonyms": [],
+   "function": "Trasmissione comprensibile",
+   "description": "Rende accessibili messaggi attraverso linguaggi e canali appropriati.",
+   "advantage": "Può consentire scambio di informazioni e comprensione delle richieste.",
+   "limits": "Dipende da destinatari raggiungibili, linguaggio e canale. Comprensione non implica adesione, sincerità o obbedienza.",
+   "synergies": "Sostiene coordinamento, negoziazione e comando. Barriere linguistiche o indisponibilità del canale limitano la comunicazione effettiva.",
+   "line": 1237
+  },
+  {
+   "id": "GDR-REL-02",
+   "domain": "relazione",
+   "name": "Lettore sociale",
+   "synonyms": [
+    "Empatico"
+   ],
+   "function": "Lettura dei segnali relazionali",
+   "description": "Interpreta segnali emotivi e comportamentali osservabili.",
+   "advantage": "Può orientare il modo di rivolgersi all’interlocutore e individuare aspetti da approfondire.",
+   "limits": "Dipende dal contesto e dalla riconoscibilità dei segnali. Non garantisce lettura del pensiero o individuazione delle menzogne.",
+   "synergies": "Sostiene Persuasore e Mediatore. Un Ingannatore lo contrasta se produce segnali credibili; un Verificatore può controllare fatti che la lettura sociale non accerta.",
+   "line": 1239
+  },
+  {
+   "id": "GDR-REL-03",
+   "domain": "relazione",
+   "name": "Connettore",
+   "synonyms": [],
+   "function": "Accesso attraverso relazioni",
+   "description": "Utilizza contatti e reti effettivamente disponibili.",
+   "advantage": "Può consentire incontri, presentazioni e accessi mediati.",
+   "limits": "Relazioni, disponibilità e condizioni dei contatti delimitano il risultato. Non garantisce favori o collaborazione.",
+   "synergies": "Può aprire un canale a Ricercatore o Negozziatore. Indisponibilità del contatto e interruzione della relazione limitano l’accesso concreto.",
+   "line": 1241
+  },
+  {
+   "id": "GDR-REL-04",
+   "domain": "relazione",
+   "name": "Performer",
+   "synonyms": [],
+   "function": "Prestazione davanti a un pubblico",
+   "description": "Esegue attività espressive o dimostrative pertinenti.",
+   "advantage": "Può ottenere attenzione e rendere fruibile una rappresentazione.",
+   "limits": "Richiede pubblico, mezzi e contesto appropriati. Non modifica automaticamente opinioni, ricordi o azioni degli spettatori.",
+   "synergies": "Può sostenere un Comunicatore o una presentazione persuasiva. Una distrazione produce conseguenze soltanto quando le procedure e la situazione le consentono.",
+   "line": 1243
+  },
+  {
+   "id": "GDR-REL-05",
+   "domain": "relazione",
+   "name": "Persuasore",
+   "synonyms": [],
+   "function": "Influenza attraverso argomenti",
+   "description": "Sostiene una richiesta mediante ragioni pertinenti all’interlocutore.",
+   "advantage": "Può favorire una risposta praticabile quando esistono motivazioni adeguate.",
+   "limits": "Comprensione, interessi, prove e possibilità concrete delimitano l’esito. La funzione non concede controllo generale sul comportamento.",
+   "synergies": "Comunicatore e Lettore sociale possono rendere pertinente la proposta. Prove contrarie o interessi incompatibili possono limitarla secondo la procedura applicabile.",
+   "line": 1245
+  },
+  {
+   "id": "GDR-REL-06",
+   "domain": "relazione",
+   "name": "Negozziatore",
+   "synonyms": [],
+   "function": "Costruzione degli scambi",
+   "description": "Tratta condizioni, concessioni e contropartite.",
+   "advantage": "Può rendere conveniente un accordo fra soggetti con interessi differenti.",
+   "limits": "Dipende da risorse, disponibilità e mandato reali. Non crea beni, proprietà o facoltà di disporne.",
+   "synergies": "Un Connettore può consentire il contatto; un Verificatore può controllare le contropartite. L’indisponibilità di una risorsa promessa può rendere impraticabile l’accordo.",
+   "line": 1247
+  },
+  {
+   "id": "GDR-REL-07",
+   "domain": "relazione",
+   "name": "Mediatore",
+   "synonyms": [],
+   "function": "Composizione fra parti",
+   "description": "Cerca condizioni compatibili fra soggetti in contrasto.",
+   "advantage": "Può costruire una via praticabile quando esistono termini accettabili.",
+   "limits": "Richiede accesso alle parti e possibilità concrete di accordo. Non impone consenso e non elimina automaticamente il conflitto.",
+   "synergies": "Comunicatore e Negozziatore sostengono lo scambio. Inganni riconosciuti o nuove minacce possono modificare le premesse sulle quali si fonda la mediazione.",
+   "line": 1249
+  },
+  {
+   "id": "GDR-REL-08",
+   "domain": "relazione",
+   "name": "Ingannatore",
+   "synonyms": [],
+   "function": "Produzione di rappresentazioni false",
+   "description": "Presenta affermazioni, identità o apparenze ingannevoli mediante mezzi adeguati.",
+   "advantage": "Può influenzare decisioni fondate su informazioni incomplete o falsificate.",
+   "limits": "Dipende da credibilità, coerenza e mezzi disponibili. Contraddizioni, riconoscimenti e riscontri possono comprometterlo.",
+   "synergies": "Un Connettore può offrire un’occasione d’accesso. Un Verificatore lo contrasta quando possiede un controllo capace di distinguere la falsificazione.",
+   "line": 1251
+  },
+  {
+   "id": "GDR-REL-09",
+   "domain": "relazione",
+   "name": "Intimidatore",
+   "synonyms": [],
+   "function": "Pressione attraverso minacce",
+   "description": "Utilizza una minaccia credibile e concretamente esercitabile.",
+   "advantage": "Può rendere rilevanti le conseguenze di un rifiuto.",
+   "limits": "La minaccia deve essere compresa e pertinente. La funzione non applica automaticamente Paura né determina qualunque risposta desiderata.",
+   "synergies": "Un Comunicatore rende comprensibile la richiesta. Risolutezza e alternative praticabili possono limitarne l’efficacia; un Mediatore può costruire un’altra via d’uscita.",
+   "line": 1253
+  },
+  {
+   "id": "GDR-REL-10",
+   "domain": "relazione",
+   "name": "Comandante",
+   "synonyms": [],
+   "function": "Coordinamento mediante ordini",
+   "description": "Dirige attività attraverso autorità, rapporti o accettazione effettivi.",
+   "advantage": "Può organizzare azioni di soggetti realmente disponibili.",
+   "limits": "Non genera subordinati, risorse, AP o obbedienza automatica. Gli ordini rispettano le capacità e le procedure dei destinatari.",
+   "synergies": "Comunicatore e Logista possono rendere eseguibili gli ordini. Mancanza di comprensione, disponibilità o rapporto di comando può impedirne l’attuazione.",
+   "line": 1255
+  },
+  {
+   "id": "GDR-REL-11",
+   "domain": "relazione",
+   "name": "Risoluto",
+   "synonyms": [],
+   "function": "Tenuta sotto pressione relazionale",
+   "description": "Mantiene funzionalità rispetto alle pressioni coperte dai propri metodi.",
+   "advantage": "Può sostenere decisioni e cooperazione in situazioni difficili.",
+   "limits": "La tenuta ha un ambito concreto. Non concede immunità universale all’influenza e non obbliga a rifiutare ogni proposta.",
+   "synergies": "Può preservare una funzione durante un confronto. Pressioni non coperte restano applicabili; una proposta compatibile può essere accettata senza contraddire il ruolo.",
+   "line": 1257
+  },
+  {
+   "id": "GDR-REL-12",
+   "domain": "relazione",
+   "name": "Sostenitore sociale",
+   "synonyms": [],
+   "function": "Sostegno della cooperazione",
+   "description": "Favorisce collaborazione mediante ascolto, comunicazione o assistenza relazionale.",
+   "advantage": "Può aiutare i partecipanti a mantenere un’attività comune.",
+   "limits": "Richiede interlocuzione e condizioni praticabili. Il sostegno morale non produce automaticamente bonus meccanici.",
+   "synergies": "Sostiene Mediatore e Comandante quando facilita una cooperazione reale. Assume anche funzione Buffer soltanto in presenza di un beneficio meccanico esplicito.",
+   "line": 1259
+  },
+  {
+   "id": "GDR-TEC-01",
+   "domain": "tecnica",
+   "name": "Diagnosta",
+   "synonyms": [],
+   "function": "Individuazione dello stato e delle cause",
+   "description": "Esamina sistemi o organismi con metodi pertinenti.",
+   "advantage": "Può orientare un intervento verso il problema effettivamente riconosciuto.",
+   "limits": "Dipende da accesso, dati e capacità discriminante del metodo. Individuare una causa non concede automaticamente la capacità di trattarla.",
+   "synergies": "Sostiene Riparatore, Curatore e Disinnescatore. Cause nascoste o informazioni insufficienti possono lasciare la diagnosi incompleta.",
+   "line": 1265
+  },
+  {
+   "id": "GDR-TEC-02",
+   "domain": "tecnica",
+   "name": "Progettista",
+   "synonyms": [],
+   "function": "Definizione di una soluzione",
+   "description": "Elabora un progetto entro requisiti e vincoli concreti.",
+   "advantage": "Può rendere espliciti componenti, dipendenze e condizioni di realizzazione.",
+   "limits": "Richiede dati e soluzioni autorizzate. Un progetto non è un prodotto disponibile; condizioni operative differenti possono renderlo inadeguato.",
+   "synergies": "Fabbricatore e Integratore possono realizzarlo se possiedono mezzi e capacità pertinenti. Componenti indisponibili limitano la soluzione concretamente attuabile.",
+   "line": 1267
+  },
+  {
+   "id": "GDR-TEC-03",
+   "domain": "tecnica",
+   "name": "Fabbricatore",
+   "synonyms": [
+    "Artigiano"
+   ],
+   "function": "Produzione",
+   "description": "Realizza prodotti mediante processi e ricette consentiti.",
+   "advantage": "Può trasformare materiali disponibili in dotazioni utilizzabili.",
+   "limits": "Richiede materiali, strumenti, postazioni e tempo. Il sapere non produce immediatamente un oggetto; interruzioni ed errori seguono la procedura pertinente.",
+   "synergies": "Un Logista sostiene l’approvvigionamento. Un Sabotatore può ostacolare la produzione colpendo una dipendenza effettivamente necessaria.",
+   "line": 1269
+  },
+  {
+   "id": "GDR-TEC-04",
+   "domain": "tecnica",
+   "name": "Integratore",
+   "synonyms": [
+    "Assemblatore"
+   ],
+   "function": "Composizione dei sistemi",
+   "description": "Combina o configura componenti compatibili.",
+   "advantage": "Può rendere utilizzabili insieme elementi che richiedono interfacce o configurazioni appropriate.",
+   "limits": "Compatibilità, alimentazione e requisiti d’uso delimitano il risultato. Assemblare non consente di sommare effetti incompatibili.",
+   "synergies": "Progettista e Diagnosta possono orientare l’integrazione. Un guasto o sabotaggio su un collegamento essenziale può sospendere la funzione dipendente.",
+   "line": 1271
+  },
+  {
+   "id": "GDR-TEC-05",
+   "domain": "tecnica",
+   "name": "Riparatore",
+   "synonyms": [],
+   "function": "Ripristino della funzionalità",
+   "description": "Recupera IP o funzioni riparabili secondo la procedura applicabile.",
+   "advantage": "Può restituire disponibilità a una dotazione danneggiata.",
+   "limits": "Richiede parti, strumenti, tempo e costi. Non ricrea automaticamente componenti mancanti, munizioni, cariche o consumabili.",
+   "synergies": "Un Diagnosta può individuare il guasto; un Logista fornisce ricambi disponibili. Danni ripetuti possono superare la capacità concreta di ripristino.",
+   "line": 1273
+  },
+  {
+   "id": "GDR-TEC-06",
+   "domain": "tecnica",
+   "name": "Manutentore",
+   "synonyms": [
+    "Calibratore"
+   ],
+   "function": "Conservazione e regolazione",
+   "description": "Esegue manutenzioni o regolazioni consentite.",
+   "advantage": "Può mantenere o riportare un sistema nelle condizioni previste dal suo profilo.",
+   "limits": "Non concede miglioramenti permanenti, bonus o immunità ai guasti impliciti. Non sostituisce una riparazione necessaria.",
+   "synergies": "Sostiene un Operatore quando conserva condizioni richieste all’impiego. Usura o alterazioni non trattabili richiedono interventi differenti.",
+   "line": 1275
+  },
+  {
+   "id": "GDR-TEC-07",
+   "domain": "tecnica",
+   "name": "Curatore",
+   "synonyms": [
+    "Operatore sanitario"
+   ],
+   "function": "Trattamento",
+   "description": "Stabilizza o tratta organismi mediante procedure appropriate.",
+   "advantage": "Può affrontare problemi sanitari coperti dalla propria competenza e dotazione.",
+   "limits": "Richiede problema trattabile, mezzi e tempi adeguati. Conoscere una patologia non concede ogni terapia; preparare un prodotto non equivale a somministrarlo.",
+   "synergies": "Diagnosta e Logista possono sostenere il trattamento. Le funzioni Healer e Cleanser si attribuiscono soltanto per recuperi e rimozioni realmente prodotti.",
+   "line": 1277
+  },
+  {
+   "id": "GDR-TEC-08",
+   "domain": "tecnica",
+   "name": "Smontatore",
+   "synonyms": [
+    "Recuperatore"
+   ],
+   "function": "Recupero dei componenti",
+   "description": "Separa e recupera materiali o parti mediante procedure pertinenti.",
+   "advantage": "Può rendere disponibili componenti utilizzabili in altri impieghi.",
+   "limits": "Lo smontaggio può sacrificare la funzione originaria. Perdite, contaminazioni e compatibilità delimitano il materiale recuperabile.",
+   "synergies": "Un Disinnescatore può rendere praticabile un recupero pericoloso. Fabbricatore e Integratore utilizzano soltanto le parti effettivamente recuperate e compatibili.",
+   "line": 1279
+  },
+  {
+   "id": "GDR-TEC-09",
+   "domain": "tecnica",
+   "name": "Operatore",
+   "synonyms": [],
+   "function": "Impiego dei sistemi",
+   "description": "Usa o conduce sistemi attraverso comandi e requisiti autorizzati.",
+   "advantage": "Può ottenere le prestazioni disponibili nella configurazione corrente.",
+   "limits": "Dipende da stato, alimentazione, accesso e Gate. L’uso non concede progettazione, riparazione o superamento delle protezioni.",
+   "synergies": "Manutentore e Riparatore sostengono la disponibilità. Controller o Sabotatore lo limitano se incidono sui comandi o sulle funzioni necessari.",
+   "line": 1281
+  },
+  {
+   "id": "GDR-TEC-10",
+   "domain": "tecnica",
+   "name": "Specialista d’accesso",
+   "synonyms": [],
+   "function": "Superamento delle barriere",
+   "description": "Supera barriere fisiche, digitali o tecniche con metodi appropriati.",
+   "advantage": "Può consentire accessi prima indisponibili.",
+   "limits": "Il metodo ha un ambito preciso e può essere rilevabile. Una capacità sulle serrature non concede accesso universale a software o protezioni magiche.",
+   "synergies": "Un Diagnosta può identificare caratteristiche pertinenti della barriera. Modifiche o protezioni estranee al metodo possono impedirne l’impiego.",
+   "line": 1283
+  },
+  {
+   "id": "GDR-TEC-11",
+   "domain": "tecnica",
+   "name": "Sabotatore",
+   "synonyms": [],
+   "function": "Alterazione delle funzioni",
+   "description": "Danneggia o disabilita funzioni specifiche di un sistema.",
+   "advantage": "Può interrompere un’attività colpendone una dipendenza concreta.",
+   "limits": "Richiede accesso, vulnerabilità e tempo utili. Un guasto locale non disabilita automaticamente l’intero sistema o i metodi indipendenti.",
+   "synergies": "Può sostenere un’interdizione logistica. Diagnosta e Riparatore lo contrastano quando possono riconoscere e trattare il danno prodotto.",
+   "line": 1285
+  },
+  {
+   "id": "GDR-TEC-12",
+   "domain": "tecnica",
+   "name": "Disinnescatore",
+   "synonyms": [
+    "Neutralizzatore"
+   ],
+   "function": "Messa in sicurezza",
+   "description": "Arresta o rende innocuo un pericolo mediante una procedura pertinente.",
+   "advantage": "Può consentire accesso o intervento in presenza di una minaccia trattabile.",
+   "limits": "Richiede riconoscimento sufficiente, raggiungibilità e finestra valida. Non implica rilevazione, recupero o distruzione automatica del dispositivo.",
+   "synergies": "Rilevatore e Diagnosta possono fornire elementi necessari. Un comando remoto o una componente inaccessibile può impedire la neutralizzazione prevista.",
+   "line": 1287
+  },
+  {
+   "id": "GDR-SPE-01",
+   "domain": "spedizione",
+   "name": "Navigatore",
+   "synonyms": [],
+   "function": "Orientamento e scelta del percorso",
+   "description": "Utilizza riferimenti e dati pertinenti per costruire un itinerario.",
+   "advantage": "Può consentire decisioni di percorso fondate sulle informazioni disponibili.",
+   "limits": "Mappe, riferimenti e condizioni delimitano l’affidabilità. Individuare un itinerario non lo rende percorribile e non concede capacità di pilotaggio.",
+   "synergies": "Scout e Apripista possono verificarne o consentirne il passaggio. Dati errati e interdizioni effettive possono rendere impraticabile una tratta.",
+   "line": 1293
+  },
+  {
+   "id": "GDR-SPE-02",
+   "domain": "spedizione",
+   "name": "Esploratore",
+   "synonyms": [
+    "Scout"
+   ],
+   "function": "Ricognizione del percorso",
+   "description": "Osserva accessi, ostacoli e minacce lungo l’itinerario.",
+   "advantage": "Può fornire informazioni prima dell’arrivo degli altri partecipanti.",
+   "limits": "Dipende da copertura, tempo e possibilità di comunicare. L’esplorazione può esporre il soggetto; individuare un pericolo non equivale a comprenderlo o neutralizzarlo.",
+   "synergies": "Sostiene Navigatore e Allestitore di campo. Occultamenti pertinenti o informazioni divenute obsolete possono limitarne l’utilità.",
+   "line": 1295
+  },
+  {
+   "id": "GDR-SPE-03",
+   "domain": "spedizione",
+   "name": "Tracciatore",
+   "synonyms": [
+    "Tracker"
+   ],
+   "function": "Lettura delle tracce",
+   "description": "Ricostruisce passaggi o direzioni attraverso tracce pertinenti.",
+   "advantage": "Può orientare una ricerca quando restano elementi riconoscibili.",
+   "limits": "Dipende da conservazione, distinguibilità e continuità delle tracce. Non garantisce la posizione attuale del soggetto cercato.",
+   "synergies": "Un Analista può confrontare interpretazioni. Alterazioni praticabili del Controinvestigatore e sovrapposizioni indistinguibili possono rendere incerta la ricostruzione.",
+   "line": 1297
+  },
+  {
+   "id": "GDR-SPE-04",
+   "domain": "spedizione",
+   "name": "Apripista",
+   "synonyms": [
+    "Pioniere"
+   ],
+   "function": "Preparazione del passaggio",
+   "description": "Rende praticabile un accesso mediante metodi reali.",
+   "advantage": "Può consentire il transito attraverso un ostacolo trattabile.",
+   "limits": "Dimensioni, massa, mezzi, durata e tempo delimitano il passaggio. La capacità di attraversare personalmente non implica il transito dell’intero gruppo.",
+   "synergies": "Navigatore e Scout individuano accessi pertinenti. Un Grid Controller o un Interdittore logistico può contrastarlo mantenendo un ostacolo non superabile dal metodo disponibile.",
+   "line": 1299
+  },
+  {
+   "id": "GDR-SPE-05",
+   "domain": "spedizione",
+   "name": "Conduttore",
+   "synonyms": [
+    "Pilota"
+   ],
+   "function": "Conduzione dei mezzi",
+   "description": "Controlla un mezzo secondo comandi e requisiti applicabili.",
+   "advantage": "Può rendere utilizzabili le prestazioni di movimento del mezzo disponibile.",
+   "limits": "Dipende da stato, alimentazione e percorso compatibile. Non concede automaticamente orientamento, riparazione o protezione degli occupanti.",
+   "synergies": "Navigatore, Riparatore e Logista sostengono aspetti differenti del viaggio. Un Sabotatore lo limita quando compromette una funzione necessaria del mezzo.",
+   "line": 1301
+  },
+  {
+   "id": "GDR-SPE-06",
+   "domain": "spedizione",
+   "name": "Trasportatore",
+   "synonyms": [
+    "Carrier"
+   ],
+   "function": "Movimento di persone o beni",
+   "description": "Trasferisce carichi mediante capacità o mezzi effettivi.",
+   "advantage": "Può consentire spostamenti altrimenti impraticabili per il carico coinvolto.",
+   "limits": "Si rispettano massa, volume, posti, percorso e costi. Il trasporto può impegnare mani o altre capacità e non garantisce sicurezza.",
+   "synergies": "Apripista e Pilota possono consentire il percorso. Interdizioni su tragitto o mezzo limitano il trasferimento concreto.",
+   "line": 1303
+  },
+  {
+   "id": "GDR-SPE-07",
+   "domain": "spedizione",
+   "name": "Logista",
+   "synonyms": [
+    "Quartermaster"
+   ],
+   "function": "Organizzazione delle risorse",
+   "description": "Distribuisce scorte, carichi e impieghi disponibili.",
+   "advantage": "Può rendere coerenti approvvigionamento e fabbisogni della spedizione.",
+   "limits": "Richiede informazioni aggiornate e risorse reali. Non crea beni, capacità di trasporto o riduzioni dei costi.",
+   "synergies": "Sostiene molte funzioni tramite assegnazioni praticabili. Scorte alternative aiutano contro un’interdizione soltanto quando sono accessibili e adeguate al fabbisogno.",
+   "line": 1305
+  },
+  {
+   "id": "GDR-SPE-08",
+   "domain": "spedizione",
+   "name": "Procacciatore",
+   "synonyms": [
+    "Forager"
+   ],
+   "function": "Acquisizione delle risorse",
+   "description": "Cerca e acquisisce risorse esistenti mediante metodi pertinenti.",
+   "advantage": "Può integrare le disponibilità durante una spedizione.",
+   "limits": "Accesso, tempo, quantità, qualità e conservazione delimitano il risultato. Una risorsa trovata non è automaticamente sicura o utilizzabile.",
+   "synergies": "Diagnosta e altri metodi appropriati possono verificarla o trattarla; Logista e Trasportatore ne organizzano l’impiego.",
+   "line": 1307
+  },
+  {
+   "id": "GDR-SPE-09",
+   "domain": "spedizione",
+   "name": "Allestitore di campo",
+   "synonyms": [],
+   "function": "Preparazione degli spazi",
+   "description": "Predispone ripari, postazioni o spazi di sosta con mezzi disponibili.",
+   "advantage": "Può consentire attività che richiedono una sistemazione appropriata.",
+   "limits": "Richiede luogo, materiali, tempo e capienza. L’allestimento non garantisce sicurezza, sonno o recupero delle risorse.",
+   "synergies": "Scout e Logista possono sostenere scelta e dotazione del luogo. Sorveglianza e protezioni incidono soltanto per la copertura realmente fornita.",
+   "line": 1309
+  },
+  {
+   "id": "GDR-SPE-10",
+   "domain": "spedizione",
+   "name": "Resistente ambientale",
+   "synonyms": [],
+   "function": "Tenuta alle esposizioni",
+   "description": "Sostiene condizioni ambientali o privazioni coperte dai propri metodi.",
+   "advantage": "Può conservare operatività nelle esposizioni trattabili.",
+   "limits": "Copertura, durata e consumi delimitano la tenuta. Non identifica o purifica automaticamente sostanze e non sostituisce universalmente aria, acqua, cibo o riposo.",
+   "synergies": "Scorte e ripari possono prolungare una tenuta concreta. Minacce non coperte restano applicabili; la resistenza personale non protegge automaticamente gli altri.",
+   "line": 1311
+  },
+  {
+   "id": "GDR-SPE-11",
+   "domain": "spedizione",
+   "name": "Soccorritore",
+   "synonyms": [
+    "Rescuer"
+   ],
+   "function": "Estrazione dal pericolo",
+   "description": "Raggiunge, libera o trasferisce soggetti in difficoltà.",
+   "advantage": "Può consentire l’uscita da una posizione pericolosa.",
+   "limits": "Dipende da accesso, spazio, massa e mezzi. L’estrazione non stabilizza né cura automaticamente il soccorso.",
+   "synergies": "Apripista, Trasportatore, Curatore e Guardian sostengono fasi differenti. Un pericolo persistente o un percorso interdetto può impedire il trasferimento.",
+   "line": 1313
+  },
+  {
+   "id": "GDR-SPE-12",
+   "domain": "spedizione",
+   "name": "Interdittore logistico",
+   "synonyms": [],
+   "function": "Limitazione degli accessi e dei rifornimenti",
+   "description": "Ostacola percorsi, risorse o infrastrutture specifici.",
+   "advantage": "Può rendere indisponibile una dipendenza necessaria all’attività avversaria.",
+   "limits": "Richiede accesso e un intervento efficace nel tempo utile. Il blocco di una fonte non elimina automaticamente alternative e riserve.",
+   "synergies": "Un Sabotatore può colpire una componente necessaria. Logista, Apripista e Riparatore possono limitarne gli effetti attraverso alternative realmente praticabili.",
+   "line": 1315
+  }
+ ],
+ "composite_profiles": [
+  {
+   "name": "DPS fisico, magico, ranged, melee, tattico",
+   "mapping": "DPS con qualificatori di metodo, portata o impiego.",
+   "registration": "Il qualificatore non aggiunge una funzione. “Tattico” non concede automaticamente capacità investigative o benefici agli alleati.",
+   "line": 1325
+  },
+  {
+   "name": "DPS Burst",
+   "mapping": "Nuker, come profilo offensivo concentrato.",
+   "registration": "Non si registrano DPS e Nuker come due funzioni per il medesimo impiego offensivo.",
+   "line": 1327
+  },
+  {
+   "name": "Tank fisico / Tank magico",
+   "mapping": "Tank con qualificazione delle difese e delle minacce coperte.",
+   "registration": "Il metodo difensivo non crea una seconda definizione; la protezione altrui richiede una funzione Guardian effettiva.",
+   "line": 1329
+  },
+  {
+   "name": "Buffer tattico / Buffer morale",
+   "mapping": "Buffer quando esiste un beneficio meccanico esplicito.",
+   "registration": "Coordinamento o incoraggiamento privi di quel beneficio vengono descritti attraverso le funzioni relazionali pertinenti.",
+   "line": 1331
+  },
+  {
+   "name": "Supporto magico",
+   "mapping": "Una o due funzioni effettive, come Healer, Cleanser, Buffer, Guardian o Resource Support, con metodo magico.",
+   "registration": "La natura magica non concede l’intero insieme delle funzioni di sostegno.",
+   "line": 1333
+  },
+  {
+   "name": "Bruiser",
+   "mapping": "DPS + Tank, quando entrambe le funzioni sono effettivamente sostenute.",
+   "registration": "Occupa due posizioni. Ulteriori capacità restano nei record dettagliati e richiedono una nuova selezione se devono entrare nel profilo sintetico.",
+   "line": 1335
+  },
+  {
+   "name": "Striker / Skirmisher",
+   "mapping": "Funzione offensiva con qualificatori di mobilità e impiego.",
+   "registration": "Il nome non concede movimento aggiuntivo, disimpegno o attacchi gratuiti.",
+   "line": 1337
+  },
+  {
+   "name": "Assassin",
+   "mapping": "Offensiva selettiva, eventualmente sostenuta da un metodo discreto.",
+   "registration": "Un’ulteriore funzione d’accesso o inganno si registra soltanto se è realmente disponibile e distinta dall’offensiva.",
+   "line": 1339
+  },
+  {
+   "name": "Summoner",
+   "mapping": "Metodo basato su presenze evocate o controllate.",
+   "registration": "Le definizioni dipendono dalle funzioni realmente fornite dalle presenze. Controllo, autonomia e contributi seguono le regole applicabili; il nome non concede capacità aggiuntive.",
+   "line": 1341
+  },
+  {
+   "name": "Trapper",
+   "mapping": "Metodo basato su dispositivi preparati.",
+   "registration": "Danno, controllo dello spazio, penalità o altri risultati determinano le funzioni. Preparazione, posa e innesco seguono i rispettivi record.",
+   "line": 1343
+  },
+  {
+   "name": "Ritualista",
+   "mapping": "Metodo di preparazione o impiego rituale.",
+   "registration": "Si indicano gli effetti e le funzioni autorizzati. La qualifica non concede rituali, conoscenze o tempi d’esecuzione impliciti.",
+   "line": 1345
+  },
+  {
+   "name": "Demolitore",
+   "mapping": "Apripista o Sabotatore secondo lo scopo e il metodo effettivi; DPS quando produce un’offensiva autorizzata.",
+   "registration": "La demolizione mediante forza non concede competenza tecnica sugli esplosivi. Si selezionano al massimo due funzioni rappresentative.",
+   "line": 1347
+  },
+  {
+   "name": "Infiltrato / Impostore / Sottocopertura",
+   "mapping": "Accesso discreto e, quando pertinente, Ingannatore o Specialista d’accesso.",
+   "registration": "Falsa identità, superamento delle barriere e discrezione richiedono mezzi propri. Il nome non assegna automaticamente tutte queste capacità.",
+   "line": 1349
+  },
+  {
+   "name": "Faccia / Face",
+   "mapping": "Profilo relazionale composto da funzioni effettive.",
+   "registration": "Si dichiarano una o due funzioni rappresentative, come Persuasore e Negozziatore. Il nome non nasconde ulteriori definizioni.",
+   "line": 1351
+  },
+  {
+   "name": "Diplomatico / Rappresentante",
+   "mapping": "Funzioni relazionali con eventuale mandato effettivo.",
+   "registration": "Il mandato delimita ciò che il soggetto può proporre o impegnare; non concede autorità universale.",
+   "line": 1353
+  },
+  {
+   "name": "Oratore / Intrattenitore",
+   "mapping": "Comunicatore o Performer secondo la funzione; entrambe soltanto quando rappresentano contributi distinti.",
+   "registration": "L’attività espressiva non applica automaticamente persuasione, intimidazione o benefici meccanici.",
+   "line": 1355
+  },
+  {
+   "name": "Medico legale / Forense",
+   "mapping": "Diagnosta, Analista o Repertatore con specializzazione pertinente.",
+   "registration": "Si selezionano le funzioni realmente disponibili. La specializzazione non assegna tutte le capacità investigative o terapeutiche.",
+   "line": 1357
+  },
+  {
+   "name": "Medico / Tecnico sanitario",
+   "mapping": "Curatore con metodi e dotazioni pertinenti.",
+   "registration": "Recupero della salute e rimozione delle afflizioni sono descritti anche mediante Healer e Cleanser quando applicabili; il medesimo effetto non viene duplicato.",
+   "line": 1359
+  },
+  {
+   "name": "Sensitivo / Divinatore",
+   "mapping": "Rilevatore o altra funzione informativa effettiva, con metodo anomalo o magico.",
+   "registration": "Canale, informazioni ottenibili e limiti devono essere espliciti. La qualifica non implica onniscienza.",
+   "line": 1361
+  },
+  {
+   "name": "Cacciatore d’Anomalie",
+   "mapping": "Funzioni effettive di rilevazione, analisi o diagnosi applicate alle anomalie.",
+   "registration": "Si selezionano al massimo due funzioni. Il settore d’impiego non concede automaticamente difese magiche o capacità di neutralizzazione.",
+   "line": 1363
+  },
+  {
+   "name": "Sorvegliante / Sentinella / Watch",
+   "mapping": "Scout con qualificatori di area, durata e modalità di osservazione.",
+   "registration": "La sorveglianza non concede automaticamente iniziativa, intercettazione o protezione degli altri.",
+   "line": 1365
+  },
+  {
+   "name": "Investigatore / Detective",
+   "mapping": "Profilo composto da funzioni investigative effettive.",
+   "registration": "La descrizione sintetica dichiara una o due funzioni; l’ampiezza delle altre competenze resta nei record dettagliati.",
+   "line": 1367
+  },
+  {
+   "name": "Guida / Expedition Leader / Ranger / Survivalist",
+   "mapping": "Profilo di spedizione composto da funzioni effettive.",
+   "registration": "Navigazione, ricognizione, tracciamento, approvvigionamento e allestimento non vengono acquisiti insieme attraverso il nome.",
+   "line": 1369
+  },
+  {
+   "name": "Sopravvissuto / Survivor",
+   "mapping": "Resistente ambientale per le esposizioni effettivamente coperte.",
+   "registration": "La tenuta personale non implica tutte le funzioni di un profilo generale di spedizione.",
+   "line": 1371
+  },
+  {
+   "name": "Supporto logistico",
+   "mapping": "Logista, Trasportatore, Procacciatore, Allestitore di campo o sostegno delle risorse secondo il contributo reale.",
+   "registration": "Si dichiarano una o due funzioni. Organizzazione, trasporto e disponibilità materiale restano contributi distinguibili.",
+   "line": 1373
+  }
+ ]
+}

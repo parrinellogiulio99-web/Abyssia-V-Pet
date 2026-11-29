@@ -1,0 +1,337 @@
+{
+ "_meta": {
+  "source": "LB1 3D6_ABYSSIS_Sezione_03_Capitolo_VII.txt",
+  "parser": "parse_ch7.py",
+  "paragraph": "VII.1.2-VII.1.4, VII.1.3, VII.6.2, VII.14",
+  "count": 7,
+  "declared": {
+   "schools": 7,
+   "lanci": 8,
+   "alien_pairs": 10
+  },
+  "formulas": {
+   "cap_I_VII": "floor((P1+P2)/2)",
+   "cap_VIII": "min(18, floor((P1+P2+P3)/3)+2)"
+  },
+  "notes": "mothers = madri del catalogo che elencano la Scuola (condivise incluse)."
+ },
+ "schools": [
+  {
+   "id": "SCU-01",
+   "name": "Bianca",
+   "method": "rituale, con gli istantanei nominati nel catalogo",
+   "support": "libro consultabile durante i rituali",
+   "first_access_note": "Il primo dominio identifica il percorso; gli altri pool Bianca restano apprendibili.",
+   "p1": "FAT",
+   "p2": "INT",
+   "p3": "EGO",
+   "support_mode": "Libro rituale OGG-021 consultabile per i rituali; voce e gesto per le emissioni istantanee autorizzate.",
+   "mothers": [
+    "INC-BIA-MAN",
+    "INC-BIA-LUC",
+    "INC-UNI-DAR",
+    "INC-BIA-CUR",
+    "INC-BIA-AVV",
+    "INC-BIA-POT",
+    "INC-BIA-ILL",
+    "INC-BIA-DIV",
+    "INC-BIA-ECO",
+    "INC-BIA-EVO",
+    "INC-BIA-PUR",
+    "INC-BIA-DIS",
+    "INC-BIA-RES",
+    "INC-BIA-DEC"
+   ]
+  },
+  {
+   "id": "SCU-02",
+   "name": "Nera",
+   "method": "rituale, con gli istantanei nominati nel catalogo",
+   "support": "libro delle ombre consultabile durante i rituali",
+   "first_access_note": "Il primo dominio identifica il percorso; gli altri pool Nera restano apprendibili.",
+   "p1": "EGO",
+   "p2": "FAT",
+   "p3": "INT",
+   "support_mode": "Libro rituale OGG-021 consultabile per i rituali; voce e gesto per le emissioni istantanee autorizzate.",
+   "mothers": [
+    "INC-NER-VEL",
+    "INC-UNI-DAR",
+    "INC-NER-EMO",
+    "INC-NER-DEB",
+    "INC-NER-SAN",
+    "INC-NER-COM",
+    "INC-NER-SON",
+    "INC-NER-MEM",
+    "INC-NER-DIV",
+    "INC-NER-EVO",
+    "INC-NER-OSS",
+    "INC-NER-LEG",
+    "INC-NER-COR"
+   ]
+  },
+  {
+   "id": "SCU-03",
+   "name": "Elementare",
+   "method": "innato, con rituali espressamente nominati",
+   "support": "memoria e catalizzatore nominativo",
+   "first_access_note": "Scegliere una primaria fra Acqua, Terra, Fuoco e Aria. Sottoelementi e rapporti sono in VII.5.",
+   "p1": "INT",
+   "p2": "FAT",
+   "p3": "VIT",
+   "support_mode": "Affinità posseduta, voce, gesto e FOC-MAG-01 oppure FOC-MAG-02. Materia e componenti dipendono dalla scheda.",
+   "mothers": [
+    "INC-UNI-DAR",
+    "INC-ELE-MAT",
+    "INC-ELE-FLU",
+    "INC-ELE-BAR",
+    "INC-ELE-TER",
+    "INC-ELE-RIS",
+    "INC-ELE-EVO"
+   ]
+  },
+  {
+   "id": "SCU-04",
+   "name": "Occulto Innato",
+   "method": "innato, soltanto gli istantanei condivisi ammessi",
+   "support": "memoria, FOC-MAG-01 funzionante, voce e una mano libera",
+   "first_access_note": "Al primo accesso scegliere Luce, Oscurità oppure Magico standard. Il tipo resta fisso per i pool che lo richiedono. Non concede affinità, sottoelementi o tratti difensivi.",
+   "p1": "CAR",
+   "p2": "EGO",
+   "p3": "FAT",
+   "support_mode": "Memoria del metodo, voce, gesto e FOC-MAG-01.",
+   "mothers": [
+    "INC-BIA-MAN",
+    "INC-BIA-LUC",
+    "INC-NER-VEL",
+    "INC-UNI-DAR",
+    "INC-NER-EMO"
+   ]
+  },
+  {
+   "id": "SCU-05",
+   "name": "Tecnologia Aliena",
+   "method": "protocolli eseguiti attraverso la propria coppia",
+   "support": "memoria del protocollo, INN installato e CAT nominativi",
+   "first_access_note": "Il primo accesso concede una coppia COP scelta nel catalogo VII.6.",
+   "p1": "COG",
+   "p2": "FAT",
+   "p3": "INT",
+   "support_mode": "Propria coppia innesto/catalizzatore, voce e catalizzatore impugnato, salvo eccezioni espresse.",
+   "mothers": [
+    "INC-ALI-SON",
+    "INC-ALI-IMP",
+    "INC-ALI-SCH",
+    "INC-ALI-LEN",
+    "INC-ALI-RIP",
+    "INC-ALI-SON2",
+    "INC-ALI-TRC"
+   ]
+  },
+  {
+   "id": "SCU-06",
+   "name": "Animalista",
+   "method": "innato, con legami e trasmutazioni rituali nominati",
+   "support": "memoria, FOC-MAG-01 e voce; componenti dei rituali",
+   "first_access_note": "Scegliere il primo dominio fra Legame, Comunicazione, Sensi, Trasmutazione e Convalescenza; non impedisce gli altri pool Animalisti.",
+   "p1": "FAT",
+   "p2": "CAR",
+   "p3": "VIT",
+   "support_mode": "Memoria del metodo, voce e FOC-MAG-01; componenti indicati dal rituale.",
+   "mothers": [
+    "INC-ANI-PAT",
+    "INC-ANI-VOX",
+    "INC-ANI-SEN",
+    "INC-ANI-PEL",
+    "INC-ANI-BRA",
+    "INC-ANI-ART",
+    "INC-ANI-CUR"
+   ]
+  },
+  {
+   "id": "SCU-07",
+   "name": "Alchimista",
+   "method": "preparazione rituale tecnica; impiego del prodotto separato",
+   "support": "ricettario e dotazione di laboratorio di VII.11",
+   "first_access_note": "Scegliere il primo dominio fra Ricostituenti, Lucidità, Termici, Antidoti, Veleni e Traccianti; non impedisce gli altri pool Alchimisti.",
+   "p1": "FAT",
+   "p2": "COG",
+   "p3": "COO",
+   "support_mode": "Ricettario e laboratorio; la preparazione segue VII.11.",
+   "mothers": [
+    "INC-ALC-CUR",
+    "INC-ALC-LUC",
+    "INC-ALC-TER",
+    "INC-ALC-ANT",
+    "INC-ALC-VEL",
+    "INC-ALC-TRC"
+   ]
+  }
+ ],
+ "lanci": [
+  {
+   "lancio": "I",
+   "lancio_n": 1,
+   "cap_min": 11,
+   "char_grade_min": "I",
+   "predecessor": "Accesso iniziale alla Scuola"
+  },
+  {
+   "lancio": "II",
+   "lancio_n": 2,
+   "cap_min": 12,
+   "char_grade_min": "V",
+   "predecessor": "Lancio I della stessa Scuola"
+  },
+  {
+   "lancio": "III",
+   "lancio_n": 3,
+   "cap_min": 13,
+   "char_grade_min": "IX",
+   "predecessor": "Lancio II della stessa Scuola"
+  },
+  {
+   "lancio": "IV",
+   "lancio_n": 4,
+   "cap_min": 14,
+   "char_grade_min": "XIII",
+   "predecessor": "Lancio III della stessa Scuola"
+  },
+  {
+   "lancio": "V",
+   "lancio_n": 5,
+   "cap_min": 15,
+   "char_grade_min": "XVII",
+   "predecessor": "Lancio IV della stessa Scuola"
+  },
+  {
+   "lancio": "VI",
+   "lancio_n": 6,
+   "cap_min": 16,
+   "char_grade_min": "XXI",
+   "predecessor": "Lancio V della stessa Scuola"
+  },
+  {
+   "lancio": "VII",
+   "lancio_n": 7,
+   "cap_min": 17,
+   "char_grade_min": "XXVI",
+   "predecessor": "Lancio VI della stessa Scuola"
+  },
+  {
+   "lancio": "VIII",
+   "lancio_n": 8,
+   "cap_min": 18,
+   "char_grade_min": "XXXI",
+   "predecessor": "Lancio VII della stessa Scuola"
+  }
+ ],
+ "alien_pairs": [
+  {
+   "id": "COP-ALI-01",
+   "name": "Standard",
+   "inn": "INN-ALI-01",
+   "cat": "CAT-ALI-01",
+   "property": "Nessuna proprietà aggiuntiva; coppia di riferimento."
+  },
+  {
+   "id": "COP-ALI-02",
+   "name": "Ottica",
+   "inn": "INN-ALI-02",
+   "cat": "CAT-ALI-02",
+   "property": "+1 m alla sola gittata di Sonda d’integrità."
+  },
+  {
+   "id": "COP-ALI-03",
+   "name": "Analitica",
+   "inn": "INN-ALI-03",
+   "cat": "CAT-ALI-03",
+   "property": "+1 m³ al volume di Sonda ambientale, una volta per uso."
+  },
+  {
+   "id": "COP-ALI-04",
+   "name": "Luminosa",
+   "inn": "INN-ALI-04",
+   "cat": "CAT-ALI-04",
+   "property": "+1 m al raggio di Faro d’interfaccia."
+  },
+  {
+   "id": "COP-ALI-05",
+   "name": "Compatta",
+   "inn": "INN-ALI-05",
+   "cat": "CAT-ALI-05",
+   "property": "CAT con massa ridotta secondo il profilo fisico di VIII; le altre proprietà sono invariate."
+  },
+  {
+   "id": "COP-ALI-06",
+   "name": "Sigillata",
+   "inn": "INN-ALI-06",
+   "cat": "CAT-ALI-06",
+   "property": "CAT resiste alla sola immersione ordinaria fino a 10 minuti; non a corrosione o urti."
+  },
+  {
+   "id": "COP-ALI-07",
+   "name": "Diagnostica",
+   "inn": "INN-ALI-07",
+   "cat": "CAT-ALI-07",
+   "property": "Stato IP della propria coppia leggibile senza azione separata al momento di dichiarare un protocollo."
+  },
+  {
+   "id": "COP-ALI-08",
+   "name": "Stabile",
+   "inn": "INN-ALI-08",
+   "cat": "CAT-ALI-08",
+   "property": "Il CAT non scivola per la sola pioggia ordinaria; Presa e disarmo mantengono le proprie procedure."
+  },
+  {
+   "id": "COP-ALI-09",
+   "name": "Modulare",
+   "inn": "INN-ALI-09",
+   "cat": "CAT-ALI-09",
+   "property": "Rimozione non combattiva del proprio CAT dall’innesto richiede 5 minuti anziché 10; nessuna riparazione."
+  },
+  {
+   "id": "COP-ALI-10",
+   "name": "Archivio",
+   "inn": "INN-ALI-10",
+   "cat": "CAT-ALI-10",
+   "property": "Contiene un backup del solo elenco dei protocolli conosciuti, senza G, H, copia di libro o cambio SPELL istantaneo."
+  }
+ ],
+ "catalogue_summary_VII_14": [
+  {
+   "group": "Linee condivise",
+   "mothers": 5,
+   "principal": 25
+  },
+  {
+   "group": "Bianca esclusiva",
+   "mothers": 11,
+   "principal": 55
+  },
+  {
+   "group": "Nera esclusiva",
+   "mothers": 10,
+   "principal": 50
+  },
+  {
+   "group": "Elementare esclusiva",
+   "mothers": 6,
+   "principal": 30
+  },
+  {
+   "group": "Tecnologia Aliena",
+   "mothers": 7,
+   "principal": 35
+  },
+  {
+   "group": "Animalista",
+   "mothers": 7,
+   "principal": 35
+  },
+  {
+   "group": "Alchimista",
+   "mothers": 6,
+   "principal": 30
+  }
+ ]
+}

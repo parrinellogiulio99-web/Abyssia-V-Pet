@@ -1,0 +1,1785 @@
+{
+ "_meta": {
+  "source": "LB1 III.3.1-III.3.7, III.4.1-III.4.4",
+  "count": 33,
+  "declared_count": 33,
+  "declared_total_pexp": 20000,
+  "notes": "cumulative = PExp spesi negli avanzamenti per raggiungere il Grado. Matrici: grant per Grado (solo quella riga). Riga I gia compresa nel pacchetto di creazione (non si riaccredita). U interpretate tramite la Sottoclasse (subclasses.json)."
+ },
+ "tiers": [
+  {
+   "name": "Principiante",
+   "from": 1,
+   "to": 11
+  },
+  {
+   "name": "Intermedio",
+   "from": 12,
+   "to": 22
+  },
+  {
+   "name": "Avanzato",
+   "from": 23,
+   "to": 33
+  }
+ ],
+ "bands": [
+  {
+   "grades": "II–V",
+   "from": 2,
+   "to": 5,
+   "cost_per_grade": 320,
+   "band_total": 1280
+  },
+  {
+   "grades": "VI–IX",
+   "from": 6,
+   "to": 9,
+   "cost_per_grade": 400,
+   "band_total": 1600
+  },
+  {
+   "grades": "X–XIII",
+   "from": 10,
+   "to": 13,
+   "cost_per_grade": 480,
+   "band_total": 1920
+  },
+  {
+   "grades": "XIV–XVII",
+   "from": 14,
+   "to": 17,
+   "cost_per_grade": 560,
+   "band_total": 2240
+  },
+  {
+   "grades": "XVIII–XXI",
+   "from": 18,
+   "to": 21,
+   "cost_per_grade": 640,
+   "band_total": 2560
+  },
+  {
+   "grades": "XXII–XXV",
+   "from": 22,
+   "to": 25,
+   "cost_per_grade": 720,
+   "band_total": 2880
+  },
+  {
+   "grades": "XXVI–XXIX",
+   "from": 26,
+   "to": 29,
+   "cost_per_grade": 880,
+   "band_total": 3520
+  },
+  {
+   "grades": "XXX–XXXIII",
+   "from": 30,
+   "to": 33,
+   "cost_per_grade": 1000,
+   "band_total": 4000
+  }
+ ],
+ "bands_total": 20000,
+ "grades": [
+  {
+   "grade": "I",
+   "n": 1,
+   "cost": 0,
+   "cumulative": 0,
+   "line": 2179
+  },
+  {
+   "grade": "II",
+   "n": 2,
+   "cost": 320,
+   "cumulative": 320,
+   "line": 2181
+  },
+  {
+   "grade": "III",
+   "n": 3,
+   "cost": 320,
+   "cumulative": 640,
+   "line": 2183
+  },
+  {
+   "grade": "IV",
+   "n": 4,
+   "cost": 320,
+   "cumulative": 960,
+   "line": 2185
+  },
+  {
+   "grade": "V",
+   "n": 5,
+   "cost": 320,
+   "cumulative": 1280,
+   "line": 2187
+  },
+  {
+   "grade": "VI",
+   "n": 6,
+   "cost": 400,
+   "cumulative": 1680,
+   "line": 2189
+  },
+  {
+   "grade": "VII",
+   "n": 7,
+   "cost": 400,
+   "cumulative": 2080,
+   "line": 2191
+  },
+  {
+   "grade": "VIII",
+   "n": 8,
+   "cost": 400,
+   "cumulative": 2480,
+   "line": 2193
+  },
+  {
+   "grade": "IX",
+   "n": 9,
+   "cost": 400,
+   "cumulative": 2880,
+   "line": 2195
+  },
+  {
+   "grade": "X",
+   "n": 10,
+   "cost": 480,
+   "cumulative": 3360,
+   "line": 2197
+  },
+  {
+   "grade": "XI",
+   "n": 11,
+   "cost": 480,
+   "cumulative": 3840,
+   "line": 2199
+  },
+  {
+   "grade": "XII",
+   "n": 12,
+   "cost": 480,
+   "cumulative": 4320,
+   "line": 2201
+  },
+  {
+   "grade": "XIII",
+   "n": 13,
+   "cost": 480,
+   "cumulative": 4800,
+   "line": 2203
+  },
+  {
+   "grade": "XIV",
+   "n": 14,
+   "cost": 560,
+   "cumulative": 5360,
+   "line": 2205
+  },
+  {
+   "grade": "XV",
+   "n": 15,
+   "cost": 560,
+   "cumulative": 5920,
+   "line": 2207
+  },
+  {
+   "grade": "XVI",
+   "n": 16,
+   "cost": 560,
+   "cumulative": 6480,
+   "line": 2209
+  },
+  {
+   "grade": "XVII",
+   "n": 17,
+   "cost": 560,
+   "cumulative": 7040,
+   "line": 2211
+  },
+  {
+   "grade": "XVIII",
+   "n": 18,
+   "cost": 640,
+   "cumulative": 7680,
+   "line": 2213
+  },
+  {
+   "grade": "XIX",
+   "n": 19,
+   "cost": 640,
+   "cumulative": 8320,
+   "line": 2215
+  },
+  {
+   "grade": "XX",
+   "n": 20,
+   "cost": 640,
+   "cumulative": 8960,
+   "line": 2217
+  },
+  {
+   "grade": "XXI",
+   "n": 21,
+   "cost": 640,
+   "cumulative": 9600,
+   "line": 2219
+  },
+  {
+   "grade": "XXII",
+   "n": 22,
+   "cost": 720,
+   "cumulative": 10320,
+   "line": 2221
+  },
+  {
+   "grade": "XXIII",
+   "n": 23,
+   "cost": 720,
+   "cumulative": 11040,
+   "line": 2223
+  },
+  {
+   "grade": "XXIV",
+   "n": 24,
+   "cost": 720,
+   "cumulative": 11760,
+   "line": 2225
+  },
+  {
+   "grade": "XXV",
+   "n": 25,
+   "cost": 720,
+   "cumulative": 12480,
+   "line": 2227
+  },
+  {
+   "grade": "XXVI",
+   "n": 26,
+   "cost": 880,
+   "cumulative": 13360,
+   "line": 2229
+  },
+  {
+   "grade": "XXVII",
+   "n": 27,
+   "cost": 880,
+   "cumulative": 14240,
+   "line": 2231
+  },
+  {
+   "grade": "XXVIII",
+   "n": 28,
+   "cost": 880,
+   "cumulative": 15120,
+   "line": 2233
+  },
+  {
+   "grade": "XXIX",
+   "n": 29,
+   "cost": 880,
+   "cumulative": 16000,
+   "line": 2235
+  },
+  {
+   "grade": "XXX",
+   "n": 30,
+   "cost": 1000,
+   "cumulative": 17000,
+   "line": 2237
+  },
+  {
+   "grade": "XXXI",
+   "n": 31,
+   "cost": 1000,
+   "cumulative": 18000,
+   "line": 2239
+  },
+  {
+   "grade": "XXXII",
+   "n": 32,
+   "cost": 1000,
+   "cumulative": 19000,
+   "line": 2241
+  },
+  {
+   "grade": "XXXIII",
+   "n": 33,
+   "cost": 1000,
+   "cumulative": 20000,
+   "line": 2243
+  }
+ ],
+ "legend": [
+  {
+   "symbol": "PExp",
+   "meaning": "Esperienza consumata per acquistare i Gradi"
+  },
+  {
+   "symbol": "P",
+   "meaning": "+1 a un Pilastro ammesso dalla fonte, entro i limiti biologici"
+  },
+  {
+   "symbol": "M",
+   "meaning": "+1 permanente a una Macro posseduta e sviluppabile, entro CAP e vincoli della fonte"
+  },
+  {
+   "symbol": "T",
+   "meaning": "Un acquisto di Talento, Sub-Talento o accesso specialistico autorizzato"
+  },
+  {
+   "symbol": "R",
+   "meaning": "Un Marker ordinario generico"
+  },
+  {
+   "symbol": "G",
+   "meaning": "Un Marker magico generico, salvo vincolo espresso"
+  },
+  {
+   "symbol": "S",
+   "meaning": "Una Maestria ordinaria su una SC già sbloccata"
+  },
+  {
+   "symbol": "H",
+   "meaning": "Una Maestria magica su una Sub-Qualità già sbloccata"
+  },
+  {
+   "symbol": "U",
+   "meaning": "Un’unità della Sottoclasse, tradotta nel beneficio della relativa casella"
+  },
+  {
+   "symbol": "CR",
+   "meaning": "Un’espansione critica su una destinazione già dotata della Maestria richiesta"
+  },
+  {
+   "symbol": "PF+1",
+   "meaning": "+1 diretto al Massimo PF"
+  },
+  {
+   "symbol": "PS+1",
+   "meaning": "+1 diretto al Massimo PS"
+  },
+  {
+   "symbol": "PM+1",
+   "meaning": "+1 diretto al Massimo PM"
+  },
+  {
+   "symbol": "AP+1",
+   "meaning": "+1 diretto al budget nominale AP"
+  },
+  {
+   "symbol": "Uso di Erudizione",
+   "meaning": "+1 alla capacità della riserva comune, assegnato a un ambito nominato"
+  },
+  {
+   "symbol": "P3+1",
+   "meaning": "+1 al terzo Pilastro della Scuola, indicato con C"
+  },
+  {
+   "symbol": "Sc",
+   "meaning": "Un’unità di sviluppo di una capacità della propria Scuola"
+  },
+  {
+   "symbol": "T-Ln",
+   "meaning": "Una T dedicata all’accesso del Lancio n"
+  },
+  {
+   "symbol": "G vincolato",
+   "meaning": "Un G spendibile esclusivamente per gli acquisti magici ammessi dal tracciato"
+  }
+ ],
+ "matrix_I_IV": [
+  {
+   "grade": "I",
+   "n": 1,
+   "I": {
+    "P": 2,
+    "T": 1,
+    "M": 6
+   },
+   "II": {
+    "P": 2,
+    "T": 1,
+    "M": 6
+   },
+   "III": {
+    "P": 2,
+    "T": 1,
+    "M": 6
+   },
+   "IV": {
+    "P": 2,
+    "T": 1,
+    "M": 6
+   },
+   "U": 2,
+   "line": 2509
+  },
+  {
+   "grade": "II",
+   "n": 2,
+   "I": {
+    "P": 1,
+    "T": 1
+   },
+   "II": {
+    "M": 1,
+    "R": 1
+   },
+   "III": {
+    "G": 1,
+    "S": 1
+   },
+   "IV": {
+    "M": 1,
+    "R": 1
+   },
+   "U": 0,
+   "line": 2511
+  },
+  {
+   "grade": "III",
+   "n": 3,
+   "I": {
+    "M": 1,
+    "S": 1
+   },
+   "II": {
+    "P": 1,
+    "M": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "G": 1
+   },
+   "U": 0,
+   "line": 2513
+  },
+  {
+   "grade": "IV",
+   "n": 4,
+   "I": {
+    "P": 1,
+    "M": 1
+   },
+   "II": {
+    "M": 1,
+    "G": 1
+   },
+   "III": {
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2515
+  },
+  {
+   "grade": "V",
+   "n": 5,
+   "I": {
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "M": 1,
+    "R": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 1
+   },
+   "IV": {
+    "M": 2
+   },
+   "U": 0,
+   "line": 2517
+  },
+  {
+   "grade": "VI",
+   "n": 6,
+   "I": {
+    "P": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "M": 1
+   },
+   "III": {
+    "M": 1,
+    "H": 1
+   },
+   "IV": {
+    "P": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2519
+  },
+  {
+   "grade": "VII",
+   "n": 7,
+   "I": {
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "M": 2
+   },
+   "III": {
+    "P": 1,
+    "M": 1
+   },
+   "IV": {
+    "T": 1,
+    "S": 1
+   },
+   "U": 0,
+   "line": 2521
+  },
+  {
+   "grade": "VIII",
+   "n": 8,
+   "I": {
+    "P": 1,
+    "M": 1
+   },
+   "II": {
+    "T": 1,
+    "M": 1
+   },
+   "III": {
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2523
+  },
+  {
+   "grade": "IX",
+   "n": 9,
+   "I": {
+    "T": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "P": 1,
+    "M": 1,
+    "S": 1
+   },
+   "IV": {
+    "M": 2,
+    "H": 1
+   },
+   "U": 0,
+   "line": 2525
+  },
+  {
+   "grade": "X",
+   "n": 10,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "R": 1
+   },
+   "III": {
+    "T": 1,
+    "M": 2
+   },
+   "IV": {
+    "P": 1,
+    "T": 1
+   },
+   "U": 0,
+   "line": 2527
+  },
+  {
+   "grade": "XI",
+   "n": 11,
+   "I": {},
+   "II": {},
+   "III": {},
+   "IV": {},
+   "U": 3,
+   "line": 2529
+  },
+  {
+   "grade": "XII",
+   "n": 12,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "T": 1,
+    "M": 2
+   },
+   "III": {
+    "P": 1,
+    "M": 1,
+    "G": 1
+   },
+   "IV": {
+    "M": 2,
+    "R": 1
+   },
+   "U": 0,
+   "line": 2531
+  },
+  {
+   "grade": "XIII",
+   "n": 13,
+   "I": {
+    "P": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "M": 1,
+    "S": 1
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2533
+  },
+  {
+   "grade": "XIV",
+   "n": 14,
+   "I": {
+    "T": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "M": 2,
+    "S": 1
+   },
+   "IV": {
+    "M": 2,
+    "G": 1
+   },
+   "U": 0,
+   "line": 2535
+  },
+  {
+   "grade": "XV",
+   "n": 15,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "M": 2,
+    "R": 1
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2537
+  },
+  {
+   "grade": "XVI",
+   "n": 16,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 1,
+    "H": 1
+   },
+   "IV": {
+    "P": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2539
+  },
+  {
+   "grade": "XVII",
+   "n": 17,
+   "I": {
+    "P": 1,
+    "M": 2
+   },
+   "II": {
+    "M": 2,
+    "G": 1
+   },
+   "III": {
+    "T": 1,
+    "M": 2
+   },
+   "IV": {
+    "T": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2541
+  },
+  {
+   "grade": "XVIII",
+   "n": 18,
+   "I": {
+    "T": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2543
+  },
+  {
+   "grade": "XIX",
+   "n": 19,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "T": 1,
+    "M": 1,
+    "R": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 2
+   },
+   "IV": {
+    "P": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2545
+  },
+  {
+   "grade": "XX",
+   "n": 20,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "M": 1,
+    "G": 1,
+    "S": 1
+   },
+   "IV": {
+    "M": 1,
+    "R": 1,
+    "G": 1
+   },
+   "U": 0,
+   "line": 2547
+  },
+  {
+   "grade": "XXI",
+   "n": 21,
+   "I": {
+    "M": 2,
+    "S": 1
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2549
+  },
+  {
+   "grade": "XXII",
+   "n": 22,
+   "I": {},
+   "II": {
+    "M": 1
+   },
+   "III": {},
+   "IV": {
+    "M": 1
+   },
+   "U": 3,
+   "line": 2551
+  },
+  {
+   "grade": "XXIII",
+   "n": 23,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "T": 1,
+    "M": 1,
+    "R": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 2
+   },
+   "IV": {
+    "P": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2553
+  },
+  {
+   "grade": "XXIV",
+   "n": 24,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "T": 1,
+    "M": 1,
+    "S": 1
+   },
+   "U": 0,
+   "line": 2555
+  },
+  {
+   "grade": "XXV",
+   "n": 25,
+   "I": {
+    "P": 1,
+    "M": 2
+   },
+   "II": {
+    "T": 1,
+    "M": 2
+   },
+   "III": {
+    "M": 2,
+    "S": 1
+   },
+   "IV": {
+    "M": 2,
+    "H": 1
+   },
+   "U": 0,
+   "line": 2557
+  },
+  {
+   "grade": "XXVI",
+   "n": 26,
+   "I": {
+    "T": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "M": 1,
+    "G": 1
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2559
+  },
+  {
+   "grade": "XXVII",
+   "n": 27,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "M": 2,
+    "H": 1
+   },
+   "IV": {
+    "P": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2561
+  },
+  {
+   "grade": "XXVIII",
+   "n": 28,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "M": 2,
+    "R": 1
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "T": 1,
+    "M": 1,
+    "R": 1
+   },
+   "U": 0,
+   "line": 2563
+  },
+  {
+   "grade": "XXIX",
+   "n": 29,
+   "I": {
+    "P": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 1,
+    "G": 1
+   },
+   "IV": {
+    "P": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2565
+  },
+  {
+   "grade": "XXX",
+   "n": 30,
+   "I": {
+    "T": 1,
+    "M": 2
+   },
+   "II": {
+    "P": 1,
+    "M": 2
+   },
+   "III": {
+    "T": 1,
+    "M": 2
+   },
+   "IV": {
+    "T": 1,
+    "M": 1,
+    "G": 1
+   },
+   "U": 0,
+   "line": 2567
+  },
+  {
+   "grade": "XXXI",
+   "n": 31,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "M": 2,
+    "R": 1
+   },
+   "III": {
+    "P": 1,
+    "M": 1,
+    "S": 1
+   },
+   "IV": {
+    "P": 1,
+    "M": 2
+   },
+   "U": 0,
+   "line": 2569
+  },
+  {
+   "grade": "XXXII",
+   "n": 32,
+   "I": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "II": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "III": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "IV": {
+    "P": 1,
+    "T": 1,
+    "M": 1
+   },
+   "U": 0,
+   "line": 2571
+  },
+  {
+   "grade": "XXXIII",
+   "n": 33,
+   "I": {
+    "M": 1
+   },
+   "II": {
+    "M": 1
+   },
+   "III": {
+    "M": 1
+   },
+   "IV": {
+    "M": 1
+   },
+   "U": 2,
+   "line": 2573
+  }
+ ],
+ "matrix_I_IV_published_totals": {
+  "I": {
+   "P": 22,
+   "T": 21,
+   "M": 45,
+   "R": 0,
+   "G": 0,
+   "S": 2,
+   "H": 0,
+   "total_class": 90,
+   "U": 10
+  },
+  "II": {
+   "P": 18,
+   "T": 9,
+   "M": 51,
+   "R": 8,
+   "G": 3,
+   "S": 1,
+   "H": 0,
+   "total_class": 90,
+   "U": 10
+  },
+  "III": {
+   "P": 20,
+   "T": 14,
+   "M": 43,
+   "R": 0,
+   "G": 4,
+   "S": 6,
+   "H": 3,
+   "total_class": 90,
+   "U": 10
+  },
+  "IV": {
+   "P": 18,
+   "T": 14,
+   "M": 46,
+   "R": 4,
+   "G": 4,
+   "S": 2,
+   "H": 2,
+   "total_class": 90,
+   "U": 10
+  }
+ },
+ "matrix_I_IV_published_post_creation": {
+  "I": {
+   "P": 20,
+   "T": 20,
+   "M": 39,
+   "R": 0,
+   "G": 0,
+   "S": 2,
+   "H": 0
+  },
+  "II": {
+   "P": 16,
+   "T": 8,
+   "M": 45,
+   "R": 8,
+   "G": 3,
+   "S": 1,
+   "H": 0
+  },
+  "III": {
+   "P": 18,
+   "T": 13,
+   "M": 37,
+   "R": 0,
+   "G": 4,
+   "S": 6,
+   "H": 3
+  },
+  "IV": {
+   "P": 16,
+   "T": 13,
+   "M": 40,
+   "R": 4,
+   "G": 4,
+   "S": 2,
+   "H": 2
+  }
+ },
+ "matrix_V": [
+  {
+   "grade": "I",
+   "n": 1,
+   "class": {
+    "P": 1,
+    "T": 1,
+    "M": 2
+   },
+   "school": {
+    "T_initial_ref": 1,
+    "Sc": 2
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2619
+  },
+  {
+   "grade": "II",
+   "n": 2,
+   "class": {
+    "P": 1,
+    "M": 2
+   },
+   "school": {},
+   "spells": {},
+   "line": 2621
+  },
+  {
+   "grade": "III",
+   "n": 3,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2623
+  },
+  {
+   "grade": "IV",
+   "n": 4,
+   "class": {
+    "M": 1,
+    "G": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2625
+  },
+  {
+   "grade": "V",
+   "n": 5,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {
+    "T_Ln": "LII",
+    "Sc": 2,
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2627
+  },
+  {
+   "grade": "VI",
+   "n": 6,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2629
+  },
+  {
+   "grade": "VII",
+   "n": 7,
+   "class": {
+    "T": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2631
+  },
+  {
+   "grade": "VIII",
+   "n": 8,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2633
+  },
+  {
+   "grade": "IX",
+   "n": 9,
+   "class": {
+    "M": 1
+   },
+   "school": {
+    "T_Ln": "LIII",
+    "Sc": 2,
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2635
+  },
+  {
+   "grade": "X",
+   "n": 10,
+   "class": {
+    "P": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2637
+  },
+  {
+   "grade": "XI",
+   "n": 11,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2639
+  },
+  {
+   "grade": "XII",
+   "n": 12,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2641
+  },
+  {
+   "grade": "XIII",
+   "n": 13,
+   "class": {
+    "T": 1,
+    "M": 1
+   },
+   "school": {
+    "T_Ln": "LIV",
+    "Sc": 2,
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2643
+  },
+  {
+   "grade": "XIV",
+   "n": 14,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2645
+  },
+  {
+   "grade": "XV",
+   "n": 15,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2647
+  },
+  {
+   "grade": "XVI",
+   "n": 16,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2649
+  },
+  {
+   "grade": "XVII",
+   "n": 17,
+   "class": {
+    "P": 1
+   },
+   "school": {
+    "T_Ln": "LV",
+    "Sc": 2,
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2651
+  },
+  {
+   "grade": "XVIII",
+   "n": 18,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2653
+  },
+  {
+   "grade": "XIX",
+   "n": 19,
+   "class": {
+    "M": 1,
+    "G": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2655
+  },
+  {
+   "grade": "XX",
+   "n": 20,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2657
+  },
+  {
+   "grade": "XXI",
+   "n": 21,
+   "class": {
+    "P": 1,
+    "T": 1
+   },
+   "school": {
+    "T_Ln": "LVI",
+    "Sc": 2,
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2659
+  },
+  {
+   "grade": "XXII",
+   "n": 22,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2661
+  },
+  {
+   "grade": "XXIII",
+   "n": 23,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2663
+  },
+  {
+   "grade": "XXIV",
+   "n": 24,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2665
+  },
+  {
+   "grade": "XXV",
+   "n": 25,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2667
+  },
+  {
+   "grade": "XXVI",
+   "n": 26,
+   "class": {
+    "P": 1
+   },
+   "school": {
+    "T_Ln": "LVII",
+    "Sc": 2,
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2669
+  },
+  {
+   "grade": "XXVII",
+   "n": 27,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2671
+  },
+  {
+   "grade": "XXVIII",
+   "n": 28,
+   "class": {},
+   "school": {},
+   "spells": {},
+   "line": 2673
+  },
+  {
+   "grade": "XXIX",
+   "n": 29,
+   "class": {
+    "T": 1,
+    "G": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2675
+  },
+  {
+   "grade": "XXX",
+   "n": 30,
+   "class": {},
+   "school": {},
+   "spells": {},
+   "line": 2677
+  },
+  {
+   "grade": "XXXI",
+   "n": 31,
+   "class": {
+    "P": 1,
+    "M": 1
+   },
+   "school": {
+    "T_Ln": "LVIII",
+    "P3": 1
+   },
+   "spells": {
+    "G_bound": 3
+   },
+   "line": 2679
+  },
+  {
+   "grade": "XXXII",
+   "n": 32,
+   "class": {},
+   "school": {},
+   "spells": {},
+   "line": 2681
+  },
+  {
+   "grade": "XXXIII",
+   "n": 33,
+   "class": {
+    "M": 1
+   },
+   "school": {},
+   "spells": {},
+   "line": 2683
+  }
+ ],
+ "matrix_V_published_totals": {
+  "Classe": {
+   "P": 14,
+   "T": 5,
+   "M": 27,
+   "G_generic": 3,
+   "Sc": 0,
+   "P3": 0,
+   "G_bound": 0,
+   "autonomous": 49
+  },
+  "Scuola": {
+   "P": 0,
+   "T": 7,
+   "M": 0,
+   "G_generic": 0,
+   "Sc": 14,
+   "P3": 7,
+   "G_bound": 0,
+   "autonomous": 28
+  },
+  "Incantesimi": {
+   "P": 0,
+   "T": 0,
+   "M": 0,
+   "G_generic": 0,
+   "Sc": 0,
+   "P3": 0,
+   "G_bound": 24,
+   "autonomous": 24
+  },
+  "Totale": {
+   "P": 14,
+   "T": 12,
+   "M": 27,
+   "G_generic": 3,
+   "Sc": 14,
+   "P3": 7,
+   "G_bound": 24,
+   "autonomous": 101
+  }
+ },
+ "lancio_windows": [
+  {
+   "id": "M-MGK1",
+   "level": 1,
+   "min_grade": "I",
+   "min_grade_num": 1,
+   "cap_threshold": 11,
+   "window_predecessor_text": "—"
+  },
+  {
+   "id": "M-MGK2",
+   "level": 2,
+   "min_grade": "V",
+   "min_grade_num": 5,
+   "cap_threshold": 12,
+   "window_predecessor_text": "Lancio I"
+  },
+  {
+   "id": "M-MGK3",
+   "level": 3,
+   "min_grade": "IX",
+   "min_grade_num": 9,
+   "cap_threshold": 13,
+   "window_predecessor_text": "Lancio II"
+  },
+  {
+   "id": "M-MGK4",
+   "level": 4,
+   "min_grade": "XIII",
+   "min_grade_num": 13,
+   "cap_threshold": 14,
+   "window_predecessor_text": "Lancio III"
+  },
+  {
+   "id": "M-MGK5",
+   "level": 5,
+   "min_grade": "XVII",
+   "min_grade_num": 17,
+   "cap_threshold": 15,
+   "window_predecessor_text": "Lancio IV"
+  },
+  {
+   "id": "M-MGK6",
+   "level": 6,
+   "min_grade": "XXI",
+   "min_grade_num": 21,
+   "cap_threshold": 16,
+   "window_predecessor_text": "Lancio V"
+  },
+  {
+   "id": "M-MGK7",
+   "level": 7,
+   "min_grade": "XXVI",
+   "min_grade_num": 26,
+   "cap_threshold": 17,
+   "window_predecessor_text": "Lancio VI"
+  },
+  {
+   "id": "M-MGK8",
+   "level": 8,
+   "min_grade": "XXXI",
+   "min_grade_num": 31,
+   "cap_threshold": 18,
+   "window_predecessor_text": "Lancio VII della stessa Scuola"
+  }
+ ],
+ "dossier_rewards": {
+  "table": [
+   {
+    "length": "Breve",
+    "segments": [
+     16
+    ],
+    "low": 40,
+    "medium": 80,
+    "high": 120
+   },
+   {
+    "length": "Medio",
+    "segments": [
+     48
+    ],
+    "low": 80,
+    "medium": 160,
+    "high": 240
+   },
+   {
+    "length": "Lungo",
+    "segments": [
+     64,
+     80
+    ],
+    "low": 120,
+    "medium": 240,
+    "high": 360
+   }
+  ],
+  "gm_personal_bonus_max": 40,
+  "natural_critical_bonus": 15,
+  "natural_critical_limit": "una volta per PG, per destinazione (ID SC/Sub-Qualita o ID Macro), per Scena",
+  "legacy_scale_500_multiplier": 40
+ },
+ "migration": {
+  "scale_500": "x40",
+  "scale_30000": "floor(x*2/3)",
+  "scale_20000": "invariato",
+  "example": {
+   "old_total": 15000,
+   "old_scale": 30000,
+   "converted": 10000,
+   "reached_grade": "XXI",
+   "cumulative": 9600,
+   "residual": 400
+  }
+ },
+ "advancement_order": [
+  "Acquistare il nuovo Grado e registrare le concessioni maturate",
+  "Applicare aumenti dei Pilastri (inclusi Sottoclasse e P3)",
+  "Ricalcolare CAP, indici e parametri derivati",
+  "Applicare la parte legalmente spendibile della riserva iniziale Macro",
+  "Applicare M maturati o in attesa",
+  "Completare altri acquisti e benefici locali in ordine di predecessori",
+  "Applicare modificatori diretti; aggiornare Massimi, Correnti, repertorio, PWR, registri",
+  "Annotare concessioni ancora disponibili con la fonte"
+ ]
+}

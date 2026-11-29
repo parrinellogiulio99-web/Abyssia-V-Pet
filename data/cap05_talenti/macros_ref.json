@@ -1,0 +1,2260 @@
+{
+ "_meta": {
+  "source": "Sezione 01, IV.3 (righe ~2947-4025)",
+  "count_macros": 53,
+  "count_sub_competences": 251,
+  "note": "Estratto di riferimento per i controlli incrociati del Capitolo V; non sostituisce lo studio del Cap. IV."
+ },
+ "macros": [
+  {
+   "id": "M-1",
+   "name": "Atletica e Sforzo",
+   "category": "Generale",
+   "polo": 1,
+   "node": "STR + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 6,
+   "raccordo": {
+    "line_name": "Impulso atletico",
+    "text": "A: 01–04; B: 01."
+   },
+   "src_line_sez01": 2955
+  },
+  {
+   "id": "M-2",
+   "name": "Artigianato e Fabbricazione",
+   "category": "Generale",
+   "polo": 1,
+   "node": "STR + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 9,
+   "raccordo": {
+    "line_name": "Lavorazione controllata",
+    "text": "A e B: tutte le voci, entro le produzioni e riparazioni autorizzate."
+   },
+   "src_line_sez01": 2979
+  },
+  {
+   "id": "M-3",
+   "name": "Resistenza e Sopravvivenza",
+   "category": "Generale",
+   "polo": 1,
+   "node": "VIT + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Contenimento dell’esposizione",
+    "text": "A: tutte; B: 04 e 05."
+   },
+   "src_line_sez01": 3007
+  },
+  {
+   "id": "M-4",
+   "name": "Combattimento armi due mani",
+   "category": "Combattimento",
+   "polo": 1,
+   "node": "STR + TAG",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Pressione d’impatto",
+    "text": "A e B: tutte."
+   },
+   "src_line_sez01": 3027
+  },
+  {
+   "id": "M-5",
+   "name": "Combattimento a Mani Nude",
+   "category": "Combattimento",
+   "polo": 1,
+   "node": "STR + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Colpi concatenati",
+    "text": "A: tutte, per attacchi legali M-5; B: 01 e 02."
+   },
+   "src_line_sez01": 3045
+  },
+  {
+   "id": "M-6",
+   "name": "Difesa da Combattimento",
+   "category": "Combattimento",
+   "polo": 1,
+   "node": "TAG + STR",
+   "prerequisite": "Root",
+   "declared_sub_count": 7,
+   "raccordo": {
+    "line_name": "Guardia e deviazione",
+    "text": "A e B: 01 e 02."
+   },
+   "src_line_sez01": 3063
+  },
+  {
+   "id": "M-7",
+   "name": "Combattimento armi una mano",
+   "category": "Combattimento",
+   "polo": 1,
+   "node": "STR + COO",
+   "prerequisite": "Root",
+   "declared_sub_count": 7,
+   "raccordo": {
+    "line_name": "Affondo controllato",
+    "text": "A: tutte; B: 03 e 07, con attacco da punta autorizzato."
+   },
+   "src_line_sez01": 3091
+  },
+  {
+   "id": "M-8",
+   "name": "Controllo della lotta",
+   "category": "Combattimento",
+   "polo": 1,
+   "node": "TAG + STR",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Controllo della presa",
+    "text": "A: 01, 03 e 05; B: 02."
+   },
+   "src_line_sez01": 3115
+  },
+  {
+   "id": "M-9",
+   "name": "Medicina e Chirurgia",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Soccorso preciso",
+    "text": "A: 02 e 05; dal grado V anche 03 e 04, per prove cliniche pertinenti. B: 02."
+   },
+   "src_line_sez01": 3137
+  },
+  {
+   "id": "M-10",
+   "name": "Tossicologia e Composti",
+   "category": "Generale",
+   "polo": 2,
+   "node": "VIT + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Dosaggio selettivo",
+    "text": "A: tutte; B: 05."
+   },
+   "src_line_sez01": 3157
+  },
+  {
+   "id": "M-11",
+   "name": "Orientamento e Navigazione",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 8,
+   "raccordo": {
+    "line_name": "Lettura della rotta",
+    "text": "A e B: tutte."
+   },
+   "src_line_sez01": 3177
+  },
+  {
+   "id": "M-12",
+   "name": "Scienze Esatte e Naturali",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 6,
+   "raccordo": {
+    "line_name": "Modello sperimentale",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3203
+  },
+  {
+   "id": "M-13",
+   "name": "Erudizione e Accademia",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + EGO",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Confronto culturale",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3225
+  },
+  {
+   "id": "M-14",
+   "name": "Percezione e Allerta",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 6,
+   "raccordo": {
+    "line_name": "Focalizzazione dei segnali",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3243
+  },
+  {
+   "id": "M-15",
+   "name": "Indagine e Analisi Forense",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + COO",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Ricostruzione e verifica",
+    "text": "A, B e C: 02."
+   },
+   "src_line_sez01": 3267
+  },
+  {
+   "id": "M-16",
+   "name": "Ricerca Documentale",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + EGO",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Ricerca incrociata",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3289
+  },
+  {
+   "id": "M-17",
+   "name": "Crittografia e Decifrazione",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + EGO",
+   "prerequisite": "M-13 OR M-16",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Scomposizione dei codici",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3307
+  },
+  {
+   "id": "M-18",
+   "name": "Valutazione e Autenticazione",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + CAR",
+   "prerequisite": "Root",
+   "declared_sub_count": 6,
+   "raccordo": {
+    "line_name": "Autenticazione comparata",
+    "text": "A e B: tutte."
+   },
+   "src_line_sez01": 3325
+  },
+  {
+   "id": "M-19",
+   "name": "Logistica e Gestione delle Risorse",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + EGO",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Riallocazione delle risorse",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3347
+  },
+  {
+   "id": "M-20",
+   "name": "Tenuta cognitiva",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Focalizzazione cognitiva",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3367
+  },
+  {
+   "id": "M-21",
+   "name": "Amministrazione e Burocrazia",
+   "category": "Generale",
+   "polo": 2,
+   "node": "COG + CAR",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Iter controllato",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3383
+  },
+  {
+   "id": "M-22",
+   "name": "Tattica di Combattimento",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + STR",
+   "prerequisite": "Root",
+   "declared_sub_count": 6,
+   "raccordo": {
+    "line_name": "Lettura tattica",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3399
+  },
+  {
+   "id": "M-23",
+   "name": "Materiali e Tecnologie",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 13,
+   "raccordo": {
+    "line_name": "Esame strutturale",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3423
+  },
+  {
+   "id": "M-24",
+   "name": "Psicologia e Profilazione",
+   "category": "Generale",
+   "polo": 2,
+   "node": "INT + EGO",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Profilazione verificabile",
+    "text": "A: tutte; B: 01."
+   },
+   "src_line_sez01": 3459
+  },
+  {
+   "id": "M-25",
+   "name": "Manipolazione e Manualità",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + STR",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Gesto sotto pressione",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3479
+  },
+  {
+   "id": "M-26",
+   "name": "Coordinazione e Controllo Corporeo",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Riassetto corporeo",
+    "text": "A: tutte; B: 02, nella finestra di atterraggio prevista dal Talento."
+   },
+   "src_line_sez01": 3495
+  },
+  {
+   "id": "M-27",
+   "name": "Armi da Fuoco",
+   "category": "Combattimento",
+   "polo": 3,
+   "node": "COO + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 8,
+   "raccordo": {
+    "line_name": "Controllo del tiro",
+    "text": "A: tutte; B: 01–06, per i singoli attacchi ammessi dal suo record."
+   },
+   "src_line_sez01": 3511
+  },
+  {
+   "id": "M-28",
+   "name": "Arti Marziali",
+   "category": "Combattimento",
+   "polo": 3,
+   "node": "COO + TAG",
+   "prerequisite": "M-5 OR M-26",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Tecnica marziale",
+    "text": "A: tutte; B: 01, per il colpo diretto previsto."
+   },
+   "src_line_sez01": 3539
+  },
+  {
+   "id": "M-29",
+   "name": "Armi a Distanza",
+   "category": "Combattimento",
+   "polo": 3,
+   "node": "COO + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 9,
+   "raccordo": {
+    "line_name": "Rilascio controllato",
+    "text": "A e B: tutte, soltanto quando la procedura e l’effetto dell’abilità sono compatibili."
+   },
+   "src_line_sez01": 3555
+  },
+  {
+   "id": "M-30",
+   "name": "Furtività e Infiltrazione",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Transizione discreta",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3585
+  },
+  {
+   "id": "M-31",
+   "name": "Schivata",
+   "category": "Combattimento",
+   "polo": 3,
+   "node": "COO + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Evasione e riassetto",
+    "text": "A e B: tutte."
+   },
+   "src_line_sez01": 3603
+  },
+  {
+   "id": "M-32",
+   "name": "Ingegneria e Meccanica",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Intervento meccanico",
+    "text": "A: tutte; B: 02, per riparazioni ordinarie autorizzate."
+   },
+   "src_line_sez01": 3619
+  },
+  {
+   "id": "M-33",
+   "name": "Elettrotecnica e Segnali",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Isolamento del guasto",
+    "text": "A: tutte; B: 02, per riparazioni ordinarie autorizzate."
+   },
+   "src_line_sez01": 3639
+  },
+  {
+   "id": "M-34",
+   "name": "Demolizioni e Trappole",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + COG",
+   "prerequisite": "M-32 OR M-33",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Controllo del dispositivo",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3661
+  },
+  {
+   "id": "M-35",
+   "name": "Pilotaggio e Conduzione",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 9,
+   "raccordo": {
+    "line_name": "Recupero dell’assetto",
+    "text": "A e B: tutte, per le manovre previste dal mezzo."
+   },
+   "src_line_sez01": 3685
+  },
+  {
+   "id": "M-36",
+   "name": "Meccanismi di Precisione",
+   "category": "Generale",
+   "polo": 3,
+   "node": "COO + INT",
+   "prerequisite": "M-25 OR M-32",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Intervento di precisione",
+    "text": "A: tutte; B: 03, per riparazioni ordinarie autorizzate."
+   },
+   "src_line_sez01": 3717
+  },
+  {
+   "id": "M-37",
+   "name": "Comunicazioni e Linguaggi",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Messaggio verificato",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3737
+  },
+  {
+   "id": "M-38",
+   "name": "Empatia e Cinesica",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Lettura dei segnali",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3753
+  },
+  {
+   "id": "M-39",
+   "name": "Tenuta Mentale e Autocontrollo",
+   "category": "Generale",
+   "polo": 4,
+   "node": "EGO + FAT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Riassetto emotivo",
+    "text": "A: tutte; B: 01 e 03, entro le condizioni trattate dal suo profilo."
+   },
+   "src_line_sez01": 3769
+  },
+  {
+   "id": "M-40",
+   "name": "Persuasione e Diplomazia",
+   "category": "Generale",
+   "polo": 4,
+   "node": "EGO + CAR",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Mediazione circostanziata",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3785
+  },
+  {
+   "id": "M-41",
+   "name": "Aspetto e Presenza",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Presenza gestita",
+    "text": "A: tutte; B: 01."
+   },
+   "src_line_sez01": 3801
+  },
+  {
+   "id": "M-42",
+   "name": "Inganno e Dissimulazione",
+   "category": "Generale",
+   "polo": 4,
+   "node": "EGO + CAR",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Copertura coerente",
+    "text": "A: tutte; B: 01 e 02."
+   },
+   "src_line_sez01": 3817
+  },
+  {
+   "id": "M-43",
+   "name": "Addestrare e Comunicare con Animali",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 4,
+   "raccordo": {
+    "line_name": "Segnale addestrato",
+    "text": "A: tutte, per prove M-43 pertinenti; B: 02, per i comandi ammessi dal suo record."
+   },
+   "src_line_sez01": 3835
+  },
+  {
+   "id": "M-44",
+   "name": "Intrattenimento ed Esibizione",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + COO",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Esecuzione e coinvolgimento",
+    "text": "A e B: tutte."
+   },
+   "src_line_sez01": 3855
+  },
+  {
+   "id": "M-45",
+   "name": "Intimidazione e Comando",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + STR",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Direttiva praticabile",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3871
+  },
+  {
+   "id": "M-46",
+   "name": "Bassifondi e Malavita",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Rete informale",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3887
+  },
+  {
+   "id": "M-47",
+   "name": "Cultura, Etichetta e Società",
+   "category": "Generale",
+   "polo": 4,
+   "node": "CAR + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Protocollo sociale",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3903
+  },
+  {
+   "id": "M-48",
+   "name": "Probabilità e Gestione del Rischio",
+   "category": "Generale",
+   "polo": 5,
+   "node": "FAT + COG",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Analisi del rischio",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3923
+  },
+  {
+   "id": "M-49",
+   "name": "Simbologia",
+   "category": "Generale",
+   "polo": 5,
+   "node": "FAT + CAR",
+   "prerequisite": "Root",
+   "declared_sub_count": 5,
+   "raccordo": {
+    "line_name": "Tracciato simbolico",
+    "text": "A: 01–03; B: 04 e 05, per le sole fasi che utilizzano M-49."
+   },
+   "src_line_sez01": 3939
+  },
+  {
+   "id": "M-50",
+   "name": "Religioni e Tradizioni",
+   "category": "Generale",
+   "polo": 5,
+   "node": "FAT + EGO",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Confronto delle tradizioni",
+    "text": "A: tutte."
+   },
+   "src_line_sez01": 3961
+  },
+  {
+   "id": "M-51",
+   "name": "Analisi delle Anomalie",
+   "category": "Generale",
+   "polo": 5,
+   "node": "FAT + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Caratterizzazione delle anomalie",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 3977
+  },
+  {
+   "id": "M-52",
+   "name": "Sincronicità",
+   "category": "Generale",
+   "polo": 5,
+   "node": "FAT + VIT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Correlazione verificabile",
+    "text": "A: tutte; B: 03."
+   },
+   "src_line_sez01": 3993
+  },
+  {
+   "id": "M-53",
+   "name": "Percezione paranormale",
+   "category": "Generale",
+   "polo": 5,
+   "node": "FAT + INT",
+   "prerequisite": "Root",
+   "declared_sub_count": 3,
+   "raccordo": {
+    "line_name": "Rilevamento focalizzato",
+    "text": "A: tutte; B: 02."
+   },
+   "src_line_sez01": 4009
+  }
+ ],
+ "sub_competences": [
+  {
+   "id": "SC-M001-01",
+   "macro": "M-1",
+   "name": "Arrampicarsi",
+   "src_line_sez01": 2961
+  },
+  {
+   "id": "SC-M001-02",
+   "macro": "M-1",
+   "name": "Correre",
+   "src_line_sez01": 2963
+  },
+  {
+   "id": "SC-M001-03",
+   "macro": "M-1",
+   "name": "Saltare",
+   "src_line_sez01": 2965
+  },
+  {
+   "id": "SC-M001-04",
+   "macro": "M-1",
+   "name": "Nuotare",
+   "src_line_sez01": 2967
+  },
+  {
+   "id": "SC-M001-05",
+   "macro": "M-1",
+   "name": "Sport estremi",
+   "src_line_sez01": 2969
+  },
+  {
+   "id": "SC-M001-06",
+   "macro": "M-1",
+   "name": "Marcia e sforzo prolungato",
+   "src_line_sez01": 2971
+  },
+  {
+   "id": "SC-M002-01",
+   "macro": "M-2",
+   "name": "Panificazione",
+   "src_line_sez01": 2985
+  },
+  {
+   "id": "SC-M002-02",
+   "macro": "M-2",
+   "name": "Ceramica",
+   "src_line_sez01": 2987
+  },
+  {
+   "id": "SC-M002-03",
+   "macro": "M-2",
+   "name": "Muratura",
+   "src_line_sez01": 2989
+  },
+  {
+   "id": "SC-M002-04",
+   "macro": "M-2",
+   "name": "Lavorazione del legno",
+   "src_line_sez01": 2991
+  },
+  {
+   "id": "SC-M002-05",
+   "macro": "M-2",
+   "name": "Lavorazione dei metalli",
+   "src_line_sez01": 2993
+  },
+  {
+   "id": "SC-M002-06",
+   "macro": "M-2",
+   "name": "Lavorazione tessile",
+   "src_line_sez01": 2995
+  },
+  {
+   "id": "SC-M002-07",
+   "macro": "M-2",
+   "name": "Lavorazione della pelle",
+   "src_line_sez01": 2997
+  },
+  {
+   "id": "SC-M002-08",
+   "macro": "M-2",
+   "name": "Lavorazione del vetro",
+   "src_line_sez01": 2999
+  },
+  {
+   "id": "SC-M002-09",
+   "macro": "M-2",
+   "name": "Lavorazione lapidea",
+   "src_line_sez01": 3001
+  },
+  {
+   "id": "SC-M003-01",
+   "macro": "M-3",
+   "name": "Veleni",
+   "src_line_sez01": 3013
+  },
+  {
+   "id": "SC-M003-02",
+   "macro": "M-3",
+   "name": "Indigestione",
+   "src_line_sez01": 3015
+  },
+  {
+   "id": "SC-M003-03",
+   "macro": "M-3",
+   "name": "Alcolici",
+   "src_line_sez01": 3017
+  },
+  {
+   "id": "SC-M003-04",
+   "macro": "M-3",
+   "name": "Cibo avariato",
+   "src_line_sez01": 3019
+  },
+  {
+   "id": "SC-M003-05",
+   "macro": "M-3",
+   "name": "Acqua infetta",
+   "src_line_sez01": 3021
+  },
+  {
+   "id": "SC-M004-01",
+   "macro": "M-4",
+   "name": "Claymore",
+   "src_line_sez01": 3033
+  },
+  {
+   "id": "SC-M004-02",
+   "macro": "M-4",
+   "name": "Spadoni a due mani",
+   "src_line_sez01": 3035
+  },
+  {
+   "id": "SC-M004-03",
+   "macro": "M-4",
+   "name": "Spada lunga versatile a due mani",
+   "src_line_sez01": 3037
+  },
+  {
+   "id": "SC-M004-04",
+   "macro": "M-4",
+   "name": "Martelli pesanti",
+   "src_line_sez01": 3039
+  },
+  {
+   "id": "SC-M005-01",
+   "macro": "M-5",
+   "name": "Street fight",
+   "src_line_sez01": 3051
+  },
+  {
+   "id": "SC-M005-02",
+   "macro": "M-5",
+   "name": "Boxe",
+   "src_line_sez01": 3053
+  },
+  {
+   "id": "SC-M005-03",
+   "macro": "M-5",
+   "name": "Armi improvvisate",
+   "src_line_sez01": 3055
+  },
+  {
+   "id": "SC-M005-04",
+   "macro": "M-5",
+   "name": "Attacchi naturali non marziali",
+   "src_line_sez01": 3057
+  },
+  {
+   "id": "SC-M006-01",
+   "macro": "M-6",
+   "name": "Parata con arma o appendice",
+   "src_line_sez01": 3069
+  },
+  {
+   "id": "SC-M006-02",
+   "macro": "M-6",
+   "name": "Parata con scudo",
+   "src_line_sez01": 3071
+  },
+  {
+   "id": "SC-M006-03",
+   "macro": "M-6",
+   "name": "Spintone difensivo",
+   "src_line_sez01": 3073
+  },
+  {
+   "id": "SC-M006-04",
+   "macro": "M-6",
+   "name": "Protezione con scudo",
+   "src_line_sez01": 3075
+  },
+  {
+   "id": "SC-M006-05",
+   "macro": "M-6",
+   "name": "Assetto in armatura leggera",
+   "src_line_sez01": 3077
+  },
+  {
+   "id": "SC-M006-06",
+   "macro": "M-6",
+   "name": "Assetto in armatura media",
+   "src_line_sez01": 3079
+  },
+  {
+   "id": "SC-M006-07",
+   "macro": "M-6",
+   "name": "Assetto in armatura pesante",
+   "src_line_sez01": 3081
+  },
+  {
+   "id": "SC-M007-01",
+   "macro": "M-7",
+   "name": "Pugnali",
+   "src_line_sez01": 3097
+  },
+  {
+   "id": "SC-M007-02",
+   "macro": "M-7",
+   "name": "Spade corte",
+   "src_line_sez01": 3099
+  },
+  {
+   "id": "SC-M007-03",
+   "macro": "M-7",
+   "name": "Stocchi",
+   "src_line_sez01": 3101
+  },
+  {
+   "id": "SC-M007-04",
+   "macro": "M-7",
+   "name": "Mazze",
+   "src_line_sez01": 3103
+  },
+  {
+   "id": "SC-M007-05",
+   "macro": "M-7",
+   "name": "Morningstar",
+   "src_line_sez01": 3105
+  },
+  {
+   "id": "SC-M007-06",
+   "macro": "M-7",
+   "name": "Martelli a una mano",
+   "src_line_sez01": 3107
+  },
+  {
+   "id": "SC-M007-07",
+   "macro": "M-7",
+   "name": "Spada lunga versatile a una mano",
+   "src_line_sez01": 3109
+  },
+  {
+   "id": "SC-M008-01",
+   "macro": "M-8",
+   "name": "Presa",
+   "src_line_sez01": 3121
+  },
+  {
+   "id": "SC-M008-02",
+   "macro": "M-8",
+   "name": "Svincolamento",
+   "src_line_sez01": 3123
+  },
+  {
+   "id": "SC-M008-03",
+   "macro": "M-8",
+   "name": "Atterramento",
+   "src_line_sez01": 3125
+  },
+  {
+   "id": "SC-M008-04",
+   "macro": "M-8",
+   "name": "Resistenza all’atterramento e stabilità muscolare",
+   "src_line_sez01": 3127
+  },
+  {
+   "id": "SC-M008-05",
+   "macro": "M-8",
+   "name": "Spintone offensivo",
+   "src_line_sez01": 3129
+  },
+  {
+   "id": "SC-M009-01",
+   "macro": "M-9",
+   "name": "Psichiatria",
+   "src_line_sez01": 3143
+  },
+  {
+   "id": "SC-M009-02",
+   "macro": "M-9",
+   "name": "Medicina d’emergenza",
+   "src_line_sez01": 3145
+  },
+  {
+   "id": "SC-M009-03",
+   "macro": "M-9",
+   "name": "Medicina legale",
+   "src_line_sez01": 3147
+  },
+  {
+   "id": "SC-M009-04",
+   "macro": "M-9",
+   "name": "Anatomia",
+   "src_line_sez01": 3149
+  },
+  {
+   "id": "SC-M009-05",
+   "macro": "M-9",
+   "name": "Chirurgia",
+   "src_line_sez01": 3151
+  },
+  {
+   "id": "SC-M010-01",
+   "macro": "M-10",
+   "name": "Chimica organica",
+   "src_line_sez01": 3163
+  },
+  {
+   "id": "SC-M010-02",
+   "macro": "M-10",
+   "name": "Chimica inorganica",
+   "src_line_sez01": 3165
+  },
+  {
+   "id": "SC-M010-03",
+   "macro": "M-10",
+   "name": "Preparazione di composti benefici",
+   "src_line_sez01": 3167
+  },
+  {
+   "id": "SC-M010-04",
+   "macro": "M-10",
+   "name": "Preparazione di veleni",
+   "src_line_sez01": 3169
+  },
+  {
+   "id": "SC-M010-05",
+   "macro": "M-10",
+   "name": "Studio e analisi delle sostanze",
+   "src_line_sez01": 3171
+  },
+  {
+   "id": "SC-M011-01",
+   "macro": "M-11",
+   "name": "Boschi, pianure e colline",
+   "src_line_sez01": 3183
+  },
+  {
+   "id": "SC-M011-02",
+   "macro": "M-11",
+   "name": "Montagne",
+   "src_line_sez01": 3185
+  },
+  {
+   "id": "SC-M011-03",
+   "macro": "M-11",
+   "name": "Deserto",
+   "src_line_sez01": 3187
+  },
+  {
+   "id": "SC-M011-04",
+   "macro": "M-11",
+   "name": "Tundra",
+   "src_line_sez01": 3189
+  },
+  {
+   "id": "SC-M011-05",
+   "macro": "M-11",
+   "name": "Navigazione nautica",
+   "src_line_sez01": 3191
+  },
+  {
+   "id": "SC-M011-06",
+   "macro": "M-11",
+   "name": "Orientamento urbano",
+   "src_line_sez01": 3193
+  },
+  {
+   "id": "SC-M011-07",
+   "macro": "M-11",
+   "name": "Orientamento sotterraneo",
+   "src_line_sez01": 3195
+  },
+  {
+   "id": "SC-M011-08",
+   "macro": "M-11",
+   "name": "Rotte aeree",
+   "src_line_sez01": 3197
+  },
+  {
+   "id": "SC-M012-01",
+   "macro": "M-12",
+   "name": "Geologia",
+   "src_line_sez01": 3209
+  },
+  {
+   "id": "SC-M012-02",
+   "macro": "M-12",
+   "name": "Fisica",
+   "src_line_sez01": 3211
+  },
+  {
+   "id": "SC-M012-03",
+   "macro": "M-12",
+   "name": "Matematica",
+   "src_line_sez01": 3213
+  },
+  {
+   "id": "SC-M012-04",
+   "macro": "M-12",
+   "name": "Astronomia",
+   "src_line_sez01": 3215
+  },
+  {
+   "id": "SC-M012-05",
+   "macro": "M-12",
+   "name": "Biologia",
+   "src_line_sez01": 3217
+  },
+  {
+   "id": "SC-M012-06",
+   "macro": "M-12",
+   "name": "Meteorologia",
+   "src_line_sez01": 3219
+  },
+  {
+   "id": "SC-M013-01",
+   "macro": "M-13",
+   "name": "Antropologia",
+   "src_line_sez01": 3231
+  },
+  {
+   "id": "SC-M013-02",
+   "macro": "M-13",
+   "name": "Linguistica avanzata",
+   "src_line_sez01": 3233
+  },
+  {
+   "id": "SC-M013-03",
+   "macro": "M-13",
+   "name": "Lingue altre",
+   "src_line_sez01": 3235
+  },
+  {
+   "id": "SC-M013-04",
+   "macro": "M-13",
+   "name": "Storia e archeologia",
+   "src_line_sez01": 3237
+  },
+  {
+   "id": "SC-M014-01",
+   "macro": "M-14",
+   "name": "Vigilanza",
+   "src_line_sez01": 3249
+  },
+  {
+   "id": "SC-M014-02",
+   "macro": "M-14",
+   "name": "Reattività",
+   "src_line_sez01": 3251
+  },
+  {
+   "id": "SC-M014-03",
+   "macro": "M-14",
+   "name": "Ricerca visiva e osservazione",
+   "src_line_sez01": 3253
+  },
+  {
+   "id": "SC-M014-04",
+   "macro": "M-14",
+   "name": "Ascolto e ricerca uditiva",
+   "src_line_sez01": 3255
+  },
+  {
+   "id": "SC-M014-05",
+   "macro": "M-14",
+   "name": "Ricerca olfattiva",
+   "src_line_sez01": 3257
+  },
+  {
+   "id": "SC-M014-06",
+   "macro": "M-14",
+   "name": "Esame tattile",
+   "src_line_sez01": 3259
+  },
+  {
+   "id": "SC-M015-01",
+   "macro": "M-15",
+   "name": "Indagare",
+   "src_line_sez01": 3273
+  },
+  {
+   "id": "SC-M015-02",
+   "macro": "M-15",
+   "name": "Formulazione di ipotesi",
+   "src_line_sez01": 3275
+  },
+  {
+   "id": "SC-M015-03",
+   "macro": "M-15",
+   "name": "Analisi forense",
+   "src_line_sez01": 3277
+  },
+  {
+   "id": "SC-M015-04",
+   "macro": "M-15",
+   "name": "Documentazione e repertazione",
+   "src_line_sez01": 3279
+  },
+  {
+   "id": "SC-M015-05",
+   "macro": "M-15",
+   "name": "Tracce e ricostruzione dei percorsi",
+   "src_line_sez01": 3281
+  },
+  {
+   "id": "SC-M016-01",
+   "macro": "M-16",
+   "name": "Biblioteconomia",
+   "src_line_sez01": 3295
+  },
+  {
+   "id": "SC-M016-02",
+   "macro": "M-16",
+   "name": "Ricerca digitale",
+   "src_line_sez01": 3297
+  },
+  {
+   "id": "SC-M016-03",
+   "macro": "M-16",
+   "name": "Ricerca archivistica",
+   "src_line_sez01": 3299
+  },
+  {
+   "id": "SC-M016-04",
+   "macro": "M-16",
+   "name": "Incrocio e verifica delle fonti",
+   "src_line_sez01": 3301
+  },
+  {
+   "id": "SC-M017-01",
+   "macro": "M-17",
+   "name": "Lingue antiche",
+   "src_line_sez01": 3313
+  },
+  {
+   "id": "SC-M017-02",
+   "macro": "M-17",
+   "name": "Lingue aliene",
+   "src_line_sez01": 3315
+  },
+  {
+   "id": "SC-M017-03",
+   "macro": "M-17",
+   "name": "Interpretazione di codici e scritture",
+   "src_line_sez01": 3317
+  },
+  {
+   "id": "SC-M017-04",
+   "macro": "M-17",
+   "name": "Cifrari e messaggi protetti",
+   "src_line_sez01": 3319
+  },
+  {
+   "id": "SC-M018-01",
+   "macro": "M-18",
+   "name": "Gioielli",
+   "src_line_sez01": 3331
+  },
+  {
+   "id": "SC-M018-02",
+   "macro": "M-18",
+   "name": "Automobili",
+   "src_line_sez01": 3333
+  },
+  {
+   "id": "SC-M018-03",
+   "macro": "M-18",
+   "name": "Abitazioni",
+   "src_line_sez01": 3335
+  },
+  {
+   "id": "SC-M018-04",
+   "macro": "M-18",
+   "name": "Oggetti vari",
+   "src_line_sez01": 3337
+  },
+  {
+   "id": "SC-M018-05",
+   "macro": "M-18",
+   "name": "Armi e protezioni",
+   "src_line_sez01": 3339
+  },
+  {
+   "id": "SC-M018-06",
+   "macro": "M-18",
+   "name": "Opere e documenti",
+   "src_line_sez01": 3341
+  },
+  {
+   "id": "SC-M019-01",
+   "macro": "M-19",
+   "name": "Scorte e inventario",
+   "src_line_sez01": 3353
+  },
+  {
+   "id": "SC-M019-02",
+   "macro": "M-19",
+   "name": "Pianificazione dei rifornimenti",
+   "src_line_sez01": 3355
+  },
+  {
+   "id": "SC-M019-03",
+   "macro": "M-19",
+   "name": "Distribuzione e trasporto",
+   "src_line_sez01": 3357
+  },
+  {
+   "id": "SC-M019-04",
+   "macro": "M-19",
+   "name": "Gestione delle emergenze",
+   "src_line_sez01": 3359
+  },
+  {
+   "id": "SC-M019-05",
+   "macro": "M-19",
+   "name": "Organizzazione del campo",
+   "src_line_sez01": 3361
+  },
+  {
+   "id": "SC-M020-01",
+   "macro": "M-20",
+   "name": "Memoria",
+   "src_line_sez01": 3373
+  },
+  {
+   "id": "SC-M020-02",
+   "macro": "M-20",
+   "name": "Astrazione",
+   "src_line_sez01": 3375
+  },
+  {
+   "id": "SC-M020-03",
+   "macro": "M-20",
+   "name": "Concentrazione",
+   "src_line_sez01": 3377
+  },
+  {
+   "id": "SC-M021-01",
+   "macro": "M-21",
+   "name": "Legge",
+   "src_line_sez01": 3389
+  },
+  {
+   "id": "SC-M021-02",
+   "macro": "M-21",
+   "name": "Imprenditoria",
+   "src_line_sez01": 3391
+  },
+  {
+   "id": "SC-M021-03",
+   "macro": "M-21",
+   "name": "Amministrazione",
+   "src_line_sez01": 3393
+  },
+  {
+   "id": "SC-M022-01",
+   "macro": "M-22",
+   "name": "Strategia",
+   "src_line_sez01": 3405
+  },
+  {
+   "id": "SC-M022-02",
+   "macro": "M-22",
+   "name": "Studio del nemico",
+   "src_line_sez01": 3407
+  },
+  {
+   "id": "SC-M022-03",
+   "macro": "M-22",
+   "name": "Conoscenze di guerra",
+   "src_line_sez01": 3409
+  },
+  {
+   "id": "SC-M022-04",
+   "macro": "M-22",
+   "name": "Lettura del terreno tattico",
+   "src_line_sez01": 3411
+  },
+  {
+   "id": "SC-M022-05",
+   "macro": "M-22",
+   "name": "Coordinamento delle unità",
+   "src_line_sez01": 3413
+  },
+  {
+   "id": "SC-M022-06",
+   "macro": "M-22",
+   "name": "Analisi degli scontri",
+   "src_line_sez01": 3415
+  },
+  {
+   "id": "SC-M023-01",
+   "macro": "M-23",
+   "name": "Legni",
+   "src_line_sez01": 3429
+  },
+  {
+   "id": "SC-M023-02",
+   "macro": "M-23",
+   "name": "Pelle e tessili",
+   "src_line_sez01": 3431
+  },
+  {
+   "id": "SC-M023-03",
+   "macro": "M-23",
+   "name": "Ferro e leghe strutturali",
+   "src_line_sez01": 3433
+  },
+  {
+   "id": "SC-M023-04",
+   "macro": "M-23",
+   "name": "Metalli preziosi",
+   "src_line_sez01": 3435
+  },
+  {
+   "id": "SC-M023-05",
+   "macro": "M-23",
+   "name": "Maglia metallica",
+   "src_line_sez01": 3437
+  },
+  {
+   "id": "SC-M023-06",
+   "macro": "M-23",
+   "name": "Leghe e bilanciamenti",
+   "src_line_sez01": 3439
+  },
+  {
+   "id": "SC-M023-07",
+   "macro": "M-23",
+   "name": "Componenti meccanici",
+   "src_line_sez01": 3441
+  },
+  {
+   "id": "SC-M023-08",
+   "macro": "M-23",
+   "name": "Materiali elettrici ed elettronici",
+   "src_line_sez01": 3443
+  },
+  {
+   "id": "SC-M023-09",
+   "macro": "M-23",
+   "name": "Vetro e materiali trasparenti",
+   "src_line_sez01": 3445
+  },
+  {
+   "id": "SC-M023-10",
+   "macro": "M-23",
+   "name": "Materiali chimici",
+   "src_line_sez01": 3447
+  },
+  {
+   "id": "SC-M023-11",
+   "macro": "M-23",
+   "name": "Minerali e materiali lapidei",
+   "src_line_sez01": 3449
+  },
+  {
+   "id": "SC-M023-12",
+   "macro": "M-23",
+   "name": "Materiali eterici o anomali",
+   "src_line_sez01": 3451
+  },
+  {
+   "id": "SC-M023-13",
+   "macro": "M-23",
+   "name": "Alimenti e componenti rituali",
+   "src_line_sez01": 3453
+  },
+  {
+   "id": "SC-M024-01",
+   "macro": "M-24",
+   "name": "Previsione comportamentale",
+   "src_line_sez01": 3465
+  },
+  {
+   "id": "SC-M024-02",
+   "macro": "M-24",
+   "name": "Comprensione del comportamento",
+   "src_line_sez01": 3467
+  },
+  {
+   "id": "SC-M024-03",
+   "macro": "M-24",
+   "name": "Studio del comportamento",
+   "src_line_sez01": 3469
+  },
+  {
+   "id": "SC-M024-04",
+   "macro": "M-24",
+   "name": "Psicoanalisi",
+   "src_line_sez01": 3471
+  },
+  {
+   "id": "SC-M025-01",
+   "macro": "M-25",
+   "name": "Presa e movimentazione",
+   "src_line_sez01": 3483
+  },
+  {
+   "id": "SC-M025-02",
+   "macro": "M-25",
+   "name": "Manipolazione di oggetti",
+   "src_line_sez01": 3485
+  },
+  {
+   "id": "SC-M025-03",
+   "macro": "M-25",
+   "name": "Manovre manuali sotto pressione",
+   "src_line_sez01": 3487
+  },
+  {
+   "id": "SC-M025-04",
+   "macro": "M-25",
+   "name": "Legature e assicurazione",
+   "src_line_sez01": 3489
+  },
+  {
+   "id": "SC-M026-01",
+   "macro": "M-26",
+   "name": "Equilibrio",
+   "src_line_sez01": 3501
+  },
+  {
+   "id": "SC-M026-02",
+   "macro": "M-26",
+   "name": "Acrobazia",
+   "src_line_sez01": 3503
+  },
+  {
+   "id": "SC-M026-03",
+   "macro": "M-26",
+   "name": "Controllo posturale",
+   "src_line_sez01": 3505
+  },
+  {
+   "id": "SC-M027-01",
+   "macro": "M-27",
+   "name": "Pistole compatte",
+   "src_line_sez01": 3517
+  },
+  {
+   "id": "SC-M027-02",
+   "macro": "M-27",
+   "name": "Pistole di servizio",
+   "src_line_sez01": 3519
+  },
+  {
+   "id": "SC-M027-03",
+   "macro": "M-27",
+   "name": "Revolver",
+   "src_line_sez01": 3521
+  },
+  {
+   "id": "SC-M027-04",
+   "macro": "M-27",
+   "name": "Fucili a canna liscia",
+   "src_line_sez01": 3523
+  },
+  {
+   "id": "SC-M027-05",
+   "macro": "M-27",
+   "name": "Carabine",
+   "src_line_sez01": 3525
+  },
+  {
+   "id": "SC-M027-06",
+   "macro": "M-27",
+   "name": "Fucili di precisione",
+   "src_line_sez01": 3527
+  },
+  {
+   "id": "SC-M027-07",
+   "macro": "M-27",
+   "name": "Pistole mitragliatrici",
+   "src_line_sez01": 3529
+  },
+  {
+   "id": "SC-M027-08",
+   "macro": "M-27",
+   "name": "Fucili d’assalto",
+   "src_line_sez01": 3531
+  },
+  {
+   "id": "SC-M028-01",
+   "macro": "M-28",
+   "name": "Colpi marziali",
+   "src_line_sez01": 3545
+  },
+  {
+   "id": "SC-M028-02",
+   "macro": "M-28",
+   "name": "Prese marziali",
+   "src_line_sez01": 3547
+  },
+  {
+   "id": "SC-M028-03",
+   "macro": "M-28",
+   "name": "Sbilanciamenti marziali",
+   "src_line_sez01": 3549
+  },
+  {
+   "id": "SC-M029-01",
+   "macro": "M-29",
+   "name": "Coltelli da lancio",
+   "src_line_sez01": 3561
+  },
+  {
+   "id": "SC-M029-02",
+   "macro": "M-29",
+   "name": "Lame da lancio",
+   "src_line_sez01": 3563
+  },
+  {
+   "id": "SC-M029-03",
+   "macro": "M-29",
+   "name": "Accette da lancio",
+   "src_line_sez01": 3565
+  },
+  {
+   "id": "SC-M029-04",
+   "macro": "M-29",
+   "name": "Giavellotti",
+   "src_line_sez01": 3567
+  },
+  {
+   "id": "SC-M029-05",
+   "macro": "M-29",
+   "name": "Archi corti",
+   "src_line_sez01": 3569
+  },
+  {
+   "id": "SC-M029-06",
+   "macro": "M-29",
+   "name": "Archi lunghi",
+   "src_line_sez01": 3571
+  },
+  {
+   "id": "SC-M029-07",
+   "macro": "M-29",
+   "name": "Balestre leggere",
+   "src_line_sez01": 3573
+  },
+  {
+   "id": "SC-M029-08",
+   "macro": "M-29",
+   "name": "Balestre pesanti",
+   "src_line_sez01": 3575
+  },
+  {
+   "id": "SC-M029-09",
+   "macro": "M-29",
+   "name": "Dispositivi da lancio",
+   "src_line_sez01": 3577
+  },
+  {
+   "id": "SC-M030-01",
+   "macro": "M-30",
+   "name": "Movimento furtivo",
+   "src_line_sez01": 3591
+  },
+  {
+   "id": "SC-M030-02",
+   "macro": "M-30",
+   "name": "Occultamento",
+   "src_line_sez01": 3593
+  },
+  {
+   "id": "SC-M030-03",
+   "macro": "M-30",
+   "name": "Borseggio",
+   "src_line_sez01": 3595
+  },
+  {
+   "id": "SC-M030-04",
+   "macro": "M-30",
+   "name": "Infiltrazione",
+   "src_line_sez01": 3597
+  },
+  {
+   "id": "SC-M031-01",
+   "macro": "M-31",
+   "name": "Schivata ravvicinata",
+   "src_line_sez01": 3609
+  },
+  {
+   "id": "SC-M031-02",
+   "macro": "M-31",
+   "name": "Schivata a distanza",
+   "src_line_sez01": 3611
+  },
+  {
+   "id": "SC-M031-03",
+   "macro": "M-31",
+   "name": "Schivata ambientale",
+   "src_line_sez01": 3613
+  },
+  {
+   "id": "SC-M032-01",
+   "macro": "M-32",
+   "name": "Diagnosi meccanica",
+   "src_line_sez01": 3625
+  },
+  {
+   "id": "SC-M032-02",
+   "macro": "M-32",
+   "name": "Riparazione meccanica",
+   "src_line_sez01": 3627
+  },
+  {
+   "id": "SC-M032-03",
+   "macro": "M-32",
+   "name": "Progettazione meccanica",
+   "src_line_sez01": 3629
+  },
+  {
+   "id": "SC-M032-04",
+   "macro": "M-32",
+   "name": "Fabbricazione meccanica",
+   "src_line_sez01": 3631
+  },
+  {
+   "id": "SC-M032-05",
+   "macro": "M-32",
+   "name": "Smontaggio e recupero meccanico",
+   "src_line_sez01": 3633
+  },
+  {
+   "id": "SC-M033-01",
+   "macro": "M-33",
+   "name": "Diagnosi elettrica",
+   "src_line_sez01": 3645
+  },
+  {
+   "id": "SC-M033-02",
+   "macro": "M-33",
+   "name": "Intervento elettrico",
+   "src_line_sez01": 3647
+  },
+  {
+   "id": "SC-M033-03",
+   "macro": "M-33",
+   "name": "Analisi dei segnali",
+   "src_line_sez01": 3649
+  },
+  {
+   "id": "SC-M033-04",
+   "macro": "M-33",
+   "name": "Intervento informatico",
+   "src_line_sez01": 3651
+  },
+  {
+   "id": "SC-M033-05",
+   "macro": "M-33",
+   "name": "Smontaggio e recupero elettrico",
+   "src_line_sez01": 3653
+  },
+  {
+   "id": "SC-M034-01",
+   "macro": "M-34",
+   "name": "Preparazione di demolizioni",
+   "src_line_sez01": 3667
+  },
+  {
+   "id": "SC-M034-02",
+   "macro": "M-34",
+   "name": "Individuazione di trappole",
+   "src_line_sez01": 3669
+  },
+  {
+   "id": "SC-M034-03",
+   "macro": "M-34",
+   "name": "Disinnesco",
+   "src_line_sez01": 3671
+  },
+  {
+   "id": "SC-M034-04",
+   "macro": "M-34",
+   "name": "Trappole meccaniche",
+   "src_line_sez01": 3673
+  },
+  {
+   "id": "SC-M034-05",
+   "macro": "M-34",
+   "name": "Dispositivi esplosivi e fumogeni",
+   "src_line_sez01": 3675
+  },
+  {
+   "id": "SC-M035-01",
+   "macro": "M-35",
+   "name": "Biciclette",
+   "src_line_sez01": 3691
+  },
+  {
+   "id": "SC-M035-02",
+   "macro": "M-35",
+   "name": "Motocicli",
+   "src_line_sez01": 3693
+  },
+  {
+   "id": "SC-M035-03",
+   "macro": "M-35",
+   "name": "Autoveicoli leggeri",
+   "src_line_sez01": 3695
+  },
+  {
+   "id": "SC-M035-04",
+   "macro": "M-35",
+   "name": "Autoveicoli pesanti",
+   "src_line_sez01": 3697
+  },
+  {
+   "id": "SC-M035-05",
+   "macro": "M-35",
+   "name": "Imbarcazioni a remi",
+   "src_line_sez01": 3699
+  },
+  {
+   "id": "SC-M035-06",
+   "macro": "M-35",
+   "name": "Imbarcazioni a vela",
+   "src_line_sez01": 3701
+  },
+  {
+   "id": "SC-M035-07",
+   "macro": "M-35",
+   "name": "Imbarcazioni a motore",
+   "src_line_sez01": 3703
+  },
+  {
+   "id": "SC-M035-08",
+   "macro": "M-35",
+   "name": "Velivoli ad ala fissa",
+   "src_line_sez01": 3705
+  },
+  {
+   "id": "SC-M035-09",
+   "macro": "M-35",
+   "name": "Velivoli ad ala rotante",
+   "src_line_sez01": 3707
+  },
+  {
+   "id": "SC-M036-01",
+   "macro": "M-36",
+   "name": "Scasso meccanico",
+   "src_line_sez01": 3723
+  },
+  {
+   "id": "SC-M036-02",
+   "macro": "M-36",
+   "name": "Diagnosi di precisione",
+   "src_line_sez01": 3725
+  },
+  {
+   "id": "SC-M036-03",
+   "macro": "M-36",
+   "name": "Intervento di precisione",
+   "src_line_sez01": 3727
+  },
+  {
+   "id": "SC-M036-04",
+   "macro": "M-36",
+   "name": "Fabbricazione di precisione",
+   "src_line_sez01": 3729
+  },
+  {
+   "id": "SC-M037-01",
+   "macro": "M-37",
+   "name": "Lingue conosciute",
+   "src_line_sez01": 3743
+  },
+  {
+   "id": "SC-M037-02",
+   "macro": "M-37",
+   "name": "Comunicazione interculturale",
+   "src_line_sez01": 3745
+  },
+  {
+   "id": "SC-M037-03",
+   "macro": "M-37",
+   "name": "Trasmissione delle informazioni",
+   "src_line_sez01": 3747
+  },
+  {
+   "id": "SC-M038-01",
+   "macro": "M-38",
+   "name": "Empatia",
+   "src_line_sez01": 3759
+  },
+  {
+   "id": "SC-M038-02",
+   "macro": "M-38",
+   "name": "Linguaggio del corpo",
+   "src_line_sez01": 3761
+  },
+  {
+   "id": "SC-M038-03",
+   "macro": "M-38",
+   "name": "Riconoscimento delle incongruenze",
+   "src_line_sez01": 3763
+  },
+  {
+   "id": "SC-M039-01",
+   "macro": "M-39",
+   "name": "Resistenza allo stress",
+   "src_line_sez01": 3775
+  },
+  {
+   "id": "SC-M039-02",
+   "macro": "M-39",
+   "name": "Autocontrollo emotivo",
+   "src_line_sez01": 3777
+  },
+  {
+   "id": "SC-M039-03",
+   "macro": "M-39",
+   "name": "Tenuta contro le influenze",
+   "src_line_sez01": 3779
+  },
+  {
+   "id": "SC-M040-01",
+   "macro": "M-40",
+   "name": "Persuasione",
+   "src_line_sez01": 3791
+  },
+  {
+   "id": "SC-M040-02",
+   "macro": "M-40",
+   "name": "Negoziazione",
+   "src_line_sez01": 3793
+  },
+  {
+   "id": "SC-M040-03",
+   "macro": "M-40",
+   "name": "Mediazione",
+   "src_line_sez01": 3795
+  },
+  {
+   "id": "SC-M041-01",
+   "macro": "M-41",
+   "name": "Cura dell’aspetto",
+   "src_line_sez01": 3807
+  },
+  {
+   "id": "SC-M041-02",
+   "macro": "M-41",
+   "name": "Portamento",
+   "src_line_sez01": 3809
+  },
+  {
+   "id": "SC-M041-03",
+   "macro": "M-41",
+   "name": "Presenza scenica",
+   "src_line_sez01": 3811
+  },
+  {
+   "id": "SC-M042-01",
+   "macro": "M-42",
+   "name": "Menzogna",
+   "src_line_sez01": 3823
+  },
+  {
+   "id": "SC-M042-02",
+   "macro": "M-42",
+   "name": "Impersonificazione",
+   "src_line_sez01": 3825
+  },
+  {
+   "id": "SC-M042-03",
+   "macro": "M-42",
+   "name": "Dissimulazione",
+   "src_line_sez01": 3827
+  },
+  {
+   "id": "SC-M042-04",
+   "macro": "M-42",
+   "name": "Falsificazione documentale",
+   "src_line_sez01": 3829
+  },
+  {
+   "id": "SC-M043-01",
+   "macro": "M-43",
+   "name": "Lettura del comportamento animale",
+   "src_line_sez01": 3841
+  },
+  {
+   "id": "SC-M043-02",
+   "macro": "M-43",
+   "name": "Comunicazione con animali",
+   "src_line_sez01": 3843
+  },
+  {
+   "id": "SC-M043-03",
+   "macro": "M-43",
+   "name": "Addestramento",
+   "src_line_sez01": 3845
+  },
+  {
+   "id": "SC-M043-04",
+   "macro": "M-43",
+   "name": "Conduzione in sella",
+   "src_line_sez01": 3847
+  },
+  {
+   "id": "SC-M044-01",
+   "macro": "M-44",
+   "name": "Recitazione",
+   "src_line_sez01": 3861
+  },
+  {
+   "id": "SC-M044-02",
+   "macro": "M-44",
+   "name": "Musica e canto",
+   "src_line_sez01": 3863
+  },
+  {
+   "id": "SC-M044-03",
+   "macro": "M-44",
+   "name": "Esibizione corporea",
+   "src_line_sez01": 3865
+  },
+  {
+   "id": "SC-M045-01",
+   "macro": "M-45",
+   "name": "Intimidazione",
+   "src_line_sez01": 3877
+  },
+  {
+   "id": "SC-M045-02",
+   "macro": "M-45",
+   "name": "Comando operativo",
+   "src_line_sez01": 3879
+  },
+  {
+   "id": "SC-M045-03",
+   "macro": "M-45",
+   "name": "Gestione della disciplina",
+   "src_line_sez01": 3881
+  },
+  {
+   "id": "SC-M046-01",
+   "macro": "M-46",
+   "name": "Conoscenza dei bassifondi",
+   "src_line_sez01": 3893
+  },
+  {
+   "id": "SC-M046-02",
+   "macro": "M-46",
+   "name": "Contatti della malavita",
+   "src_line_sez01": 3895
+  },
+  {
+   "id": "SC-M046-03",
+   "macro": "M-46",
+   "name": "Codici e gerghi criminali",
+   "src_line_sez01": 3897
+  },
+  {
+   "id": "SC-M047-01",
+   "macro": "M-47",
+   "name": "Usi e costumi",
+   "src_line_sez01": 3909
+  },
+  {
+   "id": "SC-M047-02",
+   "macro": "M-47",
+   "name": "Etichetta",
+   "src_line_sez01": 3911
+  },
+  {
+   "id": "SC-M047-03",
+   "macro": "M-47",
+   "name": "Strutture sociali",
+   "src_line_sez01": 3913
+  },
+  {
+   "id": "SC-M048-01",
+   "macro": "M-48",
+   "name": "Valutazione delle probabilità",
+   "src_line_sez01": 3929
+  },
+  {
+   "id": "SC-M048-02",
+   "macro": "M-48",
+   "name": "Individuazione dei fattori di rischio",
+   "src_line_sez01": 3931
+  },
+  {
+   "id": "SC-M048-03",
+   "macro": "M-48",
+   "name": "Pianificazione delle contromisure",
+   "src_line_sez01": 3933
+  },
+  {
+   "id": "SC-M049-01",
+   "macro": "M-49",
+   "name": "Riconoscimento dei simboli",
+   "src_line_sez01": 3945
+  },
+  {
+   "id": "SC-M049-02",
+   "macro": "M-49",
+   "name": "Interpretazione dei simboli",
+   "src_line_sez01": 3947
+  },
+  {
+   "id": "SC-M049-03",
+   "macro": "M-49",
+   "name": "Confronto delle tradizioni",
+   "src_line_sez01": 3949
+  },
+  {
+   "id": "SC-M049-04",
+   "macro": "M-49",
+   "name": "Incisione dei sigilli",
+   "src_line_sez01": 3951
+  },
+  {
+   "id": "SC-M049-05",
+   "macro": "M-49",
+   "name": "Incantamento degli oggetti",
+   "src_line_sez01": 3953
+  },
+  {
+   "id": "SC-M050-01",
+   "macro": "M-50",
+   "name": "Dottrine e credenze",
+   "src_line_sez01": 3967
+  },
+  {
+   "id": "SC-M050-02",
+   "macro": "M-50",
+   "name": "Riti e pratiche",
+   "src_line_sez01": 3969
+  },
+  {
+   "id": "SC-M050-03",
+   "macro": "M-50",
+   "name": "Storia delle tradizioni",
+   "src_line_sez01": 3971
+  },
+  {
+   "id": "SC-M051-01",
+   "macro": "M-51",
+   "name": "Documentazione delle anomalie",
+   "src_line_sez01": 3983
+  },
+  {
+   "id": "SC-M051-02",
+   "macro": "M-51",
+   "name": "Analisi delle manifestazioni",
+   "src_line_sez01": 3985
+  },
+  {
+   "id": "SC-M051-03",
+   "macro": "M-51",
+   "name": "Formulazione di ipotesi anomale",
+   "src_line_sez01": 3987
+  },
+  {
+   "id": "SC-M052-01",
+   "macro": "M-52",
+   "name": "Riconoscimento delle ricorrenze",
+   "src_line_sez01": 3999
+  },
+  {
+   "id": "SC-M052-02",
+   "macro": "M-52",
+   "name": "Contestualizzazione delle coincidenze",
+   "src_line_sez01": 4001
+  },
+  {
+   "id": "SC-M052-03",
+   "macro": "M-52",
+   "name": "Verifica delle correlazioni",
+   "src_line_sez01": 4003
+  },
+  {
+   "id": "SC-M053-01",
+   "macro": "M-53",
+   "name": "Rilevamento delle manifestazioni",
+   "src_line_sez01": 4015
+  },
+  {
+   "id": "SC-M053-02",
+   "macro": "M-53",
+   "name": "Localizzazione della fonte",
+   "src_line_sez01": 4017
+  },
+  {
+   "id": "SC-M053-03",
+   "macro": "M-53",
+   "name": "Distinzione dei segnali",
+   "src_line_sez01": 4019
+  }
+ ]
+}

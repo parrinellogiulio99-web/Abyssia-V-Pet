@@ -1,0 +1,400 @@
+{
+ "_meta": {
+  "source": "LB1 Cap. VIII VIII.9.1–9.3",
+  "count": 19,
+  "notes": "Componenti CMP (unità e prezzo Q1), famiglie MAT, profili LAV. Moltiplicatori qualità Q1..Q4 = 1,2,4,8."
+ },
+ "components": [
+  {
+   "id": "CMP-MET-01",
+   "code": "MET",
+   "family": "MAT-MET",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Parti metalliche compatibili con la ricetta.",
+   "line": 2539
+  },
+  {
+   "id": "CMP-BAL-01",
+   "code": "BAL",
+   "family": "MAT-BAL",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.02,
+   "price_q1_micro": 2,
+   "name": null,
+   "text": "Parti di lega e bilanciamento del modello.",
+   "line": 2541
+  },
+  {
+   "id": "CMP-MEC-01",
+   "code": "MEC",
+   "family": "MAT-MEC",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.02,
+   "price_q1_micro": 2,
+   "name": null,
+   "text": "Parti meccaniche compatibili.",
+   "line": 2543
+  },
+  {
+   "id": "CMP-ELE-01",
+   "code": "ELE",
+   "family": "MAT-ELE",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.03,
+   "price_q1_micro": 3,
+   "name": null,
+   "text": "Parti elettriche compatibili.",
+   "line": 2545
+  },
+  {
+   "id": "CMP-STR-01",
+   "code": "STR",
+   "family": "MAT-STR",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Elementi strutturali e fibre del modello.",
+   "line": 2547
+  },
+  {
+   "id": "CMP-VET-01",
+   "code": "VET",
+   "family": "MAT-VET",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Elementi in vetro o trasparenti già lavorabili.",
+   "line": 2549
+  },
+  {
+   "id": "CMP-TES-01",
+   "code": "TES",
+   "family": "MAT-TES",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Tessuti e parti tessili compatibili.",
+   "line": 2551
+  },
+  {
+   "id": "CMP-CHI-01",
+   "code": "CHI",
+   "family": "MAT-CHI",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Componenti chimici tecnici predisposti per la ricetta.",
+   "line": 2553
+  },
+  {
+   "id": "CMP-MIN-01",
+   "code": "MIN",
+   "family": "MAT-MIN",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Componenti minerali lavorabili.",
+   "line": 2555
+  },
+  {
+   "id": "CMP-SAN-01",
+   "code": "SAN",
+   "family": "MAT-TES / MAT-CHI",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.1,
+   "price_q1_micro": 10,
+   "name": null,
+   "text": "Componenti sanitari già idonei al modello OGG-030 oppure OGG-099: il lotto dichiara quale, senza compatibilità reciproca implicita.",
+   "line": 2557
+  },
+  {
+   "id": "CMP-ALI-01",
+   "code": "ALI",
+   "family": "MAT-CHI",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 0.01,
+   "price_q1_micro": 1,
+   "name": null,
+   "text": "Componenti alimentari compatibili con la razione.",
+   "line": 2559
+  },
+  {
+   "id": "CMP-ACQ-01",
+   "code": "ACQ",
+   "family": "MAT-CHI",
+   "unit": "1 litro, 1 kg",
+   "unit_mass_g": 1000,
+   "price_q1_cr": 0.1,
+   "price_q1_micro": 10,
+   "name": null,
+   "text": "Acqua potabile di scorta, pronta al trasferimento.",
+   "line": 2561
+  },
+  {
+   "id": "CMP-DEV-01",
+   "code": "DEV",
+   "family": "MAT-MEC / MAT-CHI",
+   "unit": "100 g",
+   "unit_mass_g": 100,
+   "price_q1_cr": 0.5,
+   "price_q1_micro": 50,
+   "name": null,
+   "text": "Modulo funzionale predisposto per il dispositivo di gioco; richiede compatibilità esatta con il modello.",
+   "line": 2563
+  },
+  {
+   "id": "CMP-FUM-01",
+   "code": "FUM",
+   "family": "MAT-CHI",
+   "unit": "100 g",
+   "unit_mass_g": 100,
+   "price_q1_cr": 0.2,
+   "price_q1_micro": 20,
+   "name": null,
+   "text": "Modulo fumogeno predisposto per DEV-TRX-05.",
+   "line": 2565
+  },
+  {
+   "id": "CMP-ETH-01",
+   "code": "ETH",
+   "family": "MAT-ETH",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 2.0,
+   "price_q1_micro": 200,
+   "name": "Componente risonante, unità 10 g",
+   "text": "Consumabile fantastico per ricette nominate, non PM immagazzinati",
+   "line": 2567
+  },
+  {
+   "id": "CMP-RIT-01",
+   "code": "RIT",
+   "family": "MAT-ALI",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 2.0,
+   "price_q1_micro": 200,
+   "name": "Spezie rituali, unità 10 g",
+   "text": "Consumabile rituale; non alimento utile o medicazione",
+   "line": 2569
+  },
+  {
+   "id": "CMP-ALC-01",
+   "code": "ALC",
+   "family": "MAT-ETH",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 3.0,
+   "price_q1_micro": 300,
+   "name": "Reagente alchemico, unità 10 g",
+   "text": "Consumabile esclusivo PRE; non OGG-034",
+   "line": 2571
+  },
+  {
+   "id": "CMP-ALI-MAG-01",
+   "code": "ALI-MAG",
+   "family": "MAT-ELE / MAT-ETH",
+   "unit": "10 g",
+   "unit_mass_g": 10,
+   "price_q1_cr": 5.0,
+   "price_q1_micro": 500,
+   "name": "Componente di interfaccia, unità 10 g",
+   "text": "Ricette Aliene; nessun innesto senza produzione e accesso",
+   "line": 2573
+  },
+  {
+   "id": "CMP-CAR-01",
+   "code": "CAR",
+   "family": "MAT-CHI",
+   "unit": "1 L, 0,8 kg",
+   "unit_mass_g": 800,
+   "price_q1_cr": 0.2,
+   "price_q1_micro": 20,
+   "name": "Combustibile di trasferimento",
+   "text": "Combustibile di gioco già pronto, compatibile con VCL-005–011. RCF-OGG-072 trasferisce questa scorta in un contenitore disponibile; non produce carburante da reagenti generici.",
+   "line": 2575
+  }
+ ],
+ "families": [
+  {
+   "id": "MAT-MET",
+   "name": "Metalli"
+  },
+  {
+   "id": "MAT-BAL",
+   "name": "Leghe e bilanciamenti"
+  },
+  {
+   "id": "MAT-MEC",
+   "name": "Componenti meccanici"
+  },
+  {
+   "id": "MAT-ELE",
+   "name": "Componenti elettrici"
+  },
+  {
+   "id": "MAT-STR",
+   "name": "Fibre, strutture e tessili"
+  },
+  {
+   "id": "MAT-VET",
+   "name": "Vetro e materiali trasparenti"
+  },
+  {
+   "id": "MAT-TES",
+   "name": "Tessuti e materiali trattati"
+  },
+  {
+   "id": "MAT-CHI",
+   "name": "Materiali chimici e reagenti"
+  },
+  {
+   "id": "MAT-MIN",
+   "name": "Minerali e cristalli"
+  },
+  {
+   "id": "MAT-ETH",
+   "name": "Materiali eterici o anomali"
+  },
+  {
+   "id": "MAT-ALI",
+   "name": "Alimenti e componenti alimentari/rituali, con utilità specificata dal record"
+  }
+ ],
+ "lav_profiles": [
+  {
+   "id": "LAV-MEC",
+   "macro_text": "M-32 → Fabbricazione meccanica per produzione; Riparazione meccanica per riparazione e scomposizione; Progettazione meccanica per la fase di progetto quando prevista.",
+   "station_text": "POST-MEC: officina attrezzata compatibile con il modello.",
+   "text": "Piano, utensili e attrezzature per le lavorazioni del modello; KIT-F07 copre la dotazione portatile, senza sostituire macchinari di officina.",
+   "line": 2585
+  },
+  {
+   "id": "LAV-ELE",
+   "macro_text": "M-33 → Intervento elettrotecnico.",
+   "station_text": "POST-ELE: banco elettrotecnico compatibile.",
+   "text": "Utensili, tester alimentato e collegamenti; KIT-F08 come dotazione portatile.",
+   "line": 2587
+  },
+  {
+   "id": "LAV-TES",
+   "macro_text": "M-25 → Manipolazione di oggetti, con procedura tessile di VIII.",
+   "station_text": "POST-TES: piano e attrezzatura per taglio, cucitura e assemblaggio tessile.",
+   "text": "Strumenti della postazione e componenti predisposti per il modello.",
+   "line": 2589
+  },
+  {
+   "id": "LAV-MAN",
+   "macro_text": "M-25 → Manipolazione di oggetti.",
+   "station_text": "POST-MAN: piano di lavoro compatibile.",
+   "text": "Utensili appropriati, semilavorati e componenti predisposti.",
+   "line": 2591
+  },
+  {
+   "id": "LAV-CHI",
+   "macro_text": "M-10 → Chimica inorganica per i componenti tecnici del presente catalogo.",
+   "station_text": "POST-CHI: laboratorio compatibile con il prodotto.",
+   "text": "Vetreria e strumenti idonei; KIT-F06 per la dotazione portatile prevista.",
+   "line": 2593
+  },
+  {
+   "id": "LAV-SAN",
+   "macro_text": "M-9 → Medicina d’emergenza, con procedura di assemblaggio di VIII.",
+   "station_text": "POST-SAN: luogo e strumenti idonei ai componenti sanitari della ricetta.",
+   "text": "Componenti CMP-SAN-01 già idonei; strumenti richiesti dal metodo. Non autorizza produzione di farmaci o cure nuove.",
+   "line": 2595
+  },
+  {
+   "id": "LAV-ALI",
+   "macro_text": "M-2 → Panificazione, per la razione del modulo.",
+   "station_text": "POST-ALI: postazione alimentare compatibile.",
+   "text": "Componenti alimentari e attrezzatura prevista dal metodo.",
+   "line": 2597
+  },
+  {
+   "id": "LAV-TRA",
+   "macro_text": "Trasferimento ordinario di acqua o combustibile espressamente nominato; nessuna Macro richiesta.",
+   "station_text": "Fonte e contenitore accessibili e compatibili, con capacità disponibile.",
+   "text": "Scorta di ACQ o CAR richiesta dalla ricetta; nessuna trasformazione di materia.",
+   "line": 2599
+  },
+  {
+   "id": "LAV-M34",
+   "macro_text": "M-34 → Preparazione di demolizioni per produzione e riparazione; Disinnesco prima della scomposizione di un dispositivo armato.",
+   "station_text": "POST-M34: postazione compatibile con il dispositivo.",
+   "text": "KIT-F13 come strumenti portatili e moduli funzionali compatibili; postazione non fornita dal solo kit.",
+   "line": 2601
+  },
+  {
+   "id": "LAV-ASM",
+   "macro_text": "Composizione ordinaria del kit; nessuna Macro richiesta.",
+   "station_text": "Spazio per disporre il contenuto.",
+   "text": "Tutti gli oggetti e consumabili elencati nella composizione del kit.",
+   "line": 2603
+  },
+  {
+   "id": "LAV-ART-MET",
+   "macro_text": "M-2 / Lavorazione dei metalli",
+   "station_text": "POST-MET: piano e utensili per piccola lavorazione metallica",
+   "text": "FOC-MAG-01 e LAB-MAG-01",
+   "line": 2605
+  },
+  {
+   "id": "LAV-ART-VET",
+   "macro_text": "M-2 / Ceramica e muratura, perimetro minerale/vetro autorizzato dalla ricetta",
+   "station_text": "POST-VET: piano e strumenti compatibili con componenti in vetro predisposti",
+   "text": "DOS-MAG-01; nessuna conversione gratuita di sabbia in componenti",
+   "line": 2607
+  },
+  {
+   "id": "LAV-ALC-MAG",
+   "macro_text": "M-MGK della ricetta / SC produttiva del preparato",
+   "station_text": "POST-ALC-MAG: piano stabile, OGG-033, LAB-MAG-01 e ricettario",
+   "text": "Dose magica di VII.11, con componenti speciali e prova di Lancio",
+   "line": 2609
+  }
+ ],
+ "quality_multipliers": {
+  "1": 1,
+  "2": 2,
+  "3": 4,
+  "4": 8
+ },
+ "quality_by_gate": {
+  "Q1": [
+   null,
+   12
+  ],
+  "Q2": [
+   13,
+   14
+  ],
+  "Q3": [
+   15,
+   16
+  ],
+  "Q4": [
+   17,
+   18
+  ]
+ }
+}

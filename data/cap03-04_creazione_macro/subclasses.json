@@ -1,0 +1,358 @@
+{
+ "_meta": {
+  "source": "LB1 III.5.1-III.5.4",
+  "count": 12,
+  "declared": {
+   "paths": 7,
+   "modules": 5,
+   "units_per_path": 10
+  },
+  "notes": "Chiavi: P/M/T/G/H/S/CR = unita; PF+/PS+/PM+/AP+ = punti diretti al Massimo/budget; uso = incremento capacita Erudizione. Ogni punto diretto conta come 1 unita nominale (verificato: totale 10 per percorso). Architettura V: Sottoclasse = Scuola (no U)."
+ },
+ "u_grades": [
+  "I",
+  "XI",
+  "XXII",
+  "XXXIII"
+ ],
+ "module_schedule": {
+  "I": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "XI": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "XXII": [
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "XXXIII": [
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    5
+   ]
+  ]
+ },
+ "module_schedule_notes": "[modulo(1=primo alfabetico, 2=secondo), unita]",
+ "paths": [
+  {
+   "architecture": "I",
+   "name": "Indomito",
+   "boxes": {
+    "I": {
+     "P": 1,
+     "M": 1
+    },
+    "XI": {
+     "P": 1,
+     "T": 1,
+     "M": 1
+    },
+    "XXII": {
+     "T": 1,
+     "M": 2
+    },
+    "XXXIII": {
+     "M": 2
+    }
+   },
+   "requires_lancio_I": false,
+   "line": 2809
+  },
+  {
+   "architecture": "I",
+   "name": "Campione",
+   "boxes": {
+    "I": {
+     "S": 1,
+     "PF+": 1
+    },
+    "XI": {
+     "CR": 1,
+     "PF+": 2
+    },
+    "XXII": {
+     "CR": 1,
+     "PF+": 2
+    },
+    "XXXIII": {
+     "CR": 1,
+     "AP+": 1
+    }
+   },
+   "requires_lancio_I": false,
+   "line": 2811
+  },
+  {
+   "architecture": "I",
+   "name": "Guerriero Mago",
+   "boxes": {
+    "I": {
+     "G": 1,
+     "PM+": 1
+    },
+    "XI": {
+     "G": 2,
+     "PM+": 1
+    },
+    "XXII": {
+     "G": 1,
+     "H": 1,
+     "PM+": 1
+    },
+    "XXXIII": {
+     "G": 1,
+     "H": 1
+    }
+   },
+   "requires_lancio_I": true,
+   "line": 2813
+  },
+  {
+   "architecture": "II",
+   "name": "Erudità accademica",
+   "boxes": {
+    "I": {
+     "uso": 1,
+     "PS+": 1
+    },
+    "XI": {
+     "uso": 2,
+     "PS+": 1
+    },
+    "XXII": {
+     "uso": 1,
+     "PS+": 2
+    },
+    "XXXIII": {
+     "uso": 1,
+     "PS+": 1
+    }
+   },
+   "requires_lancio_I": false,
+   "line": 2815
+  },
+  {
+   "architecture": "II",
+   "name": "Iniziato alla Magia",
+   "boxes": {
+    "I": {
+     "G": 1,
+     "PM+": 1
+    },
+    "XI": {
+     "G": 2,
+     "PM+": 1
+    },
+    "XXII": {
+     "G": 2,
+     "PM+": 1
+    },
+    "XXXIII": {
+     "G": 2
+    }
+   },
+   "requires_lancio_I": true,
+   "line": 2817
+  },
+  {
+   "architecture": "III",
+   "name": "Specializzazione critica",
+   "boxes": {
+    "I": {
+     "CR": 1,
+     "AP+": 1
+    },
+    "XI": {
+     "CR": 2,
+     "AP+": 1
+    },
+    "XXII": {
+     "CR": 2,
+     "AP+": 1
+    },
+    "XXXIII": {
+     "CR": 1,
+     "AP+": 1
+    }
+   },
+   "requires_lancio_I": false,
+   "line": 2819
+  },
+  {
+   "architecture": "III",
+   "name": "Aspirante esoterico",
+   "boxes": {
+    "I": {
+     "G": 1,
+     "PM+": 1
+    },
+    "XI": {
+     "G": 1,
+     "PM+": 1,
+     "H": 1
+    },
+    "XXII": {
+     "G": 1,
+     "PM+": 1,
+     "H": 1
+    },
+    "XXXIII": {
+     "G": 1,
+     "PM+": 1
+    }
+   },
+   "requires_lancio_I": true,
+   "line": 2821
+  }
+ ],
+ "modules": [
+  {
+   "id": "A",
+   "name": "Presenza combattiva",
+   "units": [
+    {
+     "M": 1
+    },
+    {
+     "S": 1
+    },
+    {
+     "M": 1
+    },
+    {
+     "CR": 1
+    },
+    {
+     "M": 1
+    }
+   ],
+   "requires_lancio_I": false,
+   "line": 2839
+  },
+  {
+   "id": "B",
+   "name": "Sostegno personale",
+   "units": [
+    {
+     "P": 1
+    },
+    {
+     "PF+": 1
+    },
+    {
+     "T": 1
+    },
+    {
+     "PF+": 1
+    },
+    {
+     "PF+": 1
+    }
+   ],
+   "requires_lancio_I": false,
+   "line": 2841
+  },
+  {
+   "id": "C",
+   "name": "Erudizione",
+   "units": [
+    {
+     "uso": 1
+    },
+    {
+     "M": 1
+    },
+    {
+     "uso": 1
+    },
+    {
+     "PS+": 1
+    },
+    {
+     "M": 1
+    }
+   ],
+   "requires_lancio_I": false,
+   "line": 2843
+  },
+  {
+   "id": "D",
+   "name": "Comando tattico",
+   "units": [
+    {
+     "S": 1
+    },
+    {
+     "CR": 1
+    },
+    {
+     "AP+": 1
+    },
+    {
+     "S": 1
+    },
+    {
+     "CR": 1
+    }
+   ],
+   "requires_lancio_I": false,
+   "line": 2845
+  },
+  {
+   "id": "E",
+   "name": "Iniziazione magica",
+   "units": [
+    {
+     "G": 1
+    },
+    {
+     "PM+": 1
+    },
+    {
+     "G": 1
+    },
+    {
+     "PM+": 1
+    },
+    {
+     "G": 1
+    }
+   ],
+   "requires_lancio_I": true,
+   "line": 2847
+  }
+ ]
+}

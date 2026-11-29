@@ -1,0 +1,4097 @@
+{
+ "_meta": {
+  "source": "LB1 III.2.1-III.2.2 (3D6_ABYSSIS_Sezione_01_Capitoli_I_IV.txt r.1605-2073)",
+  "count": 26,
+  "declared_count": 26,
+  "declared_prefab": 25,
+  "notes": "pillars in ordine STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG. professional = 6 Macro professionali con valore permanente; sources = coppie Origine/Background/Religione. initial_accesses: options>1 = un solo accesso a scelta. published_params comprendono benefici di Talento e Sottoclasse (III.2.2 nota finale). BO-26 = Custom (procedura III.1.7)."
+ },
+ "records": [
+  {
+   "id": "BO-01",
+   "name": "Combattente",
+   "line": 1611,
+   "notes": [],
+   "architecture": "I",
+   "orientation": [
+    "Bruiser",
+    "Demolitore"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    9,
+    11,
+    11,
+    7,
+    7,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 11
+    },
+    {
+     "id": "M-3",
+     "value": 11
+    },
+    {
+     "id": "M-4",
+     "value": 11
+    },
+    {
+     "id": "M-5",
+     "value": 11
+    },
+    {
+     "id": "M-6",
+     "value": 10
+    },
+    {
+     "id": "M-7",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-05",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 7
+      },
+      {
+       "id": "M-14",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-04",
+     "macros": [
+      {
+       "id": "M-45",
+       "value": 9
+      },
+      {
+       "id": "M-19",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-STR-01",
+   "subclass": "Campione",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M004-01",
+      "SC-M004-02"
+     ],
+     "choice": true,
+     "text": "SC-M004-01 Claymore oppure SC-M004-02 Spadoni a due mani (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M007-01",
+      "SC-M007-02"
+     ],
+     "choice": true,
+     "text": "SC-M007-01 Pugnali oppure SC-M007-02 Spade corte (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M006-01",
+      "SC-M006-02"
+     ],
+     "choice": true,
+     "text": "SC-M006-01 Parata con arma o appendice oppure SC-M006-02 Parata con scudo (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M005-01"
+     ],
+     "choice": false,
+     "text": "SC-M005-01 Street fight"
+    }
+   ],
+   "published_params": {
+    "PF": 12,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 7,
+    "load_kg": 55,
+    "credits_residual": 5.0
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 9,
+    "TAG": 11,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 7,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-02",
+   "name": "Atleta",
+   "line": 1627,
+   "notes": [],
+   "architecture": "I",
+   "orientation": [
+    "Striker",
+    "Apripista"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    9,
+    7,
+    11,
+    7,
+    7,
+    7,
+    11,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 11
+    },
+    {
+     "id": "M-3",
+     "value": 11
+    },
+    {
+     "id": "M-5",
+     "value": 11
+    },
+    {
+     "id": "M-8",
+     "value": 9
+    },
+    {
+     "id": "M-26",
+     "value": 10
+    },
+    {
+     "id": "M-31",
+     "value": 8
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 11
+      },
+      {
+       "id": "M-37",
+       "value": 11
+      }
+     ]
+    },
+    {
+     "source": "BG-04",
+     "macros": [
+      {
+       "id": "M-11",
+       "value": 9
+      },
+      {
+       "id": "M-14",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-02",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 7
+      },
+      {
+       "id": "M-49",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-STR-01",
+   "subclass": "Campione",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    },
+    {
+     "options": [
+      "SC-M026-01"
+     ],
+     "choice": false,
+     "text": "SC-M026-01 Equilibrio"
+    },
+    {
+     "options": [
+      "SC-M031-01"
+     ],
+     "choice": false,
+     "text": "SC-M031-01 Schivata ravvicinata"
+    },
+    {
+     "options": [
+      "SC-M008-01"
+     ],
+     "choice": false,
+     "text": "SC-M008-01 Presa"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    }
+   ],
+   "published_params": {
+    "PF": 10,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 44,
+    "credits_residual": 15.0
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 9,
+    "TAG": 7,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 7,
+    "EGO": 7,
+    "CAR": 11,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-03",
+   "name": "Studioso",
+   "line": 1643,
+   "notes": [],
+   "architecture": "II",
+   "orientation": [
+    "Buffer Tattico",
+    "Erudito"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    11,
+    10,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-11",
+     "value": 10
+    },
+    {
+     "id": "M-12",
+     "value": 10
+    },
+    {
+     "id": "M-13",
+     "value": 10
+    },
+    {
+     "id": "M-16",
+     "value": 10
+    },
+    {
+     "id": "M-17",
+     "value": 10
+    },
+    {
+     "id": "M-21",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 10
+      },
+      {
+       "id": "M-45",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 9
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COG-01",
+   "subclass": "Erudità accademica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M016-01"
+     ],
+     "choice": false,
+     "text": "SC-M016-01 Biblioteconomia"
+    },
+    {
+     "options": [
+      "SC-M013-01"
+     ],
+     "choice": false,
+     "text": "SC-M013-01 Antropologia"
+    },
+    {
+     "options": [
+      "SC-M017-01"
+     ],
+     "choice": false,
+     "text": "SC-M017-01 Lingue antiche"
+    },
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M011-01"
+     ],
+     "choice": false,
+     "text": "SC-M011-01 Boschi, pianure e colline"
+    },
+    {
+     "options": [
+      "SC-M012-01"
+     ],
+     "choice": false,
+     "text": "SC-M012-01 Geologia"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 120.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 10,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 11,
+    "CAR": 10,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-04",
+   "name": "Investigatore",
+   "line": 1659,
+   "notes": [
+    "Il ruolo offensivo richiede un metodo d’attacco legalmente acquisito; fino ad allora il contributo operativo è di analisi e supporto tattico."
+   ],
+   "architecture": "II",
+   "orientation": [
+    "DPS Tattico",
+    "Analista"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-11",
+     "value": 10
+    },
+    {
+     "id": "M-14",
+     "value": 9
+    },
+    {
+     "id": "M-15",
+     "value": 10
+    },
+    {
+     "id": "M-16",
+     "value": 10
+    },
+    {
+     "id": "M-18",
+     "value": 10
+    },
+    {
+     "id": "M-24",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-06",
+     "macros": [
+      {
+       "id": "M-46",
+       "value": 10
+      },
+      {
+       "id": "M-30",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-06",
+     "macros": [
+      {
+       "id": "M-12",
+       "value": 9
+      },
+      {
+       "id": "M-13",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COG-01",
+   "subclass": "Erudità accademica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M015-01"
+     ],
+     "choice": false,
+     "text": "SC-M015-01 Indagare"
+    },
+    {
+     "options": [
+      "SC-M024-01"
+     ],
+     "choice": false,
+     "text": "SC-M024-01 Previsione comportamentale"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M013-01"
+     ],
+     "choice": false,
+     "text": "SC-M013-01 Antropologia"
+    },
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M011-01"
+     ],
+     "choice": false,
+     "text": "SC-M011-01 Boschi, pianure e colline"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 240.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 10,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 10,
+    "CAR": 11,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-05",
+   "name": "Artigiano",
+   "line": 1677,
+   "notes": [],
+   "architecture": "III",
+   "orientation": [
+    "Supporto Tecnico",
+    "Artigiano"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    11,
+    8,
+    10,
+    7,
+    9,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-2",
+     "value": 11
+    },
+    {
+     "id": "M-23",
+     "value": 10
+    },
+    {
+     "id": "M-25",
+     "value": 11
+    },
+    {
+     "id": "M-32",
+     "value": 10
+    },
+    {
+     "id": "M-36",
+     "value": 10
+    },
+    {
+     "id": "M-19",
+     "value": 9
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-02",
+     "macros": [
+      {
+       "id": "M-9",
+       "value": 10
+      },
+      {
+       "id": "M-38",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "RD-06",
+     "macros": [
+      {
+       "id": "M-12",
+       "value": 10
+      },
+      {
+       "id": "M-13",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COO-01",
+   "subclass": "Specializzazione critica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M002-01"
+     ],
+     "choice": false,
+     "text": "SC-M002-01 Panificazione"
+    },
+    {
+     "options": [
+      "SC-M032-02"
+     ],
+     "choice": false,
+     "text": "SC-M032-02 Riparazione meccanica"
+    },
+    {
+     "options": [
+      "SC-M036-01"
+     ],
+     "choice": false,
+     "text": "SC-M036-01 Scasso meccanico"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    },
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M019-01"
+     ],
+     "choice": false,
+     "text": "SC-M019-01 Scorte e inventario"
+    }
+   ],
+   "published_params": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 7,
+    "load_kg": 37,
+    "credits_residual": 60.0
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 11,
+    "TAG": 8,
+    "VIT": 10,
+    "FAT": 7,
+    "INT": 9,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-06",
+   "name": "Tecnico",
+   "line": 1693,
+   "notes": [],
+   "architecture": "III",
+   "orientation": [
+    "Grid Controller",
+    "Sabotatore"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    10,
+    11,
+    10,
+    7,
+    7,
+    11,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-23",
+     "value": 11
+    },
+    {
+     "id": "M-25",
+     "value": 10
+    },
+    {
+     "id": "M-32",
+     "value": 11
+    },
+    {
+     "id": "M-33",
+     "value": 10
+    },
+    {
+     "id": "M-34",
+     "value": 10
+    },
+    {
+     "id": "M-36",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 9
+      },
+      {
+       "id": "M-45",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "RD-06",
+     "macros": [
+      {
+       "id": "M-12",
+       "value": 10
+      },
+      {
+       "id": "M-13",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COO-01",
+   "subclass": "Specializzazione critica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M033-02"
+     ],
+     "choice": false,
+     "text": "SC-M033-02 Intervento elettrico"
+    },
+    {
+     "options": [
+      "SC-M032-02"
+     ],
+     "choice": false,
+     "text": "SC-M032-02 Riparazione meccanica"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    },
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M034-01"
+     ],
+     "choice": false,
+     "text": "SC-M034-01 Preparazione di demolizioni"
+    },
+    {
+     "options": [
+      "SC-M036-01"
+     ],
+     "choice": false,
+     "text": "SC-M036-01 Scasso meccanico"
+    }
+   ],
+   "published_params": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 4,
+    "initiative": 11,
+    "movement": 8,
+    "load_kg": 40,
+    "credits_residual": 120.0
+   },
+   "pillars_named": {
+    "STR": 10,
+    "COO": 11,
+    "TAG": 10,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-07",
+   "name": "Mediatore",
+   "line": 1709,
+   "notes": [],
+   "architecture": "IV",
+   "orientation": [
+    "Buffer Morale",
+    "Mediatore"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    10,
+    11,
+    11,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-37",
+     "value": 11
+    },
+    {
+     "id": "M-38",
+     "value": 10
+    },
+    {
+     "id": "M-40",
+     "value": 10
+    },
+    {
+     "id": "M-41",
+     "value": 9
+    },
+    {
+     "id": "M-45",
+     "value": 9
+    },
+    {
+     "id": "M-47",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-02",
+     "macros": [
+      {
+       "id": "M-3",
+       "value": 9
+      },
+      {
+       "id": "M-11",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 10
+      },
+      {
+       "id": "M-21",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 9
+      },
+      {
+       "id": "M-39",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-EGO-01",
+   "subclass": "moduli C + D",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M040-01"
+     ],
+     "choice": false,
+     "text": "SC-M040-01 Persuasione"
+    },
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M038-01"
+     ],
+     "choice": false,
+     "text": "SC-M038-01 Empatia"
+    },
+    {
+     "options": [
+      "SC-M021-01"
+     ],
+     "choice": false,
+     "text": "SC-M021-01 Legge"
+    },
+    {
+     "options": [
+      "SC-M019-01"
+     ],
+     "choice": false,
+     "text": "SC-M019-01 Scorte e inventario"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 13,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 120.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 10,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 10,
+    "EGO": 11,
+    "CAR": 11,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-08",
+   "name": "Infiltrato",
+   "line": 1725,
+   "notes": [
+    "DPS Burst è una vocazione da sostenere con un metodo offensivo acquisito; la configurazione iniziale offre soprattutto infiltrazione e raccolta di informazioni."
+   ],
+   "architecture": "IV",
+   "orientation": [
+    "DPS Burst",
+    "Infiltrato"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    11,
+    7,
+    7,
+    7,
+    9,
+    11,
+    11,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-14",
+     "value": 8
+    },
+    {
+     "id": "M-30",
+     "value": 10
+    },
+    {
+     "id": "M-31",
+     "value": 10
+    },
+    {
+     "id": "M-38",
+     "value": 10
+    },
+    {
+     "id": "M-42",
+     "value": 11
+    },
+    {
+     "id": "M-46",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 10
+      },
+      {
+       "id": "M-25",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-02",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 9
+      },
+      {
+       "id": "M-49",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-EGO-01",
+   "subclass": "moduli C + D",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M030-01"
+     ],
+     "choice": false,
+     "text": "SC-M030-01 Movimento furtivo"
+    },
+    {
+     "options": [
+      "SC-M031-01"
+     ],
+     "choice": false,
+     "text": "SC-M031-01 Schivata ravvicinata"
+    },
+    {
+     "options": [
+      "SC-M042-01"
+     ],
+     "choice": false,
+     "text": "SC-M042-01 Menzogna"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M038-01"
+     ],
+     "choice": false,
+     "text": "SC-M038-01 Empatia"
+    },
+    {
+     "options": [
+      "SC-M046-01"
+     ],
+     "choice": false,
+     "text": "SC-M046-01 Conoscenza dei bassifondi"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 13,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 30.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 11,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 9,
+    "EGO": 11,
+    "CAR": 11,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-09",
+   "name": "Ritualista",
+   "line": 1743,
+   "notes": [
+    "La vocazione Nuker richiede capacità offensive adeguate effettivamente apprese."
+   ],
+   "architecture": "V",
+   "orientation": [
+    "Healer",
+    "Ritualista"
+   ],
+   "orientation_initial": true,
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    11,
+    11,
+    10,
+    10
+   ],
+   "professional": [
+    {
+     "id": "M-39",
+     "value": 10
+    },
+    {
+     "id": "M-49",
+     "value": 10
+    },
+    {
+     "id": "M-50",
+     "value": 10
+    },
+    {
+     "id": "M-51",
+     "value": 10
+    },
+    {
+     "id": "M-53",
+     "value": 10
+    },
+    {
+     "id": "M-MGK1",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 10
+      },
+      {
+       "id": "M-25",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "source": "RD-03",
+     "macros": [
+      {
+       "id": "M-13",
+       "value": 10
+      },
+      {
+       "id": "M-16",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-LAN-SCU01-01",
+   "school": "SCU-01",
+   "school_name": "Bianca / Cura",
+   "school_capabilities": [
+    "CAP-SCU01-01-1",
+    "CAP-SCU01-05-1"
+   ],
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M049-01"
+     ],
+     "choice": false,
+     "text": "SC-M049-01 Riconoscimento dei simboli"
+    },
+    {
+     "options": [
+      "SC-M050-01"
+     ],
+     "choice": false,
+     "text": "SC-M050-01 Dottrine e credenze"
+    },
+    {
+     "options": [
+      "SC-M051-01"
+     ],
+     "choice": false,
+     "text": "SC-M051-01 Documentazione delle anomalie"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M016-01"
+     ],
+     "choice": false,
+     "text": "SC-M016-01 Biblioteconomia"
+    },
+    {
+     "options": [
+      "SC-M053-01"
+     ],
+     "choice": false,
+     "text": "SC-M053-01 Rilevamento delle manifestazioni"
+    }
+   ],
+   "spells": [
+    {
+     "spell": "INC-BIA-CUR-01",
+     "base_subquality": "INC-BIA-CUR-SC01"
+    },
+    {
+     "spell": "INC-BIA-MAN-01",
+     "base_subquality": "INC-BIA-MAN-SC01"
+    },
+    {
+     "spell": "INC-UNI-DAR-01",
+     "base_subquality": "INC-UNI-DAR-SC01"
+    }
+   ],
+   "spells_text": "Incantesimi iniziali: INC-BIA-CUR-01 / INC-BIA-CUR-SC01; INC-BIA-MAN-01 / INC-BIA-MAN-SC01; INC-UNI-DAR-01 / INC-UNI-DAR-SC01.",
+   "extra_acquisitions": [
+    "Supporto: i tre elementi sono trascritti in sei pagine di OGG-021 del kit."
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 10,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 5,
+    "load_kg": 27,
+    "credits_residual": 30.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 7,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 11,
+    "EGO": 11,
+    "CAR": 10,
+    "COG": 10
+   }
+  },
+  {
+   "id": "BO-10",
+   "name": "Canalizzatore",
+   "line": 1767,
+   "notes": [],
+   "architecture": "V",
+   "orientation": [
+    "Supporto Magico",
+    "Sensitivo"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11,
+    10
+   ],
+   "professional": [
+    {
+     "id": "M-39",
+     "value": 10
+    },
+    {
+     "id": "M-48",
+     "value": 10
+    },
+    {
+     "id": "M-49",
+     "value": 10
+    },
+    {
+     "id": "M-51",
+     "value": 10
+    },
+    {
+     "id": "M-53",
+     "value": 10
+    },
+    {
+     "id": "M-MGK1",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 10
+      },
+      {
+       "id": "M-25",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 10
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-LAN-SCU04-01",
+   "school": "SCU-04",
+   "school_name": "Occulto / Magico standard",
+   "school_capabilities": [
+    "CAP-SCU04-01-1",
+    "CAP-SCU04-05-1"
+   ],
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M053-01"
+     ],
+     "choice": false,
+     "text": "SC-M053-01 Rilevamento delle manifestazioni"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M038-01"
+     ],
+     "choice": false,
+     "text": "SC-M038-01 Empatia"
+    },
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M048-01"
+     ],
+     "choice": false,
+     "text": "SC-M048-01 Valutazione delle probabilità"
+    },
+    {
+     "options": [
+      "SC-M049-01"
+     ],
+     "choice": false,
+     "text": "SC-M049-01 Riconoscimento dei simboli"
+    }
+   ],
+   "spells": [
+    {
+     "spell": "INC-BIA-MAN-01",
+     "base_subquality": "INC-BIA-MAN-SC01"
+    },
+    {
+     "spell": "INC-BIA-LUC-01",
+     "base_subquality": "INC-BIA-LUC-SC01"
+    },
+    {
+     "spell": "INC-UNI-DAR-01",
+     "base_subquality": "INC-UNI-DAR-SC01"
+    }
+   ],
+   "spells_text": "Incantesimi iniziali: INC-BIA-MAN-01 / INC-BIA-MAN-SC01; INC-BIA-LUC-01 / INC-BIA-LUC-SC01; INC-UNI-DAR-01 / INC-UNI-DAR-SC01, nelle varianti ammesse al profilo Occulto.",
+   "extra_acquisitions": [
+    "Acquisto iniziale: FOC-MAG-01, già pagato nei Crediti residui."
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 5,
+    "load_kg": 27,
+    "credits_residual": 29.5
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 7,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 10,
+    "EGO": 11,
+    "CAR": 11,
+    "COG": 10
+   }
+  },
+  {
+   "id": "BO-11",
+   "name": "Esploratore",
+   "line": 1789,
+   "notes": [],
+   "architecture": "I",
+   "orientation": [
+    "Striker",
+    "Sopravvissuto"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    10,
+    11,
+    7,
+    11,
+    7,
+    11,
+    7,
+    7,
+    10
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 10
+    },
+    {
+     "id": "M-3",
+     "value": 10
+    },
+    {
+     "id": "M-11",
+     "value": 10
+    },
+    {
+     "id": "M-14",
+     "value": 11
+    },
+    {
+     "id": "M-29",
+     "value": 10
+    },
+    {
+     "id": "M-26",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 8
+      },
+      {
+       "id": "M-37",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 10
+      },
+      {
+       "id": "M-25",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "RD-06",
+     "macros": [
+      {
+       "id": "M-12",
+       "value": 10
+      },
+      {
+       "id": "M-13",
+       "value": 8
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-VIT-01",
+   "subclass": "Campione",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M011-01"
+     ],
+     "choice": false,
+     "text": "SC-M011-01 Boschi, pianure e colline"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M029-05",
+      "SC-M029-06"
+     ],
+     "choice": true,
+     "text": "SC-M029-05 Archi corti oppure SC-M029-06 Archi lunghi (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M026-01"
+     ],
+     "choice": false,
+     "text": "SC-M026-01 Equilibrio"
+    }
+   ],
+   "published_params": {
+    "PF": 10,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 32,
+    "credits_residual": 30.0
+   },
+   "pillars_named": {
+    "STR": 10,
+    "COO": 11,
+    "TAG": 7,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 10
+   }
+  },
+  {
+   "id": "BO-12",
+   "name": "Operatore",
+   "line": 1805,
+   "notes": [],
+   "architecture": "III",
+   "orientation": [
+    "Grid Controller",
+    "Sabotatore"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    11,
+    7,
+    11,
+    7,
+    9,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 11
+    },
+    {
+     "id": "M-2",
+     "value": 11
+    },
+    {
+     "id": "M-23",
+     "value": 10
+    },
+    {
+     "id": "M-25",
+     "value": 11
+    },
+    {
+     "id": "M-32",
+     "value": 10
+    },
+    {
+     "id": "M-34",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-02",
+     "macros": [
+      {
+       "id": "M-9",
+       "value": 10
+      },
+      {
+       "id": "M-38",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "RD-04",
+     "macros": [
+      {
+       "id": "M-45",
+       "value": 9
+      },
+      {
+       "id": "M-39",
+       "value": 7
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COO-01",
+   "subclass": "Specializzazione critica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M034-01"
+     ],
+     "choice": false,
+     "text": "SC-M034-01 Preparazione di demolizioni"
+    },
+    {
+     "options": [
+      "SC-M032-02"
+     ],
+     "choice": false,
+     "text": "SC-M032-02 Riparazione meccanica"
+    },
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    },
+    {
+     "options": [
+      "SC-M002-01"
+     ],
+     "choice": false,
+     "text": "SC-M002-01 Panificazione"
+    },
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    }
+   ],
+   "published_params": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 7,
+    "load_kg": 34,
+    "credits_residual": 60.0
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 11,
+    "TAG": 7,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 9,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-13",
+   "name": "Guardiano",
+   "line": 1821,
+   "notes": [],
+   "architecture": "I",
+   "orientation": [
+    "Tank Fisico",
+    "Apripista"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    7,
+    9,
+    11,
+    7,
+    11,
+    11,
+    7,
+    7
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 11
+    },
+    {
+     "id": "M-5",
+     "value": 11
+    },
+    {
+     "id": "M-6",
+     "value": 10
+    },
+    {
+     "id": "M-7",
+     "value": 9
+    },
+    {
+     "id": "M-8",
+     "value": 10
+    },
+    {
+     "id": "M-14",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-02",
+     "macros": [
+      {
+       "id": "M-3",
+       "value": 9
+      },
+      {
+       "id": "M-11",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-05",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 9
+      },
+      {
+       "id": "M-30",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 9
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-STR-01",
+   "subclass": "Campione",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M006-01",
+      "SC-M006-02"
+     ],
+     "choice": true,
+     "text": "SC-M006-01 Parata con arma o appendice oppure SC-M006-02 Parata con scudo (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M008-01"
+     ],
+     "choice": false,
+     "text": "SC-M008-01 Presa"
+    },
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    },
+    {
+     "options": [
+      "SC-M007-01",
+      "SC-M007-02"
+     ],
+     "choice": true,
+     "text": "SC-M007-01 Pugnali oppure SC-M007-02 Spade corte (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    }
+   ],
+   "published_params": {
+    "PF": 11,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 7,
+    "movement": 6,
+    "load_kg": 49,
+    "credits_residual": 5.0
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 7,
+    "TAG": 9,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 11,
+    "CAR": 7,
+    "COG": 7
+   }
+  },
+  {
+   "id": "BO-14",
+   "name": "Combattente mistico",
+   "line": 1837,
+   "notes": [
+    "La configurazione conserva la matrice I e non riceve capacità di Scuola o tracciati specialistici della V."
+   ],
+   "architecture": "I",
+   "orientation": [
+    "Bruiser",
+    "Ritualista"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    7,
+    7,
+    7,
+    11,
+    11,
+    9,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 9
+    },
+    {
+     "id": "M-6",
+     "value": 9
+    },
+    {
+     "id": "M-7",
+     "value": 9
+    },
+    {
+     "id": "M-39",
+     "value": 10
+    },
+    {
+     "id": "M-49",
+     "value": 9
+    },
+    {
+     "id": "M-MGK1",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-02",
+     "macros": [
+      {
+       "id": "M-3",
+       "value": 9
+      },
+      {
+       "id": "M-11",
+       "value": 11
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 11
+      },
+      {
+       "id": "M-25",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 10
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-LAN-SCU03-01",
+   "subclass": "Guerriero Mago",
+   "school_reference": "Elementare / Acqua",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M007-01",
+      "SC-M007-02"
+     ],
+     "choice": true,
+     "text": "SC-M007-01 Pugnali oppure SC-M007-02 Spade corte (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M006-01",
+      "SC-M006-02"
+     ],
+     "choice": true,
+     "text": "SC-M006-01 Parata con arma o appendice oppure SC-M006-02 Parata con scudo (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M049-01"
+     ],
+     "choice": false,
+     "text": "SC-M049-01 Riconoscimento dei simboli"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    }
+   ],
+   "spells": [
+    {
+     "spell": "INC-UNI-DAR-01",
+     "base_subquality": "INC-UNI-DAR-SC01"
+    }
+   ],
+   "spells_text": "Incantesimo iniziale: INC-UNI-DAR-01 / INC-UNI-DAR-SC01.",
+   "extra_acquisitions": [
+    "Acquisto iniziale: FOC-MAG-01, già pagato nei Crediti residui."
+   ],
+   "published_params": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 9,
+    "movement": 5,
+    "load_kg": 34,
+    "credits_residual": 29.5
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 7,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 11,
+    "EGO": 9,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-15",
+   "name": "Ricercatore",
+   "line": 1861,
+   "notes": [],
+   "architecture": "II",
+   "orientation": [
+    "Supporto Tecnico",
+    "Analista"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    11,
+    7,
+    9,
+    9,
+    11,
+    7,
+    9,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-9",
+     "value": 10
+    },
+    {
+     "id": "M-10",
+     "value": 10
+    },
+    {
+     "id": "M-12",
+     "value": 11
+    },
+    {
+     "id": "M-18",
+     "value": 10
+    },
+    {
+     "id": "M-23",
+     "value": 11
+    },
+    {
+     "id": "M-25",
+     "value": 9
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 9
+      },
+      {
+       "id": "M-45",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 8
+      },
+      {
+       "id": "M-38",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COG-01",
+   "subclass": "Erudità accademica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M012-01"
+     ],
+     "choice": false,
+     "text": "SC-M012-01 Geologia"
+    },
+    {
+     "options": [
+      "SC-M010-01"
+     ],
+     "choice": false,
+     "text": "SC-M010-01 Chimica organica"
+    },
+    {
+     "options": [
+      "SC-M018-01"
+     ],
+     "choice": false,
+     "text": "SC-M018-01 Gioielli"
+    },
+    {
+     "options": [
+      "SC-M009-02"
+     ],
+     "choice": false,
+     "text": "SC-M009-02 Medicina d’emergenza"
+    },
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 8,
+    "AP": 3,
+    "initiative": 12,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 120.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 11,
+    "TAG": 7,
+    "VIT": 9,
+    "FAT": 9,
+    "INT": 11,
+    "EGO": 7,
+    "CAR": 9,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-16",
+   "name": "Interprete",
+   "line": 1877,
+   "notes": [],
+   "architecture": "IV",
+   "orientation": [
+    "Disrupter",
+    "Faccia"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    11,
+    11,
+    10
+   ],
+   "professional": [
+    {
+     "id": "M-15",
+     "value": 10
+    },
+    {
+     "id": "M-16",
+     "value": 10
+    },
+    {
+     "id": "M-17",
+     "value": 10
+    },
+    {
+     "id": "M-24",
+     "value": 10
+    },
+    {
+     "id": "M-37",
+     "value": 10
+    },
+    {
+     "id": "M-38",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-21",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 9
+      },
+      {
+       "id": "M-45",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 9
+      },
+      {
+       "id": "M-39",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-EGO-01",
+   "subclass": "moduli C + D",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M038-01"
+     ],
+     "choice": false,
+     "text": "SC-M038-01 Empatia"
+    },
+    {
+     "options": [
+      "SC-M024-01"
+     ],
+     "choice": false,
+     "text": "SC-M024-01 Previsione comportamentale"
+    },
+    {
+     "options": [
+      "SC-M045-01"
+     ],
+     "choice": false,
+     "text": "SC-M045-01 Intimidazione"
+    },
+    {
+     "options": [
+      "SC-M015-01"
+     ],
+     "choice": false,
+     "text": "SC-M015-01 Indagare"
+    },
+    {
+     "options": [
+      "SC-M016-01"
+     ],
+     "choice": false,
+     "text": "SC-M016-01 Biblioteconomia"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 13,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 120.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 10,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 11,
+    "CAR": 11,
+    "COG": 10
+   }
+  },
+  {
+   "id": "BO-17",
+   "name": "Studioso dell’anomalo",
+   "line": 1893,
+   "notes": [
+    "Tank Magico è una possibile vocazione futura e richiede una capacità difensiva magica effettivamente acquisita."
+   ],
+   "architecture": "II",
+   "orientation": [
+    "Supporto Tattico",
+    "Cacciatore d’Anomalie"
+   ],
+   "orientation_initial": true,
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    11,
+    10,
+    10,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-12",
+     "value": 11
+    },
+    {
+     "id": "M-14",
+     "value": 9
+    },
+    {
+     "id": "M-16",
+     "value": 10
+    },
+    {
+     "id": "M-49",
+     "value": 10
+    },
+    {
+     "id": "M-50",
+     "value": 10
+    },
+    {
+     "id": "M-51",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-06",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 10
+      },
+      {
+       "id": "M-3",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-04",
+     "macros": [
+      {
+       "id": "M-11",
+       "value": 10
+      },
+      {
+       "id": "M-30",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-04",
+     "macros": [
+      {
+       "id": "M-45",
+       "value": 8
+      },
+      {
+       "id": "M-19",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COG-01",
+   "subclass": "Erudità accademica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M051-01"
+     ],
+     "choice": false,
+     "text": "SC-M051-01 Documentazione delle anomalie"
+    },
+    {
+     "options": [
+      "SC-M049-01"
+     ],
+     "choice": false,
+     "text": "SC-M049-01 Riconoscimento dei simboli"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M016-01"
+     ],
+     "choice": false,
+     "text": "SC-M016-01 Biblioteconomia"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M012-01"
+     ],
+     "choice": false,
+     "text": "SC-M012-01 Geologia"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 10,
+    "PM": 9,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 5,
+    "load_kg": 27,
+    "credits_residual": 15.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 7,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 11,
+    "EGO": 10,
+    "CAR": 10,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-18",
+   "name": "Agente tecnico",
+   "line": 1911,
+   "notes": [],
+   "architecture": "III",
+   "orientation": [
+    "Grid Controller",
+    "Infiltrato"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    11,
+    10,
+    7,
+    7,
+    10,
+    7,
+    11,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-14",
+     "value": 8
+    },
+    {
+     "id": "M-25",
+     "value": 9
+    },
+    {
+     "id": "M-30",
+     "value": 10
+    },
+    {
+     "id": "M-33",
+     "value": 11
+    },
+    {
+     "id": "M-36",
+     "value": 10
+    },
+    {
+     "id": "M-42",
+     "value": 9
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 11
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 10
+      },
+      {
+       "id": "M-2",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-06",
+     "macros": [
+      {
+       "id": "M-12",
+       "value": 10
+      },
+      {
+       "id": "M-13",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COO-01",
+   "subclass": "Specializzazione critica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M030-01"
+     ],
+     "choice": false,
+     "text": "SC-M030-01 Movimento furtivo"
+    },
+    {
+     "options": [
+      "SC-M033-02"
+     ],
+     "choice": false,
+     "text": "SC-M033-02 Intervento elettrico"
+    },
+    {
+     "options": [
+      "SC-M036-01"
+     ],
+     "choice": false,
+     "text": "SC-M036-01 Scasso meccanico"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    },
+    {
+     "options": [
+      "SC-M042-01"
+     ],
+     "choice": false,
+     "text": "SC-M042-01 Menzogna"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 7,
+    "AP": 4,
+    "initiative": 11,
+    "movement": 8,
+    "load_kg": 32,
+    "credits_residual": 30.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 11,
+    "TAG": 10,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 10,
+    "EGO": 7,
+    "CAR": 11,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-19",
+   "name": "Specialista alieno",
+   "line": 1927,
+   "notes": [],
+   "architecture": "V",
+   "orientation": [
+    "DPS Ranged",
+    "Analista dell’Anomalo"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    10,
+    7,
+    10,
+    11,
+    11,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-23",
+     "value": 11
+    },
+    {
+     "id": "M-25",
+     "value": 8
+    },
+    {
+     "id": "M-32",
+     "value": 10
+    },
+    {
+     "id": "M-33",
+     "value": 10
+    },
+    {
+     "id": "M-51",
+     "value": 11
+    },
+    {
+     "id": "M-MGK1",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-02",
+     "macros": [
+      {
+       "id": "M-9",
+       "value": 10
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-03",
+     "macros": [
+      {
+       "id": "M-13",
+       "value": 9
+      },
+      {
+       "id": "M-16",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-LAN-SCU05-01",
+   "school": "SCU-05",
+   "school_name": "Tecnologia Aliena",
+   "school_capabilities": [
+    "CAP-SCU05-01-1",
+    "CAP-SCU05-05-1"
+   ],
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M032-02"
+     ],
+     "choice": false,
+     "text": "SC-M032-02 Riparazione meccanica"
+    },
+    {
+     "options": [
+      "SC-M033-02"
+     ],
+     "choice": false,
+     "text": "SC-M033-02 Intervento elettrico"
+    },
+    {
+     "options": [
+      "SC-M051-01"
+     ],
+     "choice": false,
+     "text": "SC-M051-01 Documentazione delle anomalie"
+    },
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    },
+    {
+     "options": [
+      "SC-M047-01"
+     ],
+     "choice": false,
+     "text": "SC-M047-01 Usi e costumi"
+    }
+   ],
+   "spells": [
+    {
+     "spell": "INC-ALI-SON-01",
+     "base_subquality": "INC-ALI-SON-SC01"
+    },
+    {
+     "spell": "INC-ALI-IMP-01",
+     "base_subquality": "INC-ALI-IMP-SC01"
+    },
+    {
+     "spell": "INC-ALI-SCH-01",
+     "base_subquality": "INC-ALI-SCH-SC01"
+    }
+   ],
+   "spells_text": "Incantesimi iniziali: INC-ALI-SON-01 / INC-ALI-SON-SC01; INC-ALI-IMP-01 / INC-ALI-IMP-SC01; INC-ALI-SCH-01 / INC-ALI-SCH-SC01.",
+   "extra_acquisitions": [
+    "Concessione del Talento: COP-ALI-01 Standard, già calibrata e separata dal kit BO."
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 7,
+    "PM": 10,
+    "AP": 3,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 60.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 10,
+    "TAG": 7,
+    "VIT": 10,
+    "FAT": 11,
+    "INT": 11,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-20",
+   "name": "Suggestore",
+   "line": 1949,
+   "notes": [],
+   "architecture": "V",
+   "orientation": [
+    "Supporto Magico",
+    "Sensitivo"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11,
+    10
+   ],
+   "professional": [
+    {
+     "id": "M-38",
+     "value": 10
+    },
+    {
+     "id": "M-39",
+     "value": 10
+    },
+    {
+     "id": "M-40",
+     "value": 10
+    },
+    {
+     "id": "M-42",
+     "value": 10
+    },
+    {
+     "id": "M-53",
+     "value": 10
+    },
+    {
+     "id": "M-MGK1",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-37",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 9
+      },
+      {
+       "id": "M-45",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 9
+      },
+      {
+       "id": "M-11",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-LAN-SCU04-01",
+   "school": "SCU-04",
+   "school_name": "Occulto / Magico standard",
+   "school_capabilities": [
+    "CAP-SCU04-01-1",
+    "CAP-SCU04-05-1"
+   ],
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M053-01"
+     ],
+     "choice": false,
+     "text": "SC-M053-01 Rilevamento delle manifestazioni"
+    },
+    {
+     "options": [
+      "SC-M038-01"
+     ],
+     "choice": false,
+     "text": "SC-M038-01 Empatia"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M040-01"
+     ],
+     "choice": false,
+     "text": "SC-M040-01 Persuasione"
+    },
+    {
+     "options": [
+      "SC-M042-01"
+     ],
+     "choice": false,
+     "text": "SC-M042-01 Menzogna"
+    }
+   ],
+   "spells": [
+    {
+     "spell": "INC-BIA-MAN-01",
+     "base_subquality": "INC-BIA-MAN-SC01"
+    },
+    {
+     "spell": "INC-BIA-LUC-01",
+     "base_subquality": "INC-BIA-LUC-SC01"
+    },
+    {
+     "spell": "INC-UNI-DAR-01",
+     "base_subquality": "INC-UNI-DAR-SC01"
+    }
+   ],
+   "spells_text": "Incantesimi iniziali: INC-BIA-MAN-01 / INC-BIA-MAN-SC01; INC-BIA-LUC-01 / INC-BIA-LUC-SC01; INC-UNI-DAR-01 / INC-UNI-DAR-SC01, nelle varianti ammesse al profilo Occulto.",
+   "extra_acquisitions": [
+    "Acquisto iniziale: FOC-MAG-01, già pagato nei Crediti residui."
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 5,
+    "load_kg": 27,
+    "credits_residual": 119.5
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 7,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 10,
+    "EGO": 11,
+    "CAR": 11,
+    "COG": 10
+   }
+  },
+  {
+   "id": "BO-21",
+   "name": "Soccorritore",
+   "line": 1971,
+   "notes": [
+    "Gli impieghi medico-legali richiedono il relativo metodo quando la procedura lo riserva a un accesso specifico."
+   ],
+   "architecture": "II",
+   "orientation": [
+    "Healer",
+    "Medico Legale"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    11,
+    9,
+    7,
+    11,
+    7,
+    11,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-1",
+     "value": 11
+    },
+    {
+     "id": "M-3",
+     "value": 11
+    },
+    {
+     "id": "M-9",
+     "value": 11
+    },
+    {
+     "id": "M-10",
+     "value": 11
+    },
+    {
+     "id": "M-23",
+     "value": 10
+    },
+    {
+     "id": "M-25",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-03",
+     "macros": [
+      {
+       "id": "M-19",
+       "value": 9
+      },
+      {
+       "id": "M-45",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-05",
+     "macros": [
+      {
+       "id": "M-38",
+       "value": 9
+      },
+      {
+       "id": "M-40",
+       "value": 7
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COG-01",
+   "subclass": "Erudità accademica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M009-02"
+     ],
+     "choice": false,
+     "text": "SC-M009-02 Medicina d’emergenza"
+    },
+    {
+     "options": [
+      "SC-M010-01"
+     ],
+     "choice": false,
+     "text": "SC-M010-01 Chimica organica"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M001-01"
+     ],
+     "choice": false,
+     "text": "SC-M001-01 Arrampicarsi"
+    },
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    }
+   ],
+   "published_params": {
+    "PF": 9,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 34,
+    "credits_residual": 120.0
+   },
+   "pillars_named": {
+    "STR": 11,
+    "COO": 9,
+    "TAG": 7,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-22",
+   "name": "Coordinatore",
+   "line": 1989,
+   "notes": [],
+   "architecture": "II",
+   "orientation": [
+    "Buffer Tattico",
+    "Mediatore"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-11",
+     "value": 11
+    },
+    {
+     "id": "M-19",
+     "value": 10
+    },
+    {
+     "id": "M-21",
+     "value": 11
+    },
+    {
+     "id": "M-22",
+     "value": 9
+    },
+    {
+     "id": "M-35",
+     "value": 10
+    },
+    {
+     "id": "M-37",
+     "value": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 10
+      },
+      {
+       "id": "M-46",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "source": "BG-01",
+     "macros": [
+      {
+       "id": "M-23",
+       "value": 10
+      },
+      {
+       "id": "M-25",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "source": "RD-04",
+     "macros": [
+      {
+       "id": "M-45",
+       "value": 9
+      },
+      {
+       "id": "M-39",
+       "value": 8
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-COG-01",
+   "subclass": "Erudità accademica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M022-01"
+     ],
+     "choice": false,
+     "text": "SC-M022-01 Strategia"
+    },
+    {
+     "options": [
+      "SC-M019-01"
+     ],
+     "choice": false,
+     "text": "SC-M019-01 Scorte e inventario"
+    },
+    {
+     "options": [
+      "SC-M021-01"
+     ],
+     "choice": false,
+     "text": "SC-M021-01 Legge"
+    },
+    {
+     "options": [
+      "SC-M037-01"
+     ],
+     "choice": false,
+     "text": "SC-M037-01 Lingue conosciute"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M011-01"
+     ],
+     "choice": false,
+     "text": "SC-M011-01 Boschi, pianure e colline"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 30.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 10,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 10,
+    "CAR": 11,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-23",
+   "name": "Custode di reliquie",
+   "line": 2005,
+   "notes": [],
+   "architecture": "III",
+   "orientation": [
+    "Supporto Tecnico",
+    "Cacciatore d’Anomalie"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    9,
+    7,
+    7,
+    11,
+    11,
+    11,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-18",
+     "value": 9
+    },
+    {
+     "id": "M-19",
+     "value": 11
+    },
+    {
+     "id": "M-23",
+     "value": 11
+    },
+    {
+     "id": "M-25",
+     "value": 8
+    },
+    {
+     "id": "M-49",
+     "value": 9
+    },
+    {
+     "id": "M-51",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-02",
+     "macros": [
+      {
+       "id": "M-9",
+       "value": 9
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 11
+      },
+      {
+       "id": "M-39",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-INT-02",
+   "subclass": "Specializzazione critica",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M023-01"
+     ],
+     "choice": false,
+     "text": "SC-M023-01 Legni"
+    },
+    {
+     "options": [
+      "SC-M018-01"
+     ],
+     "choice": false,
+     "text": "SC-M018-01 Gioielli"
+    },
+    {
+     "options": [
+      "SC-M051-01"
+     ],
+     "choice": false,
+     "text": "SC-M051-01 Documentazione delle anomalie"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M019-01"
+     ],
+     "choice": false,
+     "text": "SC-M019-01 Scorte e inventario"
+    },
+    {
+     "options": [
+      "SC-M025-01"
+     ],
+     "choice": false,
+     "text": "SC-M025-01 Presa e movimentazione"
+    }
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 9,
+    "AP": 3,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 60.0
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 9,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 11,
+    "EGO": 11,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-24",
+   "name": "Ricognitore anomalo",
+   "line": 2021,
+   "notes": [],
+   "architecture": "V",
+   "orientation": [
+    "Supporto Magico",
+    "Sensitivo"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    7,
+    9,
+    7,
+    7,
+    11,
+    11,
+    11,
+    11,
+    7
+   ],
+   "professional": [
+    {
+     "id": "M-3",
+     "value": 7
+    },
+    {
+     "id": "M-14",
+     "value": 9
+    },
+    {
+     "id": "M-26",
+     "value": 8
+    },
+    {
+     "id": "M-30",
+     "value": 10
+    },
+    {
+     "id": "M-53",
+     "value": 11
+    },
+    {
+     "id": "M-MGK1",
+     "value": 11
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-06",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 11
+      },
+      {
+       "id": "M-49",
+       "value": 11
+      }
+     ]
+    },
+    {
+     "source": "BG-04",
+     "macros": [
+      {
+       "id": "M-11",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 10
+      },
+      {
+       "id": "M-38",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-LAN-SCU04-01",
+   "school": "SCU-04",
+   "school_name": "Occulto / Magico standard",
+   "school_capabilities": [
+    "CAP-SCU04-01-1",
+    "CAP-SCU04-05-1"
+   ],
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M053-01"
+     ],
+     "choice": false,
+     "text": "SC-M053-01 Rilevamento delle manifestazioni"
+    },
+    {
+     "options": [
+      "SC-M030-01"
+     ],
+     "choice": false,
+     "text": "SC-M030-01 Movimento furtivo"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M039-01"
+     ],
+     "choice": false,
+     "text": "SC-M039-01 Resistenza allo stress"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M026-01"
+     ],
+     "choice": false,
+     "text": "SC-M026-01 Equilibrio"
+    }
+   ],
+   "spells": [
+    {
+     "spell": "INC-BIA-MAN-01",
+     "base_subquality": "INC-BIA-MAN-SC01"
+    },
+    {
+     "spell": "INC-BIA-LUC-01",
+     "base_subquality": "INC-BIA-LUC-SC01"
+    },
+    {
+     "spell": "INC-UNI-DAR-01",
+     "base_subquality": "INC-UNI-DAR-SC01"
+    }
+   ],
+   "spells_text": "Incantesimi iniziali: INC-BIA-MAN-01 / INC-BIA-MAN-SC01; INC-BIA-LUC-01 / INC-BIA-LUC-SC01; INC-UNI-DAR-01 / INC-UNI-DAR-SC01, nelle varianti ammesse al profilo Occulto.",
+   "extra_acquisitions": [
+    "Acquisto iniziale: FOC-MAG-01, già pagato nei Crediti residui."
+   ],
+   "published_params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 6,
+    "load_kg": 27,
+    "credits_residual": 14.5
+   },
+   "pillars_named": {
+    "STR": 7,
+    "COO": 9,
+    "TAG": 7,
+    "VIT": 7,
+    "FAT": 11,
+    "INT": 11,
+    "EGO": 11,
+    "CAR": 11,
+    "COG": 7
+   }
+  },
+  {
+   "id": "BO-25",
+   "name": "Cacciatore",
+   "line": 2043,
+   "notes": [],
+   "architecture": "I",
+   "orientation": [
+    "Striker",
+    "Sopravvissuto"
+   ],
+   "orientation_initial": false,
+   "pillars": [
+    9,
+    11,
+    7,
+    11,
+    7,
+    11,
+    7,
+    7,
+    11
+   ],
+   "professional": [
+    {
+     "id": "M-3",
+     "value": 11
+    },
+    {
+     "id": "M-11",
+     "value": 11
+    },
+    {
+     "id": "M-12",
+     "value": 11
+    },
+    {
+     "id": "M-14",
+     "value": 11
+    },
+    {
+     "id": "M-27",
+     "value": 11
+    },
+    {
+     "id": "M-51",
+     "value": 9
+    }
+   ],
+   "sources": [
+    {
+     "source": "OR-01",
+     "macros": [
+      {
+       "id": "M-47",
+       "value": 9
+      },
+      {
+       "id": "M-37",
+       "value": 9
+      }
+     ]
+    },
+    {
+     "source": "BG-05",
+     "macros": [
+      {
+       "id": "M-39",
+       "value": 7
+      },
+      {
+       "id": "M-30",
+       "value": 11
+      }
+     ]
+    },
+    {
+     "source": "RD-01",
+     "macros": [
+      {
+       "id": "M-50",
+       "value": 7
+      },
+      {
+       "id": "M-38",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "talent": "TAL-P-VIT-01",
+   "subclass": "Campione",
+   "initial_accesses": [
+    {
+     "options": [
+      "SC-M027-01",
+      "SC-M027-02",
+      "SC-M027-03"
+     ],
+     "choice": true,
+     "text": "SC-M027-01 Pistole compatte oppure SC-M027-02 Pistole di servizio oppure SC-M027-03 Revolver (un solo accesso a scelta)"
+    },
+    {
+     "options": [
+      "SC-M011-01"
+     ],
+     "choice": false,
+     "text": "SC-M011-01 Boschi, pianure e colline"
+    },
+    {
+     "options": [
+      "SC-M003-01"
+     ],
+     "choice": false,
+     "text": "SC-M003-01 Veleni"
+    },
+    {
+     "options": [
+      "SC-M014-01"
+     ],
+     "choice": false,
+     "text": "SC-M014-01 Vigilanza"
+    },
+    {
+     "options": [
+      "SC-M012-01"
+     ],
+     "choice": false,
+     "text": "SC-M012-01 Geologia"
+    },
+    {
+     "options": [
+      "SC-M051-01"
+     ],
+     "choice": false,
+     "text": "SC-M051-01 Documentazione delle anomalie"
+    }
+   ],
+   "published_params": {
+    "PF": 10,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 30,
+    "credits_residual": 5.0
+   },
+   "pillars_named": {
+    "STR": 9,
+    "COO": 11,
+    "TAG": 7,
+    "VIT": 11,
+    "FAT": 7,
+    "INT": 11,
+    "EGO": 7,
+    "CAR": 7,
+    "COG": 11
+   }
+  },
+  {
+   "id": "BO-26",
+   "name": "Custom",
+   "line": 2059,
+   "notes": [
+    "Pilastri, Macro, fonti, accessi, Talento e Sottoclasse: procedura di III.1.7.",
+    "Definizioni GDR: coerenti con la configurazione effettiva.",
+    "Dotazione e denaro: Capitolo VIII.",
+    "Risorse e parametri: calcolati sulla scheda effettiva secondo il Capitolo II.",
+    "PF, PS e PM indicano i Massimi iniziali; AP il budget nominale. I parametri comprendono i benefici del Talento e della Sottoclasse indicati. I Crediti residui comprendono gli acquisti iniziali espressi: cambiando Background o dotazione si ricalcola il saldo. Recupero fisico modifica il recupero, non il Massimo PF; Lettura tecnica modifica soltanto la Percezione Passiva nel suo ambito."
+   ],
+   "architecture": "una scelta fra I–V"
+  }
+ ]
+}

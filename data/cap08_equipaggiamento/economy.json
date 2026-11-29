@@ -1,0 +1,723 @@
+{
+ "_meta": {
+  "source": "LB1 Cap. VIII VIII.8, VIII.6.4, VIII.9.5, VIII.11.6",
+  "count": 8,
+  "notes": "Otto Censi; unità intera = microcredito.",
+  "declared_count": 8,
+  "count_matches_declared": true
+ },
+ "currency": {
+  "units": [
+   {
+    "name": "Macrocredito",
+    "micro": 1000
+   },
+   {
+    "name": "Credito (Cr)",
+    "micro": 100
+   },
+   {
+    "name": "minicredito",
+    "micro": 10
+   },
+   {
+    "name": "microcredito",
+    "micro": 1
+   }
+  ],
+  "statement": "1 Macrocredito = 10 Crediti = 100 minicrediti = 1000 microcrediti; 1 µ = 0,01 Cr"
+ },
+ "censi": [
+  {
+   "id": "CEN-01",
+   "name": "Indigente",
+   "creation_credits_cr": 5.0,
+   "creation_credits_micro": 500,
+   "text": "Privo di una riserva stabile."
+  },
+  {
+   "id": "CEN-02",
+   "name": "Precario",
+   "creation_credits_cr": 15.0,
+   "creation_credits_micro": 1500,
+   "text": "Riserva ridotta e condizione fragile."
+  },
+  {
+   "id": "CEN-03",
+   "name": "Modesto",
+   "creation_credits_cr": 30.0,
+   "creation_credits_micro": 3000,
+   "text": "Disponibilità contenuta."
+  },
+  {
+   "id": "CEN-04",
+   "name": "Stabile",
+   "creation_credits_cr": 60.0,
+   "creation_credits_micro": 6000,
+   "text": "Riserva ordinaria consolidata."
+  },
+  {
+   "id": "CEN-05",
+   "name": "Agiato",
+   "creation_credits_cr": 120.0,
+   "creation_credits_micro": 12000,
+   "text": "Disponibilità superiore all’ordinario."
+  },
+  {
+   "id": "CEN-06",
+   "name": "Facoltoso",
+   "creation_credits_cr": 240.0,
+   "creation_credits_micro": 24000,
+   "text": "Ampia disponibilità personale."
+  },
+  {
+   "id": "CEN-07",
+   "name": "Ricco",
+   "creation_credits_cr": 480.0,
+   "creation_credits_micro": 48000,
+   "text": "Elevata disponibilità patrimoniale."
+  },
+  {
+   "id": "CEN-08",
+   "name": "Molto ricco",
+   "creation_credits_cr": 960.0,
+   "creation_credits_micro": 96000,
+   "text": "Disponibilità patrimoniale eccezionale nel modulo base."
+  }
+ ],
+ "markets": [
+  {
+   "id": "MKT-01",
+   "name": "Sussistenza",
+   "min_reputation": -4,
+   "assortment": "Acqua, razioni, abiti, calzature, contenitori e beni di campo ordinari."
+  },
+  {
+   "id": "MKT-02",
+   "name": "Mercato generale",
+   "min_reputation": -2,
+   "assortment": "MKT-01; utensili, kit ordinari, munizioni compatibili, armi comuni e protezioni iniziali."
+  },
+  {
+   "id": "MKT-03",
+   "name": "Fornitore professionale",
+   "min_reputation": -1,
+   "assortment": "MKT-02; armi Gate 11–13, strumenti specialistici e componenti Q1–Q2."
+  },
+  {
+   "id": "MKT-04",
+   "name": "Fornitore specialistico",
+   "min_reputation": 0,
+   "assortment": "Armi Gate 14–16, protezioni e strumenti avanzati del catalogo, componenti Q3; servizi di officina compatibili."
+  },
+  {
+   "id": "MKT-05",
+   "name": "Fornitore raro",
+   "min_reputation": 1,
+   "assortment": "Modelli Gate 17–18 e componenti Q4, mediante contatto e scorta espressi."
+  }
+ ],
+ "reputation_scale": [
+  {
+   "value": -5,
+   "label": "Ostilità: commercio ordinario non disponibile"
+  },
+  {
+   "value": -4,
+   "label": "Diffidenza estrema"
+  },
+  {
+   "value": -3,
+   "label": "Diffidenza forte"
+  },
+  {
+   "value": -2,
+   "label": "Affidabilità compromessa"
+  },
+  {
+   "value": -1,
+   "label": "Riserva e cautela"
+  },
+  {
+   "value": 0,
+   "label": "Relazione neutra"
+  },
+  {
+   "value": 1,
+   "label": "Affidabilità riconosciuta"
+  },
+  {
+   "value": 2,
+   "label": "Fiducia consolidata"
+  },
+  {
+   "value": 3,
+   "label": "Stima elevata"
+  },
+  {
+   "value": 4,
+   "label": "Rapporto privilegiato"
+  },
+  {
+   "value": 5,
+   "label": "Massima fiducia nella relazione registrata"
+  }
+ ],
+ "magic_services": [
+  {
+   "id": "Preparazione alchemica — una dose",
+   "price_cr": 10.5,
+   "price_unit": "unità",
+   "text": "Contenitore DOS-MAG-01, materiali e servizio della ricetta inclusi; procedura, profilo e scadenza in VII.11."
+  },
+  {
+   "id": "ENCH-W-01 / ENCH-O-02",
+   "price_cr": 6.0,
+   "price_unit": "per carica",
+   "text": "Materiali e servizio della ricetta inclusi; base fisica esclusa. Effetti e produzione in VII.9.2."
+  },
+  {
+   "id": "ENCH-A-01",
+   "price_cr": 8.0,
+   "price_unit": "per carica",
+   "text": "Materiali e servizio della ricetta inclusi; set fisico escluso. Effetto e produzione in VII.9.2."
+  },
+  {
+   "id": "ENCH-O-01",
+   "price_cr": 4.0,
+   "price_unit": "per carica",
+   "text": "Materiali e servizio della ricetta inclusi; supporto escluso. Effetto e produzione in VII.9.2."
+  },
+  {
+   "id": "OBJ-MAG-01 — Focus di repertorio",
+   "price_cr": 8.0,
+   "price_unit": "per carica",
+   "text": "Materiali e servizio inclusi; FOC-MAG-01 o FOC-MAG-02 escluso. Usa la massa e gli IP del focus effettivo, senza una seconda copia fisica. Profilo e produzione in VII.9.3."
+  },
+  {
+   "id": "SIG-01 / SIG-02 / SIG-04",
+   "price_cr": 8.0,
+   "price_unit": "unità",
+   "text": "Materiali e servizio inclusi; sigillo fisso e procedura in VII.10."
+  },
+  {
+   "id": "SIG-03",
+   "price_cr": 10.0,
+   "price_unit": "unità",
+   "text": "Materiali e servizio inclusi; sigillo fisso e procedura in VII.10."
+  },
+  {
+   "id": "RIP-ALI-01 acquistata",
+   "price_cr": 7.0,
+   "price_unit": "per parte e IP",
+   "text": "Un componente speciale Aliena e servizio; operazione tecnica di VIII.6.3. Materiali e servizio non si addebitano due volte."
+  }
+ ],
+ "formulas": {
+  "current_price_micro": "Pmicro*(I+1)/(Imax+1) (senza floor anticipato)",
+  "resale_micro": "floor(Pcurrent_micro/2)",
+  "kit_price": "somma dei componenti"
+ },
+ "archetypes_III_2_2": [
+  {
+   "id": "BO-01",
+   "name": "Combattente",
+   "pillars": [
+    11,
+    9,
+    11,
+    11,
+    7,
+    7,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-05",
+   "talent": "TAL-P-STR-01",
+   "carico_kg": 55,
+   "credits_left_cr": 5.0,
+   "censo": "CEN-01"
+  },
+  {
+   "id": "BO-02",
+   "name": "Atleta",
+   "pillars": [
+    11,
+    9,
+    7,
+    11,
+    7,
+    7,
+    7,
+    11,
+    11
+   ],
+   "bg": "BG-04",
+   "talent": "TAL-P-STR-01",
+   "carico_kg": 44,
+   "credits_left_cr": 15.0,
+   "censo": "CEN-02"
+  },
+  {
+   "id": "BO-03",
+   "name": "Studioso",
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    11,
+    10,
+    11
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-P-COG-01",
+   "carico_kg": 27,
+   "credits_left_cr": 120.0,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-04",
+   "name": "Investigatore",
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11
+   ],
+   "bg": "BG-06",
+   "talent": "TAL-P-COG-01",
+   "carico_kg": 27,
+   "credits_left_cr": 240.0,
+   "censo": "CEN-06"
+  },
+  {
+   "id": "BO-05",
+   "name": "Artigiano",
+   "pillars": [
+    11,
+    11,
+    8,
+    10,
+    7,
+    9,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-02",
+   "talent": "TAL-P-COO-01",
+   "carico_kg": 37,
+   "credits_left_cr": 60.0,
+   "censo": "CEN-04"
+  },
+  {
+   "id": "BO-06",
+   "name": "Tecnico",
+   "pillars": [
+    10,
+    11,
+    10,
+    7,
+    7,
+    11,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-P-COO-01",
+   "carico_kg": 40,
+   "credits_left_cr": 120.0,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-07",
+   "name": "Mediatore",
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    10,
+    11,
+    11,
+    11
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-P-EGO-01",
+   "carico_kg": 27,
+   "credits_left_cr": 120.0,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-08",
+   "name": "Infiltrato",
+   "pillars": [
+    7,
+    11,
+    7,
+    7,
+    7,
+    9,
+    11,
+    11,
+    11
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-P-EGO-01",
+   "carico_kg": 27,
+   "credits_left_cr": 30.0,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-09",
+   "name": "Ritualista",
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    11,
+    11,
+    10,
+    10
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-LAN-SCU01-01",
+   "carico_kg": 27,
+   "credits_left_cr": 30.0,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-10",
+   "name": "Canalizzatore",
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11,
+    10
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-LAN-SCU04-01",
+   "carico_kg": 27,
+   "credits_left_cr": 29.5,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-11",
+   "name": "Esploratore",
+   "pillars": [
+    10,
+    11,
+    7,
+    11,
+    7,
+    11,
+    7,
+    7,
+    10
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-P-VIT-01",
+   "carico_kg": 32,
+   "credits_left_cr": 30.0,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-12",
+   "name": "Operatore",
+   "pillars": [
+    11,
+    11,
+    7,
+    11,
+    7,
+    9,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-02",
+   "talent": "TAL-P-COO-01",
+   "carico_kg": 34,
+   "credits_left_cr": 60.0,
+   "censo": "CEN-04"
+  },
+  {
+   "id": "BO-13",
+   "name": "Guardiano",
+   "pillars": [
+    11,
+    7,
+    9,
+    11,
+    7,
+    11,
+    11,
+    7,
+    7
+   ],
+   "bg": "BG-05",
+   "talent": "TAL-P-STR-01",
+   "carico_kg": 49,
+   "credits_left_cr": 5.0,
+   "censo": "CEN-01"
+  },
+  {
+   "id": "BO-14",
+   "name": "Combattente mistico",
+   "pillars": [
+    11,
+    7,
+    7,
+    7,
+    11,
+    11,
+    9,
+    7,
+    11
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-LAN-SCU03-01",
+   "carico_kg": 34,
+   "credits_left_cr": 29.5,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-15",
+   "name": "Ricercatore",
+   "pillars": [
+    7,
+    11,
+    7,
+    9,
+    9,
+    11,
+    7,
+    9,
+    11
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-P-COG-01",
+   "carico_kg": 27,
+   "credits_left_cr": 120.0,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-16",
+   "name": "Interprete",
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    11,
+    11,
+    10
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-P-EGO-01",
+   "carico_kg": 27,
+   "credits_left_cr": 120.0,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-17",
+   "name": "Studioso dell’anomalo",
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    11,
+    10,
+    10,
+    11
+   ],
+   "bg": "BG-04",
+   "talent": "TAL-P-COG-01",
+   "carico_kg": 27,
+   "credits_left_cr": 15.0,
+   "censo": "CEN-02"
+  },
+  {
+   "id": "BO-18",
+   "name": "Agente tecnico",
+   "pillars": [
+    7,
+    11,
+    10,
+    7,
+    7,
+    10,
+    7,
+    11,
+    11
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-P-COO-01",
+   "carico_kg": 32,
+   "credits_left_cr": 30.0,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-19",
+   "name": "Specialista alieno",
+   "pillars": [
+    7,
+    10,
+    7,
+    10,
+    11,
+    11,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-02",
+   "talent": "TAL-LAN-SCU05-01",
+   "carico_kg": 27,
+   "credits_left_cr": 60.0,
+   "censo": "CEN-04"
+  },
+  {
+   "id": "BO-20",
+   "name": "Suggestore",
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11,
+    10
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-LAN-SCU04-01",
+   "carico_kg": 27,
+   "credits_left_cr": 119.5,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-21",
+   "name": "Soccorritore",
+   "pillars": [
+    11,
+    9,
+    7,
+    11,
+    7,
+    11,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-03",
+   "talent": "TAL-P-COG-01",
+   "carico_kg": 34,
+   "credits_left_cr": 120.0,
+   "censo": "CEN-05"
+  },
+  {
+   "id": "BO-22",
+   "name": "Coordinatore",
+   "pillars": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    11,
+    10,
+    11,
+    11
+   ],
+   "bg": "BG-01",
+   "talent": "TAL-P-COG-01",
+   "carico_kg": 27,
+   "credits_left_cr": 30.0,
+   "censo": "CEN-03"
+  },
+  {
+   "id": "BO-23",
+   "name": "Custode di reliquie",
+   "pillars": [
+    7,
+    9,
+    7,
+    7,
+    11,
+    11,
+    11,
+    7,
+    11
+   ],
+   "bg": "BG-02",
+   "talent": "TAL-P-INT-02",
+   "carico_kg": 27,
+   "credits_left_cr": 60.0,
+   "censo": "CEN-04"
+  },
+  {
+   "id": "BO-24",
+   "name": "Ricognitore anomalo",
+   "pillars": [
+    7,
+    9,
+    7,
+    7,
+    11,
+    11,
+    11,
+    11,
+    7
+   ],
+   "bg": "BG-04",
+   "talent": "TAL-LAN-SCU04-01",
+   "carico_kg": 27,
+   "credits_left_cr": 14.5,
+   "censo": "CEN-02"
+  },
+  {
+   "id": "BO-25",
+   "name": "Cacciatore",
+   "pillars": [
+    9,
+    11,
+    7,
+    11,
+    7,
+    11,
+    7,
+    7,
+    11
+   ],
+   "bg": "BG-05",
+   "talent": "TAL-P-VIT-01",
+   "carico_kg": 30,
+   "credits_left_cr": 5.0,
+   "censo": "CEN-01"
+  }
+ ]
+}

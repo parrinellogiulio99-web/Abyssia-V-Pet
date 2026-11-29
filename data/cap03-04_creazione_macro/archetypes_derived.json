@@ -1,0 +1,574 @@
+{
+ "_meta": {
+  "source": "Calcolato da checks.py con formule II.2-II.5 su archetypes.json + bonus Talento/Sottoclasse/Scuola (external_refs.json)",
+  "count": 25,
+  "notes": "Vs, Visione, Percezione Passiva, Conoscenza, SPELL e recuperi non sono pubblicati in III.2.2: valori calcolati, non verificabili sul testo."
+ },
+ "records": {
+  "BO-01": {
+   "derived": {
+    "PF": 12,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 7,
+    "load_kg": 55,
+    "vs_kmh": 6,
+    "vision_m": 10,
+    "passive_perception": 8,
+    "knowledge_max": 10,
+    "spell": 4,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "load_kg": 10,
+    "PF": 1
+   }
+  },
+  "BO-02": {
+   "derived": {
+    "PF": 10,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 44,
+    "vs_kmh": 6,
+    "vision_m": 10,
+    "passive_perception": 9,
+    "knowledge_max": 10,
+    "spell": 4,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "load_kg": 10,
+    "PF": 1
+   }
+  },
+  "BO-03": {
+   "derived": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 12,
+    "passive_perception": 10,
+    "knowledge_max": 13,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "initiative": 1,
+    "PS": 1
+   }
+  },
+  "BO-04": {
+   "derived": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 12,
+    "passive_perception": 10,
+    "knowledge_max": 13,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "initiative": 1,
+    "PS": 1
+   }
+  },
+  "BO-05": {
+   "derived": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 7,
+    "load_kg": 37,
+    "vs_kmh": 6,
+    "vision_m": 11,
+    "passive_perception": 8,
+    "knowledge_max": 11,
+    "spell": 4,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "movement": 1,
+    "AP": 1
+   }
+  },
+  "BO-06": {
+   "derived": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 4,
+    "initiative": 11,
+    "movement": 8,
+    "load_kg": 40,
+    "vs_kmh": 5,
+    "vision_m": 12,
+    "passive_perception": 9,
+    "knowledge_max": 12,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "movement": 1,
+    "AP": 1
+   }
+  },
+  "BO-07": {
+   "derived": {
+    "PF": 7,
+    "PS": 13,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 11,
+    "passive_perception": 10,
+    "knowledge_max": 13,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PS": 2
+   }
+  },
+  "BO-08": {
+   "derived": {
+    "PF": 7,
+    "PS": 13,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 11,
+    "passive_perception": 10,
+    "knowledge_max": 12,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PS": 2
+   }
+  },
+  "BO-09": {
+   "derived": {
+    "PF": 7,
+    "PS": 10,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 5,
+    "load_kg": 27,
+    "vs_kmh": 4,
+    "vision_m": 11,
+    "passive_perception": 10,
+    "knowledge_max": 14,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PM": 1
+   }
+  },
+  "BO-10": {
+   "derived": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 5,
+    "load_kg": 27,
+    "vs_kmh": 4,
+    "vision_m": 11,
+    "passive_perception": 10,
+    "knowledge_max": 14,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PM": 1
+   }
+  },
+  "BO-11": {
+   "derived": {
+    "PF": 10,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 32,
+    "vs_kmh": 6,
+    "vision_m": 11,
+    "passive_perception": 8,
+    "knowledge_max": 11,
+    "spell": 4,
+    "rec_PF_4h": 4,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 2
+   },
+   "bonuses_applied": {
+    "rec_PF_4h": 1,
+    "PF": 1
+   }
+  },
+  "BO-12": {
+   "derived": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 7,
+    "load_kg": 34,
+    "vs_kmh": 6,
+    "vision_m": 11,
+    "passive_perception": 8,
+    "knowledge_max": 11,
+    "spell": 4,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "movement": 1,
+    "AP": 1
+   }
+  },
+  "BO-13": {
+   "derived": {
+    "PF": 11,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 7,
+    "movement": 6,
+    "load_kg": 49,
+    "vs_kmh": 5,
+    "vision_m": 10,
+    "passive_perception": 9,
+    "knowledge_max": 12,
+    "spell": 4,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 2
+   },
+   "bonuses_applied": {
+    "load_kg": 10,
+    "PF": 1
+   }
+  },
+  "BO-14": {
+   "derived": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 9,
+    "movement": 5,
+    "load_kg": 34,
+    "vs_kmh": 4,
+    "vision_m": 12,
+    "passive_perception": 9,
+    "knowledge_max": 14,
+    "spell": 5,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PM": 1
+   }
+  },
+  "BO-15": {
+   "derived": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 8,
+    "AP": 3,
+    "initiative": 12,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 6,
+    "vision_m": 12,
+    "passive_perception": 9,
+    "knowledge_max": 12,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "initiative": 1,
+    "PS": 1
+   }
+  },
+  "BO-16": {
+   "derived": {
+    "PF": 7,
+    "PS": 13,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 11,
+    "passive_perception": 10,
+    "knowledge_max": 13,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 2
+   },
+   "bonuses_applied": {
+    "PS": 2
+   }
+  },
+  "BO-17": {
+   "derived": {
+    "PF": 7,
+    "PS": 10,
+    "PM": 9,
+    "AP": 2,
+    "initiative": 10,
+    "movement": 5,
+    "load_kg": 27,
+    "vs_kmh": 4,
+    "vision_m": 12,
+    "passive_perception": 10,
+    "knowledge_max": 14,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "initiative": 1,
+    "PS": 1
+   }
+  },
+  "BO-18": {
+   "derived": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 7,
+    "AP": 4,
+    "initiative": 11,
+    "movement": 8,
+    "load_kg": 32,
+    "vs_kmh": 5,
+    "vision_m": 11,
+    "passive_perception": 9,
+    "knowledge_max": 11,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "movement": 1,
+    "AP": 1
+   }
+  },
+  "BO-19": {
+   "derived": {
+    "PF": 7,
+    "PS": 7,
+    "PM": 10,
+    "AP": 3,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 6,
+    "vision_m": 12,
+    "passive_perception": 9,
+    "knowledge_max": 13,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PM": 1
+   }
+  },
+  "BO-20": {
+   "derived": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 5,
+    "load_kg": 27,
+    "vs_kmh": 4,
+    "vision_m": 11,
+    "passive_perception": 10,
+    "knowledge_max": 14,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PM": 1
+   }
+  },
+  "BO-21": {
+   "derived": {
+    "PF": 9,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 34,
+    "vs_kmh": 6,
+    "vision_m": 12,
+    "passive_perception": 9,
+    "knowledge_max": 12,
+    "spell": 4,
+    "rec_PF_4h": 3,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "initiative": 1,
+    "PS": 1
+   }
+  },
+  "BO-22": {
+   "derived": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 12,
+    "passive_perception": 10,
+    "knowledge_max": 13,
+    "spell": 4,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "initiative": 1,
+    "PS": 1
+   }
+  },
+  "BO-23": {
+   "derived": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 9,
+    "AP": 3,
+    "initiative": 10,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 12,
+    "passive_perception": 10,
+    "knowledge_max": 14,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "AP": 1
+   }
+  },
+  "BO-24": {
+   "derived": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 10,
+    "AP": 2,
+    "initiative": 8,
+    "movement": 6,
+    "load_kg": 27,
+    "vs_kmh": 5,
+    "vision_m": 10,
+    "passive_perception": 10,
+    "knowledge_max": 13,
+    "spell": 5,
+    "rec_PF_4h": 2,
+    "rec_PS_1h": 3,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "PM": 1
+   }
+  },
+  "BO-25": {
+   "derived": {
+    "PF": 10,
+    "PS": 7,
+    "PM": 7,
+    "AP": 3,
+    "initiative": 11,
+    "movement": 6,
+    "load_kg": 30,
+    "vs_kmh": 6,
+    "vision_m": 12,
+    "passive_perception": 9,
+    "knowledge_max": 12,
+    "spell": 4,
+    "rec_PF_4h": 4,
+    "rec_PS_1h": 2,
+    "rec_PM_1h": 3
+   },
+   "bonuses_applied": {
+    "rec_PF_4h": 1,
+    "PF": 1
+   }
+  }
+ }
+}

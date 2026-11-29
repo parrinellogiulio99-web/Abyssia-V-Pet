@@ -1,0 +1,85 @@
+{
+ "_meta": {
+  "source": "LB1 IV.5.2",
+  "count": 9,
+  "declared": {
+   "distinct_pairs": 25,
+   "presences": 106
+  },
+  "notes": "Conteggio presenze di ciascun Pilastro nei nodi delle 53 Macro ordinarie, per Polo."
+ },
+ "table": {
+  "STR": {
+   "polo_1": 7,
+   "polo_2": 1,
+   "polo_3": 1,
+   "polo_4": 1,
+   "polo_5": 0,
+   "totale": 10
+  },
+  "COO": {
+   "polo_1": 1,
+   "polo_2": 1,
+   "polo_3": 12,
+   "polo_4": 1,
+   "polo_5": 0,
+   "totale": 15
+  },
+  "TAG": {
+   "polo_1": 3,
+   "polo_2": 0,
+   "polo_3": 1,
+   "polo_4": 0,
+   "polo_5": 0,
+   "totale": 4
+  },
+  "VIT": {
+   "polo_1": 3,
+   "polo_2": 4,
+   "polo_3": 1,
+   "polo_4": 1,
+   "polo_5": 1,
+   "totale": 10
+  },
+  "FAT": {
+   "polo_1": 0,
+   "polo_2": 0,
+   "polo_3": 0,
+   "polo_4": 1,
+   "polo_5": 6,
+   "totale": 7
+  },
+  "INT": {
+   "polo_1": 0,
+   "polo_2": 9,
+   "polo_3": 6,
+   "polo_4": 3,
+   "polo_5": 2,
+   "totale": 20
+  },
+  "EGO": {
+   "polo_1": 0,
+   "polo_2": 5,
+   "polo_3": 0,
+   "polo_4": 3,
+   "polo_5": 1,
+   "totale": 9
+  },
+  "CAR": {
+   "polo_1": 0,
+   "polo_2": 2,
+   "polo_3": 0,
+   "polo_4": 10,
+   "polo_5": 1,
+   "totale": 13
+  },
+  "COG": {
+   "polo_1": 2,
+   "polo_2": 10,
+   "polo_3": 3,
+   "polo_4": 2,
+   "polo_5": 1,
+   "totale": 18
+  }
+ }
+}

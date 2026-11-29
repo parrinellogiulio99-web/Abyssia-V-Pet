@@ -1,0 +1,247 @@
+{
+ "_meta": {
+  "source": "LB1 V.1, V.2, V.4.1, V.5.1, V.5.3, V.6.1, V.6.6, V.7",
+  "note": "Il Capitolo V non usa PExp: la valuta di acquisto è la concessione T (Talento), 1 T per voce/Grado. Le T si maturano secondo il Capitolo III."
+ },
+ "currency": {
+  "unit": "T",
+  "cost_per_item": 1,
+  "source": "V.1.2",
+  "unassigned_T": "restano registrate con fonte e vincoli; non convertibili; non spendibili durante una prova",
+  "magic_T": "conservano la destinazione magica"
+ },
+ "purchase_check_order": [
+  "disponibilità concessione e vincoli fonte",
+  "Possesso e accessi",
+  "parametro e soglia",
+  "predecessori",
+  "condizioni ulteriori"
+ ],
+ "requirement_parameters_V_1_3": {
+  "main_talent": "operative = min(permanent, CAP_attuale); CAP conserva i mezzi punti",
+  "passive_1_pillar": "valore biologico attuale",
+  "passive_multi_pillar": "media esatta (somma/n) senza arrotondamento",
+  "lancio_access": "CAP profilo Scuola + Grado personaggio + predecessore",
+  "excluded": "bonus al Target, Maestrie, modifiche dirette alle risorse; aumento biologico del Talento stesso"
+ },
+ "main_progression_V_2_1": [
+  {
+   "grade": 1,
+   "macro_operative_min": 11,
+   "predecessors": "—",
+   "cost": "1 T",
+   "t_cumulative": 1,
+   "src_line": 99
+  },
+  {
+   "grade": 2,
+   "macro_operative_min": 12,
+   "predecessors": "I",
+   "cost": "1 T",
+   "t_cumulative": 2,
+   "src_line": 101
+  },
+  {
+   "grade": 3,
+   "macro_operative_min": 13,
+   "predecessors": "I–II",
+   "cost": "1 T",
+   "t_cumulative": 3,
+   "src_line": 103
+  },
+  {
+   "grade": 4,
+   "macro_operative_min": 14,
+   "predecessors": "I–III",
+   "cost": "1 T",
+   "t_cumulative": 4,
+   "src_line": 105
+  },
+  {
+   "grade": 5,
+   "macro_operative_min": 15,
+   "predecessors": "I–IV",
+   "cost": "1 T",
+   "t_cumulative": 5,
+   "src_line": 107
+  }
+ ],
+ "abilities_split_V_2_2": [
+  {
+   "abilities": 1,
+   "enhancements": 4,
+   "total": 5,
+   "src_line": 121
+  },
+  {
+   "abilities": 2,
+   "enhancements": 3,
+   "total": 5,
+   "src_line": 123
+  },
+  {
+   "abilities": 3,
+   "enhancements": 2,
+   "total": 5,
+   "src_line": 125
+  }
+ ],
+ "local_progression_V_6_1": [
+  {
+   "grade": 1,
+   "macro_operative_min": 11,
+   "S_same_sub": 1,
+   "main_talents": "I",
+   "src_line": 1659
+  },
+  {
+   "grade": 2,
+   "macro_operative_min": 12,
+   "S_same_sub": 1,
+   "main_talents": "I–II",
+   "src_line": 1661
+  },
+  {
+   "grade": 3,
+   "macro_operative_min": 13,
+   "S_same_sub": 1,
+   "main_talents": "I–III",
+   "src_line": 1663
+  },
+  {
+   "grade": 4,
+   "macro_operative_min": 14,
+   "S_same_sub": 1,
+   "main_talents": "I–IV",
+   "src_line": 1665
+  },
+  {
+   "grade": 5,
+   "macro_operative_min": 15,
+   "S_same_sub": 1,
+   "main_talents": "I–V",
+   "src_line": 1667
+  },
+  {
+   "grade": 6,
+   "macro_operative_min": 16,
+   "S_same_sub": 2,
+   "main_talents": "I–V",
+   "src_line": 1669
+  },
+  {
+   "grade": 7,
+   "macro_operative_min": 17,
+   "S_same_sub": 2,
+   "main_talents": "I–V",
+   "src_line": 1671
+  },
+  {
+   "grade": 8,
+   "macro_operative_min": 18,
+   "S_same_sub": 2,
+   "main_talents": "I–V",
+   "src_line": 1673
+  }
+ ],
+ "local_line_totals": {
+  "purchases": 8,
+  "T_with_main": 13,
+  "pwr_line": 40,
+  "pwr_with_main": 65
+ },
+ "a_standard_V_2_8": {
+  "pm": 1,
+  "ap": "della procedura",
+  "target": 1,
+  "tests_assisted": 1,
+  "duration": "fino alla risoluzione"
+ },
+ "frequency_V_2_6": "ogni abilità 1/round (attività estese: 1/fase distinta); i tentativi falliti contano",
+ "one_capability_per_execution_V_2_3": true,
+ "pwr": {
+  "main_grade": 5,
+  "sub_grade": 5,
+  "passive": "contributo effetto (Cap. IX), nessuna quota fissa"
+ },
+ "catalog_totals_V_6_6": {
+  "main": 265,
+  "passive_single": 21,
+  "passive_branched": 18,
+  "lancio_access": 56,
+  "hyb_schools": 42,
+  "hyb_elemental": 12,
+  "subelements": 12,
+  "specialist": 5,
+  "h_sources": 3,
+  "total_main": 434,
+  "successors": 48,
+  "total_with_successors": 482
+ },
+ "lancio_matrix_V_5_3": [
+  {
+   "lancio": 1,
+   "macro": "M-MGK1",
+   "cap_min": 11,
+   "char_grade_min": 1,
+   "predecessor_text": "—",
+   "src_line": 1321
+  },
+  {
+   "lancio": 2,
+   "macro": "M-MGK2",
+   "cap_min": 12,
+   "char_grade_min": 5,
+   "predecessor_text": "Accesso I della stessa Scuola",
+   "src_line": 1323
+  },
+  {
+   "lancio": 3,
+   "macro": "M-MGK3",
+   "cap_min": 13,
+   "char_grade_min": 9,
+   "predecessor_text": "Accessi I–II della stessa Scuola",
+   "src_line": 1325
+  },
+  {
+   "lancio": 4,
+   "macro": "M-MGK4",
+   "cap_min": 14,
+   "char_grade_min": 13,
+   "predecessor_text": "Accessi I–III della stessa Scuola",
+   "src_line": 1327
+  },
+  {
+   "lancio": 5,
+   "macro": "M-MGK5",
+   "cap_min": 15,
+   "char_grade_min": 17,
+   "predecessor_text": "Accessi I–IV della stessa Scuola",
+   "src_line": 1329
+  },
+  {
+   "lancio": 6,
+   "macro": "M-MGK6",
+   "cap_min": 16,
+   "char_grade_min": 21,
+   "predecessor_text": "Accessi I–V della stessa Scuola",
+   "src_line": 1331
+  },
+  {
+   "lancio": 7,
+   "macro": "M-MGK7",
+   "cap_min": 17,
+   "char_grade_min": 26,
+   "predecessor_text": "Accessi I–VI della stessa Scuola",
+   "src_line": 1333
+  },
+  {
+   "lancio": 8,
+   "macro": "M-MGK8",
+   "cap_min": 18,
+   "char_grade_min": 31,
+   "predecessor_text": "Accessi I–VII della stessa Scuola; nessuna rinuncia da ibridazione",
+   "src_line": 1335
+  }
+ ]
+}

@@ -1,0 +1,786 @@
+{
+ "_meta": {
+  "source": "LB1 Cap. VIII VIII.11",
+  "count": 12,
+  "notes": "VCL-001–012 (dodici dichiarati).",
+  "declared_count": 12,
+  "count_matches_declared": true
+ },
+ "vehicles": [
+  {
+   "id": "VCL-001",
+   "name": "Carretto a mano",
+   "mass_kg": 25,
+   "ip_max": 6,
+   "price_cr": 45.0,
+   "price_micro": 4500,
+   "propulsion_env": "Umana / terrestre, piano o percorso praticabile",
+   "gate_cap_drive": null,
+   "possession_m35": null,
+   "shape_m": [
+    1.5,
+    0.8,
+    0.8
+   ],
+   "seats": 0,
+   "payload_kg": 100,
+   "volume_m3": 0.5,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 3,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 3,
+   "recipe_id": "RCF-VCL-001",
+   "line": 2711,
+   "sustained_speed": "Vs/2 dello spingitore",
+   "maneuver": "Movimento personale disponibile dello spingitore, con costo metri × 2",
+   "consumption_l_100km": null,
+   "tank_l": null,
+   "declared_range_km": null,
+   "performance_text": "Il carretto segue; mani impegnate, nessuna distanza aggiuntiva gratuita."
+  },
+  {
+   "id": "VCL-002",
+   "name": "Bicicletta da viaggio",
+   "mass_kg": 18,
+   "ip_max": 6,
+   "price_cr": 60.0,
+   "price_micro": 6000,
+   "propulsion_env": "Umana / terrestre praticabile",
+   "gate_cap_drive": 7,
+   "possession_m35": false,
+   "shape_m": [
+    1.8,
+    0.6,
+    1.1
+   ],
+   "seats": 1,
+   "payload_kg": 130,
+   "volume_m3": 0.03,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 7,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 7,
+   "recipe_id": "RCF-VCL-002",
+   "line": 2717,
+   "sustained_speed": "min(20; 2 × Vs)",
+   "maneuver": "8 m/round",
+   "consumption_l_100km": null,
+   "tank_l": null,
+   "declared_range_km": null,
+   "performance_text": "Percorso terrestre praticabile."
+  },
+  {
+   "id": "VCL-005",
+   "name": "Motociclo",
+   "mass_kg": 120,
+   "ip_max": 8,
+   "price_cr": 400.0,
+   "price_micro": 40000,
+   "propulsion_env": "Motore / terrestre praticabile",
+   "gate_cap_drive": 9,
+   "possession_m35": true,
+   "shape_m": [
+    2,
+    0.8,
+    1.2
+   ],
+   "seats": 2,
+   "payload_kg": 190,
+   "volume_m3": 0.04,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 9,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 9,
+   "recipe_id": "RCF-VCL-005",
+   "line": 2723,
+   "sustained_speed": "40 km/h",
+   "maneuver": "12 m/round",
+   "consumption_l_100km": 3,
+   "tank_l": 10,
+   "declared_range_km": "1000/3 km",
+   "performance_text": "Motore attivo."
+  },
+  {
+   "id": "VCL-006",
+   "name": "Automobile",
+   "mass_kg": 1000,
+   "ip_max": 8,
+   "price_cr": 3000.0,
+   "price_micro": 300000,
+   "propulsion_env": "Motore / strada compatibile",
+   "gate_cap_drive": 9,
+   "possession_m35": true,
+   "shape_m": [
+    4,
+    1.8,
+    1.5
+   ],
+   "seats": 4,
+   "payload_kg": 500,
+   "volume_m3": 0.4,
+   "tow_max_kg": 400,
+   "pa_structural": 0,
+   "pwr_base": 9,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 9,
+   "recipe_id": "RCF-VCL-006",
+   "line": 2729,
+   "sustained_speed": "50 km/h",
+   "maneuver": "12 m/round",
+   "consumption_l_100km": 8,
+   "tank_l": 40,
+   "declared_range_km": "500 km",
+   "performance_text": "Motore attivo."
+  },
+  {
+   "id": "VCL-007",
+   "name": "Furgone",
+   "mass_kg": 1600,
+   "ip_max": 8,
+   "price_cr": 4500.0,
+   "price_micro": 450000,
+   "propulsion_env": "Motore / strada compatibile",
+   "gate_cap_drive": 9,
+   "possession_m35": true,
+   "shape_m": [
+    5,
+    2,
+    2.3
+   ],
+   "seats": 3,
+   "payload_kg": 1000,
+   "volume_m3": 4,
+   "tow_max_kg": 600,
+   "pa_structural": 0,
+   "pwr_base": 9,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 9,
+   "recipe_id": "RCF-VCL-007",
+   "line": 2735,
+   "sustained_speed": "40 km/h",
+   "maneuver": "10 m/round",
+   "consumption_l_100km": 12,
+   "tank_l": 60,
+   "declared_range_km": "500 km",
+   "performance_text": "Motore attivo."
+  },
+  {
+   "id": "VCL-008",
+   "name": "Autocarro",
+   "mass_kg": 3000,
+   "ip_max": 12,
+   "price_cr": 8000.0,
+   "price_micro": 800000,
+   "propulsion_env": "Motore / strada compatibile e larghezza ≥3 m",
+   "gate_cap_drive": 11,
+   "possession_m35": true,
+   "shape_m": [
+    7,
+    2.5,
+    3
+   ],
+   "seats": 2,
+   "payload_kg": 3000,
+   "volume_m3": 10,
+   "tow_max_kg": 1000,
+   "pa_structural": 0,
+   "pwr_base": 11,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 11,
+   "recipe_id": "RCF-VCL-008",
+   "line": 2741,
+   "sustained_speed": "30 km/h",
+   "maneuver": "8 m/round",
+   "consumption_l_100km": 25,
+   "tank_l": 120,
+   "declared_range_km": "480 km",
+   "performance_text": "Motore attivo."
+  },
+  {
+   "id": "VCL-003",
+   "name": "Barca a remi",
+   "mass_kg": 60,
+   "ip_max": 6,
+   "price_cr": 120.0,
+   "price_micro": 12000,
+   "propulsion_env": "Umana / acqua calma dichiarata",
+   "gate_cap_drive": 7,
+   "possession_m35": false,
+   "shape_m": [
+    3,
+    1.2,
+    0.7
+   ],
+   "seats": 2,
+   "payload_kg": 220,
+   "volume_m3": 0.15,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 7,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 7,
+   "recipe_id": "RCF-VCL-003",
+   "line": 2749,
+   "sustained_speed": "Vs/2 del rematore più lento impegnato",
+   "maneuver": "3 m/round",
+   "consumption_l_100km": null,
+   "tank_l": null,
+   "declared_range_km": null,
+   "performance_text": "Acqua calma e almeno un rematore."
+  },
+  {
+   "id": "VCL-004",
+   "name": "Barca a vela",
+   "mass_kg": 350,
+   "ip_max": 8,
+   "price_cr": 800.0,
+   "price_micro": 80000,
+   "propulsion_env": "Vento utile / acque praticabili",
+   "gate_cap_drive": 9,
+   "possession_m35": true,
+   "shape_m": [
+    5,
+    2,
+    6
+   ],
+   "seats": 4,
+   "payload_kg": 400,
+   "volume_m3": 0.6,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 9,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 9,
+   "recipe_id": "RCF-VCL-004",
+   "line": 2755,
+   "sustained_speed": "12 km/h con vento utile, 0 km/h senza",
+   "maneuver": "5 m/round",
+   "consumption_l_100km": null,
+   "tank_l": null,
+   "declared_range_km": null,
+   "performance_text": "Vento utile; niente manovra se la propulsione manca."
+  },
+  {
+   "id": "VCL-009",
+   "name": "Barca a motore",
+   "mass_kg": 350,
+   "ip_max": 8,
+   "price_cr": 1200.0,
+   "price_micro": 120000,
+   "propulsion_env": "Motore / acque praticabili",
+   "gate_cap_drive": 9,
+   "possession_m35": true,
+   "shape_m": [
+    5,
+    2,
+    1.5
+   ],
+   "seats": 4,
+   "payload_kg": 450,
+   "volume_m3": 0.5,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 9,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 9,
+   "recipe_id": "RCF-VCL-009",
+   "line": 2761,
+   "sustained_speed": "20 km/h",
+   "maneuver": "8 m/round",
+   "consumption_l_100km": 20,
+   "tank_l": 40,
+   "declared_range_km": "200 km",
+   "performance_text": "Motore attivo."
+  },
+  {
+   "id": "VCL-010",
+   "name": "Velivolo leggero",
+   "mass_kg": 250,
+   "ip_max": 8,
+   "price_cr": 2500.0,
+   "price_micro": 250000,
+   "propulsion_env": "Motore / aria, pista dichiarata",
+   "gate_cap_drive": 11,
+   "possession_m35": true,
+   "shape_m": [
+    5,
+    8,
+    2
+   ],
+   "seats": 2,
+   "payload_kg": 180,
+   "volume_m3": 0.1,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 11,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 11,
+   "recipe_id": "RCF-VCL-010",
+   "line": 2769,
+   "sustained_speed": "100 km/h",
+   "maneuver": "Non disponibile",
+   "consumption_l_100km": 12,
+   "tank_l": 30,
+   "declared_range_km": "250 km",
+   "performance_text": "Non ha una modalità lenta o stazionaria concessa dal catalogo."
+  },
+  {
+   "id": "VCL-011",
+   "name": "Elicottero leggero",
+   "mass_kg": 1400,
+   "ip_max": 12,
+   "price_cr": 15000.0,
+   "price_micro": 1500000,
+   "propulsion_env": "Motore / aria, area libera dichiarata",
+   "gate_cap_drive": 11,
+   "possession_m35": true,
+   "shape_m": [
+    8,
+    10,
+    3
+   ],
+   "seats": 4,
+   "payload_kg": 500,
+   "volume_m3": 0.2,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 11,
+   "pwr_base_dedicated": false,
+   "pwr_additional": 0,
+   "pwr_own": 11,
+   "recipe_id": "RCF-VCL-011",
+   "line": 2775,
+   "sustained_speed": "80 km/h",
+   "maneuver": "16 m/round",
+   "consumption_l_100km": 50,
+   "tank_l": 150,
+   "declared_range_km": "300 km",
+   "performance_text": "Motore attivo; può mantenere la posizione con la stessa azione di conduzione."
+  },
+  {
+   "id": "VCL-012",
+   "name": "Rimorchio ordinario",
+   "mass_kg": 80,
+   "ip_max": 6,
+   "price_cr": 150.0,
+   "price_micro": 15000,
+   "propulsion_env": "Traino / terrestre praticabile",
+   "gate_cap_drive": null,
+   "possession_m35": null,
+   "shape_m": [
+    2.5,
+    1.4,
+    1.1
+   ],
+   "seats": 0,
+   "payload_kg": 250,
+   "volume_m3": 1,
+   "tow_max_kg": 0,
+   "pa_structural": 0,
+   "pwr_base": 5,
+   "pwr_base_dedicated": true,
+   "pwr_additional": 0,
+   "pwr_own": 5,
+   "recipe_id": "RCF-VCL-012",
+   "line": 2783,
+   "sustained_speed": "Quella del trainante × 3/4",
+   "maneuver": "Quello del trainante, × 3/4",
+   "consumption_l_100km": null,
+   "tank_l": null,
+   "declared_range_km": null,
+   "performance_text": "Nessun secondo movimento autonomo."
+  }
+ ],
+ "economy": [
+  {
+   "id": "VCL-001",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 15
+    },
+    {
+     "code": "STR",
+     "qty": 10
+    }
+   ],
+   "maintenance_mass_kg": 0.25,
+   "materials_cr": 0.25,
+   "service_cr": 0.22,
+   "total_cr": 0.47,
+   "rental_24h_cr": 0.9,
+   "deposit_cr": 11.25,
+   "fab_materials_cr": 25.25
+  },
+  {
+   "id": "VCL-002",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 9
+    },
+    {
+     "code": "MEC",
+     "qty": 7
+    },
+    {
+     "code": "TES",
+     "qty": 1
+    }
+   ],
+   "maintenance_mass_kg": 0.17,
+   "materials_cr": 0.24,
+   "service_cr": 0.3,
+   "total_cr": 0.54,
+   "rental_24h_cr": 1.2,
+   "deposit_cr": 15.0,
+   "fab_materials_cr": 25.45
+  },
+  {
+   "id": "VCL-003",
+   "maintenance_components": [
+    {
+     "code": "STR",
+     "qty": 48
+    },
+    {
+     "code": "MET",
+     "qty": 12
+    }
+   ],
+   "maintenance_mass_kg": 0.6,
+   "materials_cr": 0.6,
+   "service_cr": 0.6,
+   "total_cr": 1.2,
+   "rental_24h_cr": 2.4,
+   "deposit_cr": 30.0,
+   "fab_materials_cr": 60.6
+  },
+  {
+   "id": "VCL-004",
+   "maintenance_components": [
+    {
+     "code": "STR",
+     "qty": 229
+    },
+    {
+     "code": "TES",
+     "qty": 88
+    },
+    {
+     "code": "MET",
+     "qty": 35
+    }
+   ],
+   "maintenance_mass_kg": 3.52,
+   "materials_cr": 3.52,
+   "service_cr": 4.0,
+   "total_cr": 7.52,
+   "rental_24h_cr": 16.0,
+   "deposit_cr": 200.0,
+   "fab_materials_cr": 353.5
+  },
+  {
+   "id": "VCL-005",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 54
+    },
+    {
+     "code": "MEC",
+     "qty": 54
+    },
+    {
+     "code": "TES",
+     "qty": 6
+    },
+    {
+     "code": "ELE",
+     "qty": 6
+    }
+   ],
+   "maintenance_mass_kg": 1.2,
+   "materials_cr": 1.86,
+   "service_cr": 2.0,
+   "total_cr": 3.86,
+   "rental_24h_cr": 8.0,
+   "deposit_cr": 100.0,
+   "fab_materials_cr": 187.86
+  },
+  {
+   "id": "VCL-006",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 505
+    },
+    {
+     "code": "MEC",
+     "qty": 252
+    },
+    {
+     "code": "STR",
+     "qty": 101
+    },
+    {
+     "code": "ELE",
+     "qty": 50
+    },
+    {
+     "code": "VET",
+     "qty": 50
+    },
+    {
+     "code": "TES",
+     "qty": 50
+    }
+   ],
+   "maintenance_mass_kg": 10.08,
+   "materials_cr": 13.6,
+   "service_cr": 15.0,
+   "total_cr": 28.6,
+   "rental_24h_cr": 60.0,
+   "deposit_cr": 750.0,
+   "fab_materials_cr": 1363.5
+  },
+  {
+   "id": "VCL-007",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 808
+    },
+    {
+     "code": "MEC",
+     "qty": 404
+    },
+    {
+     "code": "STR",
+     "qty": 161
+    },
+    {
+     "code": "ELE",
+     "qty": 80
+    },
+    {
+     "code": "VET",
+     "qty": 80
+    },
+    {
+     "code": "TES",
+     "qty": 80
+    }
+   ],
+   "maintenance_mass_kg": 16.13,
+   "materials_cr": 21.77,
+   "service_cr": 22.5,
+   "total_cr": 44.27,
+   "rental_24h_cr": 90.0,
+   "deposit_cr": 1125.0,
+   "fab_materials_cr": 2181.6
+  },
+  {
+   "id": "VCL-008",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 1515
+    },
+    {
+     "code": "MEC",
+     "qty": 909
+    },
+    {
+     "code": "STR",
+     "qty": 303
+    },
+    {
+     "code": "ELE",
+     "qty": 151
+    },
+    {
+     "code": "TES",
+     "qty": 151
+    }
+   ],
+   "maintenance_mass_kg": 30.29,
+   "materials_cr": 42.4,
+   "service_cr": 40.0,
+   "total_cr": 82.4,
+   "rental_24h_cr": 160.0,
+   "deposit_cr": 2000.0,
+   "fab_materials_cr": 4242.0
+  },
+  {
+   "id": "VCL-009",
+   "maintenance_components": [
+    {
+     "code": "STR",
+     "qty": 176
+    },
+    {
+     "code": "MEC",
+     "qty": 106
+    },
+    {
+     "code": "MET",
+     "qty": 53
+    },
+    {
+     "code": "ELE",
+     "qty": 17
+    }
+   ],
+   "maintenance_mass_kg": 3.52,
+   "materials_cr": 4.92,
+   "service_cr": 6.0,
+   "total_cr": 10.92,
+   "rental_24h_cr": 24.0,
+   "deposit_cr": 300.0,
+   "fab_materials_cr": 494.89
+  },
+  {
+   "id": "VCL-010",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 88
+    },
+    {
+     "code": "STR",
+     "qty": 88
+    },
+    {
+     "code": "MEC",
+     "qty": 50
+    },
+    {
+     "code": "ELE",
+     "qty": 12
+    },
+    {
+     "code": "TES",
+     "qty": 12
+    }
+   ],
+   "maintenance_mass_kg": 2.5,
+   "materials_cr": 3.24,
+   "service_cr": 12.5,
+   "total_cr": 15.74,
+   "rental_24h_cr": 50.0,
+   "deposit_cr": 625.0,
+   "fab_materials_cr": 328.24
+  },
+  {
+   "id": "VCL-011",
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 565
+    },
+    {
+     "code": "STR",
+     "qty": 282
+    },
+    {
+     "code": "MEC",
+     "qty": 424
+    },
+    {
+     "code": "ELE",
+     "qty": 141
+    }
+   ],
+   "maintenance_mass_kg": 14.12,
+   "materials_cr": 21.18,
+   "service_cr": 75.0,
+   "total_cr": 96.18,
+   "rental_24h_cr": 300.0,
+   "deposit_cr": 3750.0,
+   "fab_materials_cr": 2121.0
+  },
+  {
+   "id": "VCL-012",
+   "purchase_cr": 150.0,
+   "rental_24h_cr": 3.0,
+   "deposit_cr": 37.5,
+   "materials_cr": 0.8,
+   "service_cr": 0.75,
+   "total_cr": 1.55,
+   "maintenance_components": [
+    {
+     "code": "MET",
+     "qty": 48
+    },
+    {
+     "code": "STR",
+     "qty": 32
+    }
+   ]
+  }
+ ],
+ "transport_services": [
+  {
+   "id": "SRV-TR-01",
+   "name": "passaggio collettivo terrestre",
+   "rate_cr": 0.02,
+   "rate_unit": "Persona-km",
+   "text": "1 posto e fino a 10 kg di bagaglio/persona; velocità e scorte del servizio dichiarate."
+  },
+  {
+   "id": "SRV-TR-02",
+   "name": "passaggio collettivo acquatico",
+   "rate_cr": 0.03,
+   "rate_unit": "Persona-km",
+   "text": "Come sopra, imbarco e rotta dichiarati."
+  },
+  {
+   "id": "SRV-TR-03",
+   "name": "trasporto collettivo aereo",
+   "rate_cr": 0.1,
+   "rate_unit": "Persona-km",
+   "text": "Posti, rotta, decollo/atterraggio e disponibilità dichiarati."
+  },
+  {
+   "id": "SRV-TR-04",
+   "name": "trasporto merci",
+   "rate_cr": 0.05,
+   "rate_unit": "100 kg-km",
+   "text": "Massa/volume accettati dal vettore; accompagnamento non incluso."
+  }
+ ],
+ "terrain_factors": {
+  "regolare": "1",
+  "difficile": "3/4",
+  "molto difficile": "1/2",
+  "impraticabile": "0"
+ },
+ "formulas": {
+  "range_km": "100*F/c",
+  "fuel_l_for_d": "d*c/100",
+  "tow_consumption_mult": "5/4 (VCL-006..008)",
+  "idle_hour_consumption": "consumo per 10 km",
+  "ip_reduced_band": "1..floor(Imax/3): v e manovra x1/2, -1 Target",
+  "maintenance_qty": "max(1, floor(q/100)) per componente",
+  "rental_24h_micro": "floor(Pmicro/50)",
+  "deposit": "P/4",
+  "maintenance_service_micro": "floor(Pmicro/200)",
+  "maintenance_debt": "a 200 km debito; -1 IP per ogni blocco completo di 50 km oltre",
+  "fuel_mass_kg_per_l": 0.8,
+  "refuel_min_per_l": 1
+ }
+}

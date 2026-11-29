@@ -1,0 +1,1115 @@
+{
+ "_meta": {
+  "source": "LB1 V.4 (Sez. 02 righe 1139-1280)",
+  "count_single": 21,
+  "declared_single": 21,
+  "count_branched": 18,
+  "declared_branched": 18,
+  "note": "Costo 1 T, acquisibile una volta, attivazione 0 AP/PM/PF/PS (V.4.1). Requisito pillar = valore biologico attuale; pillar_mean = media esatta (senza arrotondamento) dei Pilastri del gruppo (V.1.3). PWR: contributo dell effetto (Cap. IX), nessuna quota fissa 5."
+ },
+ "groups": [
+  {
+   "id": "COR",
+   "src_line": 1209,
+   "pillars": [
+    "STR",
+    "VIT"
+   ],
+   "divisor": 2,
+   "formula": "(STR + VIT) / 2",
+   "gdr": "Tank Fisico / Sopravvissuto.",
+   "limits": "I secondi elementi sostituiscono i primi. Carico non aumenta sollevamento o portata dei mezzi. Marcia conserva le frazioni e non modifica E2, Fame, Sete, Veglia o tempi di viaggio."
+  },
+  {
+   "id": "OSS",
+   "src_line": 1233,
+   "pillars": [
+    "INT",
+    "COG"
+   ],
+   "divisor": 2,
+   "formula": "(INT + COG) / 2",
+   "gdr": "Sorvegliante / Erudito.",
+   "limits": "Vista non supera ostacoli o buio. Iniziativa si aggiorna dal round successivo durante uno scontro. Memoria non modifica W o altri ambiti."
+  },
+  {
+   "id": "RIT",
+   "src_line": 1257,
+   "pillars": [
+    "EGO",
+    "CAR",
+    "FAT"
+   ],
+   "divisor": 3,
+   "formula": "(EGO + CAR + FAT) / 3",
+   "gdr": "Sopravvissuto / Supporto Magico.",
+   "limits": "Recuperi entro i Massimi correnti. Tenuta non modifica il Target offensivo della fonte e non concede una prova contro effetti che non la prevedono."
+  }
+ ],
+ "single": [
+  {
+   "id": "TAL-P-STR-01",
+   "name": "Trasporto robusto",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "STR"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Apripista",
+   "effect_text": "+10 kg al Carico personale applicabile; ricalcola le soglie. TAG, sollevamento e portata dei mezzi invariati.",
+   "cost_t": 1,
+   "numbers": {
+    "kg": [
+     10
+    ]
+   },
+   "src_line": 1165,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COO-01",
+   "name": "Passo regolare",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "COO"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Striker",
+   "effect_text": "+1 m al Movimento gratuito per round, con rinnovo, terreno, carico e Prono ordinari.",
+   "cost_t": 1,
+   "numbers": {
+    "meters": [
+     1.0
+    ]
+   },
+   "src_line": 1167,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-TAG-01",
+   "name": "Struttura resistente",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "TAG"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Tank Fisico",
+   "effect_text": "+3 al Massimo PF. Nessuna PA o modifica dell’ingombro.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1169,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-VIT-01",
+   "name": "Recupero fisico",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "VIT"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Sopravvissuto",
+   "effect_text": "+1 PF a ogni recupero ordinario maturato dopo 4 ore consecutive di riposo valido.",
+   "cost_t": 1,
+   "numbers": {
+    "pf": [
+     1
+    ],
+    "hours": [
+     4
+    ]
+   },
+   "src_line": 1171,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-FAT-01",
+   "name": "Riserva di potenziale",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "FAT"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Supporto Magico",
+   "effect_text": "+2 al Massimo PM. Nessun recupero o accesso magico.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1173,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-INT-01",
+   "name": "Repertorio ordinato",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "INT"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Erudito",
+   "effect_text": "+1 al limite di conoscenza degli acquisti magici previsto da VII. Ogni Grado principale o Sub-Incantesimo acquisito continua a contare separatamente. Non concede G o incantesimi; l’archiviazione non libera capienza.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1175,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-EGO-01",
+   "name": "Saldezza interiore",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "EGO"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Sopravvissuto",
+   "effect_text": "+2 al Massimo PS. Nessun ripristino o immunità.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1177,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-CAR-01",
+   "name": "Attenzione sociale",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "CAR"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Faccia",
+   "effect_text": "+1 Percezione Passiva per segnali corporei visibili o udibili durante un’interazione percepibile. Non interpreta automaticamente le cause.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1179,
+   "determinism": "informational",
+   "gm_keywords": [],
+   "fiction_keywords": [
+    "percepibil"
+   ],
+   "info_keywords": [
+    "interpreta"
+   ]
+  },
+  {
+   "id": "TAL-P-COG-01",
+   "name": "Prontezza",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "COG"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Sorvegliante",
+   "effect_text": "+1 Iniziativa. Una variazione durante lo scontro aggiorna l’ordine dal round successivo.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1181,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-STR-02",
+   "name": "Leva di trasporto",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "STR"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Apripista",
+   "effect_text": "+20 kg al Carico personale; sostituisce il +10 kg di Trasporto robusto quando entrambi sono applicabili.",
+   "cost_t": 1,
+   "numbers": {
+    "kg": [
+     20,
+     10
+    ]
+   },
+   "src_line": 1183,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COO-02",
+   "name": "Passo consapevole",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "COO"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Striker",
+   "effect_text": "Su una prova M-26 → Equilibrio disponibile, compensa 1 punto del malus al Target da Fatica.",
+   "cost_t": 1,
+   "numbers": {
+    "compensation_points": [
+     1
+    ]
+   },
+   "src_line": 1185,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-TAG-02",
+   "name": "Massa stabile",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "TAG"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Tank Fisico",
+   "effect_text": "+1 Target alle sole prove imposte M-8 di Resistenza all’atterramento e stabilità muscolare già previste.",
+   "cost_t": 1,
+   "numbers": {
+    "target": [
+     1
+    ]
+   },
+   "src_line": 1187,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-VIT-02",
+   "name": "Sonno riparatore",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "VIT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Sopravvissuto",
+   "effect_text": "Il sonno continuativo valido per azzerare W richiede 5 ore anziché 6. Intervalli dei recuperi invariati.",
+   "cost_t": 1,
+   "numbers": {
+    "hours": [
+     5
+    ]
+   },
+   "src_line": 1189,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-FAT-02",
+   "name": "Ripresa del potenziale",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "FAT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Supporto Magico",
+   "effect_text": "+1 PM a ogni recupero orario ordinario maturato, entro il Massimo corrente.",
+   "cost_t": 1,
+   "numbers": {
+    "pm": [
+     1
+    ]
+   },
+   "src_line": 1191,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-INT-02",
+   "name": "Lettura tecnica",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "INT"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Supporto Tecnico",
+   "effect_text": "+1 Percezione Passiva per danni o difformità fisiche visibili su un meccanismo osservabile. Non identifica cause, funzioni nascoste o magia.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1193,
+   "determinism": "informational",
+   "gm_keywords": [],
+   "fiction_keywords": [
+    "osservabil"
+   ],
+   "info_keywords": [
+    "identifica"
+   ]
+  },
+  {
+   "id": "TAL-P-EGO-02",
+   "name": "Ripresa interiore",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "EGO"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Sopravvissuto",
+   "effect_text": "+1 PS a ogni recupero orario ordinario maturato, entro il Massimo corrente.",
+   "cost_t": 1,
+   "numbers": {
+    "ps": [
+     1
+    ]
+   },
+   "src_line": 1195,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-CAR-02",
+   "name": "Concentrazione sociale",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "CAR"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Mediatore",
+   "effect_text": "Su una prova M-38 o M-40 disponibile, compensa 1 punto del solo malus da Veglia.",
+   "cost_t": 1,
+   "numbers": {
+    "compensation_points": [
+     1
+    ]
+   },
+   "src_line": 1197,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COG-02",
+   "name": "Lettura dello spazio",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "COG"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "gdr": "Sorvegliante",
+   "effect_text": "+1 m alla Visione utile ordinaria con illuminazione sufficiente. Ostacoli, buio e canali speciali invariati.",
+   "cost_t": 1,
+   "numbers": {
+    "meters": [
+     1.0
+    ]
+   },
+   "src_line": 1199,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COR-00",
+   "name": "Tenuta del corpo",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "STR"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Tank Fisico",
+   "effect_text": "+1 al Massimo PF. Non è la radice dei rami COR.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1201,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-00",
+   "name": "Assetto dell’osservatore",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "INT"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Sorvegliante",
+   "effect_text": "+1 Percezione Passiva per notare un dettaglio fisico visibile nel campo di vista ordinario. Non lo interpreta e non è la radice dei rami OSS.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1203,
+   "determinism": "informational",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": [
+    "interpreta"
+   ]
+  },
+  {
+   "id": "TAL-P-RIT-00",
+   "name": "Equilibrio del potenziale",
+   "type": "single",
+   "requirement": {
+    "kind": "pillar",
+    "pillars": [
+     "EGO"
+    ],
+    "min": 11
+   },
+   "predecessor": null,
+   "gdr": "Sopravvissuto",
+   "effect_text": "+1 al Massimo PS. Non è la radice dei rami RIT.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1205,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  }
+ ],
+ "branched": [
+  {
+   "id": "TAL-P-COR-11",
+   "name": "Carico I",
+   "type": "branched",
+   "group": "COR",
+   "branch": 1,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "STR",
+     "VIT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "+10 kg al Carico personale applicabile.",
+   "cost_t": 1,
+   "numbers": {
+    "kg": [
+     10
+    ]
+   },
+   "src_line": 1219,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COR-12",
+   "name": "Carico II",
+   "type": "branched",
+   "group": "COR",
+   "branch": 1,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "STR",
+     "VIT"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-COR-11",
+   "effect_text": "Il bonus del ramo diventa +20 kg.",
+   "cost_t": 1,
+   "numbers": {
+    "target": [
+     20
+    ],
+    "kg": [
+     20
+    ]
+   },
+   "src_line": 1221,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COR-21",
+   "name": "Marcia I",
+   "type": "branched",
+   "group": "COR",
+   "branch": 2,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "STR",
+     "VIT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "Nella sola equivalenza E1 di X, ogni ora di attività produce 45 minuti equivalenti di Fatica anziché 60.",
+   "cost_t": 1,
+   "numbers": {
+    "minutes": [
+     45
+    ]
+   },
+   "src_line": 1223,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COR-22",
+   "name": "Marcia II",
+   "type": "branched",
+   "group": "COR",
+   "branch": 2,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "STR",
+     "VIT"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-COR-21",
+   "effect_text": "Nella sola E1, ogni ora produce 30 minuti equivalenti di Fatica.",
+   "cost_t": 1,
+   "numbers": {
+    "minutes": [
+     30
+    ]
+   },
+   "src_line": 1225,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COR-31",
+   "name": "Riposo I",
+   "type": "branched",
+   "group": "COR",
+   "branch": 3,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "STR",
+     "VIT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "+1 PF a ogni recupero ordinario di 4 ore consecutive valido.",
+   "cost_t": 1,
+   "numbers": {
+    "pf": [
+     1
+    ],
+    "hours": [
+     4
+    ]
+   },
+   "src_line": 1227,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-COR-32",
+   "name": "Riposo II",
+   "type": "branched",
+   "group": "COR",
+   "branch": 3,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "STR",
+     "VIT"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-COR-31",
+   "effect_text": "Il bonus della stessa istanza diventa +2 PF.",
+   "cost_t": 1,
+   "numbers": {
+    "target": [
+     2
+    ],
+    "pf": [
+     2
+    ]
+   },
+   "src_line": 1229,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-11",
+   "name": "Vista I",
+   "type": "branched",
+   "group": "OSS",
+   "branch": 1,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "INT",
+     "COG"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "+1 m alla Visione utile ordinaria con illuminazione sufficiente.",
+   "cost_t": 1,
+   "numbers": {
+    "meters": [
+     1.0
+    ]
+   },
+   "src_line": 1243,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-12",
+   "name": "Vista II",
+   "type": "branched",
+   "group": "OSS",
+   "branch": 1,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "INT",
+     "COG"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-OSS-11",
+   "effect_text": "Il bonus del ramo diventa +2 m.",
+   "cost_t": 1,
+   "numbers": {
+    "target": [
+     2
+    ],
+    "meters": [
+     2.0
+    ]
+   },
+   "src_line": 1245,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-21",
+   "name": "Prontezza I",
+   "type": "branched",
+   "group": "OSS",
+   "branch": 2,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "INT",
+     "COG"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "+1 Iniziativa applicabile.",
+   "cost_t": 1,
+   "numbers": {},
+   "src_line": 1247,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-22",
+   "name": "Prontezza II",
+   "type": "branched",
+   "group": "OSS",
+   "branch": 2,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "INT",
+     "COG"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-OSS-21",
+   "effect_text": "Il bonus del ramo diventa +2 Iniziativa.",
+   "cost_t": 1,
+   "numbers": {
+    "target": [
+     2
+    ]
+   },
+   "src_line": 1249,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-31",
+   "name": "Memoria I",
+   "type": "branched",
+   "group": "OSS",
+   "branch": 3,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "INT",
+     "COG"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "Su M-20 → Memoria disponibile, compensa 1 punto del malus da Veglia.",
+   "cost_t": 1,
+   "numbers": {
+    "compensation_points": [
+     1
+    ]
+   },
+   "src_line": 1251,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-OSS-32",
+   "name": "Memoria II",
+   "type": "branched",
+   "group": "OSS",
+   "branch": 3,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "INT",
+     "COG"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-OSS-31",
+   "effect_text": "La compensazione del ramo diventa 2 punti.",
+   "cost_t": 1,
+   "numbers": {
+    "compensation_points": [
+     2
+    ]
+   },
+   "src_line": 1253,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-RIT-11",
+   "name": "Serenità I",
+   "type": "branched",
+   "group": "RIT",
+   "branch": 1,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "EGO",
+     "CAR",
+     "FAT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "+1 PS a ogni recupero orario ordinario maturato.",
+   "cost_t": 1,
+   "numbers": {
+    "ps": [
+     1
+    ]
+   },
+   "src_line": 1267,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-RIT-12",
+   "name": "Serenità II",
+   "type": "branched",
+   "group": "RIT",
+   "branch": 1,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "EGO",
+     "CAR",
+     "FAT"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-RIT-11",
+   "effect_text": "Il bonus del ramo diventa +2 PS.",
+   "cost_t": 1,
+   "numbers": {
+    "target": [
+     2
+    ],
+    "ps": [
+     2
+    ]
+   },
+   "src_line": 1269,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-RIT-21",
+   "name": "Tenuta I",
+   "type": "branched",
+   "group": "RIT",
+   "branch": 2,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "EGO",
+     "CAR",
+     "FAT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "Su una prova imposta M-39, compensa 1 punto di un malus al Target causato dallo stesso effetto che impone la prova.",
+   "cost_t": 1,
+   "numbers": {
+    "compensation_points": [
+     1
+    ]
+   },
+   "src_line": 1271,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-RIT-22",
+   "name": "Tenuta II",
+   "type": "branched",
+   "group": "RIT",
+   "branch": 2,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "EGO",
+     "CAR",
+     "FAT"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-RIT-21",
+   "effect_text": "La compensazione del ramo diventa 2 punti.",
+   "cost_t": 1,
+   "numbers": {
+    "compensation_points": [
+     2
+    ]
+   },
+   "src_line": 1273,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-RIT-31",
+   "name": "Potenziale I",
+   "type": "branched",
+   "group": "RIT",
+   "branch": 3,
+   "position": 1,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "EGO",
+     "CAR",
+     "FAT"
+    ],
+    "min": 13
+   },
+   "predecessor": null,
+   "effect_text": "+1 PM a ogni recupero orario ordinario maturato.",
+   "cost_t": 1,
+   "numbers": {
+    "pm": [
+     1
+    ]
+   },
+   "src_line": 1275,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  },
+  {
+   "id": "TAL-P-RIT-32",
+   "name": "Potenziale II",
+   "type": "branched",
+   "group": "RIT",
+   "branch": 3,
+   "position": 2,
+   "requirement": {
+    "kind": "pillar_mean",
+    "pillars": [
+     "EGO",
+     "CAR",
+     "FAT"
+    ],
+    "min": 16
+   },
+   "predecessor": "TAL-P-RIT-31",
+   "effect_text": "Il bonus del ramo diventa +2 PM.",
+   "cost_t": 1,
+   "numbers": {
+    "pm": [
+     2
+    ],
+    "target": [
+     2
+    ]
+   },
+   "src_line": 1277,
+   "determinism": "deterministic",
+   "gm_keywords": [],
+   "fiction_keywords": [],
+   "info_keywords": []
+  }
+ ]
+}

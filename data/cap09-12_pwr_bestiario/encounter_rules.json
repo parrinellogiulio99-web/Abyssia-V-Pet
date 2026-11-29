@@ -1,0 +1,834 @@
+{
+ "_meta": {
+  "source": "LB1 IX.11 (righe 1403-1883), XII.4-XII.8 (Sez.07 righe 1381-1640)",
+  "counts": {
+   "grades": 16,
+   "grades_XII": 16,
+   "budget_rows": 16,
+   "budget_Q50_rows": 16,
+   "damage_rows": 14,
+   "hit_rows": 4
+  },
+  "notes": "rho_min_incl / rho_max_excl: la soglia esatta appartiene al Grado che inizia da essa. Grado 16 senza massimo; oltre 1,75 si annota \"oltre il campo nominale\"."
+ },
+ "quantities": {
+  "G": "potenza operativa pertinente lato PG = n*Q + A",
+  "T": "potenza operativa pertinente opposizione",
+  "rho": "T/G (G>0), non arrotondato",
+  "Q": "media PWR operativo pertinente dei soli PG",
+  "A": "alleati autonomi + fonti comuni residue non gia conteggiate",
+  "n_range": [
+   2,
+   6
+  ]
+ },
+ "special_cases": [
+  {
+   "cond": "G>0,T>0 completi",
+   "rho": "T/G",
+   "grade": "da tabella"
+  },
+  {
+   "cond": "G>0,T=0 opposizione quantificabile",
+   "rho": 0,
+   "grade": 1
+  },
+  {
+   "cond": "G=0",
+   "rho": "non definito",
+   "grade": null
+  },
+  {
+   "cond": "ND in G o T",
+   "rho": "non determinabile",
+   "grade": null
+  },
+  {
+   "cond": "nessuna opposizione quantificabile",
+   "rho": "NA",
+   "grade": null
+  }
+ ],
+ "grades": [
+  {
+   "grade": 1,
+   "name": "Residuale",
+   "rho_min_incl": 0,
+   "rho_max_excl": 0.25,
+   "rho_nominal": 0.2
+  },
+  {
+   "grade": 2,
+   "name": "Minima",
+   "rho_min_incl": 0.25,
+   "rho_max_excl": 0.35,
+   "rho_nominal": 0.3
+  },
+  {
+   "grade": 3,
+   "name": "Debole",
+   "rho_min_incl": 0.35,
+   "rho_max_excl": 0.45,
+   "rho_nominal": 0.4
+  },
+  {
+   "grade": 4,
+   "name": "Contenuta",
+   "rho_min_incl": 0.45,
+   "rho_max_excl": 0.55,
+   "rho_nominal": 0.5
+  },
+  {
+   "grade": 5,
+   "name": "Leggera",
+   "rho_min_incl": 0.55,
+   "rho_max_excl": 0.65,
+   "rho_nominal": 0.6
+  },
+  {
+   "grade": 6,
+   "name": "Moderata",
+   "rho_min_incl": 0.65,
+   "rho_max_excl": 0.75,
+   "rho_nominal": 0.7
+  },
+  {
+   "grade": 7,
+   "name": "Consistente",
+   "rho_min_incl": 0.75,
+   "rho_max_excl": 0.85,
+   "rho_nominal": 0.8
+  },
+  {
+   "grade": 8,
+   "name": "Impegnativa",
+   "rho_min_incl": 0.85,
+   "rho_max_excl": 0.95,
+   "rho_nominal": 0.9
+  },
+  {
+   "grade": 9,
+   "name": "Paritaria",
+   "rho_min_incl": 0.95,
+   "rho_max_excl": 1.05,
+   "rho_nominal": 1
+  },
+  {
+   "grade": 10,
+   "name": "Dura",
+   "rho_min_incl": 1.05,
+   "rho_max_excl": 1.15,
+   "rho_nominal": 1.1
+  },
+  {
+   "grade": 11,
+   "name": "Severa",
+   "rho_min_incl": 1.15,
+   "rho_max_excl": 1.25,
+   "rho_nominal": 1.2
+  },
+  {
+   "grade": 12,
+   "name": "Molto severa",
+   "rho_min_incl": 1.25,
+   "rho_max_excl": 1.35,
+   "rho_nominal": 1.3
+  },
+  {
+   "grade": 13,
+   "name": "Critica",
+   "rho_min_incl": 1.35,
+   "rho_max_excl": 1.45,
+   "rho_nominal": 1.4
+  },
+  {
+   "grade": 14,
+   "name": "Estrema",
+   "rho_min_incl": 1.45,
+   "rho_max_excl": 1.55,
+   "rho_nominal": 1.5
+  },
+  {
+   "grade": 15,
+   "name": "Disperata",
+   "rho_min_incl": 1.55,
+   "rho_max_excl": 1.65,
+   "rho_nominal": 1.6
+  },
+  {
+   "grade": 16,
+   "name": "Abissale",
+   "rho_min_incl": 1.65,
+   "rho_max_excl": null,
+   "rho_nominal": 1.7
+  }
+ ],
+ "grades_XII_4_1": [
+  {
+   "grade": 1,
+   "name": "Residuale",
+   "interval": "0,000 ≤ ρ < 0,250",
+   "rho_nominal": 0.2,
+   "T_coeff": 0.2
+  },
+  {
+   "grade": 2,
+   "name": "Minima",
+   "interval": "0,250 ≤ ρ < 0,350",
+   "rho_nominal": 0.3,
+   "T_coeff": 0.3
+  },
+  {
+   "grade": 3,
+   "name": "Debole",
+   "interval": "0,350 ≤ ρ < 0,450",
+   "rho_nominal": 0.4,
+   "T_coeff": 0.4
+  },
+  {
+   "grade": 4,
+   "name": "Contenuta",
+   "interval": "0,450 ≤ ρ < 0,550",
+   "rho_nominal": 0.5,
+   "T_coeff": 0.5
+  },
+  {
+   "grade": 5,
+   "name": "Leggera",
+   "interval": "0,550 ≤ ρ < 0,650",
+   "rho_nominal": 0.6,
+   "T_coeff": 0.6
+  },
+  {
+   "grade": 6,
+   "name": "Moderata",
+   "interval": "0,650 ≤ ρ < 0,750",
+   "rho_nominal": 0.7,
+   "T_coeff": 0.7
+  },
+  {
+   "grade": 7,
+   "name": "Consistente",
+   "interval": "0,750 ≤ ρ < 0,850",
+   "rho_nominal": 0.8,
+   "T_coeff": 0.8
+  },
+  {
+   "grade": 8,
+   "name": "Impegnativa",
+   "interval": "0,850 ≤ ρ < 0,950",
+   "rho_nominal": 0.9,
+   "T_coeff": 0.9
+  },
+  {
+   "grade": 9,
+   "name": "Paritaria",
+   "interval": "0,950 ≤ ρ < 1,050",
+   "rho_nominal": 1,
+   "T_coeff": 1
+  },
+  {
+   "grade": 10,
+   "name": "Dura",
+   "interval": "1,050 ≤ ρ < 1,150",
+   "rho_nominal": 1.1,
+   "T_coeff": 1.1
+  },
+  {
+   "grade": 11,
+   "name": "Severa",
+   "interval": "1,150 ≤ ρ < 1,250",
+   "rho_nominal": 1.2,
+   "T_coeff": 1.2
+  },
+  {
+   "grade": 12,
+   "name": "Molto severa",
+   "interval": "1,250 ≤ ρ < 1,350",
+   "rho_nominal": 1.3,
+   "T_coeff": 1.3
+  },
+  {
+   "grade": 13,
+   "name": "Critica",
+   "interval": "1,350 ≤ ρ < 1,450",
+   "rho_nominal": 1.4,
+   "T_coeff": 1.4
+  },
+  {
+   "grade": 14,
+   "name": "Estrema",
+   "interval": "1,450 ≤ ρ < 1,550",
+   "rho_nominal": 1.5,
+   "T_coeff": 1.5
+  },
+  {
+   "grade": 15,
+   "name": "Disperata",
+   "interval": "1,550 ≤ ρ < 1,650",
+   "rho_nominal": 1.6,
+   "T_coeff": 1.6
+  },
+  {
+   "grade": 16,
+   "name": "Abissale",
+   "interval": "ρ ≥ 1,650",
+   "rho_nominal": 1.7,
+   "T_coeff": 1.7
+  }
+ ],
+ "over_nominal_threshold": 1.75,
+ "nominal_budget": "T_nom = rho_n * G = rho_n*(n*Q + A)  (= matrice*Q + rho_n*A)",
+ "budget_matrix_Q": [
+  {
+   "grade": 1,
+   "mult_Q": {
+    "2": 0.4,
+    "3": 0.6,
+    "4": 0.8,
+    "5": 1,
+    "6": 1.2
+   }
+  },
+  {
+   "grade": 2,
+   "mult_Q": {
+    "2": 0.6,
+    "3": 0.9,
+    "4": 1.2,
+    "5": 1.5,
+    "6": 1.8
+   }
+  },
+  {
+   "grade": 3,
+   "mult_Q": {
+    "2": 0.8,
+    "3": 1.2,
+    "4": 1.6,
+    "5": 2,
+    "6": 2.4
+   }
+  },
+  {
+   "grade": 4,
+   "mult_Q": {
+    "2": 1,
+    "3": 1.5,
+    "4": 2,
+    "5": 2.5,
+    "6": 3
+   }
+  },
+  {
+   "grade": 5,
+   "mult_Q": {
+    "2": 1.2,
+    "3": 1.8,
+    "4": 2.4,
+    "5": 3,
+    "6": 3.6
+   }
+  },
+  {
+   "grade": 6,
+   "mult_Q": {
+    "2": 1.4,
+    "3": 2.1,
+    "4": 2.8,
+    "5": 3.5,
+    "6": 4.2
+   }
+  },
+  {
+   "grade": 7,
+   "mult_Q": {
+    "2": 1.6,
+    "3": 2.4,
+    "4": 3.2,
+    "5": 4,
+    "6": 4.8
+   }
+  },
+  {
+   "grade": 8,
+   "mult_Q": {
+    "2": 1.8,
+    "3": 2.7,
+    "4": 3.6,
+    "5": 4.5,
+    "6": 5.4
+   }
+  },
+  {
+   "grade": 9,
+   "mult_Q": {
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6
+   }
+  },
+  {
+   "grade": 10,
+   "mult_Q": {
+    "2": 2.2,
+    "3": 3.3,
+    "4": 4.4,
+    "5": 5.5,
+    "6": 6.6
+   }
+  },
+  {
+   "grade": 11,
+   "mult_Q": {
+    "2": 2.4,
+    "3": 3.6,
+    "4": 4.8,
+    "5": 6,
+    "6": 7.2
+   }
+  },
+  {
+   "grade": 12,
+   "mult_Q": {
+    "2": 2.6,
+    "3": 3.9,
+    "4": 5.2,
+    "5": 6.5,
+    "6": 7.8
+   }
+  },
+  {
+   "grade": 13,
+   "mult_Q": {
+    "2": 2.8,
+    "3": 4.2,
+    "4": 5.6,
+    "5": 7,
+    "6": 8.4
+   }
+  },
+  {
+   "grade": 14,
+   "mult_Q": {
+    "2": 3,
+    "3": 4.5,
+    "4": 6,
+    "5": 7.5,
+    "6": 9
+   }
+  },
+  {
+   "grade": 15,
+   "mult_Q": {
+    "2": 3.2,
+    "3": 4.8,
+    "4": 6.4,
+    "5": 8,
+    "6": 9.6
+   }
+  },
+  {
+   "grade": 16,
+   "mult_Q": {
+    "2": 3.4,
+    "3": 5.1,
+    "4": 6.8,
+    "5": 8.5,
+    "6": 10.2
+   }
+  }
+ ],
+ "budget_Q50": [
+  {
+   "grade": 1,
+   "T": {
+    "2": 20,
+    "3": 30,
+    "4": 40,
+    "5": 50,
+    "6": 60
+   }
+  },
+  {
+   "grade": 2,
+   "T": {
+    "2": 30,
+    "3": 45,
+    "4": 60,
+    "5": 75,
+    "6": 90
+   }
+  },
+  {
+   "grade": 3,
+   "T": {
+    "2": 40,
+    "3": 60,
+    "4": 80,
+    "5": 100,
+    "6": 120
+   }
+  },
+  {
+   "grade": 4,
+   "T": {
+    "2": 50,
+    "3": 75,
+    "4": 100,
+    "5": 125,
+    "6": 150
+   }
+  },
+  {
+   "grade": 5,
+   "T": {
+    "2": 60,
+    "3": 90,
+    "4": 120,
+    "5": 150,
+    "6": 180
+   }
+  },
+  {
+   "grade": 6,
+   "T": {
+    "2": 70,
+    "3": 105,
+    "4": 140,
+    "5": 175,
+    "6": 210
+   }
+  },
+  {
+   "grade": 7,
+   "T": {
+    "2": 80,
+    "3": 120,
+    "4": 160,
+    "5": 200,
+    "6": 240
+   }
+  },
+  {
+   "grade": 8,
+   "T": {
+    "2": 90,
+    "3": 135,
+    "4": 180,
+    "5": 225,
+    "6": 270
+   }
+  },
+  {
+   "grade": 9,
+   "T": {
+    "2": 100,
+    "3": 150,
+    "4": 200,
+    "5": 250,
+    "6": 300
+   }
+  },
+  {
+   "grade": 10,
+   "T": {
+    "2": 110,
+    "3": 165,
+    "4": 220,
+    "5": 275,
+    "6": 330
+   }
+  },
+  {
+   "grade": 11,
+   "T": {
+    "2": 120,
+    "3": 180,
+    "4": 240,
+    "5": 300,
+    "6": 360
+   }
+  },
+  {
+   "grade": 12,
+   "T": {
+    "2": 130,
+    "3": 195,
+    "4": 260,
+    "5": 325,
+    "6": 390
+   }
+  },
+  {
+   "grade": 13,
+   "T": {
+    "2": 140,
+    "3": 210,
+    "4": 280,
+    "5": 350,
+    "6": 420
+   }
+  },
+  {
+   "grade": 14,
+   "T": {
+    "2": 150,
+    "3": 225,
+    "4": 300,
+    "5": 375,
+    "6": 450
+   }
+  },
+  {
+   "grade": 15,
+   "T": {
+    "2": 160,
+    "3": 240,
+    "4": 320,
+    "5": 400,
+    "6": 480
+   }
+  },
+  {
+   "grade": 16,
+   "T": {
+    "2": 170,
+    "3": 255,
+    "4": 340,
+    "5": 425,
+    "6": 510
+   }
+  }
+ ],
+ "multiphase": "T_fase = PWR operativo presente; rho_fase = T_fase/G_fase; premio unico col Grado massimo previsto fra le fasi",
+ "boss_phase_rule": "fase II la prima volta che 0 < PF_correnti <= floor(PF_max_iniziali/2); irreversibile; se direttamente 0 PF nessuna fase II",
+ "action_economy": {
+  "max_offensive_actions_per_cycle": 3,
+  "defense_cost_AP": 1,
+  "imposed_test_cost_AP": 0,
+  "natural_melee": {
+   "macro": "M-5",
+   "range_m": 1,
+   "type": "Contundente"
+  },
+  "natural_ranged": {
+   "macro": "M-29",
+   "range_m": 12,
+   "type": "Perforante",
+   "initial_projectiles": 9
+  },
+  "dodge_macro": "M-31",
+  "max_hits_formula": "sum(min(3, floor(AP_corpo/AP_attacco)))"
+ },
+ "damage_procedure_XII_8_1": {
+  "pa_eff": "max(0, PA-PEN)",
+  "absorb": "min(pa_eff, floor(lordo/2))",
+  "after_pa": "max(0, lordo-absorb)",
+  "order": "per evento, prima della media"
+ },
+ "damage_matrix_XII_8_4": [
+  {
+   "gross": "2",
+   "PEN": 0,
+   "AP": 1,
+   "mean_net": [
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "gross": "1D6",
+   "PEN": 0,
+   "AP": 1,
+   "mean_net": [
+    3.5,
+    2.667,
+    2.167,
+    2
+   ]
+  },
+  {
+   "gross": "1D6+1",
+   "PEN": 0,
+   "AP": 1,
+   "mean_net": [
+    4.5,
+    3.5,
+    2.833,
+    2.5
+   ]
+  },
+  {
+   "gross": "1D6+1",
+   "PEN": 1,
+   "AP": 1,
+   "mean_net": [
+    4.5,
+    4.5,
+    3.5,
+    2.833
+   ]
+  },
+  {
+   "gross": "2D6",
+   "PEN": 0,
+   "AP": 2,
+   "mean_net": [
+    7,
+    6,
+    5.083,
+    4.361
+   ]
+  },
+  {
+   "gross": "2D6",
+   "PEN": 1,
+   "AP": 2,
+   "mean_net": [
+    7,
+    7,
+    6,
+    5.083
+   ]
+  },
+  {
+   "gross": "2D6",
+   "PEN": 2,
+   "AP": 2,
+   "mean_net": [
+    7,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "gross": "2D6+2",
+   "PEN": 0,
+   "AP": 2,
+   "mean_net": [
+    9,
+    8,
+    7,
+    6.083
+   ]
+  },
+  {
+   "gross": "2D6+2",
+   "PEN": 1,
+   "AP": 2,
+   "mean_net": [
+    9,
+    9,
+    8,
+    7
+   ]
+  },
+  {
+   "gross": "2D6+2",
+   "PEN": 2,
+   "AP": 2,
+   "mean_net": [
+    9,
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "gross": "3D6",
+   "PEN": 1,
+   "AP": 2,
+   "mean_net": [
+    10.5,
+    10.5,
+    9.5,
+    8.505
+   ]
+  },
+  {
+   "gross": "3D6",
+   "PEN": 2,
+   "AP": 2,
+   "mean_net": [
+    10.5,
+    10.5,
+    10.5,
+    9.5
+   ]
+  },
+  {
+   "gross": "3D6+2",
+   "PEN": 1,
+   "AP": 2,
+   "mean_net": [
+    12.5,
+    12.5,
+    11.5,
+    10.5
+   ]
+  },
+  {
+   "gross": "3D6+2",
+   "PEN": 2,
+   "AP": 2,
+   "mean_net": [
+    12.5,
+    12.5,
+    12.5,
+    11.5
+   ]
+  }
+ ],
+ "hit_probability_XII_8_5": [
+  {
+   "attack_target": 9,
+   "pct": {
+    "9": 28.929,
+    "11": 25.193,
+    "14": 12.541,
+    "18": 2.255
+   }
+  },
+  {
+   "attack_target": 11,
+   "pct": {
+    "9": 51.37,
+    "11": 39.866,
+    "14": 26.286,
+    "18": 6.248
+   }
+  },
+  {
+   "attack_target": 14,
+   "pct": {
+    "9": 81.672,
+    "11": 70.242,
+    "14": 45.085,
+    "18": 20.625
+   }
+  },
+  {
+   "attack_target": 18,
+   "pct": {
+    "9": 97.456,
+    "11": 93.579,
+    "14": 79.332,
+    "18": 45.358
+   }
+  }
+ ],
+ "resource_caps_npc": {
+  "PF": 60,
+  "PS": 30,
+  "PM": 25,
+  "AP": 15,
+  "pillars_max": 18,
+  "macro_max": 18
+ }
+}

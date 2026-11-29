@@ -1,0 +1,71 @@
+
+== IX.3 tabelle e formule PWR intrinseco
+
+== IX.6 esempi numerici
+  FAIL: IX.6.2 cita PNG-N01 "Custode" ma I293/E20/313 e il nome Custode appartengono a ['PNG-N02']; PNG-N01 = Testimone locale
+
+== IX.11 / XII.4 Gradi e budget
+
+== XII.8.4 matrice danno e XII.8.5 probabilita di colpo
+
+== XII.3.2 / Cap. II parametri derivati dei 156 corpi
+  errori parametri per campo: nessuno
+
+== XII.6.4 ricalcolo PWR dei corpi
+  corpi con PWR ricalcolato identico al pubblicato: 156/156
+
+== XII.14 tipologie, gruppi, fasi
+
+== XII.15.3 ottanta configurazioni (Q=50, A=0)
+  distribuzione Gradi effettivi (Q=50): {1: 3, 2: 2, 3: 1, 6: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 69}; Grado 16: 69/80; Grado effettivo = Grado nominale del riferimento: 7/80
+  FAIL: MONOTONIA: n=2 T ingresso non decrescente col Grado nominale del riferimento 6 inversioni; T = [27.0, 31.0, 283.0, 178.0, 390.0, 387.5, 566.0, 530.0, 547.0, 6.0, 765.5, 824.5, 626.5, 754.5, 452.0, 972.0]
+  FAIL: MONOTONIA: n=3 T ingresso non decrescente col Grado nominale del riferimento 5 inversioni; T = [31.0, 57.5, 390.0, 405.0, 530.0, 720.5, 765.5, 684.0, 754.5, 6.0, 763.5, 1517.5, 1263.5, 863.0, 530.0, 1343.0]
+  FAIL: MONOTONIA: n=4 T ingresso non decrescente col Grado nominale del riferimento 5 inversioni; T = [283.0, 390.0, 566.0, 547.0, 765.5, 626.5, 945.0, 763.5, 378.0, 1359.0, 1185.0, 1240.5, 1280.5, 1289.0, 1343.0, 2153.0]
+  FAIL: MONOTONIA: n=5 T ingresso non decrescente col Grado nominale del riferimento 4 inversioni; T = [178.0, 405.0, 547.0, 642.0, 754.5, 958.0, 378.0, 863.0, 1145.5, 1270.0, 1289.0, 2513.0, 2399.0, 2066.5, 2719.5, 2635.5]
+  FAIL: MONOTONIA: n=6 T ingresso non decrescente col Grado nominale del riferimento 4 inversioni; T = [390.0, 530.0, 765.5, 754.5, 763.5, 1263.5, 1185.0, 1926.5, 1289.0, 1364.5, 2156.5, 2197.0, 2041.5, 2041.5, 2380.5, 3341.0]
+  FAIL: ADEGUATEZZA: almeno meta dei riferimenti ricade nel Grado nominale dichiarato 7/80
+  sensibilita Q=273 soggetto sintetico IX.6.2: Gradi = {1: 8, 2: 6, 3: 2, 4: 9, 5: 5, 6: 6, 7: 6, 8: 7, 9: 3, 10: 4, 11: 7, 12: 2, 13: 2, 14: 4, 15: 1, 16: 8}
+  sensibilita Q=359 subtotale BO IX.6.1: Gradi = {1: 13, 2: 3, 3: 11, 4: 8, 5: 7, 6: 8, 7: 4, 8: 9, 9: 2, 10: 4, 11: 3, 12: 1, 13: 3, 14: 3, 15: 1}
+  Q implicito per centrare il Grado nominale: min 1.8, mediana 270.0, max 389.1
+  PWR tipologie: min 4.0, max 3668.5; budget nominale minimo (Grado 01, 2 PG, Q50) = 20
+
+== XII.15 ricompense e Campagna Lunga
+  Q=50 n=4: Boss da solo nei Gradi 9-12 della Campagna Lunga: 0/10 (Gradi 16-16)
+  Q=50 n=4: Mini Boss da solo nei Gradi 9-12 della Campagna Lunga: 0/10 (Gradi 16-16)
+  Q=50 n=4: Gruppo da solo nei Gradi 9-12 della Campagna Lunga: 1/20 (Gradi 2-16)
+  Q=50 n=4: Singolo da solo nei Gradi 5-8 della Campagna Lunga: 2/40 (Gradi 1-16)
+  Q=273 n=4: Boss da solo nei Gradi 9-12 della Campagna Lunga: 0/10 (Gradi 4-16)
+  Q=273 n=4: Mini Boss da solo nei Gradi 9-12 della Campagna Lunga: 0/10 (Gradi 3-16)
+  Q=273 n=4: Gruppo da solo nei Gradi 9-12 della Campagna Lunga: 4/20 (Gradi 1-16)
+  Q=273 n=4: Singolo da solo nei Gradi 5-8 della Campagna Lunga: 6/40 (Gradi 1-5)
+  Q=359 n=4: Boss da solo nei Gradi 9-12 della Campagna Lunga: 1/10 (Gradi 3-12)
+  Q=359 n=4: Mini Boss da solo nei Gradi 9-12 della Campagna Lunga: 1/10 (Gradi 2-16)
+  Q=359 n=4: Gruppo da solo nei Gradi 9-12 della Campagna Lunga: 3/20 (Gradi 1-16)
+  Q=359 n=4: Singolo da solo nei Gradi 5-8 della Campagna Lunga: 0/40 (Gradi 1-4)
+
+== ANALISI informativa: PWR come stima di difficolta
+  quota PWR catalogo da Pilastri: 73.6%  da offesa nativa: 3.6%
+  Q che massimizza i riferimenti nel Grado nominale: Q=284 -> 26/80
+  facolta con AP massimi < costo (s=0): []
+  corpi con AP < AP attacco: []
+  Spearman(PWR, proxy danno x PF) sulle 80 tipologie: 0.888
+  PWR simile (+-10%%) ma proxy x40.1: OST-B05 PWR 695.0 proxy 1650.7 | OST-G05 PWR 678.0 proxy 41.1
+  PWR simile (+-10%%) ma proxy x37.9: OST-B07 PWR 733.0 proxy 1561.2 | OST-G05 PWR 678.0 proxy 41.1
+  PWR simile (+-10%%) ma proxy x34.4: OST-G05 PWR 678.0 proxy 41.1 | OST-S39 PWR 665.0 proxy 1414.9
+  PWR simile (+-10%%) ma proxy x31.5: OST-G05 PWR 678.0 proxy 41.1 | OST-S36 PWR 677.0 proxy 1297.0
+  PWR simile (+-10%%) ma proxy x29.4: OST-G05 PWR 678.0 proxy 41.1 | OST-S37 PWR 655.5 proxy 1208.6
+  Singolo: proxy/PWR mediana 0.158 (min 0.000, max 2.128)
+  Gruppo: proxy/PWR mediana 0.321 (min 0.007, max 10.332)
+  Mini Boss: proxy/PWR mediana 1.717 (min 0.551, max 6.944)
+  Boss: proxy/PWR mediana 1.818 (min 0.948, max 4.916)
+
+============================================================
+ASSERZIONI SUPERATE: 5105   FALLITE: 7
+Riepilogo fallimenti (prime 40):
+  - [IX.6 esempi numerici] IX.6.2 cita PNG-N01 "Custode" ma I293/E20/313 e il nome Custode appartengono a ['PNG-N02']; PNG-N01 = Testimone locale
+  - [XII.15.3 ottanta configurazioni (Q=50, A=0)] MONOTONIA: n=2 T ingresso non decrescente col Grado nominale del riferimento 6 inversioni; T = [27.0, 31.0, 283.0, 178.0, 390.0, 387.5, 566.0, 530.0, 547.0, 6.0, 765.5, 824.5, 626.5, 754.5, 452.0, 972.0]
+  - [XII.15.3 ottanta configurazioni (Q=50, A=0)] MONOTONIA: n=3 T ingresso non decrescente col Grado nominale del riferimento 5 inversioni; T = [31.0, 57.5, 390.0, 405.0, 530.0, 720.5, 765.5, 684.0, 754.5, 6.0, 763.5, 1517.5, 1263.5, 863.0, 530.0, 1343.0]
+  - [XII.15.3 ottanta configurazioni (Q=50, A=0)] MONOTONIA: n=4 T ingresso non decrescente col Grado nominale del riferimento 5 inversioni; T = [283.0, 390.0, 566.0, 547.0, 765.5, 626.5, 945.0, 763.5, 378.0, 1359.0, 1185.0, 1240.5, 1280.5, 1289.0, 1343.0, 2153.0]
+  - [XII.15.3 ottanta configurazioni (Q=50, A=0)] MONOTONIA: n=5 T ingresso non decrescente col Grado nominale del riferimento 4 inversioni; T = [178.0, 405.0, 547.0, 642.0, 754.5, 958.0, 378.0, 863.0, 1145.5, 1270.0, 1289.0, 2513.0, 2399.0, 2066.5, 2719.5, 2635.5]
+  - [XII.15.3 ottanta configurazioni (Q=50, A=0)] MONOTONIA: n=6 T ingresso non decrescente col Grado nominale del riferimento 4 inversioni; T = [390.0, 530.0, 765.5, 754.5, 763.5, 1263.5, 1185.0, 1926.5, 1289.0, 1364.5, 2156.5, 2197.0, 2041.5, 2041.5, 2380.5, 3341.0]
+  - [XII.15.3 ottanta configurazioni (Q=50, A=0)] ADEGUATEZZA: almeno meta dei riferimenti ricade nel Grado nominale dichiarato 7/80

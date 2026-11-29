@@ -1,0 +1,1887 @@
+{
+ "_meta": {
+  "source": "LB1 Sez.05 Cap. IX (IX.1-IX.9, IX.13) + XII.6.4; righe 1-2279",
+  "counts": {
+   "pillar_table_rows": 12,
+   "concession_rows": 11,
+   "matrix_rows": 12,
+   "bands": 8,
+   "bo_configs": 25,
+   "png_neutral": 10
+  },
+  "notes": "Valori tabellari trascritti dal testo; formule in forma machine-readable. pillar_order_IX = ordine di elencazione IX.3.2; pillar_order_creatures = ordine canonico dichiarato in XII.3.2 per le schede."
+ },
+ "readings": [
+  "strutturale",
+  "operativa",
+  "potenziale_disponibile"
+ ],
+ "pillars": [
+  "STR",
+  "COO",
+  "TAG",
+  "VIT",
+  "FAT",
+  "INT",
+  "EGO",
+  "CAR",
+  "COG"
+ ],
+ "pillar_listing_order_IX_3_2": [
+  "STR",
+  "COO",
+  "TAG",
+  "VIT",
+  "INT",
+  "COG",
+  "EGO",
+  "CAR",
+  "FAT"
+ ],
+ "pillar_order_creatures": [
+  "STR",
+  "COO",
+  "TAG",
+  "VIT",
+  "FAT",
+  "INT",
+  "EGO",
+  "CAR",
+  "COG"
+ ],
+ "intrinsic": {
+  "formula": "I = PWR_pilastri + PWR_macro + PWR_sviluppi",
+  "pillar_contribution": {
+   "threshold": 7,
+   "coeff": 3,
+   "rule": "v<7 -> 0 ; v>=7 -> 3*v",
+   "ref": "IX.3.2"
+  },
+  "macro_contribution": {
+   "threshold": 7,
+   "coeff": 1,
+   "requires_owned": true,
+   "rule": "non posseduta o v<7 -> 0 ; altrimenti v (mezzi punti conservati)",
+   "ref": "IX.3.2"
+  },
+  "ordinary_cap": 18,
+  "max_pillars_total": 486,
+  "table_IX_3_2": [
+   {
+    "value": 7,
+    "pwr_pillar": 21,
+    "pwr_macro_owned": 7
+   },
+   {
+    "value": 8,
+    "pwr_pillar": 24,
+    "pwr_macro_owned": 8
+   },
+   {
+    "value": 9,
+    "pwr_pillar": 27,
+    "pwr_macro_owned": 9
+   },
+   {
+    "value": 10,
+    "pwr_pillar": 30,
+    "pwr_macro_owned": 10
+   },
+   {
+    "value": 11,
+    "pwr_pillar": 33,
+    "pwr_macro_owned": 11
+   },
+   {
+    "value": 12,
+    "pwr_pillar": 36,
+    "pwr_macro_owned": 12
+   },
+   {
+    "value": 13,
+    "pwr_pillar": 39,
+    "pwr_macro_owned": 13
+   },
+   {
+    "value": 14,
+    "pwr_pillar": 42,
+    "pwr_macro_owned": 14
+   },
+   {
+    "value": 15,
+    "pwr_pillar": 45,
+    "pwr_macro_owned": 15
+   },
+   {
+    "value": 16,
+    "pwr_pillar": 48,
+    "pwr_macro_owned": 16
+   },
+   {
+    "value": 17,
+    "pwr_pillar": 51,
+    "pwr_macro_owned": 17
+   },
+   {
+    "value": 18,
+    "pwr_pillar": 54,
+    "pwr_macro_owned": 18
+   }
+  ],
+  "precision": {
+   "unit": 0.5,
+   "rule": "interi e mezzi punti; frazioni diverse da 0,5 -> floor al multiplo di 0,5 inferiore; nessun arrotondamento intermedio dei parametri di gioco",
+   "ref": "IX.3.2"
+  },
+  "resources_already_included": [
+   "PF",
+   "PM",
+   "AP",
+   "PS"
+  ],
+  "contribution_matrix_IX_3_3": [
+   {
+    "element": "Grado acquistato di Talento della Macro, da I a V",
+    "pwr": "5"
+   },
+   {
+    "element": "Grado acquistato di Sub-Talento, da I a VIII",
+    "pwr": "5"
+   },
+   {
+    "element": "Grado acquistato di Incantesimo, da I a V",
+    "pwr": "5"
+   },
+   {
+    "element": "Grado acquistato di Sub-Incantesimo, da I a VIII",
+    "pwr": "5"
+   },
+   {
+    "element": "Maestria ordinaria S assegnata",
+    "pwr": "5"
+   },
+   {
+    "element": "Maestria magica H assegnata",
+    "pwr": "5"
+   },
+   {
+    "element": "Espansione critica CR assegnata",
+    "pwr": "5"
+   },
+   {
+    "element": "Incremento assegnato della capacità comune di Erudizione",
+    "pwr": "5"
+   },
+   {
+    "element": "Bonus autonomo standard di Sotto-Architettura o Scuola",
+    "pwr": "5, salvo criterio specifico dell’effetto"
+   },
+   {
+    "element": "Aumento diretto aggiuntivo di PF, PM, AP o PS",
+    "pwr": "1 per punto effettivo"
+   },
+   {
+    "element": "Altro beneficio passivo o trasversale",
+    "pwr": "Valore specificato nel profilo"
+   },
+   {
+    "element": "Concessione non assegnata",
+    "pwr": "0"
+   }
+  ],
+  "grade_weight": 5,
+  "main_line_I_V": 25,
+  "local_line_I_VIII": 40,
+  "direct_resource_increase_per_point": 1,
+  "reserve_concessions": {
+   "ids": [
+    "R",
+    "G",
+    "T",
+    "S",
+    "H",
+    "CR"
+   ],
+   "direct_pwr": 0,
+   "R_G_nominal_reference": 5
+  },
+  "erudition": {
+   "strutturale": "capacita_acquisita*5",
+   "operativa": "usi_correnti*5 (0 se nessuna destinazione utilizzabile)",
+   "ref": "IX.3.7"
+  },
+  "extraordinary_macro_increment": {
+   "formula": "ref(v) = v + max(0, v-10)",
+   "table": [
+    {
+     "macro_value_reached": 8,
+     "reference_value": 8
+    },
+    {
+     "macro_value_reached": 9,
+     "reference_value": 9
+    },
+    {
+     "macro_value_reached": 10,
+     "reference_value": 10
+    },
+    {
+     "macro_value_reached": 11,
+     "reference_value": 12
+    },
+    {
+     "macro_value_reached": 12,
+     "reference_value": 14
+    },
+    {
+     "macro_value_reached": 13,
+     "reference_value": 16
+    },
+    {
+     "macro_value_reached": 14,
+     "reference_value": 18
+    },
+    {
+     "macro_value_reached": 15,
+     "reference_value": 20
+    },
+    {
+     "macro_value_reached": 16,
+     "reference_value": 22
+    },
+    {
+     "macro_value_reached": 17,
+     "reference_value": 24
+    },
+    {
+     "macro_value_reached": 18,
+     "reference_value": 26
+    }
+   ],
+   "note": "tariffa di pianificazione, NON sommata al PWR",
+   "ref": "IX.3.10"
+  }
+ },
+ "equipment": {
+  "base": "PWR_base = soglia numerica del Gate d impiego (piu soglie simultanee -> la maggiore; modalita alternative -> Gate della modalita selezionata; nessun Gate -> PWR base dedicato del profilo, altrimenti ND)",
+  "own_value": "PWR_oggetto = PWR_base + sum(proprieta_aggiuntive)",
+  "standard_property": 5,
+  "max_properties": 5,
+  "example": {
+   "gate": 18,
+   "properties": 5,
+   "pwr": 43
+  },
+  "accessory_slots": {
+   "anelli": 3,
+   "collane": 2,
+   "bracciali": 2
+  },
+  "armor_set_pieces": 8,
+  "ref": "IX.4"
+ },
+ "total": {
+  "formula": "PWR = I + E",
+  "quota_I": "I/PWR*100",
+  "quota_E": "E/PWR*100",
+  "cases": [
+   {
+    "I": ">0",
+    "E": ">0",
+    "total": "I+E",
+    "qI": "formula",
+    "qE": "formula"
+   },
+   {
+    "I": ">0",
+    "E": 0,
+    "total": "I",
+    "qI": 100,
+    "qE": 0
+   },
+   {
+    "I": 0,
+    "E": ">0",
+    "total": "E",
+    "qI": 0,
+    "qE": 100
+   },
+   {
+    "I": 0,
+    "E": 0,
+    "total": 0,
+    "qI": "NA",
+    "qE": "NA"
+   },
+   {
+    "I": "ND?",
+    "E": "ND?",
+    "total": "subtotale+ND",
+    "qI": "ND",
+    "qE": "ND"
+   }
+  ],
+  "display": "quota_I arrotondata al centesimo; quota_E = 100 - quota_I visualizzata; piu decimali se una quota positiva si azzera",
+  "ref": "IX.5"
+ },
+ "bands_IX_5_5": [
+  {
+   "band": "I",
+   "min_incl": 0,
+   "max_excl": 20,
+   "text": "0 ≤ PWR < 20"
+  },
+  {
+   "band": "II",
+   "min_incl": 20,
+   "max_excl": 40,
+   "text": "20 ≤ PWR < 40"
+  },
+  {
+   "band": "III",
+   "min_incl": 40,
+   "max_excl": 80,
+   "text": "40 ≤ PWR < 80"
+  },
+  {
+   "band": "IV",
+   "min_incl": 80,
+   "max_excl": 160,
+   "text": "80 ≤ PWR < 160"
+  },
+  {
+   "band": "V",
+   "min_incl": 160,
+   "max_excl": 320,
+   "text": "160 ≤ PWR < 320"
+  },
+  {
+   "band": "VI",
+   "min_incl": 320,
+   "max_excl": 640,
+   "text": "320 ≤ PWR < 640"
+  },
+  {
+   "band": "VII",
+   "min_incl": 640,
+   "max_excl": 1280,
+   "text": "640 ≤ PWR < 1280"
+  },
+  {
+   "band": "VIII",
+   "min_incl": 1280,
+   "max_excl": null,
+   "text": "PWR ≥ 1280"
+  }
+ ],
+ "creature_native_XII_6_4": {
+  "I": "I = noto(pilastri+macro+incrementi diretti PF/AP) + offesa + PA_nativa + facolta_distinte",
+  "offense": "4 * E[netto vs PA 1, con PEN e limite di assorbimento per esito] / AP_attacco",
+  "native_pa": "4 * PA",
+  "ammo": "munizioni organiche iniziali coprono 3 impieghi (s=1 richiede >=3 impieghi)",
+  "faculty_s": "s = min(1, floor(PM_correnti / costo_PM) / 3); passiva disponibile s=1; s=0 se AP massimi/organo/bersaglio/quorum impediscono",
+  "one_shot": "coefficiente ridotto nel record (2/3), 0 dopo impiego",
+  "alternatives": "stessa funzione: solo il valore maggiore",
+  "rounding": "ogni contributo floor al multiplo di 0,5 prima della somma",
+  "E": "E = 0 salvo dotazione assegnata"
+ },
+ "examples": {
+  "IX_6_2_synthetic": {
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "macros": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "I": 273,
+   "E": 0,
+   "total": 273,
+   "band": "V"
+  },
+  "IX_6_2_npc": {
+   "id_cited": "PNG-N01",
+   "name_cited": "Custode",
+   "I": 293,
+   "E": 20,
+   "items": {
+    "WM-01": 9,
+    "ARM-001": 10,
+    "taccuino": 1
+   },
+   "total": 313,
+   "band": "V",
+   "quota_I": 93.61,
+   "quota_E": 6.39
+  },
+  "IX_6_3_damage": {
+   "1D6_PEN0_PA1_nets": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mean": "8/3",
+   "1D6_PEN1_PA1_mean": 3.5
+  },
+  "IX_6_4_bonus_AP": {
+   "I_before": 273,
+   "I_after": 274
+  },
+  "IX_6_6_partial": {
+   "known": 47,
+   "status": "47 + ND, nessuna fascia"
+  },
+  "IX_6_7_spells": [
+   {
+    "id": "INC-UNI-DAR-01",
+    "gross": "2",
+    "AP": 1,
+    "PM": 2,
+    "pool_AP": 2,
+    "pool_PM": 9,
+    "casts_fundable": 4,
+    "net_vs_PA1": 1
+   },
+   {
+    "id": "INC-UNI-DAR-05",
+    "gross": "2D4",
+    "AP": 2,
+    "PM": 6,
+    "pool_AP": 9,
+    "pool_PM": 15,
+    "casts_fundable": 2,
+    "mean_net_vs_PA1": 4
+   },
+   {
+    "id": "INC-UNI-DAR-05",
+    "gross": "2D4",
+    "AP": 2,
+    "PM": 6,
+    "pool_AP": 15,
+    "pool_PM": 25,
+    "casts_fundable": 4
+   },
+   {
+    "id": "Ricucitura V",
+    "PM_pool": 15,
+    "PM_cost": 7,
+    "casts_fundable": 2
+   }
+  ],
+  "IX_6_8_controlled": {
+   "controller_AP": 2,
+   "presence_residual": 2,
+   "after_1AP_action": [
+    1,
+    1
+   ]
+  }
+ },
+ "bo_configurations_IX_6_1": [
+  {
+   "id": "BO-01",
+   "name": "Combattente",
+   "architecture": "I",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     9,
+     11,
+     11,
+     7,
+     7,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-1": 11,
+     "M-3": 11,
+     "M-4": 11,
+     "M-5": 11,
+     "M-6": 10,
+     "M-7": 10
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-39": 7,
+     "M-14": 9,
+     "M-45": 9,
+     "M-19": 9
+    },
+    "line_sez01": 1611
+   }
+  },
+  {
+   "id": "BO-02",
+   "name": "Atleta",
+   "architecture": "I",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     9,
+     7,
+     11,
+     7,
+     7,
+     7,
+     11,
+     11
+    ],
+    "macro_prof": {
+     "M-1": 11,
+     "M-3": 11,
+     "M-5": 11,
+     "M-8": 9,
+     "M-26": 10,
+     "M-31": 8
+    },
+    "macro_sources": {
+     "M-47": 11,
+     "M-37": 11,
+     "M-11": 9,
+     "M-14": 9,
+     "M-39": 7,
+     "M-49": 9
+    },
+    "line_sez01": 1627
+   }
+  },
+  {
+   "id": "BO-03",
+   "name": "Studioso",
+   "architecture": "II",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     10,
+     7,
+     7,
+     7,
+     11,
+     11,
+     10,
+     11
+    ],
+    "macro_prof": {
+     "M-11": 10,
+     "M-12": 10,
+     "M-13": 10,
+     "M-16": 10,
+     "M-17": 10,
+     "M-21": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-19": 10,
+     "M-45": 8,
+     "M-50": 9,
+     "M-38": 9
+    },
+    "line_sez01": 1643
+   }
+  },
+  {
+   "id": "BO-04",
+   "name": "Investigatore",
+   "architecture": "II",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     10,
+     7,
+     7,
+     7,
+     11,
+     10,
+     11,
+     11
+    ],
+    "macro_prof": {
+     "M-11": 10,
+     "M-14": 9,
+     "M-15": 10,
+     "M-16": 10,
+     "M-18": 10,
+     "M-24": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-46": 10,
+     "M-30": 9,
+     "M-12": 9,
+     "M-13": 9
+    },
+    "line_sez01": 1659
+   }
+  },
+  {
+   "id": "BO-05",
+   "name": "Artigiano",
+   "architecture": "III",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     11,
+     8,
+     10,
+     7,
+     9,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-2": 11,
+     "M-23": 10,
+     "M-25": 11,
+     "M-32": 10,
+     "M-36": 10,
+     "M-19": 9
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-9": 10,
+     "M-38": 8,
+     "M-12": 10,
+     "M-13": 9
+    },
+    "line_sez01": 1677
+   }
+  },
+  {
+   "id": "BO-06",
+   "name": "Tecnico",
+   "architecture": "III",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     10,
+     11,
+     10,
+     7,
+     7,
+     11,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-23": 11,
+     "M-25": 10,
+     "M-32": 11,
+     "M-33": 10,
+     "M-34": 10,
+     "M-36": 10
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-19": 9,
+     "M-45": 8,
+     "M-12": 10,
+     "M-13": 9
+    },
+    "line_sez01": 1693
+   }
+  },
+  {
+   "id": "BO-07",
+   "name": "Mediatore",
+   "architecture": "IV",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     10,
+     7,
+     7,
+     7,
+     10,
+     11,
+     11,
+     11
+    ],
+    "macro_prof": {
+     "M-37": 11,
+     "M-38": 10,
+     "M-40": 10,
+     "M-41": 9,
+     "M-45": 9,
+     "M-47": 10
+    },
+    "macro_sources": {
+     "M-3": 9,
+     "M-11": 10,
+     "M-19": 10,
+     "M-21": 10,
+     "M-50": 9,
+     "M-39": 9
+    },
+    "line_sez01": 1709
+   }
+  },
+  {
+   "id": "BO-08",
+   "name": "Infiltrato",
+   "architecture": "IV",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     11,
+     7,
+     7,
+     7,
+     9,
+     11,
+     11,
+     11
+    ],
+    "macro_prof": {
+     "M-14": 8,
+     "M-30": 10,
+     "M-31": 10,
+     "M-38": 10,
+     "M-42": 11,
+     "M-46": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-23": 10,
+     "M-25": 9,
+     "M-39": 9,
+     "M-49": 9
+    },
+    "line_sez01": 1725
+   }
+  },
+  {
+   "id": "BO-09",
+   "name": "Ritualista",
+   "architecture": "V",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     7,
+     7,
+     7,
+     11,
+     11,
+     11,
+     10,
+     10
+    ],
+    "macro_prof": {
+     "M-39": 10,
+     "M-49": 10,
+     "M-50": 10,
+     "M-51": 10,
+     "M-53": 10,
+     "M-MGK1": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-23": 10,
+     "M-25": 7,
+     "M-13": 10,
+     "M-16": 9
+    },
+    "line_sez01": 1743
+   }
+  },
+  {
+   "id": "BO-10",
+   "name": "Canalizzatore",
+   "architecture": "V",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     7,
+     7,
+     7,
+     11,
+     10,
+     11,
+     11,
+     10
+    ],
+    "macro_prof": {
+     "M-39": 10,
+     "M-48": 10,
+     "M-49": 10,
+     "M-51": 10,
+     "M-53": 10,
+     "M-MGK1": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-23": 10,
+     "M-25": 7,
+     "M-50": 10,
+     "M-38": 9
+    },
+    "line_sez01": 1767
+   }
+  },
+  {
+   "id": "BO-11",
+   "name": "Esploratore",
+   "architecture": "I",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     10,
+     11,
+     7,
+     11,
+     7,
+     11,
+     7,
+     7,
+     10
+    ],
+    "macro_prof": {
+     "M-1": 10,
+     "M-3": 10,
+     "M-11": 10,
+     "M-14": 11,
+     "M-29": 10,
+     "M-26": 11
+    },
+    "macro_sources": {
+     "M-47": 8,
+     "M-37": 8,
+     "M-23": 10,
+     "M-25": 10,
+     "M-12": 10,
+     "M-13": 8
+    },
+    "line_sez01": 1789
+   }
+  },
+  {
+   "id": "BO-12",
+   "name": "Operatore",
+   "architecture": "III",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     11,
+     7,
+     11,
+     7,
+     9,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-1": 11,
+     "M-2": 11,
+     "M-23": 10,
+     "M-25": 11,
+     "M-32": 10,
+     "M-34": 11
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-9": 10,
+     "M-38": 8,
+     "M-45": 9,
+     "M-39": 7
+    },
+    "line_sez01": 1805
+   }
+  },
+  {
+   "id": "BO-13",
+   "name": "Guardiano",
+   "architecture": "I",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     7,
+     9,
+     11,
+     7,
+     11,
+     11,
+     7,
+     7
+    ],
+    "macro_prof": {
+     "M-1": 11,
+     "M-5": 11,
+     "M-6": 10,
+     "M-7": 9,
+     "M-8": 10,
+     "M-14": 11
+    },
+    "macro_sources": {
+     "M-3": 9,
+     "M-11": 9,
+     "M-39": 9,
+     "M-30": 9,
+     "M-50": 9,
+     "M-38": 9
+    },
+    "line_sez01": 1821
+   }
+  },
+  {
+   "id": "BO-14",
+   "name": "Combattente mistico",
+   "architecture": "I",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     7,
+     7,
+     7,
+     11,
+     11,
+     9,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-1": 9,
+     "M-6": 9,
+     "M-7": 9,
+     "M-39": 10,
+     "M-49": 9,
+     "M-MGK1": 11
+    },
+    "macro_sources": {
+     "M-3": 9,
+     "M-11": 11,
+     "M-23": 11,
+     "M-25": 9,
+     "M-50": 10,
+     "M-38": 9
+    },
+    "line_sez01": 1837
+   }
+  },
+  {
+   "id": "BO-15",
+   "name": "Ricercatore",
+   "architecture": "II",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     11,
+     7,
+     9,
+     9,
+     11,
+     7,
+     9,
+     11
+    ],
+    "macro_prof": {
+     "M-9": 10,
+     "M-10": 10,
+     "M-12": 11,
+     "M-18": 10,
+     "M-23": 11,
+     "M-25": 9
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-19": 9,
+     "M-45": 8,
+     "M-50": 8,
+     "M-38": 10
+    },
+    "line_sez01": 1861
+   }
+  },
+  {
+   "id": "BO-16",
+   "name": "Interprete",
+   "architecture": "IV",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     10,
+     7,
+     7,
+     7,
+     11,
+     11,
+     11,
+     10
+    ],
+    "macro_prof": {
+     "M-15": 10,
+     "M-16": 10,
+     "M-17": 10,
+     "M-24": 10,
+     "M-37": 10,
+     "M-38": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-21": 10,
+     "M-19": 9,
+     "M-45": 9,
+     "M-50": 9,
+     "M-39": 9
+    },
+    "line_sez01": 1877
+   }
+  },
+  {
+   "id": "BO-17",
+   "name": "Studioso dell’anomalo",
+   "architecture": "II",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     7,
+     7,
+     7,
+     11,
+     11,
+     10,
+     10,
+     11
+    ],
+    "macro_prof": {
+     "M-12": 11,
+     "M-14": 9,
+     "M-16": 10,
+     "M-49": 10,
+     "M-50": 10,
+     "M-51": 10
+    },
+    "macro_sources": {
+     "M-39": 10,
+     "M-3": 9,
+     "M-11": 10,
+     "M-30": 9,
+     "M-45": 8,
+     "M-19": 10
+    },
+    "line_sez01": 1893
+   }
+  },
+  {
+   "id": "BO-18",
+   "name": "Agente tecnico",
+   "architecture": "III",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     11,
+     10,
+     7,
+     7,
+     10,
+     7,
+     11,
+     11
+    ],
+    "macro_prof": {
+     "M-14": 8,
+     "M-25": 9,
+     "M-30": 10,
+     "M-33": 11,
+     "M-36": 10,
+     "M-42": 9
+    },
+    "macro_sources": {
+     "M-47": 11,
+     "M-37": 10,
+     "M-23": 10,
+     "M-2": 9,
+     "M-12": 10,
+     "M-13": 9
+    },
+    "line_sez01": 1911
+   }
+  },
+  {
+   "id": "BO-19",
+   "name": "Specialista alieno",
+   "architecture": "V",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     10,
+     7,
+     10,
+     11,
+     11,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-23": 11,
+     "M-25": 8,
+     "M-32": 10,
+     "M-33": 10,
+     "M-51": 11,
+     "M-MGK1": 11
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-9": 10,
+     "M-38": 9,
+     "M-13": 9,
+     "M-16": 9
+    },
+    "line_sez01": 1927
+   }
+  },
+  {
+   "id": "BO-20",
+   "name": "Suggestore",
+   "architecture": "V",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     7,
+     7,
+     7,
+     11,
+     10,
+     11,
+     11,
+     10
+    ],
+    "macro_prof": {
+     "M-38": 10,
+     "M-39": 10,
+     "M-40": 10,
+     "M-42": 10,
+     "M-53": 10,
+     "M-MGK1": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-37": 10,
+     "M-19": 9,
+     "M-45": 9,
+     "M-50": 9,
+     "M-11": 9
+    },
+    "line_sez01": 1949
+   }
+  },
+  {
+   "id": "BO-21",
+   "name": "Soccorritore",
+   "architecture": "II",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     11,
+     9,
+     7,
+     11,
+     7,
+     11,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-1": 11,
+     "M-3": 11,
+     "M-9": 11,
+     "M-10": 11,
+     "M-23": 10,
+     "M-25": 10
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-19": 9,
+     "M-45": 9,
+     "M-38": 9,
+     "M-40": 7
+    },
+    "line_sez01": 1971
+   }
+  },
+  {
+   "id": "BO-22",
+   "name": "Coordinatore",
+   "architecture": "II",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     10,
+     7,
+     7,
+     7,
+     11,
+     10,
+     11,
+     11
+    ],
+    "macro_prof": {
+     "M-11": 11,
+     "M-19": 10,
+     "M-21": 11,
+     "M-22": 9,
+     "M-35": 10,
+     "M-37": 10
+    },
+    "macro_sources": {
+     "M-47": 10,
+     "M-46": 10,
+     "M-23": 10,
+     "M-25": 8,
+     "M-45": 9,
+     "M-39": 8
+    },
+    "line_sez01": 1989
+   }
+  },
+  {
+   "id": "BO-23",
+   "name": "Custode di reliquie",
+   "architecture": "III",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     9,
+     7,
+     7,
+     11,
+     11,
+     11,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-18": 9,
+     "M-19": 11,
+     "M-23": 11,
+     "M-25": 8,
+     "M-49": 9,
+     "M-51": 11
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-9": 9,
+     "M-38": 9,
+     "M-50": 11,
+     "M-39": 10
+    },
+    "line_sez01": 2005
+   }
+  },
+  {
+   "id": "BO-24",
+   "name": "Ricognitore anomalo",
+   "architecture": "V",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     7,
+     9,
+     7,
+     7,
+     11,
+     11,
+     11,
+     11,
+     7
+    ],
+    "macro_prof": {
+     "M-3": 7,
+     "M-14": 9,
+     "M-26": 8,
+     "M-30": 10,
+     "M-53": 11,
+     "M-MGK1": 11
+    },
+    "macro_sources": {
+     "M-39": 11,
+     "M-49": 11,
+     "M-11": 9,
+     "M-37": 9,
+     "M-50": 10,
+     "M-38": 10
+    },
+    "line_sez01": 2021
+   }
+  },
+  {
+   "id": "BO-25",
+   "name": "Cacciatore",
+   "architecture": "I",
+   "pwr_pillars": 243,
+   "pwr_macro": 116,
+   "subtotal": 359,
+   "src_III_2_2": {
+    "pillars": [
+     9,
+     11,
+     7,
+     11,
+     7,
+     11,
+     7,
+     7,
+     11
+    ],
+    "macro_prof": {
+     "M-3": 11,
+     "M-11": 11,
+     "M-12": 11,
+     "M-14": 11,
+     "M-27": 11,
+     "M-51": 9
+    },
+    "macro_sources": {
+     "M-47": 9,
+     "M-37": 9,
+     "M-39": 7,
+     "M-30": 11,
+     "M-50": 7,
+     "M-38": 9
+    },
+    "line_sez01": 2043
+   }
+  }
+ ],
+ "png_neutral_VI_16_7": [
+  {
+   "id": "PNG-N01",
+   "name": "Testimone locale",
+   "pillars": [
+    7,
+    7,
+    7,
+    8,
+    7,
+    7,
+    8,
+    8,
+    7
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3
+   },
+   "line_sez02": 12469,
+   "pwr": {
+    "pillars": 198,
+    "macro": 42,
+    "dev": 0,
+    "I": 240,
+    "E": 1,
+    "total": 241,
+    "quota_I_pct": 99.59,
+    "quota_E_pct": 0.41
+   }
+  },
+  {
+   "id": "PNG-N02",
+   "name": "Custode degli accessi",
+   "pillars": [
+    10,
+    9,
+    10,
+    10,
+    7,
+    8,
+    8,
+    7,
+    8
+   ],
+   "params": {
+    "PF": 10,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 9,
+    "PP": 7,
+    "SPELL": 3
+   },
+   "line_sez02": 12481,
+   "pwr": {
+    "pillars": 231,
+    "macro": 62,
+    "dev": 0,
+    "I": 293,
+    "E": 20,
+    "total": 313,
+    "quota_I_pct": 93.61,
+    "quota_E_pct": 6.39
+   }
+  },
+  {
+   "id": "PNG-N03",
+   "name": "Soccorritore di zona",
+   "pillars": [
+    7,
+    8,
+    7,
+    10,
+    7,
+    9,
+    8,
+    8,
+    10
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 5,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4
+   },
+   "line_sez02": 12493,
+   "pwr": {
+    "pillars": 222,
+    "macro": 61,
+    "dev": 0,
+    "I": 283,
+    "E": 3,
+    "total": 286,
+    "quota_I_pct": 98.95,
+    "quota_E_pct": 1.05
+   }
+  },
+  {
+   "id": "PNG-N04",
+   "name": "Archivista",
+   "pillars": [
+    7,
+    7,
+    7,
+    7,
+    8,
+    10,
+    10,
+    8,
+    11
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 8,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4
+   },
+   "line_sez02": 12505,
+   "pwr": {
+    "pillars": 225,
+    "macro": 66,
+    "dev": 0,
+    "I": 291,
+    "E": 2,
+    "total": 293,
+    "quota_I_pct": 99.32,
+    "quota_E_pct": 0.68
+   }
+  },
+  {
+   "id": "PNG-N05",
+   "name": "Tecnico di manutenzione",
+   "pillars": [
+    8,
+    11,
+    7,
+    8,
+    7,
+    9,
+    7,
+    7,
+    10
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4
+   },
+   "line_sez02": 12517,
+   "pwr": {
+    "pillars": 222,
+    "macro": 65,
+    "dev": 0,
+    "I": 287,
+    "E": 3,
+    "total": 290,
+    "quota_I_pct": 98.97,
+    "quota_E_pct": 1.03
+   }
+  },
+  {
+   "id": "PNG-N06",
+   "name": "Guida del territorio",
+   "pillars": [
+    8,
+    9,
+    8,
+    9,
+    8,
+    10,
+    8,
+    7,
+    9
+   ],
+   "params": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4
+   },
+   "line_sez02": 12529,
+   "pwr": {
+    "pillars": 228,
+    "macro": 61,
+    "dev": 0,
+    "I": 289,
+    "E": 3,
+    "total": 292,
+    "quota_I_pct": 98.97,
+    "quota_E_pct": 1.03
+   }
+  },
+  {
+   "id": "PNG-N07",
+   "name": "Mediatore indipendente",
+   "pillars": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    9,
+    11,
+    11,
+    9
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 11,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 10,
+    "PP": 10,
+    "SPELL": 4
+   },
+   "line_sez02": 12541,
+   "pwr": {
+    "pillars": 231,
+    "macro": 67,
+    "dev": 0,
+    "I": 298,
+    "E": 1,
+    "total": 299,
+    "quota_I_pct": 99.67,
+    "quota_E_pct": 0.33
+   }
+  },
+  {
+   "id": "PNG-N08",
+   "name": "Intermediario dei bassifondi",
+   "pillars": [
+    8,
+    10,
+    7,
+    8,
+    7,
+    10,
+    9,
+    10,
+    8
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 9,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4
+   },
+   "line_sez02": 12553,
+   "pwr": {
+    "pillars": 231,
+    "macro": 65,
+    "dev": 0,
+    "I": 296,
+    "E": 1,
+    "total": 297,
+    "quota_I_pct": 99.66,
+    "quota_E_pct": 0.34
+   }
+  },
+  {
+   "id": "PNG-N09",
+   "name": "Osservatore delle anomalie",
+   "pillars": [
+    7,
+    8,
+    7,
+    8,
+    11,
+    11,
+    10,
+    9,
+    10
+   ],
+   "params": {
+    "PF": 7,
+    "PS": 9,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 5,
+    "Vs": 5,
+    "Visione": 11,
+    "PP": 10,
+    "SPELL": 5
+   },
+   "line_sez02": 12565,
+   "pwr": {
+    "pillars": 243,
+    "macro": 79,
+    "dev": 0,
+    "I": 322,
+    "E": 3,
+    "total": 325,
+    "quota_I_pct": 99.08,
+    "quota_E_pct": 0.92
+   }
+  },
+  {
+   "id": "PNG-N10",
+   "name": "Sorvegliante itinerante",
+   "pillars": [
+    9,
+    11,
+    9,
+    9,
+    7,
+    10,
+    8,
+    8,
+    10
+   ],
+   "params": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4
+   },
+   "line_sez02": 12577,
+   "pwr": {
+    "pillars": 243,
+    "macro": 65,
+    "dev": 0,
+    "I": 308,
+    "E": 3,
+    "total": 311,
+    "quota_I_pct": 99.04,
+    "quota_E_pct": 0.96
+   }
+  }
+ ],
+ "png_neutral_XII_14_2": [
+  {
+   "id": "PNG-N01",
+   "name": "Testimone locale",
+   "pwr_ref": 241
+  },
+  {
+   "id": "PNG-N02",
+   "name": "Custode degli accessi",
+   "pwr_ref": 313
+  },
+  {
+   "id": "PNG-N03",
+   "name": "Soccorritore di zona",
+   "pwr_ref": 286
+  },
+  {
+   "id": "PNG-N04",
+   "name": "Archivista",
+   "pwr_ref": 293
+  },
+  {
+   "id": "PNG-N05",
+   "name": "Tecnico di manutenzione",
+   "pwr_ref": 290
+  },
+  {
+   "id": "PNG-N06",
+   "name": "Guida del territorio",
+   "pwr_ref": 292
+  },
+  {
+   "id": "PNG-N07",
+   "name": "Mediatore indipendente",
+   "pwr_ref": 299
+  },
+  {
+   "id": "PNG-N08",
+   "name": "Intermediario dei bassifondi",
+   "pwr_ref": 297
+  },
+  {
+   "id": "PNG-N09",
+   "name": "Osservatore delle anomalie",
+   "pwr_ref": 325
+  },
+  {
+   "id": "PNG-N10",
+   "name": "Sorvegliante itinerante",
+   "pwr_ref": 311
+  }
+ ]
+}

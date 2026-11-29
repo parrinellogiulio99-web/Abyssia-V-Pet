@@ -1,0 +1,266 @@
+{
+ "_meta": {
+  "source": "LB1 III.1.4 (3D6_ABYSSIS_Sezione_01_Capitoli_I_IV.txt r.1353-1393)",
+  "count": 16,
+  "declared_count": 16,
+  "notes": "Ogni BG concede anche KIT-BG, oggetto personale e denaro del Censo (contenuti/importi nel Cap. VIII, fuori ambito). Censo CEN-01..08."
+ },
+ "records": [
+  {
+   "id": "BG-01",
+   "name": "Apprendistato artigiano",
+   "fixed": "M-23",
+   "pool": [
+    "M-25",
+    "M-2",
+    "M-32",
+    "M-36"
+   ],
+   "line": 1361,
+   "censo": {
+    "id": "CEN-03",
+    "name": "Modesto"
+   }
+  },
+  {
+   "id": "BG-02",
+   "name": "Assistenza a persone",
+   "fixed": "M-9",
+   "pool": [
+    "M-38",
+    "M-24",
+    "M-10",
+    "M-39"
+   ],
+   "line": 1363,
+   "censo": {
+    "id": "CEN-04",
+    "name": "Stabile"
+   }
+  },
+  {
+   "id": "BG-03",
+   "name": "Servizio organizzativo",
+   "fixed": "M-19",
+   "pool": [
+    "M-37",
+    "M-47",
+    "M-45",
+    "M-21"
+   ],
+   "line": 1365,
+   "censo": {
+    "id": "CEN-05",
+    "name": "Agiato"
+   }
+  },
+  {
+   "id": "BG-04",
+   "name": "Vita itinerante",
+   "fixed": "M-11",
+   "pool": [
+    "M-3",
+    "M-14",
+    "M-30",
+    "M-37"
+   ],
+   "line": 1367,
+   "censo": {
+    "id": "CEN-02",
+    "name": "Precario"
+   }
+  },
+  {
+   "id": "BG-05",
+   "name": "Crisi e sopravvivenza",
+   "fixed": "M-39",
+   "pool": [
+    "M-3",
+    "M-14",
+    "M-30",
+    "M-38"
+   ],
+   "line": 1369,
+   "censo": {
+    "id": "CEN-01",
+    "name": "Indigente"
+   }
+  },
+  {
+   "id": "BG-06",
+   "name": "Vita ai margini",
+   "fixed": "M-46",
+   "pool": [
+    "M-30",
+    "M-42",
+    "M-14",
+    "M-36"
+   ],
+   "line": 1371,
+   "censo": {
+    "id": "CEN-06",
+    "name": "Facoltoso"
+   }
+  },
+  {
+   "id": "BG-07",
+   "name": "Formazione privilegiata",
+   "fixed": "M-13",
+   "pool": [
+    "M-16",
+    "M-12",
+    "M-17",
+    "M-47"
+   ],
+   "line": 1373,
+   "censo": {
+    "id": "CEN-07",
+    "name": "Ricco"
+   }
+  },
+  {
+   "id": "BG-08",
+   "name": "Patrimonio e responsabilità",
+   "fixed": "M-21",
+   "pool": [
+    "M-19",
+    "M-40",
+    "M-47",
+    "M-18"
+   ],
+   "line": 1375,
+   "censo": {
+    "id": "CEN-08",
+    "name": "Molto ricco"
+   }
+  },
+  {
+   "id": "BG-09",
+   "name": "Servizio sul campo",
+   "fixed": "M-22",
+   "pool": [
+    "M-1",
+    "M-14",
+    "M-19",
+    "M-45"
+   ],
+   "line": 1377,
+   "censo": {
+    "id": "CEN-02",
+    "name": "Precario"
+   }
+  },
+  {
+   "id": "BG-10",
+   "name": "Archivista stipendiato",
+   "fixed": "M-16",
+   "pool": [
+    "M-13",
+    "M-17",
+    "M-21",
+    "M-47"
+   ],
+   "line": 1379,
+   "censo": {
+    "id": "CEN-04",
+    "name": "Stabile"
+   }
+  },
+  {
+   "id": "BG-11",
+   "name": "Equipaggio di trasporto",
+   "fixed": "M-35",
+   "pool": [
+    "M-11",
+    "M-19",
+    "M-23",
+    "M-37"
+   ],
+   "line": 1381,
+   "censo": {
+    "id": "CEN-03",
+    "name": "Modesto"
+   }
+  },
+  {
+   "id": "BG-12",
+   "name": "Lavoro di laboratorio",
+   "fixed": "M-10",
+   "pool": [
+    "M-9",
+    "M-12",
+    "M-23",
+    "M-25"
+   ],
+   "line": 1383,
+   "censo": {
+    "id": "CEN-05",
+    "name": "Agiato"
+   }
+  },
+  {
+   "id": "BG-13",
+   "name": "Recuperatore indipendente",
+   "fixed": "M-23",
+   "pool": [
+    "M-3",
+    "M-15",
+    "M-25",
+    "M-32"
+   ],
+   "line": 1385,
+   "censo": {
+    "id": "CEN-01",
+    "name": "Indigente"
+   }
+  },
+  {
+   "id": "BG-14",
+   "name": "Rete commerciale",
+   "fixed": "M-40",
+   "pool": [
+    "M-18",
+    "M-19",
+    "M-37",
+    "M-47"
+   ],
+   "line": 1387,
+   "censo": {
+    "id": "CEN-06",
+    "name": "Facoltoso"
+   }
+  },
+  {
+   "id": "BG-15",
+   "name": "Patronato culturale",
+   "fixed": "M-13",
+   "pool": [
+    "M-16",
+    "M-18",
+    "M-21",
+    "M-47"
+   ],
+   "line": 1389,
+   "censo": {
+    "id": "CEN-07",
+    "name": "Ricco"
+   }
+  },
+  {
+   "id": "BG-16",
+   "name": "Erede di impresa",
+   "fixed": "M-19",
+   "pool": [
+    "M-18",
+    "M-21",
+    "M-23",
+    "M-40"
+   ],
+   "line": 1391,
+   "censo": {
+    "id": "CEN-08",
+    "name": "Molto ricco"
+   }
+  }
+ ]
+}

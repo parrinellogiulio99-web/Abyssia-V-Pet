@@ -1,0 +1,2449 @@
+{
+ "_meta": {
+  "source": "LB1 Cap. VIII VIII.5",
+  "count": 54,
+  "notes": "13 funzionali + 25 BO + 16 BG = 54. I kit BO includono la Dotazione comune BO. Munizioni nei kit = colpi singoli (prezzo lotto/10).",
+  "declared_count": 54,
+  "count_matches_declared": true
+ },
+ "kits": [
+  {
+   "id": "KIT-F01",
+   "name": "Viaggio ordinario",
+   "type": "F",
+   "declared_mass_kg": 7.02,
+   "declared_price_cr": 22.7,
+   "declared_price_micro": 2270,
+   "macro_ref": "Uso ordinario; M-11 per orientamento",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-004",
+     "qty": 2
+    },
+    {
+     "id": "OGG-005",
+     "qty": 2
+    },
+    {
+     "id": "OGG-006",
+     "qty": 3
+    },
+    {
+     "id": "OGG-007",
+     "qty": 1
+    },
+    {
+     "id": "OGG-008",
+     "qty": 1
+    },
+    {
+     "id": "OGG-013",
+     "qty": 2
+    },
+    {
+     "id": "OGG-018",
+     "qty": 1
+    },
+    {
+     "id": "OGG-020",
+     "qty": 2
+    },
+    {
+     "id": "OGG-023",
+     "qty": 1
+    }
+   ],
+   "text": "Le due unità d’acqua sono già nelle due borracce. Razioni, luce e riposo mantengono i propri limiti; nessuna durata universale di autosufficienza.",
+   "line": 2043
+  },
+  {
+   "id": "KIT-F02",
+   "name": "Arrampicata ordinaria",
+   "type": "F",
+   "declared_mass_kg": 3.8,
+   "declared_price_cr": 22.0,
+   "declared_price_micro": 2200,
+   "macro_ref": "M-1, metodo di arrampicata; VI.3.8",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-009",
+     "qty": 1
+    },
+    {
+     "id": "OGG-010",
+     "qty": 4
+    },
+    {
+     "id": "OGG-011",
+     "qty": 2
+    },
+    {
+     "id": "OGG-012",
+     "qty": 1
+    },
+    {
+     "id": "OGG-049",
+     "qty": 1
+    }
+   ],
+   "text": "Sostegni statici e corda ordinaria; arrampicata in VI.3.8. Nessun arresto dinamico automatico.",
+   "line": 2047
+  },
+  {
+   "id": "KIT-F03",
+   "name": "Illuminazione",
+   "type": "F",
+   "declared_mass_kg": 2.52,
+   "declared_price_cr": 18.8,
+   "declared_price_micro": 1880,
+   "macro_ref": "Uso ordinario e manipolazioni compatibili",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-013",
+     "qty": 2
+    },
+    {
+     "id": "OGG-014",
+     "qty": 1
+    },
+    {
+     "id": "OGG-015",
+     "qty": 2
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    },
+    {
+     "id": "OGG-018",
+     "qty": 1
+    },
+    {
+     "id": "OGG-019",
+     "qty": 2
+    },
+    {
+     "id": "OGG-020",
+     "qty": 2
+    }
+   ],
+   "text": "Fonti e scorte finite; lampada e lanterna da caricare prima dell’uso.",
+   "line": 2051
+  },
+  {
+   "id": "KIT-F04",
+   "name": "Medicina d’emergenza",
+   "type": "F",
+   "declared_mass_kg": 1.32,
+   "declared_price_cr": 22.45,
+   "declared_price_micro": 2245,
+   "macro_ref": "M-9 → Medicina d’emergenza",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-029",
+     "qty": 1
+    },
+    {
+     "id": "OGG-030",
+     "qty": 10
+    },
+    {
+     "id": "OGG-032",
+     "qty": 2
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Strumenti e medicazioni compatibili con VI.11.4. Il kit non produce recupero PF autonomo.",
+   "line": 2055
+  },
+  {
+   "id": "KIT-F05",
+   "name": "Chirurgia di base",
+   "type": "F",
+   "declared_mass_kg": 1.77,
+   "declared_price_cr": 47.8,
+   "declared_price_micro": 4780,
+   "macro_ref": "M-9 → Chirurgia",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-030",
+     "qty": 5
+    },
+    {
+     "id": "OGG-031",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 4
+    },
+    {
+     "id": "OGG-047",
+     "qty": 5
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Dotazione per i record sanitari che la ammettono; non concede ulteriori cure.",
+   "line": 2059
+  },
+  {
+   "id": "KIT-F06",
+   "name": "Analisi chimica portatile",
+   "type": "F",
+   "declared_mass_kg": 2.28,
+   "declared_price_cr": 28.35,
+   "declared_price_micro": 2835,
+   "macro_ref": "M-10, ambito pertinente al metodo",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 4
+    },
+    {
+     "id": "OGG-033",
+     "qty": 1
+    },
+    {
+     "id": "OGG-034",
+     "qty": 10
+    },
+    {
+     "id": "OGG-051",
+     "qty": 4
+    },
+    {
+     "id": "OGG-052",
+     "qty": 1
+    },
+    {
+     "id": "OGG-053",
+     "qty": 1
+    }
+   ],
+   "text": "Vetreria, campioni e dosi neutre; nessun veleno o composto benefico incluso.",
+   "line": 2063
+  },
+  {
+   "id": "KIT-F07",
+   "name": "Intervento meccanico",
+   "type": "F",
+   "declared_mass_kg": 4,
+   "declared_price_cr": 40.8,
+   "declared_price_micro": 4080,
+   "macro_ref": "M-32, ambito dell’intervento",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-037",
+     "qty": 5
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-047",
+     "qty": 3
+    },
+    {
+     "id": "OGG-048",
+     "qty": 5
+    },
+    {
+     "id": "OGG-049",
+     "qty": 1
+    }
+   ],
+   "text": "Dotazione portatile; non sostituisce ricette, parti specialistiche o macchinari d’officina.",
+   "line": 2067
+  },
+  {
+   "id": "KIT-F08",
+   "name": "Intervento elettrotecnico",
+   "type": "F",
+   "declared_mass_kg": 1.95,
+   "declared_price_cr": 66.5,
+   "declared_price_micro": 6650,
+   "macro_ref": "M-33, ambito dell’intervento",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-038",
+     "qty": 1
+    },
+    {
+     "id": "OGG-039",
+     "qty": 1
+    },
+    {
+     "id": "OGG-040",
+     "qty": 2
+    },
+    {
+     "id": "OGG-041",
+     "qty": 5
+    },
+    {
+     "id": "OGG-046",
+     "qty": 1
+    }
+   ],
+   "text": "Tester da alimentare; cavo e componenti contati, senza alimentazione implicita per altri apparecchi.",
+   "line": 2071
+  },
+  {
+   "id": "KIT-F09",
+   "name": "Serrature meccaniche",
+   "type": "F",
+   "declared_mass_kg": 1.3,
+   "declared_price_cr": 36.2,
+   "declared_price_micro": 3620,
+   "macro_ref": "M-36 → Scasso meccanico / Intervento di precisione",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 1
+    },
+    {
+     "id": "OGG-042",
+     "qty": 1
+    },
+    {
+     "id": "OGG-043",
+     "qty": 1
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-048",
+     "qty": 1
+    }
+   ],
+   "text": "Chiusure meccaniche compatibili; lampada da alimentare. Non concede M-36 o M-34.",
+   "line": 2075
+  },
+  {
+   "id": "KIT-F10",
+   "name": "Indagine e reperti",
+   "type": "F",
+   "declared_mass_kg": 1.74,
+   "declared_price_cr": 21.25,
+   "declared_price_micro": 2125,
+   "macro_ref": "M-15; reperti medico-biologici con M-9",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 6
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 4
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Registrazione e contenitori vuoti; reperti acquisiti aggiungono massa e provenienza.",
+   "line": 2079
+  },
+  {
+   "id": "KIT-F11",
+   "name": "Orientamento e comunicazione",
+   "type": "F",
+   "declared_mass_kg": 1.87,
+   "declared_price_cr": 76.2,
+   "declared_price_micro": 7620,
+   "macro_ref": "M-11 per rotta; M-37 per comunicazione",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 3
+    },
+    {
+     "id": "OGG-023",
+     "qty": 1
+    },
+    {
+     "id": "OGG-024",
+     "qty": 1
+    },
+    {
+     "id": "OGG-025",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-054",
+     "qty": 1
+    },
+    {
+     "id": "OGG-055",
+     "qty": 1
+    }
+   ],
+   "text": "Mappa di un’area da identificare e una sola radio. La comunicazione richiede un secondo apparecchio compatibile.",
+   "line": 2083
+  },
+  {
+   "id": "KIT-F12",
+   "name": "Manutenzione ordinaria",
+   "type": "F",
+   "declared_mass_kg": 2,
+   "declared_price_cr": 31.2,
+   "declared_price_micro": 3120,
+   "macro_ref": "Macro e ambito del record di manutenzione",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-037",
+     "qty": 2
+    },
+    {
+     "id": "OGG-047",
+     "qty": 4
+    },
+    {
+     "id": "OGG-048",
+     "qty": 4
+    }
+   ],
+   "text": "Pulizia e predisposizione; nessun IP recuperato senza la relativa procedura.",
+   "line": 2087
+  },
+  {
+   "id": "KIT-F13",
+   "name": "Preparazione e disinnesco",
+   "type": "F",
+   "declared_mass_kg": 4.0,
+   "declared_price_cr": 103.5,
+   "declared_price_micro": 10350,
+   "macro_ref": "M-34, ambito della procedura",
+   "personal_object": null,
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-038",
+     "qty": 1
+    },
+    {
+     "id": "OGG-039",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 3
+    },
+    {
+     "id": "OGG-043",
+     "qty": 1
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-040",
+     "qty": 1
+    },
+    {
+     "id": "OGG-041",
+     "qty": 4
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Dotazione portatile per i dispositivi di VIII.4.13. Tre batterie disponibili; lampada e tester da alimentare. Non include dispositivi, cariche, dardi o componenti di fabbricazione.",
+   "line": 2091
+  },
+  {
+   "id": "KIT-BO-01",
+   "name": "Combattente",
+   "type": "BO",
+   "declared_mass_kg": 17.58,
+   "declared_price_cr": 104.5,
+   "declared_price_micro": 10450,
+   "macro_ref": "M-7 / M-4 / M-6",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "WC-M07-10",
+     "qty": 1
+    },
+    {
+     "id": "ARM-002",
+     "qty": 1
+    },
+    {
+     "id": "SHD-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-047",
+     "qty": 2
+    },
+    {
+     "id": "OGG-048",
+     "qty": 2
+    }
+   ],
+   "text": "Spada versatile: una mano con scudo oppure due mani con scudo riposto; armatura media.",
+   "line": 2107
+  },
+  {
+   "id": "KIT-BO-02",
+   "name": "Atleta",
+   "type": "BO",
+   "declared_mass_kg": 8.84,
+   "declared_price_cr": 38.1,
+   "declared_price_micro": 3810,
+   "macro_ref": "M-1 / M-5",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "WM-01",
+     "qty": 1
+    },
+    {
+     "id": "OGG-012",
+     "qty": 1
+    },
+    {
+     "id": "OGG-009",
+     "qty": 1
+    },
+    {
+     "id": "OGG-011",
+     "qty": 2
+    },
+    {
+     "id": "OGG-055",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Spostamento fisico, collegamenti statici e randello; nessun bonus atletico automatico.",
+   "line": 2111
+  },
+  {
+   "id": "KIT-BO-03",
+   "name": "Studioso",
+   "type": "BO",
+   "declared_mass_kg": 7.06,
+   "declared_price_cr": 32.6,
+   "declared_price_micro": 3260,
+   "macro_ref": "M-11 / M-12 / M-13 / M-16",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 4
+    },
+    {
+     "id": "OGG-022",
+     "qty": 4
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-023",
+     "qty": 1
+    },
+    {
+     "id": "OGG-024",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    }
+   ],
+   "text": "Studio, annotazioni e orientamento; taccuini inizialmente vuoti.",
+   "line": 2115
+  },
+  {
+   "id": "KIT-BO-04",
+   "name": "Investigatore",
+   "type": "BO",
+   "declared_mass_kg": 8.01,
+   "declared_price_cr": 43.65,
+   "declared_price_micro": 4365,
+   "macro_ref": "M-15",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 6
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 4
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    }
+   ],
+   "text": "Osservazione e raccolta di reperti; analisi medico-biologiche richiedono M-9 quando prevista.",
+   "line": 2119
+  },
+  {
+   "id": "KIT-BO-05",
+   "name": "Artigiano",
+   "type": "BO",
+   "declared_mass_kg": 9.77,
+   "declared_price_cr": 55.7,
+   "declared_price_micro": 5570,
+   "macro_ref": "M-32 / M-25",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-037",
+     "qty": 5
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-047",
+     "qty": 3
+    },
+    {
+     "id": "OGG-048",
+     "qty": 5
+    },
+    {
+     "id": "OGG-049",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 2
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Misure e interventi meccanici; non comprende officina o componenti CMP per qualunque ricetta.",
+   "line": 2123
+  },
+  {
+   "id": "KIT-BO-06",
+   "name": "Tecnico",
+   "type": "BO",
+   "declared_mass_kg": 10.42,
+   "declared_price_cr": 130.3,
+   "declared_price_micro": 13030,
+   "macro_ref": "M-34 / M-32 / M-33",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-038",
+     "qty": 1
+    },
+    {
+     "id": "OGG-039",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 3
+    },
+    {
+     "id": "OGG-043",
+     "qty": 1
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-040",
+     "qty": 1
+    },
+    {
+     "id": "OGG-041",
+     "qty": 4
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    },
+    {
+     "id": "DEV-TRM-01",
+     "qty": 1
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-037",
+     "qty": 4
+    },
+    {
+     "id": "OGG-048",
+     "qty": 2
+    }
+   ],
+   "text": "Strumenti della composizione KIT-F13 e un allarme meccanico inerte; il solo zaino comune è condiviso come contenitore.",
+   "line": 2127
+  },
+  {
+   "id": "KIT-BO-07",
+   "name": "Mediatore",
+   "type": "BO",
+   "declared_mass_kg": 7.07,
+   "declared_price_cr": 58.0,
+   "declared_price_micro": 5800,
+   "macro_ref": "M-37",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-054",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    },
+    {
+     "id": "OGG-057",
+     "qty": 1
+    },
+    {
+     "id": "OGG-058",
+     "qty": 1
+    }
+   ],
+   "text": "Comunicazione e annotazioni; collana e bracciale sono ordinari.",
+   "line": 2131
+  },
+  {
+   "id": "KIT-BO-08",
+   "name": "Infiltrato",
+   "type": "BO",
+   "declared_mass_kg": 7.18,
+   "declared_price_cr": 31.65,
+   "declared_price_micro": 3165,
+   "macro_ref": "M-30",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-044",
+     "qty": 1
+    },
+    {
+     "id": "OGG-046",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-003",
+     "qty": 1
+    }
+   ],
+   "text": "Luce, osservazione e supporti manuali; non include strumenti da scasso e non concede M-36.",
+   "line": 2135
+  },
+  {
+   "id": "KIT-BO-09",
+   "name": "Ritualista",
+   "type": "BO",
+   "declared_mass_kg": 7.36,
+   "declared_price_cr": 24.85,
+   "declared_price_micro": 2485,
+   "macro_ref": "Supporto ordinario; magia dipendente da VII",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 3
+    },
+    {
+     "id": "OGG-022",
+     "qty": 3
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-019",
+     "qty": 4
+    },
+    {
+     "id": "OGG-051",
+     "qty": 2
+    },
+    {
+     "id": "OGG-056",
+     "qty": 1
+    },
+    {
+     "id": "OGG-057",
+     "qty": 1
+    }
+   ],
+   "text": "Documentazione e illuminazione. Nessun catalizzatore, materiale rituale o incantesimo fornito da questo record.",
+   "line": 2139
+  },
+  {
+   "id": "KIT-BO-10",
+   "name": "Canalizzatore",
+   "type": "BO",
+   "declared_mass_kg": 7.23,
+   "declared_price_cr": 46.0,
+   "declared_price_micro": 4600,
+   "macro_ref": "Supporto ordinario; magia dipendente da VII",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-025",
+     "qty": 1
+    },
+    {
+     "id": "OGG-056",
+     "qty": 1
+    },
+    {
+     "id": "OGG-058",
+     "qty": 1
+    }
+   ],
+   "text": "Supporti personali e osservazione; il funzionamento della Scuola resta in VII.",
+   "line": 2143
+  },
+  {
+   "id": "KIT-BO-11",
+   "name": "Esploratore",
+   "type": "BO",
+   "declared_mass_kg": 10.97,
+   "declared_price_cr": 78.6,
+   "declared_price_micro": 7860,
+   "macro_ref": "M-29 / M-1 / M-11",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "WC-D06-10",
+     "qty": 1
+    },
+    {
+     "id": "AMM-FRE-01",
+     "qty": 20
+    },
+    {
+     "id": "OGG-009",
+     "qty": 1
+    },
+    {
+     "id": "OGG-010",
+     "qty": 2
+    },
+    {
+     "id": "OGG-011",
+     "qty": 2
+    },
+    {
+     "id": "OGG-012",
+     "qty": 1
+    },
+    {
+     "id": "OGG-023",
+     "qty": 1
+    },
+    {
+     "id": "OGG-024",
+     "qty": 1
+    },
+    {
+     "id": "OGG-055",
+     "qty": 1
+    }
+   ],
+   "text": "Arco lungo comune, venti frecce e supporti statici per arrampicata e rotta.",
+   "line": 2147
+  },
+  {
+   "id": "KIT-BO-12",
+   "name": "Operatore",
+   "type": "BO",
+   "declared_mass_kg": 12.42,
+   "declared_price_cr": 149.9,
+   "declared_price_micro": 14990,
+   "macro_ref": "M-34 / M-32 / M-25",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-038",
+     "qty": 1
+    },
+    {
+     "id": "OGG-039",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 3
+    },
+    {
+     "id": "OGG-043",
+     "qty": 1
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-040",
+     "qty": 1
+    },
+    {
+     "id": "OGG-041",
+     "qty": 4
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    },
+    {
+     "id": "DEV-TRM-01",
+     "qty": 1
+    },
+    {
+     "id": "DEV-TRM-02",
+     "qty": 1
+    },
+    {
+     "id": "OGG-050",
+     "qty": 1
+    },
+    {
+     "id": "OGG-049",
+     "qty": 1
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    }
+   ],
+   "text": "Strumenti della composizione KIT-F13, due dispositivi meccanici inerti e utensili; zaino comune condiviso.",
+   "line": 2151
+  },
+  {
+   "id": "KIT-BO-13",
+   "name": "Guardiano",
+   "type": "BO",
+   "declared_mass_kg": 13.07,
+   "declared_price_cr": 71.6,
+   "declared_price_micro": 7160,
+   "macro_ref": "M-7 / M-6",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "WC-M02-9",
+     "qty": 1
+    },
+    {
+     "id": "ARM-001",
+     "qty": 1
+    },
+    {
+     "id": "SHD-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-055",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    }
+   ],
+   "text": "Spada corta comune, armatura leggera e scudo comune; nessun Attacco o Parata gratuito.",
+   "line": 2155
+  },
+  {
+   "id": "KIT-BO-14",
+   "name": "Combattente mistico",
+   "type": "BO",
+   "declared_mass_kg": 9.57,
+   "declared_price_cr": 50.5,
+   "declared_price_micro": 5050,
+   "macro_ref": "M-7 / M-6",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "WC-M02-9",
+     "qty": 1
+    },
+    {
+     "id": "SHD-001",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-057",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 2
+    }
+   ],
+   "text": "Spada corta comune e scudo; nessuna armatura con Gate superiore al CAP iniziale. Dotazione magica separata in VII.",
+   "line": 2159
+  },
+  {
+   "id": "KIT-BO-15",
+   "name": "Ricercatore",
+   "type": "BO",
+   "declared_mass_kg": 8.55,
+   "declared_price_cr": 51.75,
+   "declared_price_micro": 5175,
+   "macro_ref": "M-10",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 4
+    },
+    {
+     "id": "OGG-033",
+     "qty": 1
+    },
+    {
+     "id": "OGG-034",
+     "qty": 10
+    },
+    {
+     "id": "OGG-051",
+     "qty": 4
+    },
+    {
+     "id": "OGG-052",
+     "qty": 1
+    },
+    {
+     "id": "OGG-053",
+     "qty": 1
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    }
+   ],
+   "text": "Strumenti e reagenti OGG-034 per le sole ricette che li citano; nessun composto benefico o veleno già pronto.",
+   "line": 2163
+  },
+  {
+   "id": "KIT-BO-16",
+   "name": "Interprete",
+   "type": "BO",
+   "declared_mass_kg": 7.25,
+   "declared_price_cr": 56.05,
+   "declared_price_micro": 5605,
+   "macro_ref": "M-37",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 3
+    },
+    {
+     "id": "OGG-022",
+     "qty": 3
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-054",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    }
+   ],
+   "text": "Registrazione e comunicazione; non concede lingue, codici o informazioni.",
+   "line": 2167
+  },
+  {
+   "id": "KIT-BO-17",
+   "name": "Studioso dell’anomalo",
+   "type": "BO",
+   "declared_mass_kg": 7.5,
+   "declared_price_cr": 40.45,
+   "declared_price_micro": 4045,
+   "macro_ref": "M-14 / M-16",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 3
+    },
+    {
+     "id": "OGG-022",
+     "qty": 3
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-025",
+     "qty": 1
+    },
+    {
+     "id": "OGG-019",
+     "qty": 2
+    }
+   ],
+   "text": "Osservazione e documentazione; nessun rilevatore anomalo o effetto magico implicito.",
+   "line": 2171
+  },
+  {
+   "id": "KIT-BO-18",
+   "name": "Agente tecnico",
+   "type": "BO",
+   "declared_mass_kg": 9.17,
+   "declared_price_cr": 118.1,
+   "declared_price_micro": 11810,
+   "macro_ref": "M-33 / M-36",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 3
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-038",
+     "qty": 1
+    },
+    {
+     "id": "OGG-039",
+     "qty": 1
+    },
+    {
+     "id": "OGG-040",
+     "qty": 2
+    },
+    {
+     "id": "OGG-041",
+     "qty": 5
+    },
+    {
+     "id": "OGG-046",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-042",
+     "qty": 1
+    },
+    {
+     "id": "OGG-043",
+     "qty": 1
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    },
+    {
+     "id": "OGG-048",
+     "qty": 1
+    }
+   ],
+   "text": "Strumenti elettrotecnici e per serrature meccaniche; una sola borsa da strumenti, con capacità verificata per il contenuto specialistico.",
+   "line": 2175
+  },
+  {
+   "id": "KIT-BO-19",
+   "name": "Specialista alieno",
+   "type": "BO",
+   "declared_mass_kg": 9.97,
+   "declared_price_cr": 113.8,
+   "declared_price_micro": 11380,
+   "macro_ref": "M-32 / M-33",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    },
+    {
+     "id": "OGG-036",
+     "qty": 2
+    },
+    {
+     "id": "OGG-038",
+     "qty": 1
+    },
+    {
+     "id": "OGG-039",
+     "qty": 1
+    },
+    {
+     "id": "OGG-040",
+     "qty": 2
+    },
+    {
+     "id": "OGG-041",
+     "qty": 5
+    },
+    {
+     "id": "OGG-046",
+     "qty": 1
+    },
+    {
+     "id": "OGG-035",
+     "qty": 1
+    },
+    {
+     "id": "OGG-037",
+     "qty": 4
+    },
+    {
+     "id": "OGG-047",
+     "qty": 3
+    },
+    {
+     "id": "OGG-048",
+     "qty": 3
+    }
+   ],
+   "text": "Supporto tecnico ordinario; innesto e arma aliena provengono esclusivamente dal Talento e da VII, fuori dal kit.",
+   "line": 2179
+  },
+  {
+   "id": "KIT-BO-20",
+   "name": "Suggestore",
+   "type": "BO",
+   "declared_mass_kg": 6.68,
+   "declared_price_cr": 28.0,
+   "declared_price_micro": 2800,
+   "macro_ref": "Supporto ordinario; magia dipendente da VII",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-056",
+     "qty": 1
+    },
+    {
+     "id": "OGG-057",
+     "qty": 1
+    },
+    {
+     "id": "OGG-058",
+     "qty": 1
+    }
+   ],
+   "text": "Supporti personali e annotazioni; accessori non incantati, senza bonus relazionali automatici.",
+   "line": 2183
+  },
+  {
+   "id": "KIT-BO-21",
+   "name": "Soccorritore",
+   "type": "BO",
+   "declared_mass_kg": 8.86,
+   "declared_price_cr": 85.15,
+   "declared_price_micro": 8515,
+   "macro_ref": "M-9",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-029",
+     "qty": 1
+    },
+    {
+     "id": "OGG-030",
+     "qty": 15
+    },
+    {
+     "id": "OGG-031",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 6
+    },
+    {
+     "id": "OGG-047",
+     "qty": 5
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    }
+   ],
+   "text": "Strumenti d’emergenza, quindici medicazioni e strumenti chirurgici; la Chirurgia richiede la sua procedura, senza recuperi PF impliciti.",
+   "line": 2187
+  },
+  {
+   "id": "KIT-BO-22",
+   "name": "Coordinatore",
+   "type": "BO",
+   "declared_mass_kg": 8.71,
+   "declared_price_cr": 97.7,
+   "declared_price_micro": 9770,
+   "macro_ref": "M-11 / M-37",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 3
+    },
+    {
+     "id": "OGG-023",
+     "qty": 1
+    },
+    {
+     "id": "OGG-024",
+     "qty": 1
+    },
+    {
+     "id": "OGG-025",
+     "qty": 1
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-054",
+     "qty": 1
+    },
+    {
+     "id": "OGG-055",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 2
+    }
+   ],
+   "text": "Orientamento, comunicazione e tracciamento; una radio non fornisce un secondo apparecchio compatibile.",
+   "line": 2191
+  },
+  {
+   "id": "KIT-BO-23",
+   "name": "Custode di reliquie",
+   "type": "BO",
+   "declared_mass_kg": 7.61,
+   "declared_price_cr": 26.8,
+   "declared_price_micro": 2680,
+   "macro_ref": "M-18 / M-25",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 4
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 4
+    },
+    {
+     "id": "OGG-059",
+     "qty": 1
+    }
+   ],
+   "text": "Valutazione, registrazione e custodia; fiale e contenitori sono vuoti, nessuna reliquia assegnata.",
+   "line": 2195
+  },
+  {
+   "id": "KIT-BO-24",
+   "name": "Ricognitore anomalo",
+   "type": "BO",
+   "declared_mass_kg": 7.56,
+   "declared_price_cr": 50.7,
+   "declared_price_micro": 5070,
+   "macro_ref": "M-14 / M-30",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "OGG-016",
+     "qty": 1
+    },
+    {
+     "id": "OGG-017",
+     "qty": 2
+    },
+    {
+     "id": "OGG-025",
+     "qty": 1
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-055",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    }
+   ],
+   "text": "Osservazione e supporto alla ricognizione; nessun potere anomalo fornito dall’attrezzatura.",
+   "line": 2199
+  },
+  {
+   "id": "KIT-BO-25",
+   "name": "Cacciatore",
+   "type": "BO",
+   "declared_mass_kg": 11.33,
+   "declared_price_cr": 204.0,
+   "declared_price_micro": 20400,
+   "macro_ref": "M-27 / M-11",
+   "personal_object": null,
+   "includes_common_bo": true,
+   "components": [
+    {
+     "id": "WC-F05-9",
+     "qty": 1
+    },
+    {
+     "id": "AMM-004",
+     "qty": 20
+    },
+    {
+     "id": "CMG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-025",
+     "qty": 1
+    },
+    {
+     "id": "OGG-023",
+     "qty": 1
+    },
+    {
+     "id": "OGG-024",
+     "qty": 1
+    },
+    {
+     "id": "OGG-047",
+     "qty": 2
+    },
+    {
+     "id": "OGG-048",
+     "qty": 2
+    }
+   ],
+   "text": "Carabina comune e venti cartucce; un caricatore è incluso nell’arma e uno è separato. Scorte inizialmente sciolte.",
+   "line": 2203
+  },
+  {
+   "id": "KIT-BG-01",
+   "name": "Apprendistato artigiano",
+   "type": "BG",
+   "declared_mass_kg": 1.5,
+   "declared_price_cr": 8.2,
+   "declared_price_micro": 820,
+   "macro_ref": null,
+   "personal_object": "OGG-059",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    },
+    {
+     "id": "OGG-047",
+     "qty": 2
+    },
+    {
+     "id": "OGG-037",
+     "qty": 2
+    },
+    {
+     "id": "OGG-049",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2217
+  },
+  {
+   "id": "KIT-BG-02",
+   "name": "Assistenza a persone",
+   "type": "BG",
+   "declared_mass_kg": 0.7,
+   "declared_price_cr": 16.0,
+   "declared_price_micro": 1600,
+   "macro_ref": null,
+   "personal_object": "OGG-021",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-029",
+     "qty": 1
+    },
+    {
+     "id": "OGG-030",
+     "qty": 5
+    }
+   ],
+   "text": null,
+   "line": 2221
+  },
+  {
+   "id": "KIT-BG-03",
+   "name": "Servizio organizzativo",
+   "type": "BG",
+   "declared_mass_kg": 0.56,
+   "declared_price_cr": 2.55,
+   "declared_price_micro": 255,
+   "macro_ref": null,
+   "personal_object": "OGG-027",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 2
+    }
+   ],
+   "text": null,
+   "line": 2225
+  },
+  {
+   "id": "KIT-BG-04",
+   "name": "Vita itinerante",
+   "type": "BG",
+   "declared_mass_kg": 3.8,
+   "declared_price_cr": 9.2,
+   "declared_price_micro": 920,
+   "macro_ref": null,
+   "personal_object": "OGG-023",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-004",
+     "qty": 1
+    },
+    {
+     "id": "OGG-005",
+     "qty": 1
+    },
+    {
+     "id": "OGG-006",
+     "qty": 2
+    },
+    {
+     "id": "OGG-007",
+     "qty": 1
+    },
+    {
+     "id": "OGG-060",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2229
+  },
+  {
+   "id": "KIT-BG-05",
+   "name": "Crisi e sopravvivenza",
+   "type": "BG",
+   "declared_mass_kg": 2.72,
+   "declared_price_cr": 4.8,
+   "declared_price_micro": 480,
+   "macro_ref": null,
+   "personal_object": "OGG-055",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-004",
+     "qty": 1
+    },
+    {
+     "id": "OGG-005",
+     "qty": 1
+    },
+    {
+     "id": "OGG-006",
+     "qty": 2
+    },
+    {
+     "id": "OGG-018",
+     "qty": 1
+    },
+    {
+     "id": "OGG-020",
+     "qty": 2
+    },
+    {
+     "id": "OGG-060",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2233
+  },
+  {
+   "id": "KIT-BG-06",
+   "name": "Vita ai margini",
+   "type": "BG",
+   "declared_mass_kg": 0.72,
+   "declared_price_cr": 3.2,
+   "declared_price_micro": 320,
+   "macro_ref": null,
+   "personal_object": "OGG-060",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-044",
+     "qty": 1
+    },
+    {
+     "id": "OGG-028",
+     "qty": 1
+    },
+    {
+     "id": "OGG-019",
+     "qty": 2
+    },
+    {
+     "id": "OGG-018",
+     "qty": 1
+    },
+    {
+     "id": "OGG-020",
+     "qty": 2
+    }
+   ],
+   "text": null,
+   "line": 2237
+  },
+  {
+   "id": "KIT-BG-07",
+   "name": "Formazione privilegiata",
+   "type": "BG",
+   "declared_mass_kg": 0.83,
+   "declared_price_cr": 6.65,
+   "declared_price_micro": 665,
+   "macro_ref": null,
+   "personal_object": "OGG-027",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 3
+    },
+    {
+     "id": "OGG-022",
+     "qty": 3
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    },
+    {
+     "id": "OGG-024",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2241
+  },
+  {
+   "id": "KIT-BG-08",
+   "name": "Patrimonio e responsabilità",
+   "type": "BG",
+   "declared_mass_kg": 0.77,
+   "declared_price_cr": 8.1,
+   "declared_price_micro": 810,
+   "macro_ref": null,
+   "personal_object": "OGG-057",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-027",
+     "qty": 1
+    },
+    {
+     "id": "OGG-051",
+     "qty": 2
+    }
+   ],
+   "text": null,
+   "line": 2245
+  },
+  {
+   "id": "KIT-BG-09",
+   "name": "Servizio sul campo",
+   "type": "BG",
+   "declared_mass_kg": 1.9,
+   "declared_price_cr": 4.2,
+   "declared_price_micro": 420,
+   "macro_ref": null,
+   "personal_object": "OGG-055",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-004",
+     "qty": 1
+    },
+    {
+     "id": "OGG-005",
+     "qty": 1
+    },
+    {
+     "id": "OGG-006",
+     "qty": 2
+    },
+    {
+     "id": "OGG-030",
+     "qty": 2
+    }
+   ],
+   "text": null,
+   "line": 2249
+  },
+  {
+   "id": "KIT-BG-10",
+   "name": "Archivista stipendiato",
+   "type": "BG",
+   "declared_mass_kg": 0.62,
+   "declared_price_cr": 4.1,
+   "declared_price_micro": 410,
+   "macro_ref": null,
+   "personal_object": "OGG-027",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2253
+  },
+  {
+   "id": "KIT-BG-11",
+   "name": "Equipaggio di trasporto",
+   "type": "BG",
+   "declared_mass_kg": 1.46,
+   "declared_price_cr": 1.95,
+   "declared_price_micro": 195,
+   "macro_ref": null,
+   "personal_object": "OGG-023",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-004",
+     "qty": 1
+    },
+    {
+     "id": "OGG-005",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 1
+    },
+    {
+     "id": "OGG-022",
+     "qty": 1
+    },
+    {
+     "id": "OGG-044",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2257
+  },
+  {
+   "id": "KIT-BG-12",
+   "name": "Lavoro di laboratorio",
+   "type": "BG",
+   "declared_mass_kg": 0.52,
+   "declared_price_cr": 4.0,
+   "declared_price_micro": 400,
+   "macro_ref": null,
+   "personal_object": "OGG-021",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-032",
+     "qty": 4
+    },
+    {
+     "id": "OGG-047",
+     "qty": 2
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2261
+  },
+  {
+   "id": "KIT-BG-13",
+   "name": "Recuperatore indipendente",
+   "type": "BG",
+   "declared_mass_kg": 0.8,
+   "declared_price_cr": 4.4,
+   "declared_price_micro": 440,
+   "macro_ref": null,
+   "personal_object": "OGG-055",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-044",
+     "qty": 1
+    },
+    {
+     "id": "OGG-047",
+     "qty": 2
+    },
+    {
+     "id": "OGG-045",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2265
+  },
+  {
+   "id": "KIT-BG-14",
+   "name": "Rete commerciale",
+   "type": "BG",
+   "declared_mass_kg": 0.62,
+   "declared_price_cr": 2.6,
+   "declared_price_micro": 260,
+   "macro_ref": null,
+   "personal_object": "OGG-018",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-051",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2269
+  },
+  {
+   "id": "KIT-BG-15",
+   "name": "Patronato culturale",
+   "type": "BG",
+   "declared_mass_kg": 0.78,
+   "declared_price_cr": 4.65,
+   "declared_price_micro": 465,
+   "macro_ref": null,
+   "personal_object": "OGG-027",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 3
+    },
+    {
+     "id": "OGG-022",
+     "qty": 3
+    },
+    {
+     "id": "OGG-026",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2273
+  },
+  {
+   "id": "KIT-BG-16",
+   "name": "Erede di impresa",
+   "type": "BG",
+   "declared_mass_kg": 0.72,
+   "declared_price_cr": 5.1,
+   "declared_price_micro": 510,
+   "macro_ref": null,
+   "personal_object": "OGG-027",
+   "includes_common_bo": false,
+   "components": [
+    {
+     "id": "OGG-002",
+     "qty": 1
+    },
+    {
+     "id": "OGG-021",
+     "qty": 2
+    },
+    {
+     "id": "OGG-022",
+     "qty": 2
+    },
+    {
+     "id": "OGG-036",
+     "qty": 1
+    }
+   ],
+   "text": null,
+   "line": 2277
+  }
+ ],
+ "common_bo": {
+  "id": "BO-COMMON",
+  "declared_mass_kg": 6.12,
+  "declared_price_cr": 16.4,
+  "components": [
+   {
+    "id": "OGG-061",
+    "qty": 1
+   },
+   {
+    "id": "OGG-062",
+    "qty": 1
+   },
+   {
+    "id": "OGG-001",
+    "qty": 1
+   },
+   {
+    "id": "OGG-004",
+    "qty": 1
+   },
+   {
+    "id": "OGG-005",
+    "qty": 1
+   },
+   {
+    "id": "OGG-006",
+    "qty": 2
+   },
+   {
+    "id": "OGG-014",
+    "qty": 1
+   },
+   {
+    "id": "OGG-015",
+    "qty": 2
+   },
+   {
+    "id": "OGG-018",
+    "qty": 1
+   },
+   {
+    "id": "OGG-020",
+    "qty": 2
+   },
+   {
+    "id": "OGG-060",
+    "qty": 1
+   }
+  ],
+  "line": 2101
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "_meta": {
+  "source": "LB1 III.1.5 (3D6_ABYSSIS_Sezione_01_Capitoli_I_IV.txt r.1393-1433)",
+  "count": 16,
+  "declared_count": 16,
+  "notes": "Alla creazione annotare principio, limite, tensione (allineamento narrativo, nessuna scala numerica)."
+ },
+ "records": [
+  {
+   "id": "RD-01",
+   "name": "Tradizione comunitaria",
+   "fixed": "M-50",
+   "pool": [
+    "M-38",
+    "M-47",
+    "M-39",
+    "M-11"
+   ],
+   "line": 1401
+  },
+  {
+   "id": "RD-02",
+   "name": "Ordine contemplativo",
+   "fixed": "M-39",
+   "pool": [
+    "M-49",
+    "M-38",
+    "M-12",
+    "M-14"
+   ],
+   "line": 1403
+  },
+  {
+   "id": "RD-03",
+   "name": "Culto del sapere",
+   "fixed": "M-13",
+   "pool": [
+    "M-16",
+    "M-50",
+    "M-12",
+    "M-51"
+   ],
+   "line": 1405
+  },
+  {
+   "id": "RD-04",
+   "name": "Dottrina del dovere",
+   "fixed": "M-45",
+   "pool": [
+    "M-39",
+    "M-19",
+    "M-40",
+    "M-21"
+   ],
+   "line": 1407
+  },
+  {
+   "id": "RD-05",
+   "name": "Etica della solidarietà",
+   "fixed": "M-38",
+   "pool": [
+    "M-9",
+    "M-40",
+    "M-39",
+    "M-47"
+   ],
+   "line": 1409
+  },
+  {
+   "id": "RD-06",
+   "name": "Scetticismo metodico",
+   "fixed": "M-12",
+   "pool": [
+    "M-13",
+    "M-16",
+    "M-51",
+    "M-48"
+   ],
+   "line": 1411
+  },
+  {
+   "id": "RD-07",
+   "name": "Custodia della memoria",
+   "fixed": "M-16",
+   "pool": [
+    "M-13",
+    "M-50",
+    "M-47",
+    "M-37"
+   ],
+   "line": 1413
+  },
+  {
+   "id": "RD-08",
+   "name": "Via della misura",
+   "fixed": "M-48",
+   "pool": [
+    "M-12",
+    "M-20",
+    "M-39",
+    "M-19"
+   ],
+   "line": 1415
+  },
+  {
+   "id": "RD-09",
+   "name": "Patto della natura",
+   "fixed": "M-3",
+   "pool": [
+    "M-11",
+    "M-10",
+    "M-49",
+    "M-38"
+   ],
+   "line": 1417
+  },
+  {
+   "id": "RD-10",
+   "name": "Culto degli antenati",
+   "fixed": "M-50",
+   "pool": [
+    "M-16",
+    "M-38",
+    "M-39",
+    "M-47"
+   ],
+   "line": 1419
+  },
+  {
+   "id": "RD-11",
+   "name": "Disciplina del silenzio",
+   "fixed": "M-39",
+   "pool": [
+    "M-20",
+    "M-14",
+    "M-49",
+    "M-24"
+   ],
+   "line": 1421
+  },
+  {
+   "id": "RD-12",
+   "name": "Voto della verità",
+   "fixed": "M-15",
+   "pool": [
+    "M-12",
+    "M-16",
+    "M-17",
+    "M-40"
+   ],
+   "line": 1423
+  },
+  {
+   "id": "RD-13",
+   "name": "Etica della creazione",
+   "fixed": "M-2",
+   "pool": [
+    "M-23",
+    "M-25",
+    "M-32",
+    "M-19"
+   ],
+   "line": 1425
+  },
+  {
+   "id": "RD-14",
+   "name": "Libertà responsabile",
+   "fixed": "M-40",
+   "pool": [
+    "M-37",
+    "M-38",
+    "M-41",
+    "M-47"
+   ],
+   "line": 1427
+  },
+  {
+   "id": "RD-15",
+   "name": "Dovere di ospitalità",
+   "fixed": "M-38",
+   "pool": [
+    "M-9",
+    "M-37",
+    "M-47",
+    "M-19"
+   ],
+   "line": 1429
+  },
+  {
+   "id": "RD-16",
+   "name": "Ricerca dell’ignoto",
+   "fixed": "M-51",
+   "pool": [
+    "M-48",
+    "M-53",
+    "M-12",
+    "M-13"
+   ],
+   "line": 1431
+  }
+ ]
+}

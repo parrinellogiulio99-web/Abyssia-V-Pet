@@ -1,0 +1,31 @@
+=== checks.py Capitolo V (LB1) ===
+Asserzioni superate: 19068  fallite: 0
+Avvisi (anomalie/ambiguità, non asserzioni): 24
+  WARN M-51: nome linea principale V.3 "Caratterizzazione dell’anomalia" diverso dal Raccordo IV.3 "Caratterizzazione delle anomalie"
+  WARN TAL-P-INT-02 (Lettura tecnica) richiede INT 11: unico "-02" con soglia 11 invece di 13
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-STR-01', 'TAL-P-COR-11'] -> (('+N kg',), ('Carico',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-TAG-01', 'TAL-P-COR-00'] -> (('+N al Massimo PF',), ('Massimo',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-VIT-01', 'TAL-P-COR-31'] -> (('+N PF',), ('recupero ordinario', '4 ore'))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-EGO-01', 'TAL-P-RIT-00'] -> (('+N al Massimo PS',), ('Massimo',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-CAR-01', 'TAL-P-INT-02', 'TAL-P-OSS-00'] -> (('+N Percezione Passiva',), ('Percezione Passiva',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-COG-01', 'TAL-P-OSS-21'] -> (('+N Iniziativa',), ('Iniziativa',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-FAT-02', 'TAL-P-RIT-31'] -> (('+N PM',), ('recupero orario',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-EGO-02', 'TAL-P-RIT-11'] -> (('+N PS',), ('recupero orario',))
+  WARN passivi con effetto equivalente (cumulo/Anti-Stacking non specificato): ['TAL-P-COG-02', 'TAL-P-OSS-11'] -> (('+N m',), ('Visione',))
+  WARN V.5.3 passi di Grado personaggio non uniformi: [4, 4, 4, 4, 4, 5, 5] (I,V,IX,XIII,XVII,XXI,XXVI,XXXI)
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M005-01 "Streetfight" vs "Street fight"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M007-04 "Mazze a una mano" vs "Mazze"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M022-05 "Coordinamento di unità" vs "Coordinamento delle unità"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M024-01 "Previsione del comportamento" vs "Previsione comportamentale"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M031-03 "Schivata da pericoli ambientali" vs "Schivata ambientale"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M033-02 "Intervento elettrotecnico" vs "Intervento elettrico"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M035-04 "Mezzi terrestri pesanti" vs "Autoveicoli pesanti"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M037-03 "Trasmissione di informazioni" vs "Trasmissione delle informazioni"
+  WARN nome Sub diverso fra V.7 e IV.3: SC-M039-03 "Tenuta contro influenze mentali" vs "Tenuta contro le influenze"
+  WARN Sub-Talento fuori dallo schema I=A II=A III=B IV=B V=A VI=C VII=C VIII=C: STAL-M001-02-08 "B acquista 6 metri, anziché 4. C costa 1 PM, anziché 2."
+  WARN Sub-Talento fuori dallo schema I=A II=A III=B IV=B V=A VI=C VII=C VIII=C: STAL-M001-06-05 "B compensa 3 punti di malus da Fatica, anziché 2."
+  WARN Sub-Talento fuori dallo schema I=A II=A III=B IV=B V=A VI=C VII=C VIII=C: STAL-M001-06-08 "A fa aggiungere 30 minuti equivalenti per ora, anziché 40."
+Determinismo stimato (euristica regex, vedi spec.md §8):
+  Talenti principali: {'deterministic': 230, 'conditional': 21, 'non_quantified': 2, 'informational': 12}
+  Passivi ordinari  : {'deterministic': 36, 'informational': 3}
+  Sub-Talenti       : {'deterministic': 1508, 'conditional': 400, 'informational': 98, 'non_quantified': 2}

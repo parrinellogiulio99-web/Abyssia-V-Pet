@@ -1,0 +1,125 @@
+{
+ "_meta": {
+  "source": "LB1 XII.3.1, XII.15.1-XII.15.2, XII.15.5, XII.14.7",
+  "counts": {
+   "table_rows": 4,
+   "campaign_rows": 4
+  },
+  "notes": "Premio per PG partecipante, una sola volta per istanza ENC."
+ },
+ "formula": "PExp = 40 * (B + floor((g-1)/4))",
+ "B": {
+  "Singolo": 1,
+  "Gruppo": 2,
+  "Mini Boss": 4,
+  "Boss": 8
+ },
+ "mixed": "si usa una sola volta la base maggiore",
+ "multiphase": "Grado massimo previsto fra le fasi; premio unico",
+ "table": [
+  {
+   "grades": [
+    1,
+    4
+   ],
+   "Singolo": 40,
+   "Gruppo": 80,
+   "Mini Boss": 160,
+   "Boss": 320
+  },
+  {
+   "grades": [
+    5,
+    8
+   ],
+   "Singolo": 80,
+   "Gruppo": 120,
+   "Mini Boss": 200,
+   "Boss": 360
+  },
+  {
+   "grades": [
+    9,
+    12
+   ],
+   "Singolo": 120,
+   "Gruppo": 160,
+   "Mini Boss": 240,
+   "Boss": 400
+  },
+  {
+   "grades": [
+    13,
+    16
+   ],
+   "Singolo": 160,
+   "Gruppo": 200,
+   "Mini Boss": 280,
+   "Boss": 440
+  }
+ ],
+ "long_campaign": {
+  "sessions": 55,
+  "target_pexp": 20000,
+  "grade_max": "XXXIII",
+  "dossiers": 27,
+  "dossier_sessions": 46,
+  "sandbox_sessions": 9,
+  "dossier_pexp": 3040,
+  "encounter_pexp": 16960,
+  "rows": [
+   {
+    "class": "Singoli",
+    "encounters": 48,
+    "grades": [
+     5,
+     8
+    ],
+    "pexp_each": 80,
+    "total": 3840
+   },
+   {
+    "class": "Gruppi",
+    "encounters": 33,
+    "grades": [
+     9,
+     12
+    ],
+    "pexp_each": 160,
+    "total": 5280
+   },
+   {
+    "class": "Mini Boss",
+    "encounters": 16,
+    "grades": [
+     9,
+     12
+    ],
+    "pexp_each": 240,
+    "total": 3840
+   },
+   {
+    "class": "Boss",
+    "encounters": 10,
+    "grades": [
+     9,
+     12
+    ],
+    "pexp_each": 400,
+    "total": 4000
+   }
+  ],
+  "total_encounters_declared": 107,
+  "avg_per_session_declared": 1.95
+ },
+ "scrap": {
+  "unit_mass_g": 10,
+  "quality": "Q1",
+  "qty_range": [
+   1,
+   8
+  ],
+  "procedure": "ACT-SCART-XII-01: sorgente inerte, recipiente+utensile, 2 mani, 10 min, prova M-25 a 6 senza Possesso; un tentativo per SCART-istanza; Successo/Equal/Critico -> q massimo; Fallimento/Fumble -> resa inservibile",
+  "per_group": "una sola resa totale"
+ }
+}

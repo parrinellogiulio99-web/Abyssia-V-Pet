@@ -1,0 +1,216 @@
+{
+ "_meta": {
+  "source": "LB1 IV.4.1-IV.4.3, III.4.4, II.1.4",
+  "count": 8,
+  "declared_count": 8,
+  "notes": "Accesso tramite Talento TAL-LAN-SCUxx-0n (Cap. V/VII), non richiede R. Architetture I-IV: fino a Lancio V; V: fino a VIII. VIII richiede A+B>=34 (predecessore VII) e A+B+C>=48."
+ },
+ "lanci": [
+  {
+   "id": "M-MGK1",
+   "level": 1,
+   "name": "Lancio I",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": null,
+   "line": 4031,
+   "min_grade": "I",
+   "min_grade_num": 1,
+   "cap_threshold": 11,
+   "window_predecessor_text": "—"
+  },
+  {
+   "id": "M-MGK2",
+   "level": 2,
+   "name": "Lancio II",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK1",
+   "line": 4033,
+   "min_grade": "V",
+   "min_grade_num": 5,
+   "cap_threshold": 12,
+   "window_predecessor_text": "Lancio I"
+  },
+  {
+   "id": "M-MGK3",
+   "level": 3,
+   "name": "Lancio III",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK2",
+   "line": 4035,
+   "min_grade": "IX",
+   "min_grade_num": 9,
+   "cap_threshold": 13,
+   "window_predecessor_text": "Lancio II"
+  },
+  {
+   "id": "M-MGK4",
+   "level": 4,
+   "name": "Lancio IV",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK3",
+   "line": 4037,
+   "min_grade": "XIII",
+   "min_grade_num": 13,
+   "cap_threshold": 14,
+   "window_predecessor_text": "Lancio III"
+  },
+  {
+   "id": "M-MGK5",
+   "level": 5,
+   "name": "Lancio V",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK4",
+   "line": 4039,
+   "min_grade": "XVII",
+   "min_grade_num": 17,
+   "cap_threshold": 15,
+   "window_predecessor_text": "Lancio IV"
+  },
+  {
+   "id": "M-MGK6",
+   "level": 6,
+   "name": "Lancio VI",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK5",
+   "line": 4041,
+   "min_grade": "XXI",
+   "min_grade_num": 21,
+   "cap_threshold": 16,
+   "window_predecessor_text": "Lancio V"
+  },
+  {
+   "id": "M-MGK7",
+   "level": 7,
+   "name": "Lancio VII",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK6",
+   "line": 4043,
+   "min_grade": "XXVI",
+   "min_grade_num": 26,
+   "cap_threshold": 17,
+   "window_predecessor_text": "Lancio VI"
+  },
+  {
+   "id": "M-MGK8",
+   "level": 8,
+   "name": "Lancio VIII",
+   "category": "lancio",
+   "polo": 5,
+   "node": "school",
+   "predecessor": "M-MGK7",
+   "line": 4045,
+   "min_grade": "XXXI",
+   "min_grade_num": 31,
+   "cap_threshold": 18,
+   "window_predecessor_text": "Lancio VII della stessa Scuola"
+  }
+ ],
+ "schools": [
+  {
+   "id": "SCU-01",
+   "name": "Bianca",
+   "A": "FAT",
+   "B": "INT",
+   "C": "EGO",
+   "line": 843
+  },
+  {
+   "id": "SCU-02",
+   "name": "Nera",
+   "A": "EGO",
+   "B": "FAT",
+   "C": "INT",
+   "line": 845
+  },
+  {
+   "id": "SCU-03",
+   "name": "Elementare e Ancestrale",
+   "A": "INT",
+   "B": "FAT",
+   "C": "VIT",
+   "line": 847
+  },
+  {
+   "id": "SCU-04",
+   "name": "Occulto Innato",
+   "A": "CAR",
+   "B": "EGO",
+   "C": "FAT",
+   "line": 849
+  },
+  {
+   "id": "SCU-05",
+   "name": "Tecnologia Aliena",
+   "A": "COG",
+   "B": "FAT",
+   "C": "INT",
+   "line": 851
+  },
+  {
+   "id": "SCU-06",
+   "name": "Animalista",
+   "A": "FAT",
+   "B": "CAR",
+   "C": "VIT",
+   "line": 853
+  },
+  {
+   "id": "SCU-07",
+   "name": "Alchimista",
+   "A": "FAT",
+   "B": "COG",
+   "C": "COO",
+   "line": 855
+  }
+ ],
+ "procedural_modes": [
+  {
+   "name": "Emissione diretta",
+   "text": "Esecuzione dell’incantesimo con il profilo acquisito e dichiarato."
+  },
+  {
+   "name": "Incantamento e imbuizione",
+   "text": "Contributo magico alla ricetta prevista dal Capitolo VII."
+  },
+  {
+   "name": "Rituale",
+   "text": "Procedura prolungata prescritta dal record."
+  },
+  {
+   "name": "Attivazione di supporti magici",
+   "text": "Esecuzione di una capacità del supporto che richiede il Lancio pertinente."
+  },
+  {
+   "name": "Interazione con effetti magici",
+   "text": "Analisi magica, contrasto o modifica espressamente disponibili."
+  }
+ ],
+ "cap_formulas": {
+  "I-VII": "floor((A+B)/2)",
+  "VIII": "min(18, floor((A+B+C)/3) + 2)"
+ },
+ "architecture_limits": {
+  "I-IV": {
+   "max_lancio": 5,
+   "school_capabilities": false
+  },
+  "V": {
+   "max_lancio": 8,
+   "school_capabilities": true
+  }
+ }
+}

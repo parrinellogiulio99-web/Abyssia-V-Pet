@@ -1,0 +1,191 @@
+{
+ "_meta": {
+  "source": "LB1 III.2.3",
+  "count": 14,
+  "notes": "Tag descrittivi: non concedono capacita, bonus o accessi. Max 2 Definizioni GDR complessive."
+ },
+ "records": [
+  {
+   "id": "TAG-R01",
+   "pair": [
+    "Tank Fisico",
+    "Apripista"
+   ],
+   "methods_text": "M-6 e M-1; protezione e apertura di passaggi con mezzi disponibili",
+   "macros": [
+    "M-1",
+    "M-6"
+   ]
+  },
+  {
+   "id": "TAG-R02",
+   "pair": [
+    "Bruiser",
+    "Demolitore"
+   ],
+   "methods_text": "M-4, M-1, M-45; la demolizione tecnica richiede M-34 e il metodo pertinente",
+   "macros": [
+    "M-1",
+    "M-4",
+    "M-34",
+    "M-45"
+   ]
+  },
+  {
+   "id": "TAG-R03",
+   "pair": [
+    "Striker",
+    "Sopravvissuto"
+   ],
+   "methods_text": "M-1, M-3, M-11; mobilità e attraversamento di terreni ostili",
+   "macros": [
+    "M-1",
+    "M-3",
+    "M-11"
+   ]
+  },
+  {
+   "id": "TAG-R04",
+   "pair": [
+    "DPS Burst",
+    "Infiltrato"
+   ],
+   "methods_text": "M-30, M-36 e metodo offensivo acquisito",
+   "macros": [
+    "M-30",
+    "M-36"
+   ]
+  },
+  {
+   "id": "TAG-R05",
+   "pair": [
+    "Grid Controller",
+    "Sabotatore"
+   ],
+   "methods_text": "M-34, M-32, M-33, M-36; preparazione e interventi sui sistemi",
+   "macros": [
+    "M-32",
+    "M-33",
+    "M-34",
+    "M-36"
+   ]
+  },
+  {
+   "id": "TAG-R06",
+   "pair": [
+    "DPS Ranged",
+    "Sorvegliante"
+   ],
+   "methods_text": "M-27 o M-29, M-14; attacco a distanza e sorveglianza",
+   "macros": [
+    "M-14",
+    "M-27",
+    "M-29"
+   ]
+  },
+  {
+   "id": "TAG-R07",
+   "pair": [
+    "Healer",
+    "Medico Legale"
+   ],
+   "methods_text": "M-9, M-10 e, quando acquisita, M-15; procedure sanitarie e analisi pertinenti",
+   "macros": [
+    "M-9",
+    "M-10",
+    "M-15"
+   ]
+  },
+  {
+   "id": "TAG-R08",
+   "pair": [
+    "DPS Tattico",
+    "Analista"
+   ],
+   "methods_text": "M-22, metodo offensivo acquisito, M-15, M-24",
+   "macros": [
+    "M-15",
+    "M-22",
+    "M-24"
+   ]
+  },
+  {
+   "id": "TAG-R09",
+   "pair": [
+    "Buffer Tattico",
+    "Erudito"
+   ],
+   "methods_text": "M-22, M-13, M-16, M-17; sostegno tramite capacità espresse",
+   "macros": [
+    "M-13",
+    "M-16",
+    "M-17",
+    "M-22"
+   ]
+  },
+  {
+   "id": "TAG-R10",
+   "pair": [
+    "Disrupter",
+    "Faccia"
+   ],
+   "methods_text": "M-42, M-45, M-46, M-37; interferenza e interazione sociale",
+   "macros": [
+    "M-37",
+    "M-42",
+    "M-45",
+    "M-46"
+   ]
+  },
+  {
+   "id": "TAG-R11",
+   "pair": [
+    "Buffer Morale",
+    "Mediatore"
+   ],
+   "methods_text": "M-40, M-39, M-45, M-19, M-21",
+   "macros": [
+    "M-19",
+    "M-21",
+    "M-39",
+    "M-40",
+    "M-45"
+   ]
+  },
+  {
+   "id": "TAG-R12",
+   "pair": [
+    "Nuker",
+    "Ritualista"
+   ],
+   "methods_text": "Lancio, capacità offensive adeguate, Scuola pertinente e M-49",
+   "macros": [
+    "M-49"
+   ]
+  },
+  {
+   "id": "TAG-R13",
+   "pair": [
+    "Tank Magico",
+    "Cacciatore d’Anomalie"
+   ],
+   "methods_text": "Capacità difensiva magica acquisita, M-51 e M-39",
+   "macros": [
+    "M-39",
+    "M-51"
+   ]
+  },
+  {
+   "id": "TAG-R14",
+   "pair": [
+    "Supporto Magico",
+    "Sensitivo"
+   ],
+   "methods_text": "Lancio pertinente, M-53 e, quando acquisita, M-52",
+   "macros": [
+    "M-52",
+    "M-53"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11742 @@
+{
+ "_meta": {
+  "source": "LB1 XII.14.3-XII.14.6 (Sez.07 righe 1857-2390)",
+  "count": 156,
+  "declared": 156,
+  "per_class": {
+   "Singolo": 40,
+   "Gruppo": 89,
+   "Mini Boss": 15,
+   "Boss": 12
+  },
+  "notes": "Ordine Pilastri XII.3.2: STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG. params = valori pubblicati (Parametri). published_pwr = valori stampati nella scheda. PNG neutri in pwr_rules.json (png_neutral_VI_16_7)."
+ },
+ "bodies": [
+  {
+   "id": "OST-S01",
+   "type_id": "OST-S01",
+   "name": "Sussurratore di polvere",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Ingannatore"
+   ],
+   "pillars": [
+    2,
+    3,
+    2,
+    3,
+    6,
+    5,
+    6,
+    5,
+    5
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 3,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 4,
+    "Mov": 3,
+    "Vs": 2,
+    "Visione": 6,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 16
+   },
+   "macros": {
+    "M-5": 2,
+    "M-31": 4,
+    "M-14": 4,
+    "M-39": 5,
+    "M-3": 4,
+    "M-42": 5
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 2,
+    "AP": 1,
+    "damage": "2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 4,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 0,
+    "native": 6,
+    "I": 6,
+    "E": 0,
+    "total": 6
+   },
+   "line": 1861
+  },
+  {
+   "id": "OST-S02",
+   "type_id": "OST-S02",
+   "name": "Raschiatore di soglia",
+   "class": "Singolo",
+   "role_desc": "Striker / Apripista",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    6,
+    4,
+    6,
+    6,
+    4,
+    3,
+    4,
+    3,
+    3
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 4,
+    "PM": 5,
+    "AP": 1,
+    "Ini": 3,
+    "Mov": 4,
+    "Vs": 3,
+    "Visione": 4,
+    "PP": 3,
+    "SPELL": 1,
+    "Carico": 24
+   },
+   "macros": {
+    "M-5": 5,
+    "M-31": 3,
+    "M-14": 4,
+    "M-39": 4,
+    "M-3": 4,
+    "M-1": 5
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 5,
+    "AP": 1,
+    "damage": "2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 3,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 0,
+    "native": 4,
+    "I": 4,
+    "E": 0,
+    "total": 4
+   },
+   "line": 1865
+  },
+  {
+   "id": "OST-S03",
+   "type_id": "OST-S03",
+   "name": "Occhio nella cenere",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    4,
+    7,
+    4,
+    5,
+    5,
+    6,
+    5,
+    4,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 4,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 4,
+    "Vs": 4,
+    "Visione": 7,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 19
+   },
+   "macros": {
+    "M-29": 6,
+    "M-31": 6,
+    "M-14": 5,
+    "M-39": 5,
+    "M-3": 5,
+    "M-30": 6
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 21,
+    "native": 12.5,
+    "I": 33.5,
+    "E": 0,
+    "total": 33.5
+   },
+   "line": 1869
+  },
+  {
+   "id": "OST-S04",
+   "type_id": "OST-S04",
+   "name": "Filo di carne",
+   "class": "Singolo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    4,
+    7,
+    4,
+    5,
+    5,
+    6,
+    5,
+    4,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 4,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 4,
+    "Vs": 4,
+    "Visione": 7,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 19
+   },
+   "macros": {
+    "M-5": 4,
+    "M-31": 6,
+    "M-14": 5,
+    "M-39": 5,
+    "M-3": 5,
+    "M-30": 6
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 4,
+    "AP": 1,
+    "damage": "2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F13"
+   ],
+   "published_pwr": {
+    "known": 21,
+    "native": 6,
+    "I": 27,
+    "E": 0,
+    "total": 27
+   },
+   "line": 1873
+  },
+  {
+   "id": "OST-S05",
+   "type_id": "OST-S05",
+   "name": "Portatore del nome",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Testimone anomalo",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    3,
+    4,
+    3,
+    4,
+    7,
+    6,
+    7,
+    6,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 4,
+    "PS": 6,
+    "PM": 7,
+    "AP": 1,
+    "Ini": 5,
+    "Mov": 3,
+    "Vs": 3,
+    "Visione": 7,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 17
+   },
+   "macros": {
+    "M-5": 3,
+    "M-31": 5,
+    "M-14": 5,
+    "M-39": 6,
+    "M-3": 5,
+    "M-37": 6
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 3,
+    "AP": 1,
+    "damage": "2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 5,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F01"
+   ],
+   "published_pwr": {
+    "known": 42,
+    "native": 4.5,
+    "I": 46.5,
+    "E": 0,
+    "total": 46.5
+   },
+   "line": 1877
+  },
+  {
+   "id": "OST-S06",
+   "type_id": "OST-S06",
+   "name": "Segugio di gesso",
+   "class": "Singolo",
+   "role_desc": "Striker / Sopravvissuto",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    8,
+    6,
+    8,
+    8,
+    6,
+    5,
+    6,
+    5,
+    5
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 7,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 5,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 6,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 5,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-1": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 5,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F07"
+   ],
+   "published_pwr": {
+    "known": 86,
+    "native": 12.5,
+    "I": 98.5,
+    "E": 0,
+    "total": 98.5
+   },
+   "line": 1881
+  },
+  {
+   "id": "OST-S07",
+   "type_id": "OST-S07",
+   "name": "Falena del vetro",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    5,
+    8,
+    5,
+    6,
+    6,
+    7,
+    6,
+    5,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 5,
+    "PS": 5,
+    "PM": 6,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 8,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 21
+   },
+   "macros": {
+    "M-29": 7,
+    "M-31": 7,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-30": 7
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 87,
+    "native": 10.5,
+    "I": 97.5,
+    "E": 0,
+    "total": 97.5
+   },
+   "line": 1885
+  },
+  {
+   "id": "OST-S08",
+   "type_id": "OST-S08",
+   "name": "Custode cieco",
+   "class": "Singolo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    8,
+    6,
+    8,
+    8,
+    6,
+    5,
+    6,
+    5,
+    5
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 9,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 5,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 6,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 5,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-8": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 5,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 88,
+    "native": 16.5,
+    "I": 104.5,
+    "E": 0,
+    "total": 104.5
+   },
+   "line": 1889
+  },
+  {
+   "id": "OST-S09",
+   "type_id": "OST-S09",
+   "name": "Pelle rubata",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Ingannatore"
+   ],
+   "pillars": [
+    4,
+    5,
+    4,
+    5,
+    8,
+    7,
+    8,
+    7,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 4,
+    "PS": 7,
+    "PM": 7,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 4,
+    "Vs": 3,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 19
+   },
+   "macros": {
+    "M-5": 4,
+    "M-31": 6,
+    "M-14": 6,
+    "M-39": 7,
+    "M-3": 6,
+    "M-42": 7,
+    "M-38": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 4,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 132,
+    "native": 12.5,
+    "I": 144.5,
+    "E": 0,
+    "total": 144.5
+   },
+   "line": 1893
+  },
+  {
+   "id": "OST-S10",
+   "type_id": "OST-S10",
+   "name": "Nodulo pulsante",
+   "class": "Singolo",
+   "role_desc": "Grid Controller / Cacciatore d’Anomalie",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    4,
+    5,
+    4,
+    5,
+    8,
+    7,
+    8,
+    7,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 7,
+    "PM": 7,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 4,
+    "Vs": 3,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 19
+   },
+   "macros": {
+    "M-5": 4,
+    "M-31": 6,
+    "M-14": 6,
+    "M-39": 7,
+    "M-3": 6,
+    "M-20": 6
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 4,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F02"
+   ],
+   "published_pwr": {
+    "known": 120,
+    "native": 11,
+    "I": 131,
+    "E": 0,
+    "total": 131
+   },
+   "line": 1897
+  },
+  {
+   "id": "OST-S11",
+   "type_id": "OST-S11",
+   "name": "Artiglio di ruggine",
+   "class": "Singolo",
+   "role_desc": "Bruiser / Demolitore",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    8,
+    10,
+    10,
+    8,
+    7,
+    8,
+    7,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 13,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 7,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-1": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 277,
+    "native": 22,
+    "I": 299,
+    "E": 0,
+    "total": 299
+   },
+   "line": 1901
+  },
+  {
+   "id": "OST-S12",
+   "type_id": "OST-S12",
+   "name": "Sartore muto",
+   "class": "Singolo",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    6,
+    7,
+    6,
+    7,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 8,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 24
+   },
+   "macros": {
+    "M-5": 6,
+    "M-31": 8,
+    "M-14": 8,
+    "M-39": 9,
+    "M-3": 8,
+    "M-25": 6
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05"
+   ],
+   "published_pwr": {
+    "known": 218,
+    "native": 11.5,
+    "I": 229.5,
+    "E": 0,
+    "total": 229.5
+   },
+   "line": 1905
+  },
+  {
+   "id": "OST-S13",
+   "type_id": "OST-S13",
+   "name": "Sentinella cava",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Ingannatore"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-29": 9,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 263,
+    "native": 20,
+    "I": 283,
+    "E": 0,
+    "total": 283
+   },
+   "line": 1909
+  },
+  {
+   "id": "OST-S14",
+   "type_id": "OST-S14",
+   "name": "Giuntura errante",
+   "class": "Singolo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 9,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-26": 9,
+    "M-30": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F13"
+   ],
+   "published_pwr": {
+    "known": 279,
+    "native": 12.5,
+    "I": 291.5,
+    "E": 0,
+    "total": 291.5
+   },
+   "line": 1913
+  },
+  {
+   "id": "OST-S15",
+   "type_id": "OST-S15",
+   "name": "Maschera della sosta",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    6,
+    7,
+    6,
+    7,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 8,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 24
+   },
+   "macros": {
+    "M-5": 6,
+    "M-31": 8,
+    "M-14": 8,
+    "M-39": 9,
+    "M-3": 8,
+    "M-42": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F01",
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 227,
+    "native": 13,
+    "I": 240,
+    "E": 0,
+    "total": 240
+   },
+   "line": 1917
+  },
+  {
+   "id": "OST-S16",
+   "type_id": "OST-S16",
+   "name": "Mastino delle pareti",
+   "class": "Singolo",
+   "role_desc": "Bruiser / Sopravvissuto",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    12,
+    10,
+    12,
+    12,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 17,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 9,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-1": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F07"
+   ],
+   "published_pwr": {
+    "known": 344,
+    "native": 18,
+    "I": 362,
+    "E": 0,
+    "total": 362
+   },
+   "line": 1921
+  },
+  {
+   "id": "OST-S17",
+   "type_id": "OST-S17",
+   "name": "Lancia di sale",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    9,
+    12,
+    9,
+    10,
+    10,
+    11,
+    10,
+    9,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 9,
+    "PM": 8,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 12,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 35
+   },
+   "macros": {
+    "M-29": 11,
+    "M-31": 11,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-11": 11
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 11,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 339,
+    "native": 24,
+    "I": 363,
+    "E": 0,
+    "total": 363
+   },
+   "line": 1925
+  },
+  {
+   "id": "OST-S18",
+   "type_id": "OST-S18",
+   "name": "Ventre di nebbia",
+   "class": "Singolo",
+   "role_desc": "Grid Controller / Sabotatore",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    8,
+    9,
+    8,
+    9,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 11,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 10,
+    "M-14": 10,
+    "M-39": 11,
+    "M-3": 10,
+    "M-20": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F02",
+    "NAT-F10"
+   ],
+   "published_pwr": {
+    "known": 336,
+    "native": 15.5,
+    "I": 351.5,
+    "E": 0,
+    "total": 351.5
+   },
+   "line": 1929
+  },
+  {
+   "id": "OST-S19",
+   "type_id": "OST-S19",
+   "name": "Gemello incompleto",
+   "class": "Singolo",
+   "role_desc": "DPS Burst / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Ingannatore"
+   ],
+   "pillars": [
+    9,
+    12,
+    9,
+    10,
+    10,
+    11,
+    10,
+    9,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 1
+   },
+   "params": {
+    "PF": 13,
+    "PS": 9,
+    "PM": 8,
+    "AP": 4,
+    "Ini": 11,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 12,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 11,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-42": 9,
+    "M-30": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 348,
+    "native": 16,
+    "I": 364,
+    "E": 0,
+    "total": 364
+   },
+   "line": 1933
+  },
+  {
+   "id": "OST-S20",
+   "type_id": "OST-S20",
+   "name": "Campanaro spento",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    8,
+    9,
+    8,
+    9,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 1
+   },
+   "params": {
+    "PF": 11,
+    "PS": 11,
+    "PM": 9,
+    "AP": 3,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 10,
+    "M-14": 10,
+    "M-39": 11,
+    "M-3": 10,
+    "M-45": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F01",
+    "NAT-F03"
+   ],
+   "published_pwr": {
+    "known": 335,
+    "native": 22.5,
+    "I": 357.5,
+    "E": 0,
+    "total": 357.5
+   },
+   "line": 1937
+  },
+  {
+   "id": "OST-S21",
+   "type_id": "OST-S21",
+   "name": "Portatore di lastre",
+   "class": "Singolo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    12,
+    14,
+    14,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 23,
+    "PS": 11,
+    "PM": 9,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 11,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-8": 13,
+    "M-1": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04"
+   ],
+   "published_pwr": {
+    "known": 425,
+    "native": 26,
+    "I": 451,
+    "E": 0,
+    "total": 451
+   },
+   "line": 1941
+  },
+  {
+   "id": "OST-S22",
+   "type_id": "OST-S22",
+   "name": "Spargitore di schegge",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    11,
+    14,
+    11,
+    12,
+    12,
+    13,
+    12,
+    11,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 17,
+    "PS": 11,
+    "PM": 9,
+    "AP": 5,
+    "Ini": 13,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 14,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 45
+   },
+   "macros": {
+    "M-29": 13,
+    "M-31": 13,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-30": 13
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 407,
+    "native": 20,
+    "I": 427,
+    "E": 0,
+    "total": 427
+   },
+   "line": 1945
+  },
+  {
+   "id": "OST-S23",
+   "type_id": "OST-S23",
+   "name": "Sutura ambulante",
+   "class": "Singolo",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    10,
+    11,
+    10,
+    11,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 15,
+    "PS": 14,
+    "PM": 11,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 12,
+    "M-14": 12,
+    "M-39": 13,
+    "M-3": 12,
+    "M-9": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F12"
+   ],
+   "published_pwr": {
+    "known": 403,
+    "native": 20,
+    "I": 423,
+    "E": 0,
+    "total": 423
+   },
+   "line": 1949
+  },
+  {
+   "id": "OST-S24",
+   "type_id": "OST-S24",
+   "name": "Custode delle chiavi",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    10,
+    11,
+    10,
+    11,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 15,
+    "PS": 14,
+    "PM": 11,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 12,
+    "M-14": 12,
+    "M-39": 13,
+    "M-3": 12,
+    "M-25": 10,
+    "M-36": 12,
+    "M-45": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 1,
+    "damage": "1D6+1",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 424,
+    "native": 28,
+    "I": 452,
+    "E": 0,
+    "total": 452
+   },
+   "line": 1953
+  },
+  {
+   "id": "OST-S25",
+   "type_id": "OST-S25",
+   "name": "Camminatore di interstizi",
+   "class": "Singolo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    11,
+    14,
+    11,
+    12,
+    12,
+    13,
+    12,
+    11,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 1
+   },
+   "params": {
+    "PF": 17,
+    "PS": 11,
+    "PM": 9,
+    "AP": 6,
+    "Ini": 13,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 14,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 45
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 13,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-30": 13,
+    "M-26": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F13",
+    "NAT-F07"
+   ],
+   "published_pwr": {
+    "known": 419,
+    "native": 20,
+    "I": 439,
+    "E": 0,
+    "total": 439
+   },
+   "line": 1957
+  },
+  {
+   "id": "OST-S26",
+   "type_id": "OST-S26",
+   "name": "Frantumatore di nicchie",
+   "class": "Singolo",
+   "role_desc": "Bruiser / Demolitore",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    14,
+    16,
+    16,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 31,
+    "PS": 14,
+    "PM": 11,
+    "AP": 6,
+    "Ini": 13,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 13,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-1": 15,
+    "M-8": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 496,
+    "native": 32,
+    "I": 528,
+    "E": 0,
+    "total": 528
+   },
+   "line": 1961
+  },
+  {
+   "id": "OST-S27",
+   "type_id": "OST-S27",
+   "name": "Araldo minerale",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    13,
+    16,
+    13,
+    14,
+    14,
+    15,
+    14,
+    13,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 23,
+    "PS": 14,
+    "PM": 11,
+    "AP": 7,
+    "Ini": 15,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 16,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 57
+   },
+   "macros": {
+    "M-29": 15,
+    "M-31": 15,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-11": 15
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 2,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F01"
+   ],
+   "published_pwr": {
+    "known": 476,
+    "native": 24.5,
+    "I": 500.5,
+    "E": 0,
+    "total": 500.5
+   },
+   "line": 1965
+  },
+  {
+   "id": "OST-S28",
+   "type_id": "OST-S28",
+   "name": "Veicolatore di voci",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    12,
+    13,
+    12,
+    13,
+    16,
+    15,
+    16,
+    15,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 21,
+    "PS": 18,
+    "PM": 13,
+    "AP": 6,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 16,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 14,
+    "M-39": 15,
+    "M-3": 14,
+    "M-37": 15,
+    "M-42": 15,
+    "M-45": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F08",
+    "NAT-F01"
+   ],
+   "published_pwr": {
+    "known": 501,
+    "native": 24.5,
+    "I": 525.5,
+    "E": 0,
+    "total": 525.5
+   },
+   "line": 1969
+  },
+  {
+   "id": "OST-S29",
+   "type_id": "OST-S29",
+   "name": "Cartilagine di confine",
+   "class": "Singolo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    16,
+    14,
+    16,
+    16,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 31,
+    "PS": 14,
+    "PM": 11,
+    "AP": 6,
+    "Ini": 13,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 13,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-8": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F10"
+   ],
+   "published_pwr": {
+    "known": 481,
+    "native": 27,
+    "I": 508,
+    "E": 0,
+    "total": 508
+   },
+   "line": 1973
+  },
+  {
+   "id": "OST-S30",
+   "type_id": "OST-S30",
+   "name": "Indice incarnato",
+   "class": "Singolo",
+   "role_desc": "Buffer Tattico / Erudito",
+   "gdr": [
+    "DPS",
+    "Cleanser"
+   ],
+   "pillars": [
+    12,
+    13,
+    12,
+    13,
+    16,
+    15,
+    16,
+    15,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 22,
+    "PS": 18,
+    "PM": 13,
+    "AP": 6,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 16,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 14,
+    "M-39": 15,
+    "M-3": 14,
+    "M-13": 15,
+    "M-16": 15,
+    "M-17": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F12",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 504,
+    "native": 26,
+    "I": 530,
+    "E": 0,
+    "total": 530
+   },
+   "line": 1977
+  },
+  {
+   "id": "OST-S31",
+   "type_id": "OST-S31",
+   "name": "Custode della pressione",
+   "class": "Singolo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    18,
+    16,
+    18,
+    18,
+    16,
+    15,
+    16,
+    15,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 18,
+    "PM": 13,
+    "AP": 8,
+    "Ini": 15,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 16,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 17,
+    "M-31": 15,
+    "M-14": 16,
+    "M-39": 16,
+    "M-3": 16,
+    "M-1": 17,
+    "M-8": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 17,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 567,
+    "native": 43,
+    "I": 610,
+    "E": 0,
+    "total": 610
+   },
+   "line": 1981
+  },
+  {
+   "id": "OST-S32",
+   "type_id": "OST-S32",
+   "name": "Cacciatore di riflessi",
+   "class": "Singolo",
+   "role_desc": "DPS Burst / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    15,
+    18,
+    15,
+    16,
+    16,
+    17,
+    16,
+    15,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 31,
+    "PS": 18,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 18,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 71
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 17,
+    "M-14": 16,
+    "M-39": 16,
+    "M-3": 16,
+    "M-30": 17,
+    "M-26": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F07",
+    "NAT-F13"
+   ],
+   "published_pwr": {
+    "known": 561,
+    "native": 30,
+    "I": 591,
+    "E": 0,
+    "total": 591
+   },
+   "line": 1985
+  },
+  {
+   "id": "OST-S33",
+   "type_id": "OST-S33",
+   "name": "Lettore del battito",
+   "class": "Singolo",
+   "role_desc": "Grid Controller / Analista",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    14,
+    15,
+    14,
+    15,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 28,
+    "PS": 23,
+    "PM": 15,
+    "AP": 9,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 16,
+    "M-39": 17,
+    "M-3": 16,
+    "M-20": 16,
+    "M-45": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F02",
+    "NAT-F03",
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 557,
+    "native": 28.5,
+    "I": 585.5,
+    "E": 0,
+    "total": 585.5
+   },
+   "line": 1989
+  },
+  {
+   "id": "OST-S34",
+   "type_id": "OST-S34",
+   "name": "Sparatore di osso",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    15,
+    18,
+    15,
+    16,
+    16,
+    17,
+    16,
+    15,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 31,
+    "PS": 18,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 18,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 71
+   },
+   "macros": {
+    "M-29": 17,
+    "M-31": 17,
+    "M-14": 16,
+    "M-39": 16,
+    "M-3": 16,
+    "M-11": 17,
+    "M-30": 17
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 17,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 2,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 563,
+    "native": 31,
+    "I": 594,
+    "E": 0,
+    "total": 594
+   },
+   "line": 1993
+  },
+  {
+   "id": "OST-S35",
+   "type_id": "OST-S35",
+   "name": "Madre delle cicatrici",
+   "class": "Singolo",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    14,
+    15,
+    14,
+    15,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 28,
+    "PS": 23,
+    "PM": 15,
+    "AP": 9,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 16,
+    "M-39": 17,
+    "M-3": 16,
+    "M-9": 16,
+    "M-38": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F12",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 559,
+    "native": 34,
+    "I": 593,
+    "E": 0,
+    "total": 593
+   },
+   "line": 1997
+  },
+  {
+   "id": "OST-S36",
+   "type_id": "OST-S36",
+   "name": "Mastodonte del varco",
+   "class": "Singolo",
+   "role_desc": "Bruiser / Demolitore",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 14,
+    "AP": 3
+   },
+   "params": {
+    "PF": 44,
+    "PS": 23,
+    "PM": 15,
+    "AP": 12,
+    "Ini": 17,
+    "Mov": 11,
+    "Vs": 10,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-1": 18,
+    "M-8": 18,
+    "M-45": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 634,
+    "native": 43,
+    "I": 677,
+    "E": 0,
+    "total": 677
+   },
+   "line": 2001
+  },
+  {
+   "id": "OST-S37",
+   "type_id": "OST-S37",
+   "name": "Lanciatore del crepuscolo",
+   "class": "Singolo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    17,
+    18,
+    17,
+    18,
+    18,
+    18,
+    18,
+    17,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 14,
+    "AP": 3
+   },
+   "params": {
+    "PF": 41,
+    "PS": 23,
+    "PM": 15,
+    "AP": 12,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 10,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 9,
+    "Carico": 87
+   },
+   "macros": {
+    "M-29": 18,
+    "M-31": 18,
+    "M-14": 18,
+    "M-39": 18,
+    "M-3": 18,
+    "M-11": 18,
+    "M-30": 18
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 2,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F01",
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 620,
+    "native": 35.5,
+    "I": 655.5,
+    "E": 0,
+    "total": 655.5
+   },
+   "line": 2005
+  },
+  {
+   "id": "OST-S38",
+   "type_id": "OST-S38",
+   "name": "Testimone senza volto",
+   "class": "Singolo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    16,
+    17,
+    16,
+    17,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 14,
+    "AP": 3
+   },
+   "params": {
+    "PF": 38,
+    "PS": 25,
+    "PM": 15,
+    "AP": 12,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-37": 18,
+    "M-42": 18,
+    "M-24": 18,
+    "M-45": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F03",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 641,
+    "native": 41,
+    "I": 682,
+    "E": 0,
+    "total": 682
+   },
+   "line": 2009
+  },
+  {
+   "id": "OST-S39",
+   "type_id": "OST-S39",
+   "name": "Colonna vivente",
+   "class": "Singolo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 18,
+    "AP": 3
+   },
+   "params": {
+    "PF": 48,
+    "PS": 23,
+    "PM": 15,
+    "AP": 12,
+    "Ini": 17,
+    "Mov": 11,
+    "Vs": 10,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-8": 18,
+    "M-1": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F10",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 621,
+    "native": 44,
+    "I": 665,
+    "E": 0,
+    "total": 665
+   },
+   "line": 2013
+  },
+  {
+   "id": "OST-S40",
+   "type_id": "OST-S40",
+   "name": "Messaggero della carne",
+   "class": "Singolo",
+   "role_desc": "Supporto Anomalo / Sensitivo",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    16,
+    17,
+    16,
+    17,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 18,
+    "AP": 3
+   },
+   "params": {
+    "PF": 42,
+    "PS": 25,
+    "PM": 15,
+    "AP": 12,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-9": 17,
+    "M-37": 18,
+    "M-38": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F12",
+    "NAT-F08",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 627,
+    "native": 41,
+    "I": 668,
+    "E": 0,
+    "total": 668
+   },
+   "line": 2017
+  },
+  {
+   "id": "OST-G01-M01",
+   "type_id": "OST-G01",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    3,
+    4,
+    3,
+    4,
+    7,
+    6,
+    7,
+    6,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 1
+   },
+   "params": {
+    "PF": 4,
+    "PS": 6,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 5,
+    "Mov": 3,
+    "Vs": 3,
+    "Visione": 7,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 17
+   },
+   "macros": {
+    "M-5": 3,
+    "M-31": 5,
+    "M-14": 5,
+    "M-39": 6,
+    "M-3": 5,
+    "M-37": 6,
+    "M-42": 6
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 3,
+    "AP": 1,
+    "damage": "2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 5,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 43,
+    "native": 6.5,
+    "I": 49.5,
+    "E": 0,
+    "total": 49.5
+   },
+   "line": 2027
+  },
+  {
+   "id": "OST-G01-M02",
+   "type_id": "OST-G01",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    6,
+    4,
+    6,
+    6,
+    4,
+    3,
+    4,
+    3,
+    3
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 4,
+    "PM": 5,
+    "AP": 1,
+    "Ini": 3,
+    "Mov": 4,
+    "Vs": 3,
+    "Visione": 4,
+    "PP": 3,
+    "SPELL": 1,
+    "Carico": 24
+   },
+   "macros": {
+    "M-5": 5,
+    "M-31": 3,
+    "M-14": 4,
+    "M-39": 4,
+    "M-3": 4,
+    "M-8": 5
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 5,
+    "AP": 1,
+    "damage": "2",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 3,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 0,
+    "native": 4,
+    "I": 4,
+    "E": 0,
+    "total": 4
+   },
+   "line": 2029
+  },
+  {
+   "id": "OST-G02-M01",
+   "type_id": "OST-G02",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Striker / Sopravvissuto",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    5,
+    8,
+    5,
+    6,
+    6,
+    7,
+    6,
+    5,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 5,
+    "PS": 5,
+    "PM": 6,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 8,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 21
+   },
+   "macros": {
+    "M-5": 5,
+    "M-31": 7,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-30": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 5,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 80,
+    "native": 13,
+    "I": 93,
+    "E": 0,
+    "total": 93
+   },
+   "line": 2035
+  },
+  {
+   "id": "OST-G02-M02",
+   "type_id": "OST-G02",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    7,
+    5,
+    7,
+    7,
+    5,
+    4,
+    5,
+    4,
+    4
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 7,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 4,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 5,
+    "PP": 4,
+    "SPELL": 2,
+    "Carico": 27
+   },
+   "macros": {
+    "M-5": 6,
+    "M-31": 4,
+    "M-14": 5,
+    "M-39": 5,
+    "M-3": 5,
+    "M-8": 6
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 4,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 63,
+    "native": 10.5,
+    "I": 73.5,
+    "E": 0,
+    "total": 73.5
+   },
+   "line": 2037
+  },
+  {
+   "id": "OST-G02-M03",
+   "type_id": "OST-G02",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    4,
+    7,
+    4,
+    5,
+    5,
+    6,
+    5,
+    4,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 4,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 4,
+    "Vs": 4,
+    "Visione": 7,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 19
+   },
+   "macros": {
+    "M-29": 6,
+    "M-31": 6,
+    "M-14": 5,
+    "M-39": 5,
+    "M-3": 5,
+    "M-30": 6
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 21,
+    "native": 10.5,
+    "I": 31.5,
+    "E": 0,
+    "total": 31.5
+   },
+   "line": 2039
+  },
+  {
+   "id": "OST-G03-M01",
+   "type_id": "OST-G03",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    5,
+    6,
+    5,
+    6,
+    9,
+    8,
+    9,
+    8,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 5,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 4,
+    "Vs": 4,
+    "Visione": 9,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 21
+   },
+   "macros": {
+    "M-5": 5,
+    "M-31": 7,
+    "M-14": 7,
+    "M-39": 8,
+    "M-3": 7,
+    "M-37": 8,
+    "M-42": 8
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 5,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 171,
+    "native": 13,
+    "I": 184,
+    "E": 0,
+    "total": 184
+   },
+   "line": 2045
+  },
+  {
+   "id": "OST-G03-M02",
+   "type_id": "OST-G03",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    8,
+    6,
+    8,
+    8,
+    6,
+    5,
+    6,
+    5,
+    5
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 7,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 5,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 6,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 5,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-8": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 5,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 86,
+    "native": 10.5,
+    "I": 96.5,
+    "E": 0,
+    "total": 96.5
+   },
+   "line": 2047
+  },
+  {
+   "id": "OST-G03-M03",
+   "type_id": "OST-G03",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    5,
+    8,
+    5,
+    6,
+    6,
+    7,
+    6,
+    5,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 5,
+    "PS": 5,
+    "PM": 6,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 8,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 21
+   },
+   "macros": {
+    "M-29": 7,
+    "M-31": 7,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-30": 7
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 87,
+    "native": 10.5,
+    "I": 97.5,
+    "E": 0,
+    "total": 97.5
+   },
+   "line": 2049
+  },
+  {
+   "id": "OST-G04-M01",
+   "type_id": "OST-G04",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Bruiser / Demolitore",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    9,
+    7,
+    9,
+    9,
+    7,
+    6,
+    7,
+    6,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 1
+   },
+   "params": {
+    "PF": 9,
+    "PS": 6,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 6,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 7,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 6,
+    "M-14": 7,
+    "M-39": 7,
+    "M-3": 7,
+    "M-8": 8
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 182,
+    "native": 11,
+    "I": 193,
+    "E": 0,
+    "total": 193
+   },
+   "line": 2055
+  },
+  {
+   "id": "OST-G04-M02",
+   "type_id": "OST-G04",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    8,
+    6,
+    8,
+    8,
+    6,
+    5,
+    6,
+    5,
+    5
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 7,
+    "PS": 5,
+    "PM": 6,
+    "AP": 1,
+    "Ini": 5,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 6,
+    "PP": 5,
+    "SPELL": 2,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 5,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-8": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 5,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 86,
+    "native": 10.5,
+    "I": 96.5,
+    "E": 0,
+    "total": 96.5
+   },
+   "line": 2057
+  },
+  {
+   "id": "OST-G04-M03",
+   "type_id": "OST-G04",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    5,
+    8,
+    5,
+    6,
+    6,
+    7,
+    6,
+    5,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 5,
+    "PS": 5,
+    "PM": 6,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 8,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 21
+   },
+   "macros": {
+    "M-29": 7,
+    "M-31": 7,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-30": 7
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 87,
+    "native": 10.5,
+    "I": 97.5,
+    "E": 0,
+    "total": 97.5
+   },
+   "line": 2059
+  },
+  {
+   "id": "OST-G04-M04",
+   "type_id": "OST-G04",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS"
+   ],
+   "pillars": [
+    5,
+    8,
+    5,
+    6,
+    6,
+    7,
+    6,
+    5,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 5,
+    "PS": 5,
+    "PM": 6,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 8,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 21
+   },
+   "macros": {
+    "M-5": 5,
+    "M-31": 7,
+    "M-14": 6,
+    "M-39": 6,
+    "M-3": 6,
+    "M-30": 7
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 5,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 0,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 80,
+    "native": 10.5,
+    "I": 90.5,
+    "E": 0,
+    "total": 90.5
+   },
+   "line": 2061
+  },
+  {
+   "id": "OST-G05-M01",
+   "type_id": "OST-G05",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 7,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-30": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 268,
+    "native": 17,
+    "I": 285,
+    "E": 0,
+    "total": 285
+   },
+   "line": 2067
+  },
+  {
+   "id": "OST-G05-M02",
+   "type_id": "OST-G05",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    9,
+    7,
+    9,
+    9,
+    7,
+    6,
+    7,
+    6,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 9,
+    "PS": 6,
+    "PM": 7,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 7,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 6,
+    "M-14": 7,
+    "M-39": 7,
+    "M-3": 7,
+    "M-8": 8
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 181,
+    "native": 14.5,
+    "I": 195.5,
+    "E": 0,
+    "total": 195.5
+   },
+   "line": 2069
+  },
+  {
+   "id": "OST-G05-M03",
+   "type_id": "OST-G05",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    6,
+    9,
+    6,
+    7,
+    7,
+    8,
+    7,
+    6,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 6,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 5,
+    "Visione": 9,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 24
+   },
+   "macros": {
+    "M-29": 8,
+    "M-31": 8,
+    "M-14": 7,
+    "M-39": 7,
+    "M-3": 7,
+    "M-30": 8
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 183,
+    "native": 14.5,
+    "I": 197.5,
+    "E": 0,
+    "total": 197.5
+   },
+   "line": 2071
+  },
+  {
+   "id": "OST-G06-M01",
+   "type_id": "OST-G06",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Buffer Tattico / Erudito",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    6,
+    7,
+    6,
+    7,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 4,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 24
+   },
+   "macros": {
+    "M-5": 6,
+    "M-31": 8,
+    "M-14": 8,
+    "M-39": 9,
+    "M-3": 8,
+    "M-37": 9,
+    "M-42": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 234,
+    "native": 17,
+    "I": 251,
+    "E": 0,
+    "total": 251
+   },
+   "line": 2077
+  },
+  {
+   "id": "OST-G06-M02",
+   "type_id": "OST-G06",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    9,
+    7,
+    9,
+    9,
+    7,
+    6,
+    7,
+    6,
+    6
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 9,
+    "PS": 6,
+    "PM": 7,
+    "AP": 1,
+    "Ini": 6,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 7,
+    "PP": 6,
+    "SPELL": 3,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 6,
+    "M-14": 7,
+    "M-39": 7,
+    "M-3": 7,
+    "M-8": 8
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 6,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 181,
+    "native": 14.5,
+    "I": 195.5,
+    "E": 0,
+    "total": 195.5
+   },
+   "line": 2079
+  },
+  {
+   "id": "OST-G06-M03",
+   "type_id": "OST-G06",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    6,
+    9,
+    6,
+    7,
+    7,
+    8,
+    7,
+    6,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 6,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 5,
+    "Visione": 9,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 24
+   },
+   "macros": {
+    "M-29": 8,
+    "M-31": 8,
+    "M-14": 7,
+    "M-39": 7,
+    "M-3": 7,
+    "M-30": 8
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 183,
+    "native": 14.5,
+    "I": 197.5,
+    "E": 0,
+    "total": 197.5
+   },
+   "line": 2081
+  },
+  {
+   "id": "OST-G06-M04",
+   "type_id": "OST-G06",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    6,
+    9,
+    6,
+    7,
+    7,
+    8,
+    7,
+    6,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 0,
+    "AP": 0
+   },
+   "params": {
+    "PF": 6,
+    "PS": 6,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 5,
+    "Vs": 5,
+    "Visione": 9,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 24
+   },
+   "macros": {
+    "M-5": 6,
+    "M-31": 8,
+    "M-14": 7,
+    "M-39": 7,
+    "M-3": 7,
+    "M-30": 8
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 6,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 175,
+    "native": 14.5,
+    "I": 189.5,
+    "E": 0,
+    "total": 189.5
+   },
+   "line": 2083
+  },
+  {
+   "id": "OST-G07-M01",
+   "type_id": "OST-G07",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    8,
+    11,
+    8,
+    9,
+    9,
+    10,
+    9,
+    8,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 9,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 6,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 10,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-30": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F13",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 302,
+    "native": 17,
+    "I": 319,
+    "E": 0,
+    "total": 319
+   },
+   "line": 2089
+  },
+  {
+   "id": "OST-G07-M02",
+   "type_id": "OST-G07",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    8,
+    10,
+    10,
+    8,
+    7,
+    8,
+    7,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 11,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 7,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-8": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 275,
+    "native": 14.5,
+    "I": 289.5,
+    "E": 0,
+    "total": 289.5
+   },
+   "line": 2091
+  },
+  {
+   "id": "OST-G07-M03",
+   "type_id": "OST-G07",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-29": 9,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-30": 9
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 271,
+    "native": 14.5,
+    "I": 285.5,
+    "E": 0,
+    "total": 285.5
+   },
+   "line": 2093
+  },
+  {
+   "id": "OST-G07-M04",
+   "type_id": "OST-G07",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-30": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 269,
+    "native": 14.5,
+    "I": 283.5,
+    "E": 0,
+    "total": 283.5
+   },
+   "line": 2095
+  },
+  {
+   "id": "OST-G08-M01",
+   "type_id": "OST-G08",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    11,
+    9,
+    11,
+    11,
+    9,
+    8,
+    9,
+    8,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 9,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 45
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 8,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-8": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 308,
+    "native": 15,
+    "I": 323,
+    "E": 0,
+    "total": 323
+   },
+   "line": 2101
+  },
+  {
+   "id": "OST-G08-M02",
+   "type_id": "OST-G08",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    8,
+    10,
+    10,
+    8,
+    7,
+    8,
+    7,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 11,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 7,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-8": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 275,
+    "native": 14.5,
+    "I": 289.5,
+    "E": 0,
+    "total": 289.5
+   },
+   "line": 2103
+  },
+  {
+   "id": "OST-G08-M03",
+   "type_id": "OST-G08",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-29": 9,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-30": 9
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Perforante",
+    "PEN": 0,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 271,
+    "native": 14.5,
+    "I": 285.5,
+    "E": 0,
+    "total": 285.5
+   },
+   "line": 2105
+  },
+  {
+   "id": "OST-G08-M04",
+   "type_id": "OST-G08",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    7,
+    10,
+    7,
+    8,
+    8,
+    9,
+    8,
+    7,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 8,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 10,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 27
+   },
+   "macros": {
+    "M-5": 7,
+    "M-31": 9,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-30": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 7,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 269,
+    "native": 14.5,
+    "I": 283.5,
+    "E": 0,
+    "total": 283.5
+   },
+   "line": 2107
+  },
+  {
+   "id": "OST-G08-M05",
+   "type_id": "OST-G08",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    8,
+    10,
+    10,
+    8,
+    7,
+    8,
+    7,
+    7
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 1,
+    "AP": 0
+   },
+   "params": {
+    "PF": 11,
+    "PS": 7,
+    "PM": 7,
+    "AP": 2,
+    "Ini": 7,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 8,
+    "PP": 7,
+    "SPELL": 3,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 7,
+    "M-14": 8,
+    "M-39": 8,
+    "M-3": 8,
+    "M-8": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 1,
+    "damage": "1D6",
+    "type": "Contundente",
+    "PEN": 0,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 7,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 275,
+    "native": 14.5,
+    "I": 289.5,
+    "E": 0,
+    "total": 289.5
+   },
+   "line": 2109
+  },
+  {
+   "id": "OST-G09-M01",
+   "type_id": "OST-G09",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    12,
+    10,
+    12,
+    12,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 15,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 9,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-8": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 342,
+    "native": 22.5,
+    "I": 364.5,
+    "E": 0,
+    "total": 364.5
+   },
+   "line": 2115
+  },
+  {
+   "id": "OST-G09-M02",
+   "type_id": "OST-G09",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    11,
+    9,
+    11,
+    11,
+    9,
+    8,
+    9,
+    8,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 13,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 9,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 45
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 8,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-8": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 309,
+    "native": 18,
+    "I": 327,
+    "E": 0,
+    "total": 327
+   },
+   "line": 2117
+  },
+  {
+   "id": "OST-G09-M03",
+   "type_id": "OST-G09",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    8,
+    11,
+    8,
+    9,
+    9,
+    10,
+    9,
+    8,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 10,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 6,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 31
+   },
+   "macros": {
+    "M-29": 10,
+    "M-31": 10,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-30": 10
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 305,
+    "native": 18,
+    "I": 323,
+    "E": 0,
+    "total": 323
+   },
+   "line": 2119
+  },
+  {
+   "id": "OST-G09-M04",
+   "type_id": "OST-G09",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    8,
+    11,
+    8,
+    9,
+    9,
+    10,
+    9,
+    8,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 10,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 6,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 10,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-30": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 303,
+    "native": 18,
+    "I": 321,
+    "E": 0,
+    "total": 321
+   },
+   "line": 2121
+  },
+  {
+   "id": "OST-G10-M01",
+   "type_id": "OST-G10",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Grid Controller / Sabotatore",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    8,
+    9,
+    8,
+    9,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 10,
+    "PS": 11,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 5,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 10,
+    "M-14": 10,
+    "M-39": 11,
+    "M-3": 10,
+    "M-37": 11,
+    "M-42": 11,
+    "M-45": 9
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 355,
+    "native": 22.5,
+    "I": 377.5,
+    "E": 0,
+    "total": 377.5
+   },
+   "line": 2127
+  },
+  {
+   "id": "OST-G10-M02",
+   "type_id": "OST-G10",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    11,
+    9,
+    11,
+    11,
+    9,
+    8,
+    9,
+    8,
+    8
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 13,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 8,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 9,
+    "PP": 8,
+    "SPELL": 4,
+    "Carico": 45
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 8,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-8": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 8,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 309,
+    "native": 18,
+    "I": 327,
+    "E": 0,
+    "total": 327
+   },
+   "line": 2129
+  },
+  {
+   "id": "OST-G10-M03",
+   "type_id": "OST-G10",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    8,
+    11,
+    8,
+    9,
+    9,
+    10,
+    9,
+    8,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 10,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 6,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 31
+   },
+   "macros": {
+    "M-29": 10,
+    "M-31": 10,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-30": 10
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 305,
+    "native": 18,
+    "I": 323,
+    "E": 0,
+    "total": 323
+   },
+   "line": 2131
+  },
+  {
+   "id": "OST-G10-M04",
+   "type_id": "OST-G10",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    8,
+    11,
+    8,
+    9,
+    9,
+    10,
+    9,
+    8,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 2,
+    "AP": 0
+   },
+   "params": {
+    "PF": 10,
+    "PS": 8,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 6,
+    "Vs": 6,
+    "Visione": 11,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 31
+   },
+   "macros": {
+    "M-5": 8,
+    "M-31": 10,
+    "M-14": 9,
+    "M-39": 9,
+    "M-3": 9,
+    "M-30": 10
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 8,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 303,
+    "native": 18,
+    "I": 321,
+    "E": 0,
+    "total": 321
+   },
+   "line": 2133
+  },
+  {
+   "id": "OST-G11-M01",
+   "type_id": "OST-G11",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    10,
+    13,
+    10,
+    11,
+    11,
+    12,
+    11,
+    10,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 13,
+    "PS": 10,
+    "PM": 9,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 7,
+    "Visione": 13,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 12,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-30": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 370,
+    "native": 20.5,
+    "I": 390.5,
+    "E": 0,
+    "total": 390.5
+   },
+   "line": 2139
+  },
+  {
+   "id": "OST-G11-M02",
+   "type_id": "OST-G11",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    10,
+    12,
+    12,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 16,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 9,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-8": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 343,
+    "native": 18,
+    "I": 361,
+    "E": 0,
+    "total": 361
+   },
+   "line": 2141
+  },
+  {
+   "id": "OST-G11-M03",
+   "type_id": "OST-G11",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    9,
+    12,
+    9,
+    10,
+    10,
+    11,
+    10,
+    9,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 9,
+    "PM": 8,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 12,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 35
+   },
+   "macros": {
+    "M-29": 11,
+    "M-31": 11,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-30": 11
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 339,
+    "native": 18,
+    "I": 357,
+    "E": 0,
+    "total": 357
+   },
+   "line": 2143
+  },
+  {
+   "id": "OST-G11-M04",
+   "type_id": "OST-G11",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    9,
+    12,
+    9,
+    10,
+    10,
+    11,
+    10,
+    9,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 9,
+    "PM": 8,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 12,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 11,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-30": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 337,
+    "native": 18,
+    "I": 355,
+    "E": 0,
+    "total": 355
+   },
+   "line": 2145
+  },
+  {
+   "id": "OST-G11-M05",
+   "type_id": "OST-G11",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    10,
+    12,
+    12,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 16,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 9,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-8": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 343,
+    "native": 18,
+    "I": 361,
+    "E": 0,
+    "total": 361
+   },
+   "line": 2147
+  },
+  {
+   "id": "OST-G12-M01",
+   "type_id": "OST-G12",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    9,
+    10,
+    9,
+    10,
+    13,
+    12,
+    13,
+    12,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 13,
+    "PM": 10,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 6,
+    "Vs": 6,
+    "Visione": 13,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 11,
+    "M-14": 11,
+    "M-39": 12,
+    "M-3": 11,
+    "M-37": 12,
+    "M-42": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 381,
+    "native": 20.5,
+    "I": 401.5,
+    "E": 0,
+    "total": 401.5
+   },
+   "line": 2153
+  },
+  {
+   "id": "OST-G12-M02",
+   "type_id": "OST-G12",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    10,
+    12,
+    12,
+    10,
+    9,
+    10,
+    9,
+    9
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 16,
+    "PS": 9,
+    "PM": 8,
+    "AP": 2,
+    "Ini": 9,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 10,
+    "PP": 9,
+    "SPELL": 4,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 9,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-8": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 9,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 343,
+    "native": 18,
+    "I": 361,
+    "E": 0,
+    "total": 361
+   },
+   "line": 2155
+  },
+  {
+   "id": "OST-G12-M03",
+   "type_id": "OST-G12",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    9,
+    12,
+    9,
+    10,
+    10,
+    11,
+    10,
+    9,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 9,
+    "PM": 8,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 12,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 35
+   },
+   "macros": {
+    "M-29": 11,
+    "M-31": 11,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-30": 11
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 339,
+    "native": 18,
+    "I": 357,
+    "E": 0,
+    "total": 357
+   },
+   "line": 2157
+  },
+  {
+   "id": "OST-G12-M04",
+   "type_id": "OST-G12",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    9,
+    12,
+    9,
+    10,
+    10,
+    11,
+    10,
+    9,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 3,
+    "AP": 0
+   },
+   "params": {
+    "PF": 12,
+    "PS": 9,
+    "PM": 8,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 12,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 35
+   },
+   "macros": {
+    "M-5": 9,
+    "M-31": 11,
+    "M-14": 10,
+    "M-39": 10,
+    "M-3": 10,
+    "M-30": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 9,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 1,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 337,
+    "native": 18,
+    "I": 355,
+    "E": 0,
+    "total": 355
+   },
+   "line": 2159
+  },
+  {
+   "id": "OST-G13-M01",
+   "type_id": "OST-G13",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Grid Controller / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    14,
+    12,
+    14,
+    14,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 21,
+    "PS": 11,
+    "PM": 9,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 11,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-8": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F10",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 410,
+    "native": 23.5,
+    "I": 433.5,
+    "E": 0,
+    "total": 433.5
+   },
+   "line": 2165
+  },
+  {
+   "id": "OST-G13-M02",
+   "type_id": "OST-G13",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    11,
+    13,
+    13,
+    11,
+    10,
+    11,
+    10,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 19,
+    "PS": 10,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 11,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 10,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-8": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 377,
+    "native": 22,
+    "I": 399,
+    "E": 0,
+    "total": 399
+   },
+   "line": 2167
+  },
+  {
+   "id": "OST-G13-M03",
+   "type_id": "OST-G13",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    13,
+    10,
+    11,
+    11,
+    12,
+    11,
+    10,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 14,
+    "PS": 10,
+    "PM": 9,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 7,
+    "Visione": 13,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 40
+   },
+   "macros": {
+    "M-29": 12,
+    "M-31": 12,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-30": 12
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 373,
+    "native": 22,
+    "I": 395,
+    "E": 0,
+    "total": 395
+   },
+   "line": 2169
+  },
+  {
+   "id": "OST-G13-M04",
+   "type_id": "OST-G13",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    13,
+    10,
+    11,
+    11,
+    12,
+    11,
+    10,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 14,
+    "PS": 10,
+    "PM": 9,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 7,
+    "Visione": 13,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 12,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-30": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 371,
+    "native": 22,
+    "I": 393,
+    "E": 0,
+    "total": 393
+   },
+   "line": 2171
+  },
+  {
+   "id": "OST-G13-M05",
+   "type_id": "OST-G13",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    11,
+    13,
+    13,
+    11,
+    10,
+    11,
+    10,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 19,
+    "PS": 10,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 11,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 10,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-8": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 377,
+    "native": 22,
+    "I": 399,
+    "E": 0,
+    "total": 399
+   },
+   "line": 2173
+  },
+  {
+   "id": "OST-G14-M01",
+   "type_id": "OST-G14",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    10,
+    11,
+    10,
+    11,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 14,
+    "PS": 14,
+    "PM": 11,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 12,
+    "M-14": 12,
+    "M-39": 13,
+    "M-3": 12,
+    "M-37": 13,
+    "M-42": 13,
+    "M-45": 11
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F03",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 427,
+    "native": 28.5,
+    "I": 455.5,
+    "E": 0,
+    "total": 455.5
+   },
+   "line": 2179
+  },
+  {
+   "id": "OST-G14-M02",
+   "type_id": "OST-G14",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    11,
+    13,
+    13,
+    11,
+    10,
+    11,
+    10,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 19,
+    "PS": 10,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 11,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 10,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-8": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 377,
+    "native": 22,
+    "I": 399,
+    "E": 0,
+    "total": 399
+   },
+   "line": 2181
+  },
+  {
+   "id": "OST-G14-M03",
+   "type_id": "OST-G14",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    13,
+    10,
+    11,
+    11,
+    12,
+    11,
+    10,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 14,
+    "PS": 10,
+    "PM": 9,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 7,
+    "Visione": 13,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 40
+   },
+   "macros": {
+    "M-29": 12,
+    "M-31": 12,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-30": 12
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 373,
+    "native": 22,
+    "I": 395,
+    "E": 0,
+    "total": 395
+   },
+   "line": 2183
+  },
+  {
+   "id": "OST-G14-M04",
+   "type_id": "OST-G14",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    13,
+    10,
+    11,
+    11,
+    12,
+    11,
+    10,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 14,
+    "PS": 10,
+    "PM": 9,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 7,
+    "Visione": 13,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 40
+   },
+   "macros": {
+    "M-5": 10,
+    "M-31": 12,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-30": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 10,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 371,
+    "native": 22,
+    "I": 393,
+    "E": 0,
+    "total": 393
+   },
+   "line": 2185
+  },
+  {
+   "id": "OST-G14-M05",
+   "type_id": "OST-G14",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    11,
+    13,
+    13,
+    11,
+    10,
+    11,
+    10,
+    10
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 4,
+    "AP": 0
+   },
+   "params": {
+    "PF": 19,
+    "PS": 10,
+    "PM": 9,
+    "AP": 2,
+    "Ini": 10,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 11,
+    "PP": 10,
+    "SPELL": 5,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 10,
+    "M-14": 11,
+    "M-39": 11,
+    "M-3": 11,
+    "M-8": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 10,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 377,
+    "native": 22,
+    "I": 399,
+    "E": 0,
+    "total": 399
+   },
+   "line": 2187
+  },
+  {
+   "id": "OST-G15-M01",
+   "type_id": "OST-G15",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    12,
+    15,
+    12,
+    13,
+    13,
+    14,
+    13,
+    12,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 19,
+    "PS": 13,
+    "PM": 10,
+    "AP": 5,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 15,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-30": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F13",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 438,
+    "native": 24.5,
+    "I": 462.5,
+    "E": 0,
+    "total": 462.5
+   },
+   "line": 2193
+  },
+  {
+   "id": "OST-G15-M02",
+   "type_id": "OST-G15",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    12,
+    14,
+    14,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 22,
+    "PS": 11,
+    "PM": 9,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 11,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-8": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 411,
+    "native": 22,
+    "I": 433,
+    "E": 0,
+    "total": 433
+   },
+   "line": 2195
+  },
+  {
+   "id": "OST-G15-M03",
+   "type_id": "OST-G15",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    11,
+    14,
+    11,
+    12,
+    12,
+    13,
+    12,
+    11,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 17,
+    "PS": 11,
+    "PM": 9,
+    "AP": 5,
+    "Ini": 13,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 14,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 45
+   },
+   "macros": {
+    "M-29": 13,
+    "M-31": 13,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-30": 13
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 407,
+    "native": 22,
+    "I": 429,
+    "E": 0,
+    "total": 429
+   },
+   "line": 2197
+  },
+  {
+   "id": "OST-G15-M04",
+   "type_id": "OST-G15",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    11,
+    14,
+    11,
+    12,
+    12,
+    13,
+    12,
+    11,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 17,
+    "PS": 11,
+    "PM": 9,
+    "AP": 5,
+    "Ini": 13,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 14,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 45
+   },
+   "macros": {
+    "M-5": 11,
+    "M-31": 13,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-30": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 11,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 405,
+    "native": 22,
+    "I": 427,
+    "E": 0,
+    "total": 427
+   },
+   "line": 2199
+  },
+  {
+   "id": "OST-G15-M05",
+   "type_id": "OST-G15",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    12,
+    14,
+    14,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 22,
+    "PS": 11,
+    "PM": 9,
+    "AP": 3,
+    "Ini": 11,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 11,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-8": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 411,
+    "native": 22,
+    "I": 433,
+    "E": 0,
+    "total": 433
+   },
+   "line": 2201
+  },
+  {
+   "id": "OST-G15-M06",
+   "type_id": "OST-G15",
+   "name": "Osservatore",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    10,
+    11,
+    10,
+    11,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 5,
+    "AP": 0
+   },
+   "params": {
+    "PF": 15,
+    "PS": 14,
+    "PM": 11,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 7,
+    "Vs": 6,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 40
+   },
+   "macros": {
+    "M-29": 12,
+    "M-31": 12,
+    "M-14": 12,
+    "M-39": 13,
+    "M-3": 12,
+    "M-30": 12
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 405,
+    "native": 22,
+    "I": 427,
+    "E": 0,
+    "total": 427
+   },
+   "line": 2203
+  },
+  {
+   "id": "OST-G16-M01",
+   "type_id": "OST-G16",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Bruiser / Apripista",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    16,
+    14,
+    16,
+    16,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 29,
+    "PS": 14,
+    "PM": 11,
+    "AP": 5,
+    "Ini": 13,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 13,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-8": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F09",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 478,
+    "native": 28.5,
+    "I": 506.5,
+    "E": 0,
+    "total": 506.5
+   },
+   "line": 2209
+  },
+  {
+   "id": "OST-G16-M02",
+   "type_id": "OST-G16",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    15,
+    13,
+    15,
+    15,
+    13,
+    12,
+    13,
+    12,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 26,
+    "PS": 13,
+    "PM": 10,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 13,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 71
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 12,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-8": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 445,
+    "native": 22,
+    "I": 467,
+    "E": 0,
+    "total": 467
+   },
+   "line": 2211
+  },
+  {
+   "id": "OST-G16-M03",
+   "type_id": "OST-G16",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    15,
+    12,
+    13,
+    13,
+    14,
+    13,
+    12,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 20,
+    "PS": 13,
+    "PM": 10,
+    "AP": 5,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 15,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 51
+   },
+   "macros": {
+    "M-29": 14,
+    "M-31": 14,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-30": 14
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 441,
+    "native": 22,
+    "I": 463,
+    "E": 0,
+    "total": 463
+   },
+   "line": 2213
+  },
+  {
+   "id": "OST-G16-M04",
+   "type_id": "OST-G16",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    15,
+    12,
+    13,
+    13,
+    14,
+    13,
+    12,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 20,
+    "PS": 13,
+    "PM": 10,
+    "AP": 5,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 15,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-30": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 439,
+    "native": 22,
+    "I": 461,
+    "E": 0,
+    "total": 461
+   },
+   "line": 2215
+  },
+  {
+   "id": "OST-G16-M05",
+   "type_id": "OST-G16",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    15,
+    13,
+    15,
+    15,
+    13,
+    12,
+    13,
+    12,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 26,
+    "PS": 13,
+    "PM": 10,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 13,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 71
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 12,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-8": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 445,
+    "native": 22,
+    "I": 467,
+    "E": 0,
+    "total": 467
+   },
+   "line": 2217
+  },
+  {
+   "id": "OST-G17-M01",
+   "type_id": "OST-G17",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    13,
+    16,
+    13,
+    14,
+    14,
+    15,
+    14,
+    13,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 22,
+    "PS": 14,
+    "PM": 11,
+    "AP": 6,
+    "Ini": 15,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 16,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 15,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-30": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 472,
+    "native": 24.5,
+    "I": 496.5,
+    "E": 0,
+    "total": 496.5
+   },
+   "line": 2223
+  },
+  {
+   "id": "OST-G17-M02",
+   "type_id": "OST-G17",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    15,
+    13,
+    15,
+    15,
+    13,
+    12,
+    13,
+    12,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 26,
+    "PS": 13,
+    "PM": 10,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 13,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 71
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 12,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-8": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 445,
+    "native": 22,
+    "I": 467,
+    "E": 0,
+    "total": 467
+   },
+   "line": 2225
+  },
+  {
+   "id": "OST-G17-M03",
+   "type_id": "OST-G17",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    15,
+    12,
+    13,
+    13,
+    14,
+    13,
+    12,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 20,
+    "PS": 13,
+    "PM": 10,
+    "AP": 5,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 15,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 51
+   },
+   "macros": {
+    "M-29": 14,
+    "M-31": 14,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-30": 14
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 441,
+    "native": 22,
+    "I": 463,
+    "E": 0,
+    "total": 463
+   },
+   "line": 2227
+  },
+  {
+   "id": "OST-G17-M04",
+   "type_id": "OST-G17",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    12,
+    15,
+    12,
+    13,
+    13,
+    14,
+    13,
+    12,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 20,
+    "PS": 13,
+    "PM": 10,
+    "AP": 5,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 15,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-30": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 439,
+    "native": 22,
+    "I": 461,
+    "E": 0,
+    "total": 461
+   },
+   "line": 2229
+  },
+  {
+   "id": "OST-G17-M05",
+   "type_id": "OST-G17",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    15,
+    13,
+    15,
+    15,
+    13,
+    12,
+    13,
+    12,
+    12
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 26,
+    "PS": 13,
+    "PM": 10,
+    "AP": 4,
+    "Ini": 12,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 13,
+    "PP": 12,
+    "SPELL": 6,
+    "Carico": 71
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 12,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-8": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 12,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 445,
+    "native": 22,
+    "I": 467,
+    "E": 0,
+    "total": 467
+   },
+   "line": 2231
+  },
+  {
+   "id": "OST-G17-M06",
+   "type_id": "OST-G17",
+   "name": "Osservatore",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    11,
+    12,
+    11,
+    12,
+    15,
+    14,
+    15,
+    14,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 6,
+    "AP": 0
+   },
+   "params": {
+    "PF": 18,
+    "PS": 16,
+    "PM": 12,
+    "AP": 5,
+    "Ini": 13,
+    "Mov": 7,
+    "Vs": 7,
+    "Visione": 15,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 45
+   },
+   "macros": {
+    "M-29": 13,
+    "M-31": 13,
+    "M-14": 13,
+    "M-39": 14,
+    "M-3": 13,
+    "M-30": 13
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 439,
+    "native": 22,
+    "I": 461,
+    "E": 0,
+    "total": 461
+   },
+   "line": 2233
+  },
+  {
+   "id": "OST-G18-M01",
+   "type_id": "OST-G18",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Buffer Morale / Faccia",
+   "gdr": [
+    "DPS",
+    "Cleanser"
+   ],
+   "pillars": [
+    13,
+    14,
+    13,
+    14,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 23,
+    "PS": 21,
+    "PM": 13,
+    "AP": 7,
+    "Ini": 15,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 15,
+    "M-14": 15,
+    "M-39": 16,
+    "M-3": 15,
+    "M-37": 16,
+    "M-42": 16
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F01",
+    "NAT-F12",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 522,
+    "native": 31.5,
+    "I": 553.5,
+    "E": 0,
+    "total": 553.5
+   },
+   "line": 2239
+  },
+  {
+   "id": "OST-G18-M02",
+   "type_id": "OST-G18",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    14,
+    16,
+    16,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 30,
+    "PS": 14,
+    "PM": 11,
+    "AP": 6,
+    "Ini": 13,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 13,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-8": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 480,
+    "native": 29,
+    "I": 509,
+    "E": 0,
+    "total": 509
+   },
+   "line": 2241
+  },
+  {
+   "id": "OST-G18-M03",
+   "type_id": "OST-G18",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    16,
+    13,
+    14,
+    14,
+    15,
+    14,
+    13,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 23,
+    "PS": 14,
+    "PM": 11,
+    "AP": 7,
+    "Ini": 15,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 16,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 57
+   },
+   "macros": {
+    "M-29": 15,
+    "M-31": 15,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-30": 15
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 476,
+    "native": 29,
+    "I": 505,
+    "E": 0,
+    "total": 505
+   },
+   "line": 2243
+  },
+  {
+   "id": "OST-G18-M04",
+   "type_id": "OST-G18",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    16,
+    13,
+    14,
+    14,
+    15,
+    14,
+    13,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 23,
+    "PS": 14,
+    "PM": 11,
+    "AP": 7,
+    "Ini": 15,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 16,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 15,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-30": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 474,
+    "native": 29,
+    "I": 503,
+    "E": 0,
+    "total": 503
+   },
+   "line": 2245
+  },
+  {
+   "id": "OST-G18-M05",
+   "type_id": "OST-G18",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    14,
+    16,
+    16,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 7,
+    "AP": 1
+   },
+   "params": {
+    "PF": 30,
+    "PS": 14,
+    "PM": 11,
+    "AP": 6,
+    "Ini": 13,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 13,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-8": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 480,
+    "native": 29,
+    "I": 509,
+    "E": 0,
+    "total": 509
+   },
+   "line": 2247
+  },
+  {
+   "id": "OST-G19-M01",
+   "type_id": "OST-G19",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    14,
+    15,
+    14,
+    15,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 26,
+    "PS": 23,
+    "PM": 15,
+    "AP": 8,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 16,
+    "M-39": 17,
+    "M-3": 16,
+    "M-37": 17,
+    "M-42": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F04",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 557,
+    "native": 39.5,
+    "I": 596.5,
+    "E": 0,
+    "total": 596.5
+   },
+   "line": 2253
+  },
+  {
+   "id": "OST-G19-M02",
+   "type_id": "OST-G19",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    17,
+    15,
+    17,
+    17,
+    15,
+    14,
+    15,
+    14,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 34,
+    "PS": 16,
+    "PM": 12,
+    "AP": 6,
+    "Ini": 14,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 15,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 87
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 14,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-8": 16
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 514,
+    "native": 33,
+    "I": 547,
+    "E": 0,
+    "total": 547
+   },
+   "line": 2255
+  },
+  {
+   "id": "OST-G19-M03",
+   "type_id": "OST-G19",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    17,
+    14,
+    15,
+    15,
+    16,
+    15,
+    14,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 26,
+    "PS": 16,
+    "PM": 12,
+    "AP": 8,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 64
+   },
+   "macros": {
+    "M-29": 16,
+    "M-31": 16,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-30": 16
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 510,
+    "native": 33,
+    "I": 543,
+    "E": 0,
+    "total": 543
+   },
+   "line": 2257
+  },
+  {
+   "id": "OST-G19-M04",
+   "type_id": "OST-G19",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    17,
+    14,
+    15,
+    15,
+    16,
+    15,
+    14,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 26,
+    "PS": 16,
+    "PM": 12,
+    "AP": 8,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-30": 16
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 508,
+    "native": 33,
+    "I": 541,
+    "E": 0,
+    "total": 541
+   },
+   "line": 2259
+  },
+  {
+   "id": "OST-G19-M05",
+   "type_id": "OST-G19",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    17,
+    15,
+    17,
+    17,
+    15,
+    14,
+    15,
+    14,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 34,
+    "PS": 16,
+    "PM": 12,
+    "AP": 6,
+    "Ini": 14,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 15,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 87
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 14,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-8": 16
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 514,
+    "native": 33,
+    "I": 547,
+    "E": 0,
+    "total": 547
+   },
+   "line": 2261
+  },
+  {
+   "id": "OST-G19-M06",
+   "type_id": "OST-G19",
+   "name": "Osservatore",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    13,
+    14,
+    13,
+    14,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 24,
+    "PS": 21,
+    "PM": 13,
+    "AP": 7,
+    "Ini": 15,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 57
+   },
+   "macros": {
+    "M-29": 15,
+    "M-31": 15,
+    "M-14": 15,
+    "M-39": 16,
+    "M-3": 15,
+    "M-30": 15
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 508,
+    "native": 33,
+    "I": 541,
+    "E": 0,
+    "total": 541
+   },
+   "line": 2263
+  },
+  {
+   "id": "OST-G20-M01",
+   "type_id": "OST-G20",
+   "name": "Portavoce",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 23,
+    "PM": 15,
+    "AP": 11,
+    "Ini": 17,
+    "Mov": 11,
+    "Vs": 10,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-8": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F09",
+    "NAT-F10",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 594,
+    "native": 40.5,
+    "I": 634.5,
+    "E": 0,
+    "total": 634.5
+   },
+   "line": 2269
+  },
+  {
+   "id": "OST-G20-M02",
+   "type_id": "OST-G20",
+   "name": "Custode",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    18,
+    17,
+    18,
+    18,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 21,
+    "PM": 13,
+    "AP": 9,
+    "Ini": 16,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 16,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-8": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 574,
+    "native": 33,
+    "I": 607,
+    "E": 0,
+    "total": 607
+   },
+   "line": 2271
+  },
+  {
+   "id": "OST-G20-M03",
+   "type_id": "OST-G20",
+   "name": "Emittente",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    18,
+    16,
+    17,
+    17,
+    18,
+    17,
+    16,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 34,
+    "PS": 21,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 79
+   },
+   "macros": {
+    "M-29": 18,
+    "M-31": 18,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-30": 18
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 576,
+    "native": 33,
+    "I": 609,
+    "E": 0,
+    "total": 609
+   },
+   "line": 2273
+  },
+  {
+   "id": "OST-G20-M04",
+   "type_id": "OST-G20",
+   "name": "Inseguitore",
+   "class": "Gruppo",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    18,
+    16,
+    17,
+    17,
+    18,
+    17,
+    16,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 34,
+    "PS": 21,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 18,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-30": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 574,
+    "native": 33,
+    "I": 607,
+    "E": 0,
+    "total": 607
+   },
+   "line": 2275
+  },
+  {
+   "id": "OST-G20-M05",
+   "type_id": "OST-G20",
+   "name": "Vincolatore",
+   "class": "Gruppo",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    18,
+    17,
+    18,
+    18,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 21,
+    "PM": 13,
+    "AP": 9,
+    "Ini": 16,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 16,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-8": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 574,
+    "native": 33,
+    "I": 607,
+    "E": 0,
+    "total": 607
+   },
+   "line": 2277
+  },
+  {
+   "id": "OST-G20-M06",
+   "type_id": "OST-G20",
+   "name": "Osservatore",
+   "class": "Gruppo",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    15,
+    16,
+    15,
+    16,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 31,
+    "PS": 25,
+    "PM": 15,
+    "AP": 11,
+    "Ini": 17,
+    "Mov": 9,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 71
+   },
+   "macros": {
+    "M-29": 17,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-30": 17
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 17,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 571,
+    "native": 33,
+    "I": 604,
+    "E": 0,
+    "total": 604
+   },
+   "line": 2279
+  },
+  {
+   "id": "OST-MB01",
+   "type_id": "OST-MB01",
+   "name": "Custode del reliquiario",
+   "class": "Mini Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    12,
+    14,
+    14,
+    12,
+    11,
+    12,
+    11,
+    11
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 12,
+    "AP": 2
+   },
+   "params": {
+    "PF": 29,
+    "PS": 11,
+    "PM": 9,
+    "AP": 5,
+    "Ini": 11,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 12,
+    "PP": 11,
+    "SPELL": 5,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 11,
+    "M-14": 12,
+    "M-39": 12,
+    "M-3": 12,
+    "M-8": 13,
+    "M-1": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 11,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 433,
+    "native": 36,
+    "I": 469,
+    "E": 0,
+    "total": 469
+   },
+   "line": 2287
+  },
+  {
+   "id": "OST-MB02",
+   "type_id": "OST-MB02",
+   "name": "Tiratore delle coordinate",
+   "class": "Mini Boss",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Ingannatore"
+   ],
+   "pillars": [
+    12,
+    15,
+    12,
+    13,
+    13,
+    14,
+    13,
+    12,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 12,
+    "AP": 2
+   },
+   "params": {
+    "PF": 26,
+    "PS": 13,
+    "PM": 10,
+    "AP": 7,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 15,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 51
+   },
+   "macros": {
+    "M-29": 14,
+    "M-31": 14,
+    "M-14": 13,
+    "M-39": 13,
+    "M-3": 13,
+    "M-11": 14,
+    "M-30": 14
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Perforante",
+    "PEN": 2,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 463,
+    "native": 30,
+    "I": 493,
+    "E": 0,
+    "total": 493
+   },
+   "line": 2291
+  },
+  {
+   "id": "OST-MB03",
+   "type_id": "OST-MB03",
+   "name": "Chirurgo delle giunture",
+   "class": "Mini Boss",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    12,
+    13,
+    12,
+    13,
+    16,
+    15,
+    16,
+    15,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 12,
+    "AP": 2
+   },
+   "params": {
+    "PF": 26,
+    "PS": 18,
+    "PM": 13,
+    "AP": 7,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 16,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 14,
+    "M-39": 15,
+    "M-3": 14,
+    "M-9": 14,
+    "M-25": 12
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F12",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 490,
+    "native": 36,
+    "I": 526,
+    "E": 0,
+    "total": 526
+   },
+   "line": 2295
+  },
+  {
+   "id": "OST-MB04",
+   "type_id": "OST-MB04",
+   "name": "Interprete del divieto",
+   "class": "Mini Boss",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    12,
+    13,
+    12,
+    13,
+    16,
+    15,
+    16,
+    15,
+    15
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 14,
+    "AP": 2
+   },
+   "params": {
+    "PF": 28,
+    "PS": 18,
+    "PM": 13,
+    "AP": 7,
+    "Ini": 14,
+    "Mov": 8,
+    "Vs": 7,
+    "Visione": 16,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 51
+   },
+   "macros": {
+    "M-5": 12,
+    "M-31": 14,
+    "M-14": 14,
+    "M-39": 15,
+    "M-3": 14,
+    "M-37": 15,
+    "M-42": 15,
+    "M-45": 13
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 12,
+    "AP": 2,
+    "damage": "2D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F08",
+    "NAT-F01"
+   ],
+   "published_pwr": {
+    "known": 509,
+    "native": 28.5,
+    "I": 537.5,
+    "E": 0,
+    "total": 537.5
+   },
+   "line": 2299
+  },
+  {
+   "id": "OST-MB05",
+   "type_id": "OST-MB05",
+   "name": "Demolitore della volta",
+   "class": "Mini Boss",
+   "role_desc": "Bruiser / Demolitore",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    17,
+    15,
+    17,
+    17,
+    15,
+    14,
+    15,
+    14,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 16,
+    "AP": 3
+   },
+   "params": {
+    "PF": 42,
+    "PS": 16,
+    "PM": 12,
+    "AP": 8,
+    "Ini": 14,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 15,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 87
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 14,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-1": 16,
+    "M-8": 16
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 540,
+    "native": 43,
+    "I": 583,
+    "E": 0,
+    "total": 583
+   },
+   "line": 2303
+  },
+  {
+   "id": "OST-MB06",
+   "type_id": "OST-MB06",
+   "name": "Nodo delle interferenze",
+   "class": "Mini Boss",
+   "role_desc": "Grid Controller / Sabotatore",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    14,
+    15,
+    14,
+    15,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 16,
+    "AP": 3
+   },
+   "params": {
+    "PF": 34,
+    "PS": 23,
+    "PM": 15,
+    "AP": 10,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 16,
+    "M-39": 17,
+    "M-3": 16,
+    "M-20": 16,
+    "M-45": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F02",
+    "NAT-F03",
+    "NAT-F10",
+    "NAT-F06"
+   ],
+   "published_pwr": {
+    "known": 564,
+    "native": 33.5,
+    "I": 597.5,
+    "E": 0,
+    "total": 597.5
+   },
+   "line": 2307
+  },
+  {
+   "id": "OST-MB07",
+   "type_id": "OST-MB07",
+   "name": "Inseguitore del falso volto",
+   "class": "Mini Boss",
+   "role_desc": "DPS Burst / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Ingannatore"
+   ],
+   "pillars": [
+    16,
+    18,
+    16,
+    17,
+    17,
+    18,
+    17,
+    16,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 18,
+    "AP": 3
+   },
+   "params": {
+    "PF": 42,
+    "PS": 21,
+    "PM": 13,
+    "AP": 12,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 18,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-30": 18,
+    "M-42": 16,
+    "M-26": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F13",
+    "NAT-F07",
+    "NAT-F08"
+   ],
+   "published_pwr": {
+    "known": 616,
+    "native": 39,
+    "I": 655,
+    "E": 0,
+    "total": 655
+   },
+   "line": 2311
+  },
+  {
+   "id": "OST-MB08",
+   "type_id": "OST-MB08",
+   "name": "Araldo del silenzio",
+   "class": "Mini Boss",
+   "role_desc": "Disrupter / Cacciatore d’Anomalie",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    16,
+    17,
+    16,
+    17,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 20,
+    "AP": 4
+   },
+   "params": {
+    "PF": 44,
+    "PS": 25,
+    "PM": 15,
+    "AP": 13,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-45": 17,
+    "M-37": 18,
+    "M-51": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F01",
+    "NAT-F03",
+    "NAT-F14",
+    "NAT-F04"
+   ],
+   "published_pwr": {
+    "known": 630,
+    "native": 47.5,
+    "I": 677.5,
+    "E": 0,
+    "total": 677.5
+   },
+   "line": 2315
+  },
+  {
+   "id": "OST-MB09-M01",
+   "type_id": "OST-MB09",
+   "name": "Portavoce",
+   "class": "Mini Boss",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    14,
+    15,
+    14,
+    15,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 26,
+    "PS": 23,
+    "PM": 15,
+    "AP": 8,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 16,
+    "M-39": 17,
+    "M-3": 16,
+    "M-37": 17,
+    "M-42": 17,
+    "M-45": 15
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F11",
+    "NAT-F04"
+   ],
+   "published_pwr": {
+    "known": 572,
+    "native": 41.5,
+    "I": 613.5,
+    "E": 0,
+    "total": 613.5
+   },
+   "line": 2321
+  },
+  {
+   "id": "OST-MB09-M02",
+   "type_id": "OST-MB09",
+   "name": "Custode",
+   "class": "Mini Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    17,
+    15,
+    17,
+    17,
+    15,
+    14,
+    15,
+    14,
+    14
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 34,
+    "PS": 16,
+    "PM": 12,
+    "AP": 6,
+    "Ini": 14,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 15,
+    "PP": 14,
+    "SPELL": 7,
+    "Carico": 87
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 14,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-8": 16
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 14,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 514,
+    "native": 33,
+    "I": 547,
+    "E": 0,
+    "total": 547
+   },
+   "line": 2323
+  },
+  {
+   "id": "OST-MB09-M03",
+   "type_id": "OST-MB09",
+   "name": "Emittente",
+   "class": "Mini Boss",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    14,
+    17,
+    14,
+    15,
+    15,
+    16,
+    15,
+    14,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 8,
+    "AP": 1
+   },
+   "params": {
+    "PF": 26,
+    "PS": 16,
+    "PM": 12,
+    "AP": 8,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 15,
+    "SPELL": 7,
+    "Carico": 64
+   },
+   "macros": {
+    "M-29": 16,
+    "M-31": 16,
+    "M-14": 15,
+    "M-39": 15,
+    "M-3": 15,
+    "M-30": 16
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 510,
+    "native": 33,
+    "I": 543,
+    "E": 0,
+    "total": 543
+   },
+   "line": 2325
+  },
+  {
+   "id": "OST-MB10-M01",
+   "type_id": "OST-MB10",
+   "name": "Portavoce",
+   "class": "Mini Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 23,
+    "PM": 15,
+    "AP": 11,
+    "Ini": 17,
+    "Mov": 11,
+    "Vs": 10,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-8": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F10",
+    "NAT-F11"
+   ],
+   "published_pwr": {
+    "known": 594,
+    "native": 38.5,
+    "I": 632.5,
+    "E": 0,
+    "total": 632.5
+   },
+   "line": 2331
+  },
+  {
+   "id": "OST-MB10-M02",
+   "type_id": "OST-MB10",
+   "name": "Custode",
+   "class": "Mini Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    18,
+    17,
+    18,
+    18,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 21,
+    "PM": 13,
+    "AP": 9,
+    "Ini": 16,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 16,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-8": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 574,
+    "native": 33,
+    "I": 607,
+    "E": 0,
+    "total": 607
+   },
+   "line": 2333
+  },
+  {
+   "id": "OST-MB10-M03",
+   "type_id": "OST-MB10",
+   "name": "Emittente",
+   "class": "Mini Boss",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    18,
+    16,
+    17,
+    17,
+    18,
+    17,
+    16,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 34,
+    "PS": 21,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 79
+   },
+   "macros": {
+    "M-29": 18,
+    "M-31": 18,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-30": 18
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 576,
+    "native": 33,
+    "I": 609,
+    "E": 0,
+    "total": 609
+   },
+   "line": 2335
+  },
+  {
+   "id": "OST-MB10-M04",
+   "type_id": "OST-MB10",
+   "name": "Inseguitore",
+   "class": "Mini Boss",
+   "role_desc": "Striker / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    18,
+    16,
+    17,
+    17,
+    18,
+    17,
+    16,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 34,
+    "PS": 21,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 18,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-30": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 574,
+    "native": 33,
+    "I": 607,
+    "E": 0,
+    "total": 607
+   },
+   "line": 2337
+  },
+  {
+   "id": "OST-B01",
+   "type_id": "OST-B01",
+   "name": "Re del contenitore vuoto",
+   "class": "Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    16,
+    14,
+    16,
+    16,
+    14,
+    13,
+    14,
+    13,
+    13
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 22,
+    "AP": 4
+   },
+   "params": {
+    "PF": 45,
+    "PS": 14,
+    "PM": 11,
+    "AP": 9,
+    "Ini": 13,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 14,
+    "PP": 13,
+    "SPELL": 6,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 13,
+    "M-14": 14,
+    "M-39": 14,
+    "M-3": 14,
+    "M-1": 15,
+    "M-8": 15,
+    "M-45": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 13,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F09",
+    "NAT-F10"
+   ],
+   "published_pwr": {
+    "known": 527,
+    "native": 41,
+    "I": 568,
+    "E": 0,
+    "total": 568
+   },
+   "line": 2345
+  },
+  {
+   "id": "OST-B02",
+   "type_id": "OST-B02",
+   "name": "Archivista delle bocche",
+   "class": "Boss",
+   "role_desc": "Disrupter / Erudito",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    13,
+    14,
+    13,
+    14,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 22,
+    "AP": 4
+   },
+   "params": {
+    "PF": 38,
+    "PS": 21,
+    "PM": 13,
+    "AP": 10,
+    "Ini": 15,
+    "Mov": 8,
+    "Vs": 8,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 57
+   },
+   "macros": {
+    "M-5": 13,
+    "M-31": 15,
+    "M-14": 15,
+    "M-39": 16,
+    "M-3": 15,
+    "M-13": 16,
+    "M-16": 16,
+    "M-17": 16,
+    "M-24": 16,
+    "M-37": 16,
+    "M-42": 16,
+    "M-45": 14
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 13,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 2,
+   "dodge": {
+    "macro": "M-31",
+    "value": 15,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F03",
+    "NAT-F14",
+    "NAT-F12"
+   ],
+   "published_pwr": {
+    "known": 618,
+    "native": 40,
+    "I": 658,
+    "E": 0,
+    "total": 658
+   },
+   "line": 2349
+  },
+  {
+   "id": "OST-B03",
+   "type_id": "OST-B03",
+   "name": "Occhio del percorso chiuso",
+   "class": "Boss",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Debuffer"
+   ],
+   "pillars": [
+    15,
+    18,
+    15,
+    16,
+    16,
+    17,
+    16,
+    15,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 24,
+    "AP": 4
+   },
+   "params": {
+    "PF": 45,
+    "PS": 18,
+    "PM": 13,
+    "AP": 13,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 18,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 71
+   },
+   "macros": {
+    "M-29": 17,
+    "M-31": 17,
+    "M-14": 16,
+    "M-39": 16,
+    "M-3": 16,
+    "M-11": 17,
+    "M-30": 17,
+    "M-22": 16
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 17,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Perforante",
+    "PEN": 2,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F01",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 595,
+    "native": 38.5,
+    "I": 633.5,
+    "E": 0,
+    "total": 633.5
+   },
+   "line": 2353
+  },
+  {
+   "id": "OST-B04",
+   "type_id": "OST-B04",
+   "name": "Matrice delle cicatrici",
+   "class": "Boss",
+   "role_desc": "Healer / Custode di corpi",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    14,
+    15,
+    14,
+    15,
+    18,
+    17,
+    18,
+    17,
+    17
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 24,
+    "AP": 4
+   },
+   "params": {
+    "PF": 42,
+    "PS": 23,
+    "PM": 15,
+    "AP": 11,
+    "Ini": 16,
+    "Mov": 9,
+    "Vs": 8,
+    "Visione": 18,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 64
+   },
+   "macros": {
+    "M-5": 14,
+    "M-31": 16,
+    "M-14": 16,
+    "M-39": 17,
+    "M-3": 16,
+    "M-9": 16,
+    "M-25": 14,
+    "M-38": 17,
+    "M-51": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 14,
+    "AP": 2,
+    "damage": "2D6+2",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F05",
+    "NAT-F12",
+    "NAT-F04",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 606,
+    "native": 44,
+    "I": 650,
+    "E": 0,
+    "total": 650
+   },
+   "line": 2357
+  },
+  {
+   "id": "OST-B05",
+   "type_id": "OST-B05",
+   "name": "Porta che cammina",
+   "class": "Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Grid Controller"
+   ],
+   "pillars": [
+    18,
+    17,
+    18,
+    18,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 26,
+    "AP": 5
+   },
+   "params": {
+    "PF": 56,
+    "PS": 21,
+    "PM": 13,
+    "AP": 12,
+    "Ini": 16,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 16,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-1": 18,
+    "M-8": 18,
+    "M-45": 17,
+    "M-26": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F04",
+    "NAT-F10",
+    "NAT-F09",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 645,
+    "native": 50,
+    "I": 695,
+    "E": 0,
+    "total": 695
+   },
+   "line": 2361
+  },
+  {
+   "id": "OST-B06",
+   "type_id": "OST-B06",
+   "name": "Giudice delle voci ricopiate",
+   "class": "Boss",
+   "role_desc": "Disrupter / Faccia",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    15,
+    16,
+    15,
+    16,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 26,
+    "AP": 5
+   },
+   "params": {
+    "PF": 47,
+    "PS": 25,
+    "PM": 15,
+    "AP": 14,
+    "Ini": 17,
+    "Mov": 9,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 71
+   },
+   "macros": {
+    "M-5": 15,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-37": 18,
+    "M-38": 18,
+    "M-40": 18,
+    "M-42": 18,
+    "M-45": 16,
+    "M-24": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 15,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F08",
+    "NAT-F01",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 677,
+    "native": 45.5,
+    "I": 722.5,
+    "E": 0,
+    "total": 722.5
+   },
+   "line": 2365
+  },
+  {
+   "id": "OST-B07",
+   "type_id": "OST-B07",
+   "name": "Cacciatore del passo finale",
+   "class": "Boss",
+   "role_desc": "DPS Burst / Infiltrato",
+   "gdr": [
+    "DPS",
+    "Rilevatore"
+   ],
+   "pillars": [
+    17,
+    18,
+    17,
+    18,
+    18,
+    18,
+    18,
+    17,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 28,
+    "AP": 6
+   },
+   "params": {
+    "PF": 55,
+    "PS": 23,
+    "PM": 15,
+    "AP": 15,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 10,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 9,
+    "Carico": 87
+   },
+   "macros": {
+    "M-5": 17,
+    "M-31": 18,
+    "M-14": 18,
+    "M-39": 18,
+    "M-3": 18,
+    "M-1": 17,
+    "M-26": 18,
+    "M-30": 18,
+    "M-11": 18,
+    "M-22": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 17,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F06",
+    "NAT-F07",
+    "NAT-F13",
+    "NAT-F09"
+   ],
+   "published_pwr": {
+    "known": 688,
+    "native": 45,
+    "I": 733,
+    "E": 0,
+    "total": 733
+   },
+   "line": 2369
+  },
+  {
+   "id": "OST-B08",
+   "type_id": "OST-B08",
+   "name": "Direttore delle giunture",
+   "class": "Boss",
+   "role_desc": "Grid Controller / Sabotatore",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    16,
+    17,
+    16,
+    17,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 28,
+    "AP": 6
+   },
+   "params": {
+    "PF": 52,
+    "PS": 25,
+    "PM": 15,
+    "AP": 15,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-20": 17,
+    "M-45": 17,
+    "M-25": 16,
+    "M-32": 17,
+    "M-33": 17,
+    "M-36": 17,
+    "M-51": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F02",
+    "NAT-F03",
+    "NAT-F10",
+    "NAT-F04",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 706,
+    "native": 48.5,
+    "I": 754.5,
+    "E": 0,
+    "total": 754.5
+   },
+   "line": 2373
+  },
+  {
+   "id": "OST-B09",
+   "type_id": "OST-B09",
+   "name": "Custode del nono eco",
+   "class": "Boss",
+   "role_desc": "DPS Tattico / Cacciatore d’Anomalie",
+   "gdr": [
+    "DPS",
+    "Controller"
+   ],
+   "pillars": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 30,
+    "AP": 6
+   },
+   "params": {
+    "PF": 60,
+    "PS": 25,
+    "PM": 15,
+    "AP": 15,
+    "Ini": 18,
+    "Mov": 11,
+    "Vs": 10,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 18,
+    "M-14": 18,
+    "M-39": 18,
+    "M-3": 18,
+    "M-1": 18,
+    "M-8": 18,
+    "M-13": 18,
+    "M-16": 18,
+    "M-17": 18,
+    "M-20": 18,
+    "M-22": 18,
+    "M-24": 18,
+    "M-25": 18,
+    "M-30": 18,
+    "M-37": 18,
+    "M-38": 18,
+    "M-40": 18,
+    "M-42": 18,
+    "M-45": 18,
+    "M-49": 18,
+    "M-51": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 2,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F08",
+    "NAT-F03",
+    "NAT-F04",
+    "NAT-F09",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 918,
+    "native": 55,
+    "I": 973,
+    "E": 0,
+    "total": 973
+   },
+   "line": 2377
+  },
+  {
+   "id": "OST-B10-M01",
+   "type_id": "OST-B10",
+   "name": "Portavoce",
+   "class": "Boss",
+   "role_desc": "Grid Controller / Faccia",
+   "gdr": [
+    "DPS",
+    "Healer"
+   ],
+   "pillars": [
+    16,
+    17,
+    16,
+    17,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 34,
+    "PS": 25,
+    "PM": 15,
+    "AP": 11,
+    "Ini": 17,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 18,
+    "SPELL": 9,
+    "Carico": 79
+   },
+   "macros": {
+    "M-5": 16,
+    "M-31": 17,
+    "M-14": 17,
+    "M-39": 18,
+    "M-3": 17,
+    "M-37": 18,
+    "M-42": 18,
+    "M-45": 17
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 16,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 17,
+    "AP": 1
+   },
+   "faculties": [
+    "NAT-F03",
+    "NAT-F04",
+    "NAT-F05",
+    "NAT-F11",
+    "NAT-F14"
+   ],
+   "published_pwr": {
+    "known": 618,
+    "native": 49.5,
+    "I": 667.5,
+    "E": 0,
+    "total": 667.5
+   },
+   "line": 2383
+  },
+  {
+   "id": "OST-B10-M02",
+   "type_id": "OST-B10",
+   "name": "Custode",
+   "class": "Boss",
+   "role_desc": "Tank Fisico / Apripista",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    18,
+    17,
+    18,
+    18,
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 40,
+    "PS": 21,
+    "PM": 13,
+    "AP": 9,
+    "Ini": 16,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 17,
+    "PP": 16,
+    "SPELL": 8,
+    "Carico": 96
+   },
+   "macros": {
+    "M-5": 18,
+    "M-31": 16,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-8": 18
+   },
+   "attack": {
+    "macro": "M-5",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Contundente",
+    "PEN": 1,
+    "range_m": 1,
+    "projectiles": null
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 16,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 574,
+    "native": 33,
+    "I": 607,
+    "E": 0,
+    "total": 607
+   },
+   "line": 2385
+  },
+  {
+   "id": "OST-B10-M03",
+   "type_id": "OST-B10",
+   "name": "Emittente",
+   "class": "Boss",
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "gdr": [
+    "DPS",
+    "Tank"
+   ],
+   "pillars": [
+    16,
+    18,
+    16,
+    17,
+    17,
+    18,
+    17,
+    16,
+    18
+   ],
+   "pillar_order": "STR/COO/TAG/VIT/FAT/INT/EGO/CAR/COG",
+   "native_bonus": {
+    "PF": 10,
+    "AP": 2
+   },
+   "params": {
+    "PF": 34,
+    "PS": 21,
+    "PM": 13,
+    "AP": 11,
+    "Ini": 18,
+    "Mov": 10,
+    "Vs": 9,
+    "Visione": 19,
+    "PP": 17,
+    "SPELL": 8,
+    "Carico": 79
+   },
+   "macros": {
+    "M-29": 18,
+    "M-31": 18,
+    "M-14": 17,
+    "M-39": 17,
+    "M-3": 17,
+    "M-30": 18
+   },
+   "attack": {
+    "macro": "M-29",
+    "macro_value": 18,
+    "AP": 2,
+    "damage": "3D6",
+    "type": "Perforante",
+    "PEN": 1,
+    "range_m": 12,
+    "projectiles": 9
+   },
+   "native_PA": 3,
+   "dodge": {
+    "macro": "M-31",
+    "value": 18,
+    "AP": 1
+   },
+   "faculties": [],
+   "published_pwr": {
+    "known": 576,
+    "native": 33,
+    "I": 609,
+    "E": 0,
+    "total": 609
+   },
+   "line": 2387
+  }
+ ]
+}

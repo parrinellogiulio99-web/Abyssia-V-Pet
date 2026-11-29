@@ -1,0 +1,733 @@
+{
+ "_meta": {
+  "source": "Riferimenti fuori ambito usati per i ricalcoli: LB1 II.2 (scale), II.3-II.5 (formule), V (Talenti passivi, tabella r.1165-1199 Sez.02), VII (CAP-SCU, Sez.03 r.1073-1157), VIII (Censo r.2449-2463, FOC-MAG-01 r.2289 Sez.04), IX.10.10 (vocabolario GDR, Sez.05 r.1163-1403)",
+  "count": 6,
+  "notes": "Scale: coppie [indice_inizio_fascia, Base]; fascia valida fino a <+0,5. GDR_COMPOUND: posizioni occupate (2 = Bruiser = DPS+Tank; 0 = qualificatore; None = 1-2 secondo funzioni)."
+ },
+ "scales": {
+  "PF": [
+   [
+    1.5,
+    3
+   ],
+   [
+    2.0,
+    3
+   ],
+   [
+    2.5,
+    3
+   ],
+   [
+    3.0,
+    3
+   ],
+   [
+    3.5,
+    3
+   ],
+   [
+    4.0,
+    3
+   ],
+   [
+    4.5,
+    4
+   ],
+   [
+    5.0,
+    4
+   ],
+   [
+    5.5,
+    4
+   ],
+   [
+    6.0,
+    4
+   ],
+   [
+    6.5,
+    4
+   ],
+   [
+    7.0,
+    5
+   ],
+   [
+    7.5,
+    5
+   ],
+   [
+    8.0,
+    5
+   ],
+   [
+    8.5,
+    5
+   ],
+   [
+    9.0,
+    6
+   ],
+   [
+    9.5,
+    6
+   ],
+   [
+    10.0,
+    6
+   ],
+   [
+    10.5,
+    7
+   ],
+   [
+    11.0,
+    7
+   ],
+   [
+    11.5,
+    7
+   ],
+   [
+    12.0,
+    7
+   ],
+   [
+    12.5,
+    8
+   ],
+   [
+    13.0,
+    8
+   ],
+   [
+    13.5,
+    9
+   ],
+   [
+    14.0,
+    9
+   ],
+   [
+    14.5,
+    9
+   ],
+   [
+    15.0,
+    10
+   ],
+   [
+    15.5,
+    10
+   ],
+   [
+    16.0,
+    11
+   ],
+   [
+    16.5,
+    11
+   ],
+   [
+    17.0,
+    12
+   ],
+   [
+    17.5,
+    12
+   ],
+   [
+    18.0,
+    13
+   ],
+   [
+    18.5,
+    14
+   ],
+   [
+    19.0,
+    14
+   ],
+   [
+    19.5,
+    15
+   ],
+   [
+    20.0,
+    16
+   ],
+   [
+    20.5,
+    16
+   ],
+   [
+    21.0,
+    17
+   ],
+   [
+    21.5,
+    18
+   ],
+   [
+    22.0,
+    19
+   ],
+   [
+    22.5,
+    20
+   ],
+   [
+    23.0,
+    21
+   ],
+   [
+    23.5,
+    22
+   ],
+   [
+    24.0,
+    23
+   ],
+   [
+    24.5,
+    24
+   ],
+   [
+    25.0,
+    25
+   ],
+   [
+    25.5,
+    26
+   ],
+   [
+    26.0,
+    27
+   ],
+   [
+    26.5,
+    28
+   ],
+   [
+    27.0,
+    30
+   ]
+  ],
+  "PS": [
+   [
+    1.0,
+    3
+   ],
+   [
+    1.5,
+    3
+   ],
+   [
+    2.0,
+    3
+   ],
+   [
+    2.5,
+    4
+   ],
+   [
+    3.0,
+    4
+   ],
+   [
+    3.5,
+    4
+   ],
+   [
+    4.0,
+    4
+   ],
+   [
+    4.5,
+    5
+   ],
+   [
+    5.0,
+    5
+   ],
+   [
+    5.5,
+    5
+   ],
+   [
+    6.0,
+    6
+   ],
+   [
+    6.5,
+    6
+   ],
+   [
+    7.0,
+    7
+   ],
+   [
+    7.5,
+    7
+   ],
+   [
+    8.0,
+    7
+   ],
+   [
+    8.5,
+    8
+   ],
+   [
+    9.0,
+    8
+   ],
+   [
+    9.5,
+    9
+   ],
+   [
+    10.0,
+    9
+   ],
+   [
+    10.5,
+    10
+   ],
+   [
+    11.0,
+    11
+   ],
+   [
+    11.5,
+    11
+   ],
+   [
+    12.0,
+    12
+   ],
+   [
+    12.5,
+    13
+   ],
+   [
+    13.0,
+    14
+   ],
+   [
+    13.5,
+    14
+   ],
+   [
+    14.0,
+    15
+   ],
+   [
+    14.5,
+    16
+   ],
+   [
+    15.0,
+    17
+   ],
+   [
+    15.5,
+    18
+   ],
+   [
+    16.0,
+    19
+   ],
+   [
+    16.5,
+    21
+   ],
+   [
+    17.0,
+    22
+   ],
+   [
+    17.5,
+    23
+   ],
+   [
+    18.0,
+    25
+   ]
+  ],
+  "PM": [
+   [
+    2.5,
+    4
+   ],
+   [
+    3.0,
+    4
+   ],
+   [
+    3.5,
+    5
+   ],
+   [
+    4.0,
+    5
+   ],
+   [
+    4.5,
+    6
+   ],
+   [
+    5.0,
+    6
+   ],
+   [
+    5.5,
+    7
+   ],
+   [
+    6.0,
+    7
+   ],
+   [
+    6.5,
+    8
+   ],
+   [
+    7.0,
+    8
+   ],
+   [
+    7.5,
+    9
+   ],
+   [
+    8.0,
+    9
+   ],
+   [
+    8.5,
+    10
+   ],
+   [
+    9.0,
+    11
+   ],
+   [
+    9.5,
+    12
+   ],
+   [
+    10.0,
+    13
+   ],
+   [
+    10.5,
+    13
+   ],
+   [
+    11.0,
+    15
+   ]
+  ],
+  "AP": [
+   [
+    0.0001,
+    1
+   ],
+   [
+    0.5,
+    1
+   ],
+   [
+    1.0,
+    1
+   ],
+   [
+    1.5,
+    1
+   ],
+   [
+    2.0,
+    1
+   ],
+   [
+    2.5,
+    2
+   ],
+   [
+    3.0,
+    2
+   ],
+   [
+    3.5,
+    2
+   ],
+   [
+    4.0,
+    3
+   ],
+   [
+    4.5,
+    4
+   ],
+   [
+    5.0,
+    5
+   ],
+   [
+    5.5,
+    6
+   ],
+   [
+    6.0,
+    7
+   ],
+   [
+    6.5,
+    9
+   ]
+  ]
+ },
+ "scales_meta": {
+  "PF": {
+   "index": "(STR+VIT+TAG)/2",
+   "base_max": 30,
+   "cap_total": 60
+  },
+  "PS": {
+   "index": "(EGO+CAR)/2",
+   "base_max": 25,
+   "cap_total": 30
+  },
+  "PM": {
+   "index": "FAT/2+2",
+   "base_max": 15,
+   "cap_total": 25
+  },
+  "AP": {
+   "index": "(COG+INT+COO)/8",
+   "base_max": 9,
+   "cap_total": 15
+  }
+ },
+ "derived_formulas": {
+  "initiative": "floor((COG+COO)/2)",
+  "movement_m_round": "floor((COO+TAG)/4+2)",
+  "vs_kmh": "1+floor((COO+VIT)/4)",
+  "load_kg": "floor(STR*TAG/4+15)",
+  "vision_m": "floor((INT+COG)/2+1)",
+  "passive_perception": "floor((INT+CAR+EGO+COG)/4)",
+  "knowledge_max": "min(24, floor((FAT+INT+EGO+COG)/3))",
+  "spell": "min(9, floor((FAT+INT+EGO+COG)/8))",
+  "rec_PF_4h": "floor((VIT+STR)/6)",
+  "rec_PS_1h": "floor((EGO+CAR)/6)",
+  "rec_PM_1h": "floor((COG+FAT)/6)"
+ },
+ "passive_talents": {
+  "TAL-P-STR-01": {
+   "req": {
+    "STR": 11
+   },
+   "effect": {
+    "load_kg": 10
+   },
+   "text": "+10 kg al Carico personale"
+  },
+  "TAL-P-COO-01": {
+   "req": {
+    "COO": 11
+   },
+   "effect": {
+    "movement": 1
+   },
+   "text": "+1 m al Movimento gratuito"
+  },
+  "TAL-P-TAG-01": {
+   "req": {
+    "TAG": 11
+   },
+   "effect": {
+    "PF": 3
+   },
+   "text": "+3 al Massimo PF"
+  },
+  "TAL-P-VIT-01": {
+   "req": {
+    "VIT": 11
+   },
+   "effect": {
+    "rec_PF_4h": 1
+   },
+   "text": "+1 PF a ogni recupero 4h"
+  },
+  "TAL-P-FAT-01": {
+   "req": {
+    "FAT": 11
+   },
+   "effect": {
+    "PM": 2
+   },
+   "text": "+2 al Massimo PM"
+  },
+  "TAL-P-INT-01": {
+   "req": {
+    "INT": 11
+   },
+   "effect": {
+    "knowledge_max": 1
+   },
+   "text": "+1 conoscenza massima"
+  },
+  "TAL-P-EGO-01": {
+   "req": {
+    "EGO": 11
+   },
+   "effect": {
+    "PS": 2
+   },
+   "text": "+2 al Massimo PS"
+  },
+  "TAL-P-CAR-01": {
+   "req": {
+    "CAR": 11
+   },
+   "effect": {},
+   "text": "+1 Percezione Passiva situazionale (segnali corporei)"
+  },
+  "TAL-P-COG-01": {
+   "req": {
+    "COG": 11
+   },
+   "effect": {
+    "initiative": 1
+   },
+   "text": "+1 Iniziativa"
+  },
+  "TAL-P-INT-02": {
+   "req": {
+    "INT": 11
+   },
+   "effect": {},
+   "text": "+1 Percezione Passiva situazionale (meccanismi)"
+  }
+ },
+ "school_capabilities": {
+  "CAP-SCU01-05-1": {
+   "PM": 1
+  },
+  "CAP-SCU04-05-1": {
+   "PM": 1
+  },
+  "CAP-SCU05-05-1": {
+   "PM": 1
+  },
+  "CAP-SCU01-01-1": {},
+  "CAP-SCU04-01-1": {},
+  "CAP-SCU05-01-1": {}
+ },
+ "censo_credits": {
+  "CEN-01": 5.0,
+  "CEN-02": 15.0,
+  "CEN-03": 30.0,
+  "CEN-04": 60.0,
+  "CEN-05": 120.0,
+  "CEN-06": 240.0,
+  "CEN-07": 480.0,
+  "CEN-08": 960.0
+ },
+ "item_prices": {
+  "FOC-MAG-01": 0.5
+ },
+ "gdr_vocabulary": [
+  "DPS",
+  "Nuker",
+  "Tank",
+  "Guardian / Guardiano",
+  "Grid Controller / Ground Controller",
+  "Controller",
+  "Nerfer / Debuffer",
+  "Disrupter",
+  "Healer",
+  "Cleanser",
+  "Buffer",
+  "Resource Support",
+  "Scout",
+  "Rilevatore",
+  "Ricercatore",
+  "Repertatore",
+  "Intervistatore",
+  "Analista",
+  "Esperto / Erudito",
+  "Decifratore",
+  "Profilatore",
+  "Verificatore / Autenticatore",
+  "Archivista",
+  "Coordinatore d’indagine",
+  "Controinvestigatore",
+  "Comunicatore",
+  "Lettore sociale / Empatico",
+  "Connettore",
+  "Performer",
+  "Persuasore",
+  "Negozziatore",
+  "Mediatore",
+  "Ingannatore",
+  "Intimidatore",
+  "Comandante",
+  "Risoluto",
+  "Sostenitore sociale",
+  "Diagnosta",
+  "Progettista",
+  "Fabbricatore / Artigiano",
+  "Integratore / Assemblatore",
+  "Riparatore",
+  "Manutentore / Calibratore",
+  "Curatore / Operatore sanitario",
+  "Smontatore / Recuperatore",
+  "Operatore",
+  "Specialista d’accesso",
+  "Sabotatore",
+  "Disinnescatore / Neutralizzatore",
+  "Navigatore",
+  "Esploratore / Scout",
+  "Tracciatore / Tracker",
+  "Apripista / Pioniere",
+  "Conduttore / Pilota",
+  "Trasportatore / Carrier",
+  "Logista / Quartermaster",
+  "Procacciatore / Forager",
+  "Allestitore di campo",
+  "Resistente ambientale",
+  "Soccorritore / Rescuer",
+  "Interdittore logistico"
+ ],
+ "gdr_compound_positions": {
+  "DPS fisico, magico, ranged, melee, tattico": 1,
+  "DPS Burst": 1,
+  "Tank fisico / Tank magico": 1,
+  "Buffer tattico / Buffer morale": 1,
+  "Supporto magico": null,
+  "Bruiser": 2,
+  "Striker / Skirmisher": 1,
+  "Assassin": null,
+  "Summoner": null,
+  "Trapper": null,
+  "Ritualista": 0,
+  "Demolitore": 1,
+  "Infiltrato / Impostore / Sottocopertura": null,
+  "Faccia / Face": null,
+  "Diplomatico / Rappresentante": null,
+  "Oratore / Intrattenitore": null,
+  "Medico legale / Forense": null,
+  "Medico / Tecnico sanitario": null,
+  "Sensitivo / Divinatore": null,
+  "Cacciatore d’Anomalie": null,
+  "Sorvegliante / Sentinella / Watch": null,
+  "Investigatore / Detective": null,
+  "Guida / Expedition Leader / Ranger / Survivalist": null,
+  "Sopravvissuto / Survivor": null,
+  "Supporto logistico": null
+ }
+}

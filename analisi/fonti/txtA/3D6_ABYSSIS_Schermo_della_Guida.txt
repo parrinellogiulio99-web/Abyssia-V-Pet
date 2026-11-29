@@ -1,0 +1,111 @@
+1 Risoluzione e tempo tattico
+3D6 ABYSSIS | Riepilogo delle procedure | I record specifici conservano requisiti ed eccezioni
+
+Prima dei dadi                                                                 Contrapposte
+Dichiara obiettivo e metodo. Verifica possibilità materiale, Possesso,         Ordine: Critico, Successo Automatico, Successo Ordinario, Equal,
+accessi, Gate, bersaglio, strumenti e risorse. Calcola il valore operativo e   Fallimento Ordinario, Fallimento Automatico, Fumble. Nella stessa
+poi il Target Finale T. Paga nella finestra prevista. Un requisito mancante    categoria: MdS maggiore, poi R più basso, quando applicabili. MdS
+non diventa una penalità. [I.1; I.5]                                           ordinario = T - R; Critico = max(0, T - R); Fumble e automatici senza
+                                                                               MdS. Parità persistente: stallo; in Attacco/Difesa favorisce il Difensore.
+Modificatori                                                                   [I.3; VI.4.3]
+Per la stessa funzione: bonus maggiore e penalità peggiore. Il cumulo
+                                                                               Round e ingresso
+richiede autorizzazione espressa. Dopo l'Anti-Stacking somma
+algebricamente i modificatori validi. Target e gradi di Vantaggio sono         Un round dura 6 secondi. Iniziativa passiva decrescente; ordine relativo
+effetti distinti. [I.1.5]                                                      dei pari fissato una volta. Chi entra in uno scontro avviato riceve il primo
+                                                                               turno dal round successivo. Il sorpreso perde 1 AP sul primo budget e
+Dadi Estesi                                                                    non reagisce prima del proprio primo turno. [VI.1]
+Compensa prima tutti i gradi validi. Netto 0: 3D6. Vantaggio I/II/III:
+                                                                               Ciclo AP
+4/5/6D6, conserva i tre più bassi. Svantaggio I/II/III: 4/5/6D6, conserva i
+tre più alti. Netto almeno +IV: Successo Automatico; al massimo -IV:           Un solo budget iniziale, anche per le reazioni prima del primo turno.
+Fallimento Automatico. Gli automatici non hanno R o MdS. [I.2.1-3]             All'inizio del primo turno non si ricarica. Dal secondo proprio turno
+                                                                               rinnova il budget, scartando gli AP precedenti. Il cambio di round da solo
+Esiti                                                                          non rinnova gli AP. [VI.2.1]
+R è la somma dei tre dadi conservati. R = 3: Critico naturale. R = 18:
+                                                                               Quota offensiva
+Fumble. CR locali autorizzate possono ampliare il Critico a 3-4 o 3-4-5.
+Altrimenti R < T: Successo Ordinario; R = T: Equal e riuscita; R > T:          Massimo tre azioni offensive per ciclo AP, comprese le reazioni offensive
+Fallimento. Equal non richiede conferma generale. [I.2.4-7]                    autorizzate e i comandi offensivi pertinenti. AP e quota sono limiti
+                                                                               separati. Una prova imposta costa 0 AP; le Difese ordinarie sono
+                                                                               volontarie. Presenze controllate: verifica il regime e la quota della fonte.
+                                                                               [VI.2; VI.12]
+
+
+
+
+3D6 ABYSSIS | Schermo della Guida                                                                                                                      1/3
+2 Combattimento danno e soccorso
+3D6 ABYSSIS | Riepilogo delle procedure | I record specifici conservano requisiti ed eccezioni
+
+Movimento                                                                      Prono e Stordimento
+1 casella = 1 m. Ortogonale 1 m; diagonali 1, 2, 1, 2 m per l'intero           Prono COND-006: -1 attacchi fisici propri; contro il soggetto +1 mischia,
+round. Il terreno difficile raddoppia il costo d'ingresso. Per l'angolo        -1 distanza; -1 alla Schivata. Assumere Prono e rialzarsi costano 1 AP
+almeno una casella laterale dev'essere attraversabile, con spazio reale        ciascuno con i requisiti. Stordimento COND-019: -2 Target azioni
+sufficiente. G si rinnova per round. Nel proprio turno 1 AP acquista fino a    volontarie, G dimezzato per difetto; AP, Difese e prove imposte invariati.
+2 m; il residuo acquistato scade a fine turno. [VI.3]                          Durata e refrattarietà: VI.9.3. [VI.7.1]
+
+Misura e tiro                                                                  Paura ed Emorragia
+Distanza = max(dx,dy) + floor(min(dx,dy)/2), indipendente dalle                Paura COND-020: -2 alle azioni volontarie contro la fonte; Difese e prove
+diagonali già mosse. Fino a R nessuna penalità propria; oltre R fino a M:      imposte escluse. Resistenza M-39 prevista dal record; nessuna fuga
+-2; oltre M: indisponibile. Copertura 25/50/75%: -1/-2/-3 al Target del tiro   obbligatoria. Emorragia COND-018: 1 PF diretto per pulsazione, massimo
+diretto fisico; totale: tiro indisponibile. Distanza e copertura si sommano.   residuo fra istanze; conserva scadenza, frequenza e rimozione. [VI.9.2-4]
+[VI.5.2; VI.8.1-2]
+                                                                               Zero PF
+Attacco e Difesa                                                               Incosciente e Instabile a 3. Il round della caduta non causa perdita
+Attacco normale 1 AP; modalità impegnativa o pesante prevista 2 AP,            periodica; poi -1 alla fine di ciascun round completo successivo, oppure
+salvo record. Una sola Difesa ordinaria: Parata M-6 o Schivata M-31, 1         ogni 6 secondi fuori scontro, conservando la scadenza. Nuovo evento
+AP, dichiarata e pagata prima dei dadi dell'Attacco. Il colpo richiede         distinto a netto positivo: -1. Stabile colpito: avvia 3 e sottrai 1, resta 2. A
+riuscita individuale e prevalenza; parità al Difensore. Verifica mezzo,        0 Instabilità: Morte. [VI.11]
+percezione e spazio. [VI.4]
+                                                                               Soccorso
+Danno personale                                                                Stabilizzare: M-9 Medicina d'emergenza, 2 AP / 12 secondi, vivente
+Somma il pool dell'evento. PA efficace = max(0, PA - PEN). Assorbimento        Instabile entro 1 m raggiungibile, strumenti idonei, OGG-030 x1
+= min(PA efficace, floor(lordo personale/2)). Sottrai una sola volta. Poi      consumato all'avvio. Riuscita anche Equal: Stabilizzato, sempre a 0 PF.
+rapporto elementare con arrotondamento e mitigazioni post-netto                Arrestare Emorragia richiede anche due mani e OGG-029; la stessa
+autorizzate. Il Critico non raddoppia il danno per regola generale. Gli IP     riuscita stabilizza. Un recupero legale ad almeno 1 PF termina gli stati
+hanno una procedura distinta. [VI.6; VII.5]                                    ordinari da zero PF. [VI.9.2; VI.11.4]
+
+
+
+
+3D6 ABYSSIS | Schermo della Guida                                                                                                                         2/3
+3 Scenario esposizioni e ricompense
+3D6 ABYSSIS | Riepilogo delle procedure | I record specifici conservano requisiti ed eccezioni
+
+Tempo unico e registri                                                        Continuità del Dossier
+Procedi fino alla prima scadenza pertinente. Conserva secondi residui,        Blocco: conserva stato, flag e residuo u; ripresa secondo XI.3.2.
+fonti, istanze, pulsazioni e interruzioni fra combattimento, viaggio e        Arretramento non cancella eventi e non scende sotto C0. A C = L applica
+riposo. Base, bonus, Massimo e Corrente restano distinti. Non ricaricare      la procedura terminale; il fallimento aggiunge +2 D una sola volta per
+risorse al cambio di scena. [II.2; X.1; XI.14]                                istanza. Completamento, liquidazione e premi dipendono dai requisiti
+                                                                              effettivi. [XI.3; XI.5; XI.8-10]
+Spedizione
+                                                                              Faglia
+Registra finestre di cibo e acqua, Debiti F/S anche frazionari, sforzo
+equivalente U/B, W e sonno valido. Freddo e Caldo hanno dose e                Prima del gioco: fonte e ancoraggio reali, perimetro, piste e due vie
+Protezione P separati; P non è PA. Lotto, fonte e contaminazione              operative, strumenti e tempi, ingressi e ritirata. Tieni distinti flag Q,
+rimangono identificati. Apnea e recuperi conservano la prossima               malus attuali, estensioni E, esposizioni personali e stato della sorgente.
+scadenza. PC non è PS. [X.1-9; A16-A19]                                       Un contenimento locale non è automaticamente chiusura del Dossier.
+                                                                              [XIII.15; A25-A26]
+Dossier e Orologio
+                                                                              PWR e incontro
+Un solo Dossier Attivo per gruppo. Apertura con D < L: C0 = D e C = C0.
+Q1/Q2/Q3/Q4 a 25/50/75/100%. Al primo raggiungimento risolvi i relativi       Stessa lettura e modello per tutti i contributi. Tieni separati intrinseco I
+eventi in ordine; conserva i flag anche se C arretra. In Sandbox non          ed equipaggiamento E, corpi autonomi e presenze controllate,
+creare un Orologio implicito. [XI.3-5]                                        alternative e dotazioni condivise. Non contare una fonte due volte. ND
+                                                                              non è 0: niente Grado definitivo da un totale parziale. G e T reali non
+Incrementi autorizzati                                                        arrotondati determinano ρ e il Grado effettivo. [IX; XII.2-7; A23; A31]
+Fallimento magico rilevante di un metodo iniziato: +1 C, incluso
+                                                                              Premi e chiusura
+Automatico. Fumble naturale rilevante: +2 C, sostituisce il +1 dello
+stesso evento. Stallo: +1 ogni 600 secondi completi, un solo u condiviso;     Dossier: 40 x ℓ x d PExp per PG secondo partecipazione e requisiti.
+attività pertinenti e trasferimenti necessari non sono stallo. Progresso      Incontro: unico premio dell'istanza, classe prevalente e Grado effettivo;
+effettivo azzera u. Gli altri eventi hanno il proprio record. [XI.6]          nessuna moltiplicazione per fasi. Tieni distinti riconoscimenti personali,
+                                                                              premi Critico e beni ricevuti. Promesse di pagamento non sono
+                                                                              inventario. [III.3.5-6; XI.8-10; XII.15; A27]
+
+
+
+
+3D6 ABYSSIS | Schermo della Guida                                                                                                                      3/3
+

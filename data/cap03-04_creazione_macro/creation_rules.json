@@ -1,0 +1,187 @@
+{
+ "_meta": {
+  "source": "LB1 III.1.1-III.1.9, III.2.1, II.1.2-II.1.3",
+  "count": 1,
+  "notes": "Vincoli deterministici della creazione."
+ },
+ "start_grade": "I",
+ "pillars": {
+  "order": [
+   "STR",
+   "COO",
+   "TAG",
+   "VIT",
+   "FAT",
+   "INT",
+   "EGO",
+   "CAR",
+   "COG"
+  ],
+  "base": 7,
+  "increases_P": 18,
+  "max_at_creation": 11,
+  "sum_at_creation_before_subclass": 81,
+  "biological_limit": 18
+ },
+ "macros": {
+  "count": 12,
+  "professional": 6,
+  "from_sources": 6,
+  "base_permanent": 7,
+  "increases_M": 32,
+  "max_at_creation": 11,
+  "cap_rule": "value <= (A+B)/2 (mezzi punti conservati, valore intero)",
+  "expected_value_sum": 116,
+  "unassignable_M": "riserva iniziale (destinazioni = 12 Macro iniziali, tetto 11 anche dopo la creazione)"
+ },
+ "sources_order": [
+  "Archetipo",
+  "Origine",
+  "Background",
+  "Religione/Dogma"
+ ],
+ "source_grant": {
+  "macros": 2,
+  "composition": "1 fissa + 1 scelta dal pool",
+  "substitution_steps": [
+   "Applicare la fissa",
+   "Se fissa gia posseduta: sostituirla con una Macro legale del pool",
+   "Scegliere dal pool una seconda Macro distinta e legale",
+   "Se il pool non basta: Macro legali nei Poli rappresentati da fissa e pool della fonte",
+   "Se ancora impossibile: cambiare fonte dello stesso tipo"
+  ]
+ },
+ "dependent_macros": {
+  "M-17": [
+   "M-13",
+   "M-16"
+  ],
+  "M-28": [
+   "M-5",
+   "M-26"
+  ],
+  "M-34": [
+   "M-32",
+   "M-33"
+  ],
+  "M-36": [
+   "M-25",
+   "M-32"
+  ]
+ },
+ "initial_accesses": {
+  "count": 6,
+  "distinct": true,
+  "consume_marker": false,
+  "min_mother_operational": null,
+  "notes": "Anche con madre operativa < 10; una puo andare a Sub-Qualita magica ulteriore se Lancio I + incantesimo noto."
+ },
+ "initial_talent": {
+  "count": 1
+ },
+ "subclass": {
+  "I-III": "1 percorso della propria Architettura",
+  "IV": "2 moduli distinti",
+  "V": "1 Scuola primaria"
+ },
+ "lancio_at_creation": "Lancio I autorizzato dal Talento occupa una delle 6 posizioni professionali; riceve M dal budget 32",
+ "start_resources": {
+  "PF_PS_PM": "pieni al Massimo",
+  "AP": "primo budget assegnato una volta (Cap. VI)",
+  "reputation": 0,
+  "PC": 0
+ },
+ "creation_procedure": [
+  "Scegliere BO-01..BO-25 o BO-26 Custom e registrare Architettura",
+  "Assegnare 9 Pilastri e 6 Macro professionali (prerequisiti)",
+  "Applicare Origine, Background, Religione/Dogma in ordine",
+  "Distribuire 32 M fra le 12 Macro entro CAP e massimo 11",
+  "Scegliere 6 accessi SC iniziali",
+  "Acquisire Talento iniziale e Sottoclasse legale (V: Scuola + concessioni iniziali Scuola/Incantesimi)",
+  "Applicare una volta i benefici iniziali della Sottoclasse (registrare quelli senza destinazione)",
+  "Registrare dotazione, oggetto personale, kit BG, denaro",
+  "Calcolare risorse e derivati; Definizioni GDR; controllo scheda"
+ ],
+ "marker_purchases": {
+  "new_macro": {
+   "cost": {
+    "R": 1
+   },
+   "conditions": "prerequisiti, CAP>=7, non posseduta",
+   "value": 7
+  },
+  "new_sc": {
+   "cost": {
+    "R": 2
+   },
+   "conditions": "madre posseduta e operativa >=10"
+  },
+  "spell_base_subquality": {
+   "cost": "incluso nel primo elemento (1 G)"
+  },
+  "extra_subquality": {
+   "cost": {
+    "G_generic": 2
+   }
+  },
+  "training_time_h": 8,
+  "min_block_h": 1,
+  "max_per_interval": 1,
+  "g_generic_alt": "+1 a Macro posseduta se immediatamente legale"
+ },
+ "operational_value": {
+  "without_possession": "min(6, CAP attuale)",
+  "with_possession": "min(permanente, CAP attuale)"
+ },
+ "talent_macro_line_thresholds": {
+  "macro_talent_grades_I_V": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "sub_talent_grades_I_VIII": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ]
+ },
+ "mastery": {
+  "S_per_sc_max": 2,
+  "sc_with_mastery_per_macro_max": 3,
+  "S1": "Vantaggio I",
+  "S2": "Vantaggio II complessivo"
+ },
+ "critical_expansion": {
+  "requires_S": 1,
+  "max_per_destination": 2,
+  "ranges": {
+   "0": [
+    3
+   ],
+   "1": [
+    3,
+    4
+   ],
+   "2": [
+    3,
+    4,
+    5
+   ]
+  },
+  "fumble": 18
+ },
+ "erudition": {
+  "reroll_failed_ordinary_test": true,
+  "max_per_test": 1,
+  "refresh_hours": 24,
+  "fumble_rerollable": false,
+  "pool": "comune a tutti gli ambiti"
+ }
+}

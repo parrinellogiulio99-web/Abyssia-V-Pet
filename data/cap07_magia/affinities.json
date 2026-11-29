@@ -1,0 +1,129 @@
+{
+ "_meta": {
+  "source": "LB1 3D6_ABYSSIS_Sezione_03_Capitolo_VII.txt",
+  "parser": "parse_ch7.py",
+  "paragraph": "VII.5",
+  "count": 7,
+  "declared": {
+   "primaries": 4,
+   "damage_types": 7
+  },
+  "notes": "matrix[tipo_danno][tratto_bersaglio]; coefficienti R=0.5 N=1 V=1.5."
+ },
+ "primaries": {
+  "Acqua": [
+   "Ghiaccio",
+   "Nebbia",
+   "Vapore"
+  ],
+  "Terra": [
+   "Metallo",
+   "Sabbia",
+   "Cristallo"
+  ],
+  "Fuoco": [
+   "Calore",
+   "Fiamma",
+   "Fumo"
+  ],
+  "Aria": [
+   "Suono",
+   "Pressione",
+   "Elettricità"
+  ]
+ },
+ "coefficients": {
+  "R": 0.5,
+  "N": 1.0,
+  "V": 1.5
+ },
+ "matrix": {
+  "Acqua": {
+   "Acqua": "R",
+   "Terra": "N",
+   "Fuoco": "V",
+   "Aria": "R",
+   "Luce": "N",
+   "Oscurità": "N",
+   "Magico standard": "N"
+  },
+  "Terra": {
+   "Acqua": "N",
+   "Terra": "R",
+   "Fuoco": "R",
+   "Aria": "V",
+   "Luce": "N",
+   "Oscurità": "N",
+   "Magico standard": "N"
+  },
+  "Fuoco": {
+   "Acqua": "R",
+   "Terra": "V",
+   "Fuoco": "R",
+   "Aria": "N",
+   "Luce": "N",
+   "Oscurità": "N",
+   "Magico standard": "N"
+  },
+  "Aria": {
+   "Acqua": "V",
+   "Terra": "R",
+   "Fuoco": "N",
+   "Aria": "R",
+   "Luce": "N",
+   "Oscurità": "N",
+   "Magico standard": "N"
+  },
+  "Luce": {
+   "Acqua": "N",
+   "Terra": "N",
+   "Fuoco": "N",
+   "Aria": "N",
+   "Luce": "N",
+   "Oscurità": "V",
+   "Magico standard": "N"
+  },
+  "Oscurità": {
+   "Acqua": "N",
+   "Terra": "N",
+   "Fuoco": "N",
+   "Aria": "N",
+   "Luce": "V",
+   "Oscurità": "N",
+   "Magico standard": "N"
+  },
+  "Magico standard": {
+   "Acqua": "N",
+   "Terra": "N",
+   "Fuoco": "N",
+   "Aria": "N",
+   "Luce": "N",
+   "Oscurità": "N",
+   "Magico standard": "N"
+  }
+ },
+ "combination_rules": [
+  "Più R equivalenti non si moltiplicano; idem V",
+  "R + V applicabili => N",
+  "Immunità espressa prevale: danno pertinente = 0",
+  "Sottoelemento: si usa la primaria sia come tipo sia come tratto",
+  "CEL=Luce, DEM=Oscurità, ELM=propria primaria (+immunità a primaria e 3 sottoelementi); OSS nessun tratto"
+ ],
+ "damage_order": [
+  "danno evento",
+  "PA personale (max 50% del lordo, VI)",
+  "rapporto: floor(dopoPA*k)",
+  "schermature post-netto"
+ ],
+ "example_VII_5_3": {
+  "text": "Esempio di calcolo: un Dardo Fuoco con lordo 7 e PEN 0 incontra PA 2. Dopo PA restano 5. Contro tratto Terra il rapporto V produce 7 danni; contro tratto Acqua R ne produce 2. Una conversione elementare di un’arma richiede il proprio incantamento di VII.9.",
+  "gross": 7,
+  "pen": 0,
+  "pa": 2,
+  "type": "Fuoco",
+  "expected": {
+   "Terra": 7,
+   "Acqua": 2
+  }
+ }
+}

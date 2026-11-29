@@ -1,0 +1,202 @@
+{
+ "_meta": {
+  "source": "LB1 III.1.3 (3D6_ABYSSIS_Sezione_01_Capitoli_I_IV.txt r.1315-1353)",
+  "count": 16,
+  "declared_count": 16,
+  "notes": "fixed = Macro fissa; pool = 4 Macro fra cui sceglierne una. Ordine applicazione e sostituzioni: III.1.6."
+ },
+ "records": [
+  {
+   "id": "OR-01",
+   "name": "Metropoli",
+   "fixed": "M-47",
+   "pool": [
+    "M-37",
+    "M-21",
+    "M-46",
+    "M-14"
+   ],
+   "line": 1321
+  },
+  {
+   "id": "OR-02",
+   "name": "Frontiera",
+   "fixed": "M-3",
+   "pool": [
+    "M-11",
+    "M-14",
+    "M-23",
+    "M-30"
+   ],
+   "line": 1323
+  },
+  {
+   "id": "OR-03",
+   "name": "Campagna",
+   "fixed": "M-3",
+   "pool": [
+    "M-11",
+    "M-2",
+    "M-30",
+    "M-10"
+   ],
+   "line": 1325
+  },
+  {
+   "id": "OR-04",
+   "name": "Distretto industriale",
+   "fixed": "M-25",
+   "pool": [
+    "M-23",
+    "M-33",
+    "M-36",
+    "M-32"
+   ],
+   "line": 1327
+  },
+  {
+   "id": "OR-05",
+   "name": "Insediamento fluviale o costiero",
+   "fixed": "M-35",
+   "pool": [
+    "M-11",
+    "M-3",
+    "M-37",
+    "M-2"
+   ],
+   "line": 1329
+  },
+  {
+   "id": "OR-06",
+   "name": "Comunità isolata",
+   "fixed": "M-39",
+   "pool": [
+    "M-3",
+    "M-11",
+    "M-14",
+    "M-49"
+   ],
+   "line": 1331
+  },
+  {
+   "id": "OR-07",
+   "name": "Insediamento mobile",
+   "fixed": "M-26",
+   "pool": [
+    "M-3",
+    "M-11",
+    "M-19",
+    "M-37"
+   ],
+   "line": 1333
+  },
+  {
+   "id": "OR-08",
+   "name": "Distretto accademico",
+   "fixed": "M-13",
+   "pool": [
+    "M-16",
+    "M-12",
+    "M-17",
+    "M-21"
+   ],
+   "line": 1335
+  },
+  {
+   "id": "OR-09",
+   "name": "Colonia mineraria",
+   "fixed": "M-23",
+   "pool": [
+    "M-3",
+    "M-2",
+    "M-32",
+    "M-19"
+   ],
+   "line": 1337
+  },
+  {
+   "id": "OR-10",
+   "name": "Comunità forestale",
+   "fixed": "M-11",
+   "pool": [
+    "M-3",
+    "M-14",
+    "M-30",
+    "M-10"
+   ],
+   "line": 1339
+  },
+  {
+   "id": "OR-11",
+   "name": "Altopiano montano",
+   "fixed": "M-3",
+   "pool": [
+    "M-1",
+    "M-26",
+    "M-11",
+    "M-14"
+   ],
+   "line": 1341
+  },
+  {
+   "id": "OR-12",
+   "name": "Oasi e terre aride",
+   "fixed": "M-11",
+   "pool": [
+    "M-3",
+    "M-19",
+    "M-35",
+    "M-37"
+   ],
+   "line": 1343
+  },
+  {
+   "id": "OR-13",
+   "name": "Arcipelago",
+   "fixed": "M-35",
+   "pool": [
+    "M-11",
+    "M-3",
+    "M-23",
+    "M-37"
+   ],
+   "line": 1345
+  },
+  {
+   "id": "OR-14",
+   "name": "Quartiere cosmopolita",
+   "fixed": "M-37",
+   "pool": [
+    "M-47",
+    "M-38",
+    "M-40",
+    "M-16"
+   ],
+   "line": 1347
+  },
+  {
+   "id": "OR-15",
+   "name": "Enclave rituale",
+   "fixed": "M-49",
+   "pool": [
+    "M-50",
+    "M-13",
+    "M-39",
+    "M-53"
+   ],
+   "line": 1349
+  },
+  {
+   "id": "OR-16",
+   "name": "Territorio di confine",
+   "fixed": "M-14",
+   "pool": [
+    "M-11",
+    "M-19",
+    "M-47",
+    "M-30"
+   ],
+   "line": 1351
+  }
+ ]
+}

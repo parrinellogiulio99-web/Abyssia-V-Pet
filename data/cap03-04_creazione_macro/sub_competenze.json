@@ -1,0 +1,2803 @@
+{
+ "_meta": {
+  "source": "LB1 IV.3 (3D6_ABYSSIS_Sezione_01_Capitoli_I_IV.txt r.2947-4025)",
+  "count": 251,
+  "declared_count": 251,
+  "notes": "id SC-Mxxx-yy: madre M-xxx, destinazione yy. scope = campo Ambito; gdr = etichette funzionali (Cap. IX). La prova usa valore operativo e CAP della madre (IV.1.2)."
+ },
+ "records": [
+  {
+   "id": "SC-M001-01",
+   "mother": "M-1",
+   "index": 1,
+   "name": "Arrampicarsi",
+   "scope": "Salire, scendere e mantenere appigli su superfici praticabili, rispettando carico e supporti.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 2961
+  },
+  {
+   "id": "SC-M001-02",
+   "mother": "M-1",
+   "index": 2,
+   "name": "Correre",
+   "scope": "Eseguire corse e prove atletiche di velocità nelle condizioni previste dal movimento.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 2963
+  },
+  {
+   "id": "SC-M001-03",
+   "mother": "M-1",
+   "index": 3,
+   "name": "Saltare",
+   "scope": "Superare dislivelli e distanze attraverso salti consentiti dalla procedura.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 2965
+  },
+  {
+   "id": "SC-M001-04",
+   "mother": "M-1",
+   "index": 4,
+   "name": "Nuotare",
+   "scope": "Muoversi e mantenersi in acqua, con i vincoli di corrente, carico e respirazione.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 2967
+  },
+  {
+   "id": "SC-M001-05",
+   "mother": "M-1",
+   "index": 5,
+   "name": "Sport estremi",
+   "scope": "Eseguire discipline estreme registrate, limitatamente alle tecniche non coperte da altri metodi.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 2969
+  },
+  {
+   "id": "SC-M001-06",
+   "mother": "M-1",
+   "index": 6,
+   "name": "Marcia e sforzo prolungato",
+   "scope": "Affrontare percorrenze ed esercizi fisici continuativi quando è prevista una prova atletica.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 2971
+  },
+  {
+   "id": "SC-M002-01",
+   "mother": "M-2",
+   "index": 1,
+   "name": "Panificazione",
+   "scope": "Lavorare impasti e prodotti da forno attraverso preparazioni e ricette disponibili.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 2985
+  },
+  {
+   "id": "SC-M002-02",
+   "mother": "M-2",
+   "index": 2,
+   "name": "Ceramica",
+   "scope": "Modellare, cuocere e rifinire prodotti ceramici secondo le lavorazioni consentite.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 2987
+  },
+  {
+   "id": "SC-M002-03",
+   "mother": "M-2",
+   "index": 3,
+   "name": "Muratura",
+   "scope": "Realizzare e ripristinare opere murarie con materiali, strumenti e tempi appropriati.",
+   "gdr": [
+    "Fabbricatore",
+    "Riparatore"
+   ],
+   "line": 2989
+  },
+  {
+   "id": "SC-M002-04",
+   "mother": "M-2",
+   "index": 4,
+   "name": "Lavorazione del legno",
+   "scope": "Tagliare, assemblare e rifinire strutture e oggetti lignei.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 2991
+  },
+  {
+   "id": "SC-M002-05",
+   "mother": "M-2",
+   "index": 5,
+   "name": "Lavorazione dei metalli",
+   "scope": "Formare e rifinire parti metalliche con le lavorazioni autorizzate.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 2993
+  },
+  {
+   "id": "SC-M002-06",
+   "mother": "M-2",
+   "index": 6,
+   "name": "Lavorazione tessile",
+   "scope": "Preparare, confezionare e ripristinare prodotti tessili secondo la relativa procedura.",
+   "gdr": [
+    "Fabbricatore",
+    "Riparatore"
+   ],
+   "line": 2995
+  },
+  {
+   "id": "SC-M002-07",
+   "mother": "M-2",
+   "index": 7,
+   "name": "Lavorazione della pelle",
+   "scope": "Tagliare, trattare e assemblare parti in pelle o materiali equivalenti ammessi.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 2997
+  },
+  {
+   "id": "SC-M002-08",
+   "mother": "M-2",
+   "index": 8,
+   "name": "Lavorazione del vetro",
+   "scope": "Produrre e rifinire elementi in vetro con strumenti e lavorazioni idonei.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 2999
+  },
+  {
+   "id": "SC-M002-09",
+   "mother": "M-2",
+   "index": 9,
+   "name": "Lavorazione lapidea",
+   "scope": "Sagomare e rifinire pietra e altri materiali lapidei compatibili.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 3001
+  },
+  {
+   "id": "SC-M003-01",
+   "mother": "M-3",
+   "index": 1,
+   "name": "Veleni",
+   "scope": "Resistere alle esposizioni a veleni quando il relativo record richiede M-3.",
+   "gdr": [
+    "Resistente ambientale"
+   ],
+   "line": 3013
+  },
+  {
+   "id": "SC-M003-02",
+   "mother": "M-3",
+   "index": 2,
+   "name": "Indigestione",
+   "scope": "Affrontare le prove di tolleranza digestiva previste dalla procedura.",
+   "gdr": [
+    "Resistente ambientale"
+   ],
+   "line": 3015
+  },
+  {
+   "id": "SC-M003-03",
+   "mother": "M-3",
+   "index": 3,
+   "name": "Alcolici",
+   "scope": "Resistere agli effetti dell’assunzione di alcolici secondo quantità e record applicabili.",
+   "gdr": [
+    "Resistente ambientale"
+   ],
+   "line": 3017
+  },
+  {
+   "id": "SC-M003-04",
+   "mother": "M-3",
+   "index": 4,
+   "name": "Cibo avariato",
+   "scope": "Resistere alle conseguenze dell’ingestione di alimenti deteriorati o contaminati.",
+   "gdr": [
+    "Resistente ambientale"
+   ],
+   "line": 3019
+  },
+  {
+   "id": "SC-M003-05",
+   "mother": "M-3",
+   "index": 5,
+   "name": "Acqua infetta",
+   "scope": "Resistere alle conseguenze dell’ingestione di acqua contaminata.",
+   "gdr": [
+    "Resistente ambientale"
+   ],
+   "line": 3021
+  },
+  {
+   "id": "SC-M004-01",
+   "mother": "M-4",
+   "index": 1,
+   "name": "Claymore",
+   "scope": "Attacchi a due mani con le armi di categoria CAT-M08.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3033
+  },
+  {
+   "id": "SC-M004-02",
+   "mother": "M-4",
+   "index": 2,
+   "name": "Spadoni a due mani",
+   "scope": "Attacchi con gli spadoni di categoria CAT-M09.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3035
+  },
+  {
+   "id": "SC-M004-03",
+   "mother": "M-4",
+   "index": 3,
+   "name": "Spada lunga versatile a due mani",
+   "scope": "Impiego a due mani della categoria CAT-M07, nel suo assetto autorizzato.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3037
+  },
+  {
+   "id": "SC-M004-04",
+   "mother": "M-4",
+   "index": 4,
+   "name": "Martelli pesanti",
+   "scope": "Attacchi a due mani con i martelli di categoria CAT-M10.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3039
+  },
+  {
+   "id": "SC-M005-01",
+   "mother": "M-5",
+   "index": 1,
+   "name": "Street fight",
+   "scope": "Attacchi disarmati non marziali di combattimento ravvicinato.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3051
+  },
+  {
+   "id": "SC-M005-02",
+   "mother": "M-5",
+   "index": 2,
+   "name": "Boxe",
+   "scope": "Attacchi disarmati di pugilato, entro le azioni e le portate autorizzate.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3053
+  },
+  {
+   "id": "SC-M005-03",
+   "mother": "M-5",
+   "index": 3,
+   "name": "Armi improvvisate",
+   "scope": "Impiego offensivo di oggetti ammessi come armi improvvisate.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3055
+  },
+  {
+   "id": "SC-M005-04",
+   "mother": "M-5",
+   "index": 4,
+   "name": "Attacchi naturali non marziali",
+   "scope": "Attacchi corporei o con appendici effettivamente disponibili, quando il profilo utilizza M-5.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3057
+  },
+  {
+   "id": "SC-M006-01",
+   "mother": "M-6",
+   "index": 1,
+   "name": "Parata con arma o appendice",
+   "scope": "Parate consentite con un’arma o un’appendice idonea effettivamente disponibile.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3069
+  },
+  {
+   "id": "SC-M006-02",
+   "mother": "M-6",
+   "index": 2,
+   "name": "Parata con scudo",
+   "scope": "Parate con gli scudi di categoria CATS-01, entro le finestre ordinarie.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3071
+  },
+  {
+   "id": "SC-M006-03",
+   "mother": "M-6",
+   "index": 3,
+   "name": "Spintone difensivo",
+   "scope": "Spinte difensive quando una procedura autorizza espressamente questo metodo.",
+   "gdr": [
+    "Ground Controller"
+   ],
+   "line": 3073
+  },
+  {
+   "id": "SC-M006-04",
+   "mother": "M-6",
+   "index": 4,
+   "name": "Protezione con scudo",
+   "scope": "Impiego protettivo dello scudo, entro destinatari e coperture autorizzati dal relativo profilo.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3075
+  },
+  {
+   "id": "SC-M006-05",
+   "mother": "M-6",
+   "index": 5,
+   "name": "Assetto in armatura leggera",
+   "scope": "Destinazione delle tecniche locali relative alle armature CATA-01.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3077
+  },
+  {
+   "id": "SC-M006-06",
+   "mother": "M-6",
+   "index": 6,
+   "name": "Assetto in armatura media",
+   "scope": "Destinazione delle tecniche locali relative alle armature CATA-02.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3079
+  },
+  {
+   "id": "SC-M006-07",
+   "mother": "M-6",
+   "index": 7,
+   "name": "Assetto in armatura pesante",
+   "scope": "Destinazione delle tecniche locali relative alle armature CATA-03.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3081
+  },
+  {
+   "id": "SC-M007-01",
+   "mother": "M-7",
+   "index": 1,
+   "name": "Pugnali",
+   "scope": "Attacchi a una mano con la categoria CAT-M01.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3097
+  },
+  {
+   "id": "SC-M007-02",
+   "mother": "M-7",
+   "index": 2,
+   "name": "Spade corte",
+   "scope": "Attacchi a una mano con la categoria CAT-M02.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3099
+  },
+  {
+   "id": "SC-M007-03",
+   "mother": "M-7",
+   "index": 3,
+   "name": "Stocchi",
+   "scope": "Attacchi con gli stocchi di categoria CAT-M03.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3101
+  },
+  {
+   "id": "SC-M007-04",
+   "mother": "M-7",
+   "index": 4,
+   "name": "Mazze",
+   "scope": "Attacchi a una mano con le mazze di categoria CAT-M04.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3103
+  },
+  {
+   "id": "SC-M007-05",
+   "mother": "M-7",
+   "index": 5,
+   "name": "Morningstar",
+   "scope": "Attacchi con le armi di categoria CAT-M05.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3105
+  },
+  {
+   "id": "SC-M007-06",
+   "mother": "M-7",
+   "index": 6,
+   "name": "Martelli a una mano",
+   "scope": "Attacchi con i martelli di categoria CAT-M06.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3107
+  },
+  {
+   "id": "SC-M007-07",
+   "mother": "M-7",
+   "index": 7,
+   "name": "Spada lunga versatile a una mano",
+   "scope": "Impiego a una mano della categoria CAT-M07, nel suo assetto perforante autorizzato.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3109
+  },
+  {
+   "id": "SC-M008-01",
+   "mother": "M-8",
+   "index": 1,
+   "name": "Presa",
+   "scope": "Iniziare e mantenere prese secondo bersagli, prove e cessazioni della lotta.",
+   "gdr": [
+    "Controller"
+   ],
+   "line": 3121
+  },
+  {
+   "id": "SC-M008-02",
+   "mother": "M-8",
+   "index": 2,
+   "name": "Svincolamento",
+   "scope": "Liberarsi da una presa attraverso la procedura prevista.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3123
+  },
+  {
+   "id": "SC-M008-03",
+   "mother": "M-8",
+   "index": 3,
+   "name": "Atterramento",
+   "scope": "Eseguire tentativi di atterramento autorizzati.",
+   "gdr": [
+    "Ground Controller"
+   ],
+   "line": 3125
+  },
+  {
+   "id": "SC-M008-04",
+   "mother": "M-8",
+   "index": 4,
+   "name": "Resistenza all’atterramento e stabilità muscolare",
+   "scope": "Opporsi a un atterramento o mantenere stabilità quando la procedura richiede M-8.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3127
+  },
+  {
+   "id": "SC-M008-05",
+   "mother": "M-8",
+   "index": 5,
+   "name": "Spintone offensivo",
+   "scope": "Eseguire spinte offensive entro distanze, prove e limiti previsti.",
+   "gdr": [
+    "Ground Controller"
+   ],
+   "line": 3129
+  },
+  {
+   "id": "SC-M009-01",
+   "mother": "M-9",
+   "index": 1,
+   "name": "Psichiatria",
+   "scope": "Valutazioni e interventi clinici psichiatrici ammessi, con condizioni e mezzi appropriati.",
+   "gdr": [
+    "Operatore sanitario"
+   ],
+   "line": 3143
+  },
+  {
+   "id": "SC-M009-02",
+   "mother": "M-9",
+   "index": 2,
+   "name": "Medicina d’emergenza",
+   "scope": "Stabilizzazione e trattamenti urgenti autorizzati dal profilo sanitario.",
+   "gdr": [
+    "Operatore sanitario",
+    "Healer"
+   ],
+   "line": 3145
+  },
+  {
+   "id": "SC-M009-03",
+   "mother": "M-9",
+   "index": 3,
+   "name": "Medicina legale",
+   "scope": "Esame clinico di lesioni, corpi e campioni per domande medico-legali pertinenti.",
+   "gdr": [
+    "Forense"
+   ],
+   "line": 3147
+  },
+  {
+   "id": "SC-M009-04",
+   "mother": "M-9",
+   "index": 4,
+   "name": "Anatomia",
+   "scope": "Identificazione e valutazione di strutture corporee mediante conoscenze ed esami accessibili.",
+   "gdr": [
+    "Diagnosta"
+   ],
+   "line": 3149
+  },
+  {
+   "id": "SC-M009-05",
+   "mother": "M-9",
+   "index": 5,
+   "name": "Chirurgia",
+   "scope": "Interventi chirurgici autorizzati, con strumenti, materiali e tempi richiesti.",
+   "gdr": [
+    "Operatore sanitario",
+    "Healer"
+   ],
+   "line": 3151
+  },
+  {
+   "id": "SC-M010-01",
+   "mother": "M-10",
+   "index": 1,
+   "name": "Chimica organica",
+   "scope": "Interpretare composizione e proprietà di sostanze organiche con metodi e dati disponibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3163
+  },
+  {
+   "id": "SC-M010-02",
+   "mother": "M-10",
+   "index": 2,
+   "name": "Chimica inorganica",
+   "scope": "Interpretare composizione e proprietà di sostanze inorganiche con metodi pertinenti.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3165
+  },
+  {
+   "id": "SC-M010-03",
+   "mother": "M-10",
+   "index": 3,
+   "name": "Preparazione di composti benefici",
+   "scope": "Realizzare composti benefici attraverso ricette di gioco autorizzate.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 3167
+  },
+  {
+   "id": "SC-M010-04",
+   "mother": "M-10",
+   "index": 4,
+   "name": "Preparazione di veleni",
+   "scope": "Preparare veleni previsti dal catalogo, rispettando ricette, componenti e quantità.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 3169
+  },
+  {
+   "id": "SC-M010-05",
+   "mother": "M-10",
+   "index": 5,
+   "name": "Studio e analisi delle sostanze",
+   "scope": "Esaminare campioni per identificarne proprietà, compatibilità o contaminazioni determinabili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3171
+  },
+  {
+   "id": "SC-M011-01",
+   "mother": "M-11",
+   "index": 1,
+   "name": "Boschi, pianure e colline",
+   "scope": "Determinare e seguire rotte negli ambienti terrestri indicati.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3183
+  },
+  {
+   "id": "SC-M011-02",
+   "mother": "M-11",
+   "index": 2,
+   "name": "Montagne",
+   "scope": "Orientarsi fra rilievi, passaggi e riferimenti montani accessibili.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3185
+  },
+  {
+   "id": "SC-M011-03",
+   "mother": "M-11",
+   "index": 3,
+   "name": "Deserto",
+   "scope": "Determinare rotte attraverso riferimenti e condizioni desertiche.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3187
+  },
+  {
+   "id": "SC-M011-04",
+   "mother": "M-11",
+   "index": 4,
+   "name": "Tundra",
+   "scope": "Orientarsi in tundra e ambienti compatibili con il metodo.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3189
+  },
+  {
+   "id": "SC-M011-05",
+   "mother": "M-11",
+   "index": 5,
+   "name": "Navigazione nautica",
+   "scope": "Determinare rotte in mare e nelle acque interne mediante riferimenti disponibili.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3191
+  },
+  {
+   "id": "SC-M011-06",
+   "mother": "M-11",
+   "index": 6,
+   "name": "Orientamento urbano",
+   "scope": "Ricostruire percorsi e collegamenti all’interno di insediamenti.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3193
+  },
+  {
+   "id": "SC-M011-07",
+   "mother": "M-11",
+   "index": 7,
+   "name": "Orientamento sotterraneo",
+   "scope": "Determinare percorsi in cavità, gallerie e strutture sotterranee.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3195
+  },
+  {
+   "id": "SC-M011-08",
+   "mother": "M-11",
+   "index": 8,
+   "name": "Rotte aeree",
+   "scope": "Pianificare e seguire rotte aeree con riferimenti e informazioni idonei.",
+   "gdr": [
+    "Navigatore"
+   ],
+   "line": 3197
+  },
+  {
+   "id": "SC-M012-01",
+   "mother": "M-12",
+   "index": 1,
+   "name": "Geologia",
+   "scope": "Interpretare rocce, stratificazioni e fenomeni geologici attraverso dati accessibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3209
+  },
+  {
+   "id": "SC-M012-02",
+   "mother": "M-12",
+   "index": 2,
+   "name": "Fisica",
+   "scope": "Applicare conoscenze fisiche a fenomeni, misurazioni e problemi pertinenti.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3211
+  },
+  {
+   "id": "SC-M012-03",
+   "mother": "M-12",
+   "index": 3,
+   "name": "Matematica",
+   "scope": "Elaborare calcoli, relazioni e modelli matematici adeguati ai dati disponibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3213
+  },
+  {
+   "id": "SC-M012-04",
+   "mother": "M-12",
+   "index": 4,
+   "name": "Astronomia",
+   "scope": "Interpretare riferimenti celesti e fenomeni astronomici osservabili o documentati.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3215
+  },
+  {
+   "id": "SC-M012-05",
+   "mother": "M-12",
+   "index": 5,
+   "name": "Biologia",
+   "scope": "Analizzare organismi e processi biologici entro campioni e conoscenze disponibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3217
+  },
+  {
+   "id": "SC-M012-06",
+   "mother": "M-12",
+   "index": 6,
+   "name": "Meteorologia",
+   "scope": "Interpretare condizioni e dati meteorologici, formulando valutazioni nei limiti del metodo.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3219
+  },
+  {
+   "id": "SC-M013-01",
+   "mother": "M-13",
+   "index": 1,
+   "name": "Antropologia",
+   "scope": "Interpretare pratiche, organizzazioni e fenomeni culturali attraverso riferimenti disponibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3231
+  },
+  {
+   "id": "SC-M013-02",
+   "mother": "M-13",
+   "index": 2,
+   "name": "Linguistica avanzata",
+   "scope": "Studiare strutture, relazioni e caratteristiche dei sistemi linguistici.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3233
+  },
+  {
+   "id": "SC-M013-03",
+   "mother": "M-13",
+   "index": 3,
+   "name": "Lingue altre",
+   "scope": "Studiare lingue ulteriori mediante materiali e percorsi di apprendimento autorizzati.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3235
+  },
+  {
+   "id": "SC-M013-04",
+   "mother": "M-13",
+   "index": 4,
+   "name": "Storia e archeologia",
+   "scope": "Interpretare testimonianze storiche, reperti e contesti archeologici accessibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3237
+  },
+  {
+   "id": "SC-M014-01",
+   "mother": "M-14",
+   "index": 1,
+   "name": "Vigilanza",
+   "scope": "Sorvegliare un ambiente attraverso canali sensoriali dichiarati ed effettivamente disponibili.",
+   "gdr": [
+    "Sentinella"
+   ],
+   "line": 3249
+  },
+  {
+   "id": "SC-M014-02",
+   "mother": "M-14",
+   "index": 2,
+   "name": "Reattività",
+   "scope": "Riconoscere tempestivamente un segnale urgente quando è prevista una prova M-14.",
+   "gdr": [
+    "Rilevatore"
+   ],
+   "line": 3251
+  },
+  {
+   "id": "SC-M014-03",
+   "mother": "M-14",
+   "index": 3,
+   "name": "Ricerca visiva e osservazione",
+   "scope": "Cercare ed esaminare elementi accessibili alla vista.",
+   "gdr": [
+    "Rilevatore"
+   ],
+   "line": 3253
+  },
+  {
+   "id": "SC-M014-04",
+   "mother": "M-14",
+   "index": 4,
+   "name": "Ascolto e ricerca uditiva",
+   "scope": "Individuare e distinguere segnali accessibili all’udito.",
+   "gdr": [
+    "Rilevatore"
+   ],
+   "line": 3255
+  },
+  {
+   "id": "SC-M014-05",
+   "mother": "M-14",
+   "index": 5,
+   "name": "Ricerca olfattiva",
+   "scope": "Individuare e distinguere odori attraverso un senso olfattivo effettivamente disponibile.",
+   "gdr": [
+    "Rilevatore"
+   ],
+   "line": 3257
+  },
+  {
+   "id": "SC-M014-06",
+   "mother": "M-14",
+   "index": 6,
+   "name": "Esame tattile",
+   "scope": "Esaminare caratteristiche percepibili mediante contatto fisico consentito.",
+   "gdr": [
+    "Rilevatore"
+   ],
+   "line": 3259
+  },
+  {
+   "id": "SC-M015-01",
+   "mother": "M-15",
+   "index": 1,
+   "name": "Indagare",
+   "scope": "Organizzare l’esame di una scena e collegare piste materialmente accessibili.",
+   "gdr": [
+    "Investigatore"
+   ],
+   "line": 3273
+  },
+  {
+   "id": "SC-M015-02",
+   "mother": "M-15",
+   "index": 2,
+   "name": "Formulazione di ipotesi",
+   "scope": "Elaborare e verificare interpretazioni sostenute dagli elementi acquisiti.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3275
+  },
+  {
+   "id": "SC-M015-03",
+   "mother": "M-15",
+   "index": 3,
+   "name": "Analisi forense",
+   "scope": "Esaminare evidenze non cliniche attraverso procedure forensi pertinenti.",
+   "gdr": [
+    "Forense"
+   ],
+   "line": 3277
+  },
+  {
+   "id": "SC-M015-04",
+   "mother": "M-15",
+   "index": 4,
+   "name": "Documentazione e repertazione",
+   "scope": "Raccogliere e registrare evidenze preservandone provenienza e caratteristiche rilevanti.",
+   "gdr": [
+    "Repertatore",
+    "Archivista"
+   ],
+   "line": 3279
+  },
+  {
+   "id": "SC-M015-05",
+   "mother": "M-15",
+   "index": 5,
+   "name": "Tracce e ricostruzione dei percorsi",
+   "scope": "Interpretare tracce per ricostruire passaggi, spostamenti e sequenze documentabili.",
+   "gdr": [
+    "Tracciatore",
+    "Forense"
+   ],
+   "line": 3281
+  },
+  {
+   "id": "SC-M016-01",
+   "mother": "M-16",
+   "index": 1,
+   "name": "Biblioteconomia",
+   "scope": "Reperire e organizzare informazioni in raccolte bibliografiche accessibili.",
+   "gdr": [
+    "Ricercatore"
+   ],
+   "line": 3295
+  },
+  {
+   "id": "SC-M016-02",
+   "mother": "M-16",
+   "index": 2,
+   "name": "Ricerca digitale",
+   "scope": "Cercare informazioni in risorse digitali consultabili con gli accessi disponibili.",
+   "gdr": [
+    "Ricercatore digitale"
+   ],
+   "line": 3297
+  },
+  {
+   "id": "SC-M016-03",
+   "mother": "M-16",
+   "index": 3,
+   "name": "Ricerca archivistica",
+   "scope": "Reperire informazioni in registri, fondi e archivi accessibili.",
+   "gdr": [
+    "Ricercatore"
+   ],
+   "line": 3299
+  },
+  {
+   "id": "SC-M016-04",
+   "mother": "M-16",
+   "index": 4,
+   "name": "Incrocio e verifica delle fonti",
+   "scope": "Confrontare fonti per valutarne riscontri, compatibilità e attendibilità.",
+   "gdr": [
+    "Verificatore"
+   ],
+   "line": 3301
+  },
+  {
+   "id": "SC-M017-01",
+   "mother": "M-17",
+   "index": 1,
+   "name": "Lingue antiche",
+   "scope": "Decifrare testimonianze linguistiche antiche attraverso campioni e riferimenti idonei.",
+   "gdr": [
+    "Decifratore"
+   ],
+   "line": 3313
+  },
+  {
+   "id": "SC-M017-02",
+   "mother": "M-17",
+   "index": 2,
+   "name": "Lingue aliene",
+   "scope": "Interpretare sistemi linguistici alieni nei limiti di campioni e metodi disponibili.",
+   "gdr": [
+    "Decifratore"
+   ],
+   "line": 3315
+  },
+  {
+   "id": "SC-M017-03",
+   "mother": "M-17",
+   "index": 3,
+   "name": "Interpretazione di codici e scritture",
+   "scope": "Ricostruire significati di rappresentazioni codificate o scritture non immediatamente leggibili.",
+   "gdr": [
+    "Decifratore"
+   ],
+   "line": 3317
+  },
+  {
+   "id": "SC-M017-04",
+   "mother": "M-17",
+   "index": 4,
+   "name": "Cifrari e messaggi protetti",
+   "scope": "Decifrare messaggi cifrati e predisporre protezioni quando la procedura lo consente.",
+   "gdr": [
+    "Decifratore",
+    "Controinvestigatore"
+   ],
+   "line": 3319
+  },
+  {
+   "id": "SC-M018-01",
+   "mother": "M-18",
+   "index": 1,
+   "name": "Gioielli",
+   "scope": "Valutare composizione, qualità e autenticità di gioielli esaminabili.",
+   "gdr": [
+    "Autenticatore"
+   ],
+   "line": 3331
+  },
+  {
+   "id": "SC-M018-02",
+   "mother": "M-18",
+   "index": 2,
+   "name": "Automobili",
+   "scope": "Valutare identità, condizioni e valore di veicoli automobilistici attraverso riscontri disponibili.",
+   "gdr": [
+    "Autenticatore"
+   ],
+   "line": 3333
+  },
+  {
+   "id": "SC-M018-03",
+   "mother": "M-18",
+   "index": 3,
+   "name": "Abitazioni",
+   "scope": "Valutare immobili, caratteristiche visibili e documentazione pertinente.",
+   "gdr": [
+    "Autenticatore"
+   ],
+   "line": 3335
+  },
+  {
+   "id": "SC-M018-04",
+   "mother": "M-18",
+   "index": 4,
+   "name": "Oggetti vari",
+   "scope": "Valutare oggetti non compresi nelle altre destinazioni specifiche della madre.",
+   "gdr": [
+    "Autenticatore"
+   ],
+   "line": 3337
+  },
+  {
+   "id": "SC-M018-05",
+   "mother": "M-18",
+   "index": 5,
+   "name": "Armi e protezioni",
+   "scope": "Valutare autenticità, qualità e condizioni di armi, armature e scudi esaminabili.",
+   "gdr": [
+    "Autenticatore"
+   ],
+   "line": 3339
+  },
+  {
+   "id": "SC-M018-06",
+   "mother": "M-18",
+   "index": 6,
+   "name": "Opere e documenti",
+   "scope": "Esaminare autenticità e conformità di opere, attestazioni e documenti.",
+   "gdr": [
+    "Autenticatore"
+   ],
+   "line": 3341
+  },
+  {
+   "id": "SC-M019-01",
+   "mother": "M-19",
+   "index": 1,
+   "name": "Scorte e inventario",
+   "scope": "Registrare quantità, disponibilità, collocazione e stato delle risorse esistenti.",
+   "gdr": [
+    "Logista"
+   ],
+   "line": 3353
+  },
+  {
+   "id": "SC-M019-02",
+   "mother": "M-19",
+   "index": 2,
+   "name": "Pianificazione dei rifornimenti",
+   "scope": "Stimare fabbisogni e organizzare approvvigionamenti concretamente praticabili.",
+   "gdr": [
+    "Logista"
+   ],
+   "line": 3355
+  },
+  {
+   "id": "SC-M019-03",
+   "mother": "M-19",
+   "index": 3,
+   "name": "Distribuzione e trasporto",
+   "scope": "Pianificare assegnazione, carichi e trasferimenti delle risorse disponibili.",
+   "gdr": [
+    "Logista"
+   ],
+   "line": 3357
+  },
+  {
+   "id": "SC-M019-04",
+   "mother": "M-19",
+   "index": 4,
+   "name": "Gestione delle emergenze",
+   "scope": "Riallocare risorse e priorità davanti a carenze o interruzioni documentate.",
+   "gdr": [
+    "Logista"
+   ],
+   "line": 3359
+  },
+  {
+   "id": "SC-M019-05",
+   "mother": "M-19",
+   "index": 5,
+   "name": "Organizzazione del campo",
+   "scope": "Pianificare disposizione, dotazioni e attività di una sosta praticabile.",
+   "gdr": [
+    "Allestitore di campo"
+   ],
+   "line": 3361
+  },
+  {
+   "id": "SC-M020-01",
+   "mother": "M-20",
+   "index": 1,
+   "name": "Memoria",
+   "scope": "Richiamare informazioni effettivamente apprese, entro le condizioni della prova.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3373
+  },
+  {
+   "id": "SC-M020-02",
+   "mother": "M-20",
+   "index": 2,
+   "name": "Astrazione",
+   "scope": "Elaborare relazioni e modelli concettuali a partire da elementi disponibili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3375
+  },
+  {
+   "id": "SC-M020-03",
+   "mother": "M-20",
+   "index": 3,
+   "name": "Concentrazione",
+   "scope": "Mantenere un compito cognitivo quando la sua procedura richiede questo metodo.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3377
+  },
+  {
+   "id": "SC-M021-01",
+   "mother": "M-21",
+   "index": 1,
+   "name": "Legge",
+   "scope": "Interpretare norme, procedure e atti appartenenti a ordinamenti conosciuti o consultabili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3389
+  },
+  {
+   "id": "SC-M021-02",
+   "mother": "M-21",
+   "index": 2,
+   "name": "Imprenditoria",
+   "scope": "Elaborare valutazioni e piani d’attività attraverso risorse e informazioni disponibili.",
+   "gdr": [
+    "Logista"
+   ],
+   "line": 3391
+  },
+  {
+   "id": "SC-M021-03",
+   "mother": "M-21",
+   "index": 3,
+   "name": "Amministrazione",
+   "scope": "Gestire registrazioni, pratiche e procedure amministrative concretamente accessibili.",
+   "gdr": [
+    "Archivista",
+    "Logista"
+   ],
+   "line": 3393
+  },
+  {
+   "id": "SC-M022-01",
+   "mother": "M-22",
+   "index": 1,
+   "name": "Strategia",
+   "scope": "Elaborare piani d’ingaggio attraverso obiettivi, forze e informazioni disponibili.",
+   "gdr": [
+    "Analista tattico"
+   ],
+   "line": 3405
+  },
+  {
+   "id": "SC-M022-02",
+   "mother": "M-22",
+   "index": 2,
+   "name": "Studio del nemico",
+   "scope": "Interpretare azioni e risultati osservati per comprendere caratteristiche verificabili dell’avversario.",
+   "gdr": [
+    "Analista tattico"
+   ],
+   "line": 3407
+  },
+  {
+   "id": "SC-M022-03",
+   "mother": "M-22",
+   "index": 3,
+   "name": "Conoscenze di guerra",
+   "scope": "Applicare riferimenti bellici e dottrinali realmente conosciuti o consultabili.",
+   "gdr": [
+    "Analista tattico"
+   ],
+   "line": 3409
+  },
+  {
+   "id": "SC-M022-04",
+   "mother": "M-22",
+   "index": 4,
+   "name": "Lettura del terreno tattico",
+   "scope": "Valutare linee, ostacoli, accessi e posizioni effettivamente conoscibili.",
+   "gdr": [
+    "Analista tattico"
+   ],
+   "line": 3411
+  },
+  {
+   "id": "SC-M022-05",
+   "mother": "M-22",
+   "index": 5,
+   "name": "Coordinamento delle unità",
+   "scope": "Pianificare compiti, dipendenze e sequenze praticabili delle unità disponibili.",
+   "gdr": [
+    "Analista tattico"
+   ],
+   "line": 3413
+  },
+  {
+   "id": "SC-M022-06",
+   "mother": "M-22",
+   "index": 6,
+   "name": "Analisi degli scontri",
+   "scope": "Ricostruire incontri, ritirate e sconfitte attraverso fatti osservati, testimonianze e registrazioni.",
+   "gdr": [
+    "Analista tattico"
+   ],
+   "line": 3415
+  },
+  {
+   "id": "SC-M023-01",
+   "mother": "M-23",
+   "index": 1,
+   "name": "Legni",
+   "scope": "Riconoscere e valutare proprietà di legni e supporti lignei esaminabili.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3429
+  },
+  {
+   "id": "SC-M023-02",
+   "mother": "M-23",
+   "index": 2,
+   "name": "Pelle e tessili",
+   "scope": "Esaminare fibre, tessuti, pelli e materiali trattati compatibili.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3431
+  },
+  {
+   "id": "SC-M023-03",
+   "mother": "M-23",
+   "index": 3,
+   "name": "Ferro e leghe strutturali",
+   "scope": "Valutare ferro, acciai, titanio e altri metalli strutturali ammessi.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3433
+  },
+  {
+   "id": "SC-M023-04",
+   "mother": "M-23",
+   "index": 4,
+   "name": "Metalli preziosi",
+   "scope": "Esaminare metalli preziosi, compresi oro e argento, attraverso metodi disponibili.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3435
+  },
+  {
+   "id": "SC-M023-05",
+   "mother": "M-23",
+   "index": 5,
+   "name": "Maglia metallica",
+   "scope": "Valutare struttura, connessioni e condizioni di maglie e intrecci metallici.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3437
+  },
+  {
+   "id": "SC-M023-06",
+   "mother": "M-23",
+   "index": 6,
+   "name": "Leghe e bilanciamenti",
+   "scope": "Valutare composizioni e parti di bilanciamento appartenenti alla famiglia MAT-BAL.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3439
+  },
+  {
+   "id": "SC-M023-07",
+   "mother": "M-23",
+   "index": 7,
+   "name": "Componenti meccanici",
+   "scope": "Identificare caratteristiche e compatibilità di componenti meccanici esaminabili.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3441
+  },
+  {
+   "id": "SC-M023-08",
+   "mother": "M-23",
+   "index": 8,
+   "name": "Materiali elettrici ed elettronici",
+   "scope": "Valutare materiali e componenti elettrici o elettronici accessibili all’esame.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3443
+  },
+  {
+   "id": "SC-M023-09",
+   "mother": "M-23",
+   "index": 9,
+   "name": "Vetro e materiali trasparenti",
+   "scope": "Riconoscere proprietà e condizioni dei materiali trasparenti pertinenti.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3445
+  },
+  {
+   "id": "SC-M023-10",
+   "mother": "M-23",
+   "index": 10,
+   "name": "Materiali chimici",
+   "scope": "Valutare caratteristiche materiali e compatibilità di reagenti e supporti chimici.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3447
+  },
+  {
+   "id": "SC-M023-11",
+   "mother": "M-23",
+   "index": 11,
+   "name": "Minerali e materiali lapidei",
+   "scope": "Esaminare minerali, cristalli, pietre e supporti lapidei.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3449
+  },
+  {
+   "id": "SC-M023-12",
+   "mother": "M-23",
+   "index": 12,
+   "name": "Materiali eterici o anomali",
+   "scope": "Valutare proprietà determinabili di materiali anomali attraverso esami autorizzati.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3451
+  },
+  {
+   "id": "SC-M023-13",
+   "mother": "M-23",
+   "index": 13,
+   "name": "Alimenti e componenti rituali",
+   "scope": "Esaminare componenti alimentari o rituali con utilità specificata dal relativo record.",
+   "gdr": [
+    "Erudito",
+    "Diagnosta"
+   ],
+   "line": 3453
+  },
+  {
+   "id": "SC-M024-01",
+   "mother": "M-24",
+   "index": 1,
+   "name": "Previsione comportamentale",
+   "scope": "Formulare previsioni circostanziate a partire da condotte ed evidenze disponibili.",
+   "gdr": [
+    "Profilatore"
+   ],
+   "line": 3465
+  },
+  {
+   "id": "SC-M024-02",
+   "mother": "M-24",
+   "index": 2,
+   "name": "Comprensione del comportamento",
+   "scope": "Interpretare comportamenti osservabili nel loro contesto.",
+   "gdr": [
+    "Profilatore"
+   ],
+   "line": 3467
+  },
+  {
+   "id": "SC-M024-03",
+   "mother": "M-24",
+   "index": 3,
+   "name": "Studio del comportamento",
+   "scope": "Raccogliere e confrontare osservazioni per costruire un profilo verificabile.",
+   "gdr": [
+    "Profilatore"
+   ],
+   "line": 3469
+  },
+  {
+   "id": "SC-M024-04",
+   "mother": "M-24",
+   "index": 4,
+   "name": "Psicoanalisi",
+   "scope": "Applicare metodi interpretativi pertinenti ai dati e all’interazione effettivamente disponibili.",
+   "gdr": [
+    "Profilatore"
+   ],
+   "line": 3471
+  },
+  {
+   "id": "SC-M025-01",
+   "mother": "M-25",
+   "index": 1,
+   "name": "Presa e movimentazione",
+   "scope": "Afferrare, sostenere e spostare oggetti entro anatomia e carico consentiti.",
+   "gdr": [
+    "Trasportatore"
+   ],
+   "line": 3483
+  },
+  {
+   "id": "SC-M025-02",
+   "mother": "M-25",
+   "index": 2,
+   "name": "Manipolazione di oggetti",
+   "scope": "Eseguire gesti manuali su oggetti accessibili con mezzi corporei idonei.",
+   "gdr": [
+    "Operatore"
+   ],
+   "line": 3485
+  },
+  {
+   "id": "SC-M025-03",
+   "mother": "M-25",
+   "index": 3,
+   "name": "Manovre manuali sotto pressione",
+   "scope": "Completare gesti manuali incerti in condizioni operative che richiedono M-25.",
+   "gdr": [
+    "Operatore"
+   ],
+   "line": 3487
+  },
+  {
+   "id": "SC-M025-04",
+   "mother": "M-25",
+   "index": 4,
+   "name": "Legature e assicurazione",
+   "scope": "Predisporre nodi, fissaggi e assicurazioni con materiali e supporti compatibili.",
+   "gdr": [
+    "Allestitore di campo"
+   ],
+   "line": 3489
+  },
+  {
+   "id": "SC-M026-01",
+   "mother": "M-26",
+   "index": 1,
+   "name": "Equilibrio",
+   "scope": "Mantenere equilibrio e appoggi nelle condizioni previste dalla procedura.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 3501
+  },
+  {
+   "id": "SC-M026-02",
+   "mother": "M-26",
+   "index": 2,
+   "name": "Acrobazia",
+   "scope": "Eseguire movimenti acrobatici e atterraggi controllati autorizzati.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 3503
+  },
+  {
+   "id": "SC-M026-03",
+   "mother": "M-26",
+   "index": 3,
+   "name": "Controllo posturale",
+   "scope": "Coordinare postura e assetto corporeo durante compiti che richiedono M-26.",
+   "gdr": [
+    "Apripista"
+   ],
+   "line": 3505
+  },
+  {
+   "id": "SC-M027-01",
+   "mother": "M-27",
+   "index": 1,
+   "name": "Pistole compatte",
+   "scope": "Attacchi con le armi di categoria CAT-F01.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3517
+  },
+  {
+   "id": "SC-M027-02",
+   "mother": "M-27",
+   "index": 2,
+   "name": "Pistole di servizio",
+   "scope": "Attacchi con le armi di categoria CAT-F02.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3519
+  },
+  {
+   "id": "SC-M027-03",
+   "mother": "M-27",
+   "index": 3,
+   "name": "Revolver",
+   "scope": "Attacchi con le armi di categoria CAT-F03.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3521
+  },
+  {
+   "id": "SC-M027-04",
+   "mother": "M-27",
+   "index": 4,
+   "name": "Fucili a canna liscia",
+   "scope": "Attacchi con le armi di categoria CAT-F04.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3523
+  },
+  {
+   "id": "SC-M027-05",
+   "mother": "M-27",
+   "index": 5,
+   "name": "Carabine",
+   "scope": "Attacchi con le armi di categoria CAT-F05.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3525
+  },
+  {
+   "id": "SC-M027-06",
+   "mother": "M-27",
+   "index": 6,
+   "name": "Fucili di precisione",
+   "scope": "Attacchi con le armi di categoria CAT-F06.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3527
+  },
+  {
+   "id": "SC-M027-07",
+   "mother": "M-27",
+   "index": 7,
+   "name": "Pistole mitragliatrici",
+   "scope": "Attacchi e modalità autorizzate delle armi CAT-F07.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3529
+  },
+  {
+   "id": "SC-M027-08",
+   "mother": "M-27",
+   "index": 8,
+   "name": "Fucili d’assalto",
+   "scope": "Attacchi e modalità autorizzate delle armi CAT-F08.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3531
+  },
+  {
+   "id": "SC-M028-01",
+   "mother": "M-28",
+   "index": 1,
+   "name": "Colpi marziali",
+   "scope": "Eseguire colpi appartenenti a tecniche marziali complete e autorizzate.",
+   "gdr": [
+    "DPS fisico"
+   ],
+   "line": 3545
+  },
+  {
+   "id": "SC-M028-02",
+   "mother": "M-28",
+   "index": 2,
+   "name": "Prese marziali",
+   "scope": "Eseguire tecniche marziali di presa con il relativo profilo.",
+   "gdr": [
+    "Controller"
+   ],
+   "line": 3547
+  },
+  {
+   "id": "SC-M028-03",
+   "mother": "M-28",
+   "index": 3,
+   "name": "Sbilanciamenti marziali",
+   "scope": "Eseguire tecniche marziali di sbilanciamento o atterramento autorizzate.",
+   "gdr": [
+    "Ground Controller"
+   ],
+   "line": 3549
+  },
+  {
+   "id": "SC-M029-01",
+   "mother": "M-29",
+   "index": 1,
+   "name": "Coltelli da lancio",
+   "scope": "Attacchi con la categoria CAT-D01.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3561
+  },
+  {
+   "id": "SC-M029-02",
+   "mother": "M-29",
+   "index": 2,
+   "name": "Lame da lancio",
+   "scope": "Attacchi con la categoria CAT-D02.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3563
+  },
+  {
+   "id": "SC-M029-03",
+   "mother": "M-29",
+   "index": 3,
+   "name": "Accette da lancio",
+   "scope": "Attacchi con la categoria CAT-D03.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3565
+  },
+  {
+   "id": "SC-M029-04",
+   "mother": "M-29",
+   "index": 4,
+   "name": "Giavellotti",
+   "scope": "Attacchi con la categoria CAT-D04.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3567
+  },
+  {
+   "id": "SC-M029-05",
+   "mother": "M-29",
+   "index": 5,
+   "name": "Archi corti",
+   "scope": "Attacchi con la categoria CAT-D05 e munizioni compatibili.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3569
+  },
+  {
+   "id": "SC-M029-06",
+   "mother": "M-29",
+   "index": 6,
+   "name": "Archi lunghi",
+   "scope": "Attacchi con la categoria CAT-D06 e munizioni compatibili.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3571
+  },
+  {
+   "id": "SC-M029-07",
+   "mother": "M-29",
+   "index": 7,
+   "name": "Balestre leggere",
+   "scope": "Attacchi con la categoria CAT-D07 e munizioni compatibili.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3573
+  },
+  {
+   "id": "SC-M029-08",
+   "mother": "M-29",
+   "index": 8,
+   "name": "Balestre pesanti",
+   "scope": "Attacchi con la categoria CAT-D08 e munizioni compatibili.",
+   "gdr": [
+    "DPS a distanza"
+   ],
+   "line": 3575
+  },
+  {
+   "id": "SC-M029-09",
+   "mother": "M-29",
+   "index": 9,
+   "name": "Dispositivi da lancio",
+   "scope": "Lancio di dispositivi il cui record autorizza M-29, compresi DEV-TRX-04 e DEV-TRX-05.",
+   "gdr": [
+    "DPS a distanza",
+    "Ground Controller"
+   ],
+   "line": 3577
+  },
+  {
+   "id": "SC-M030-01",
+   "mother": "M-30",
+   "index": 1,
+   "name": "Movimento furtivo",
+   "scope": "Spostarsi limitando segnali rilevabili attraverso condizioni e percorsi praticabili.",
+   "gdr": [
+    "Controinvestigatore"
+   ],
+   "line": 3591
+  },
+  {
+   "id": "SC-M030-02",
+   "mother": "M-30",
+   "index": 2,
+   "name": "Occultamento",
+   "scope": "Nascondere la propria presenza o elementi ammessi utilizzando coperture effettive.",
+   "gdr": [
+    "Controinvestigatore"
+   ],
+   "line": 3593
+  },
+  {
+   "id": "SC-M030-03",
+   "mother": "M-30",
+   "index": 3,
+   "name": "Borseggio",
+   "scope": "Sottrarre piccoli oggetti accessibili mediante la procedura prevista.",
+   "gdr": [
+    "Specialista d’accesso"
+   ],
+   "line": 3595
+  },
+  {
+   "id": "SC-M030-04",
+   "mother": "M-30",
+   "index": 4,
+   "name": "Infiltrazione",
+   "scope": "Superare sorveglianza e accessi attraverso una sequenza discreta concretamente praticabile.",
+   "gdr": [
+    "Specialista d’accesso"
+   ],
+   "line": 3597
+  },
+  {
+   "id": "SC-M031-01",
+   "mother": "M-31",
+   "index": 1,
+   "name": "Schivata ravvicinata",
+   "scope": "Difesa mediante Schivata contro attacchi ravvicinati quando ammessa.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3609
+  },
+  {
+   "id": "SC-M031-02",
+   "mother": "M-31",
+   "index": 2,
+   "name": "Schivata a distanza",
+   "scope": "Difesa contro attacchi a distanza, inclusi eventi magici schivabili secondo il profilo.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3611
+  },
+  {
+   "id": "SC-M031-03",
+   "mother": "M-31",
+   "index": 3,
+   "name": "Schivata ambientale",
+   "scope": "Evitare pericoli ambientali soltanto quando il loro record autorizza Schivata.",
+   "gdr": [
+    "Tank"
+   ],
+   "line": 3613
+  },
+  {
+   "id": "SC-M032-01",
+   "mother": "M-32",
+   "index": 1,
+   "name": "Diagnosi meccanica",
+   "scope": "Individuare stato, guasti e cause determinabili di sistemi meccanici esaminabili.",
+   "gdr": [
+    "Diagnosta"
+   ],
+   "line": 3625
+  },
+  {
+   "id": "SC-M032-02",
+   "mother": "M-32",
+   "index": 2,
+   "name": "Riparazione meccanica",
+   "scope": "Ripristinare sistemi meccanici attraverso interventi RIP autorizzati.",
+   "gdr": [
+    "Riparatore"
+   ],
+   "line": 3627
+  },
+  {
+   "id": "SC-M032-03",
+   "mother": "M-32",
+   "index": 3,
+   "name": "Progettazione meccanica",
+   "scope": "Definire soluzioni e configurazioni mediante procedure di progettazione disponibili.",
+   "gdr": [
+    "Progettista"
+   ],
+   "line": 3629
+  },
+  {
+   "id": "SC-M032-04",
+   "mother": "M-32",
+   "index": 4,
+   "name": "Fabbricazione meccanica",
+   "scope": "Realizzare o assemblare sistemi meccanici secondo ricette autorizzate.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 3631
+  },
+  {
+   "id": "SC-M032-05",
+   "mother": "M-32",
+   "index": 5,
+   "name": "Smontaggio e recupero meccanico",
+   "scope": "Separare parti e recuperare materiali attraverso procedure di smontaggio ammesse.",
+   "gdr": [
+    "Smontatore",
+    "Recuperatore"
+   ],
+   "line": 3633
+  },
+  {
+   "id": "SC-M033-01",
+   "mother": "M-33",
+   "index": 1,
+   "name": "Diagnosi elettrica",
+   "scope": "Esaminare circuiti e impianti per individuare guasti e anomalie determinabili.",
+   "gdr": [
+    "Diagnosta"
+   ],
+   "line": 3645
+  },
+  {
+   "id": "SC-M033-02",
+   "mother": "M-33",
+   "index": 2,
+   "name": "Intervento elettrico",
+   "scope": "Riparare, regolare o configurare circuiti mediante procedure autorizzate.",
+   "gdr": [
+    "Riparatore",
+    "Integratore"
+   ],
+   "line": 3647
+  },
+  {
+   "id": "SC-M033-03",
+   "mother": "M-33",
+   "index": 3,
+   "name": "Analisi dei segnali",
+   "scope": "Esaminare segnali acquisibili con strumenti e canali disponibili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3649
+  },
+  {
+   "id": "SC-M033-04",
+   "mother": "M-33",
+   "index": 4,
+   "name": "Intervento informatico",
+   "scope": "Operare su sistemi informatici mediante procedure e accessi tecnici autorizzati.",
+   "gdr": [
+    "Specialista d’accesso",
+    "Integratore"
+   ],
+   "line": 3651
+  },
+  {
+   "id": "SC-M033-05",
+   "mother": "M-33",
+   "index": 5,
+   "name": "Smontaggio e recupero elettrico",
+   "scope": "Separare parti elettriche o elettroniche attraverso procedure ammesse.",
+   "gdr": [
+    "Smontatore",
+    "Recuperatore"
+   ],
+   "line": 3653
+  },
+  {
+   "id": "SC-M034-01",
+   "mother": "M-34",
+   "index": 1,
+   "name": "Preparazione di demolizioni",
+   "scope": "Predisporre interventi di demolizione attraverso procedure di gioco autorizzate.",
+   "gdr": [
+    "Sabotatore"
+   ],
+   "line": 3667
+  },
+  {
+   "id": "SC-M034-02",
+   "mother": "M-34",
+   "index": 2,
+   "name": "Individuazione di trappole",
+   "scope": "Esaminare segnali e parti accessibili per individuare dispositivi pertinenti.",
+   "gdr": [
+    "Rilevatore"
+   ],
+   "line": 3669
+  },
+  {
+   "id": "SC-M034-03",
+   "mother": "M-34",
+   "index": 3,
+   "name": "Disinnesco",
+   "scope": "Neutralizzare dispositivi attraverso la loro procedura di disinnesco.",
+   "gdr": [
+    "Disinnescatore"
+   ],
+   "line": 3671
+  },
+  {
+   "id": "SC-M034-04",
+   "mother": "M-34",
+   "index": 4,
+   "name": "Trappole meccaniche",
+   "scope": "Costruire, preparare e posare trappole meccaniche previste dal catalogo.",
+   "gdr": [
+    "Fabbricatore",
+    "Trapper"
+   ],
+   "line": 3673
+  },
+  {
+   "id": "SC-M034-05",
+   "mother": "M-34",
+   "index": 5,
+   "name": "Dispositivi esplosivi e fumogeni",
+   "scope": "Costruire, preparare e posare i dispositivi di gioco ammessi dal relativo record.",
+   "gdr": [
+    "Fabbricatore",
+    "Trapper"
+   ],
+   "line": 3675
+  },
+  {
+   "id": "SC-M035-01",
+   "mother": "M-35",
+   "index": 1,
+   "name": "Biciclette",
+   "scope": "Conduzione dei mezzi compatibili con VCL-002.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3691
+  },
+  {
+   "id": "SC-M035-02",
+   "mother": "M-35",
+   "index": 2,
+   "name": "Motocicli",
+   "scope": "Conduzione dei mezzi compatibili con VCL-005.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3693
+  },
+  {
+   "id": "SC-M035-03",
+   "mother": "M-35",
+   "index": 3,
+   "name": "Autoveicoli leggeri",
+   "scope": "Conduzione di automobili e furgoni, VCL-006 e VCL-007.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3695
+  },
+  {
+   "id": "SC-M035-04",
+   "mother": "M-35",
+   "index": 4,
+   "name": "Autoveicoli pesanti",
+   "scope": "Conduzione dei mezzi compatibili con VCL-008.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3697
+  },
+  {
+   "id": "SC-M035-05",
+   "mother": "M-35",
+   "index": 5,
+   "name": "Imbarcazioni a remi",
+   "scope": "Conduzione delle imbarcazioni compatibili con VCL-003.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3699
+  },
+  {
+   "id": "SC-M035-06",
+   "mother": "M-35",
+   "index": 6,
+   "name": "Imbarcazioni a vela",
+   "scope": "Conduzione delle imbarcazioni compatibili con VCL-004.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3701
+  },
+  {
+   "id": "SC-M035-07",
+   "mother": "M-35",
+   "index": 7,
+   "name": "Imbarcazioni a motore",
+   "scope": "Conduzione delle imbarcazioni compatibili con VCL-009.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3703
+  },
+  {
+   "id": "SC-M035-08",
+   "mother": "M-35",
+   "index": 8,
+   "name": "Velivoli ad ala fissa",
+   "scope": "Pilotaggio dei velivoli compatibili con VCL-010.",
+   "gdr": [
+    "Pilota"
+   ],
+   "line": 3705
+  },
+  {
+   "id": "SC-M035-09",
+   "mother": "M-35",
+   "index": 9,
+   "name": "Velivoli ad ala rotante",
+   "scope": "Pilotaggio dei velivoli compatibili con VCL-011.",
+   "gdr": [
+    "Pilota"
+   ],
+   "line": 3707
+  },
+  {
+   "id": "SC-M036-01",
+   "mother": "M-36",
+   "index": 1,
+   "name": "Scasso meccanico",
+   "scope": "Superare serrature e chiusure meccaniche mediante strumenti e procedure consentiti.",
+   "gdr": [
+    "Specialista d’accesso"
+   ],
+   "line": 3723
+  },
+  {
+   "id": "SC-M036-02",
+   "mother": "M-36",
+   "index": 2,
+   "name": "Diagnosi di precisione",
+   "scope": "Esaminare congegni minuti per individuare stato, difetti e cause determinabili.",
+   "gdr": [
+    "Diagnosta"
+   ],
+   "line": 3725
+  },
+  {
+   "id": "SC-M036-03",
+   "mother": "M-36",
+   "index": 3,
+   "name": "Intervento di precisione",
+   "scope": "Riparare o regolare congegni minuti attraverso procedure autorizzate.",
+   "gdr": [
+    "Riparatore",
+    "Manutentore"
+   ],
+   "line": 3727
+  },
+  {
+   "id": "SC-M036-04",
+   "mother": "M-36",
+   "index": 4,
+   "name": "Fabbricazione di precisione",
+   "scope": "Realizzare congegni e parti minute mediante ricette e strumenti appropriati.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 3729
+  },
+  {
+   "id": "SC-M037-01",
+   "mother": "M-37",
+   "index": 1,
+   "name": "Lingue conosciute",
+   "scope": "Comprendere e utilizzare le lingue effettivamente apprese e registrate.",
+   "gdr": [
+    "Comunicatore"
+   ],
+   "line": 3743
+  },
+  {
+   "id": "SC-M037-02",
+   "mother": "M-37",
+   "index": 2,
+   "name": "Comunicazione interculturale",
+   "scope": "Adattare messaggi a convenzioni culturali conosciute o verificabili.",
+   "gdr": [
+    "Comunicatore"
+   ],
+   "line": 3745
+  },
+  {
+   "id": "SC-M037-03",
+   "mother": "M-37",
+   "index": 3,
+   "name": "Trasmissione delle informazioni",
+   "scope": "Trasmettere messaggi attraverso canali, codici e mezzi realmente disponibili.",
+   "gdr": [
+    "Comunicatore"
+   ],
+   "line": 3747
+  },
+  {
+   "id": "SC-M038-01",
+   "mother": "M-38",
+   "index": 1,
+   "name": "Empatia",
+   "scope": "Interpretare segnali emotivi accessibili nell’interazione.",
+   "gdr": [
+    "Lettore sociale"
+   ],
+   "line": 3759
+  },
+  {
+   "id": "SC-M038-02",
+   "mother": "M-38",
+   "index": 2,
+   "name": "Linguaggio del corpo",
+   "scope": "Interpretare postura, gesti ed espressioni effettivamente osservabili.",
+   "gdr": [
+    "Lettore sociale"
+   ],
+   "line": 3761
+  },
+  {
+   "id": "SC-M038-03",
+   "mother": "M-38",
+   "index": 3,
+   "name": "Riconoscimento delle incongruenze",
+   "scope": "Confrontare segnali e dichiarazioni per individuare discrepanze verificabili.",
+   "gdr": [
+    "Lettore sociale",
+    "Verificatore"
+   ],
+   "line": 3763
+  },
+  {
+   "id": "SC-M039-01",
+   "mother": "M-39",
+   "index": 1,
+   "name": "Resistenza allo stress",
+   "scope": "Affrontare pressioni e prove di stress che utilizzano M-39.",
+   "gdr": [
+    "Risoluto"
+   ],
+   "line": 3775
+  },
+  {
+   "id": "SC-M039-02",
+   "mother": "M-39",
+   "index": 2,
+   "name": "Autocontrollo emotivo",
+   "scope": "Mantenere il controllo nelle situazioni che richiedono il relativo metodo.",
+   "gdr": [
+    "Risoluto"
+   ],
+   "line": 3777
+  },
+  {
+   "id": "SC-M039-03",
+   "mother": "M-39",
+   "index": 3,
+   "name": "Tenuta contro le influenze",
+   "scope": "Resistere alle influenze per le quali il record autorizza questa destinazione.",
+   "gdr": [
+    "Risoluto"
+   ],
+   "line": 3779
+  },
+  {
+   "id": "SC-M040-01",
+   "mother": "M-40",
+   "index": 1,
+   "name": "Persuasione",
+   "scope": "Presentare argomenti e richieste per ottenere risposte praticabili.",
+   "gdr": [
+    "Persuasore"
+   ],
+   "line": 3791
+  },
+  {
+   "id": "SC-M040-02",
+   "mother": "M-40",
+   "index": 2,
+   "name": "Negoziazione",
+   "scope": "Cercare condizioni concordabili attraverso concessioni e risorse effettive.",
+   "gdr": [
+    "Negozziatore"
+   ],
+   "line": 3793
+  },
+  {
+   "id": "SC-M040-03",
+   "mother": "M-40",
+   "index": 3,
+   "name": "Mediazione",
+   "scope": "Facilitare accordi fra interlocutori con interessi o posizioni differenti.",
+   "gdr": [
+    "Mediatore"
+   ],
+   "line": 3795
+  },
+  {
+   "id": "SC-M041-01",
+   "mother": "M-41",
+   "index": 1,
+   "name": "Cura dell’aspetto",
+   "scope": "Preparare la propria presentazione con abiti, strumenti e tempi disponibili.",
+   "gdr": [
+    "Faccia"
+   ],
+   "line": 3807
+  },
+  {
+   "id": "SC-M041-02",
+   "mother": "M-41",
+   "index": 2,
+   "name": "Portamento",
+   "scope": "Gestire postura e comportamento visibile in un contesto sociale.",
+   "gdr": [
+    "Faccia"
+   ],
+   "line": 3809
+  },
+  {
+   "id": "SC-M041-03",
+   "mother": "M-41",
+   "index": 3,
+   "name": "Presenza scenica",
+   "scope": "Sostenere una presentazione riconoscibile davanti a interlocutori o pubblico.",
+   "gdr": [
+    "Faccia"
+   ],
+   "line": 3811
+  },
+  {
+   "id": "SC-M042-01",
+   "mother": "M-42",
+   "index": 1,
+   "name": "Menzogna",
+   "scope": "Sostenere dichiarazioni false attraverso informazioni e circostanze disponibili.",
+   "gdr": [
+    "Ingannatore"
+   ],
+   "line": 3823
+  },
+  {
+   "id": "SC-M042-02",
+   "mother": "M-42",
+   "index": 2,
+   "name": "Impersonificazione",
+   "scope": "Simulare un’identità con preparazione, conoscenze e mezzi idonei.",
+   "gdr": [
+    "Ingannatore"
+   ],
+   "line": 3825
+  },
+  {
+   "id": "SC-M042-03",
+   "mother": "M-42",
+   "index": 3,
+   "name": "Dissimulazione",
+   "scope": "Celare intenzioni o informazioni attraverso comportamento e rappresentazioni fuorvianti.",
+   "gdr": [
+    "Ingannatore"
+   ],
+   "line": 3827
+  },
+  {
+   "id": "SC-M042-04",
+   "mother": "M-42",
+   "index": 4,
+   "name": "Falsificazione documentale",
+   "scope": "Predisporre documenti ingannevoli con supporti, strumenti e procedure disponibili.",
+   "gdr": [
+    "Ingannatore"
+   ],
+   "line": 3829
+  },
+  {
+   "id": "SC-M043-01",
+   "mother": "M-43",
+   "index": 1,
+   "name": "Lettura del comportamento animale",
+   "scope": "Interpretare segnali e condotte di animali effettivamente osservabili.",
+   "gdr": [
+    "Profilatore"
+   ],
+   "line": 3841
+  },
+  {
+   "id": "SC-M043-02",
+   "mother": "M-43",
+   "index": 2,
+   "name": "Comunicazione con animali",
+   "scope": "Utilizzare segnali e comandi comprensibili secondo il profilo dell’animale.",
+   "gdr": [
+    "Comunicatore"
+   ],
+   "line": 3843
+  },
+  {
+   "id": "SC-M043-03",
+   "mother": "M-43",
+   "index": 3,
+   "name": "Addestramento",
+   "scope": "Insegnare comportamenti ammessi attraverso tempi e procedure di addestramento disponibili.",
+   "gdr": [
+    "Comandante"
+   ],
+   "line": 3845
+  },
+  {
+   "id": "SC-M043-04",
+   "mother": "M-43",
+   "index": 4,
+   "name": "Conduzione in sella",
+   "scope": "Condurre una cavalcatura il cui profilo autorizza monta e impiego richiesti.",
+   "gdr": [
+    "Conduttore"
+   ],
+   "line": 3847
+  },
+  {
+   "id": "SC-M044-01",
+   "mother": "M-44",
+   "index": 1,
+   "name": "Recitazione",
+   "scope": "Eseguire interpretazioni e rappresentazioni con preparazione e contesto disponibili.",
+   "gdr": [
+    "Performer"
+   ],
+   "line": 3861
+  },
+  {
+   "id": "SC-M044-02",
+   "mother": "M-44",
+   "index": 2,
+   "name": "Musica e canto",
+   "scope": "Eseguire musica o canto con capacità corporee e strumenti appropriati.",
+   "gdr": [
+    "Performer"
+   ],
+   "line": 3863
+  },
+  {
+   "id": "SC-M044-03",
+   "mother": "M-44",
+   "index": 3,
+   "name": "Esibizione corporea",
+   "scope": "Realizzare performance fisiche attraverso movimenti e mezzi praticabili.",
+   "gdr": [
+    "Performer"
+   ],
+   "line": 3865
+  },
+  {
+   "id": "SC-M045-01",
+   "mother": "M-45",
+   "index": 1,
+   "name": "Intimidazione",
+   "scope": "Esercitare pressione attraverso una minaccia credibile nella situazione presente.",
+   "gdr": [
+    "Intimidatore"
+   ],
+   "line": 3877
+  },
+  {
+   "id": "SC-M045-02",
+   "mother": "M-45",
+   "index": 2,
+   "name": "Comando operativo",
+   "scope": "Trasmettere istruzioni praticabili e cercare adesione entro rapporti e autorità disponibili.",
+   "gdr": [
+    "Comandante"
+   ],
+   "line": 3879
+  },
+  {
+   "id": "SC-M045-03",
+   "mother": "M-45",
+   "index": 3,
+   "name": "Gestione della disciplina",
+   "scope": "Organizzare e mantenere procedure disciplinari applicabili al gruppo interessato.",
+   "gdr": [
+    "Comandante"
+   ],
+   "line": 3881
+  },
+  {
+   "id": "SC-M046-01",
+   "mother": "M-46",
+   "index": 1,
+   "name": "Conoscenza dei bassifondi",
+   "scope": "Interpretare luoghi, pratiche e reti criminali conosciuti o documentabili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3893
+  },
+  {
+   "id": "SC-M046-02",
+   "mother": "M-46",
+   "index": 2,
+   "name": "Contatti della malavita",
+   "scope": "Individuare e utilizzare rapporti criminali effettivamente disponibili.",
+   "gdr": [
+    "Connettore"
+   ],
+   "line": 3895
+  },
+  {
+   "id": "SC-M046-03",
+   "mother": "M-46",
+   "index": 3,
+   "name": "Codici e gerghi criminali",
+   "scope": "Comprendere e utilizzare convenzioni criminali realmente conosciute.",
+   "gdr": [
+    "Comunicatore"
+   ],
+   "line": 3897
+  },
+  {
+   "id": "SC-M047-01",
+   "mother": "M-47",
+   "index": 1,
+   "name": "Usi e costumi",
+   "scope": "Riconoscere e applicare convenzioni culturali conosciute o consultabili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3909
+  },
+  {
+   "id": "SC-M047-02",
+   "mother": "M-47",
+   "index": 2,
+   "name": "Etichetta",
+   "scope": "Gestire formalità e protocolli sociali pertinenti al contesto.",
+   "gdr": [
+    "Faccia"
+   ],
+   "line": 3911
+  },
+  {
+   "id": "SC-M047-03",
+   "mother": "M-47",
+   "index": 3,
+   "name": "Strutture sociali",
+   "scope": "Interpretare ruoli, gerarchie e rapporti attraverso informazioni disponibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3913
+  },
+  {
+   "id": "SC-M048-01",
+   "mother": "M-48",
+   "index": 1,
+   "name": "Valutazione delle probabilità",
+   "scope": "Stimare possibilità attraverso dati, modelli e riferimenti disponibili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3929
+  },
+  {
+   "id": "SC-M048-02",
+   "mother": "M-48",
+   "index": 2,
+   "name": "Individuazione dei fattori di rischio",
+   "scope": "Identificare dipendenze, esposizioni e cause di rischio documentabili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3931
+  },
+  {
+   "id": "SC-M048-03",
+   "mother": "M-48",
+   "index": 3,
+   "name": "Pianificazione delle contromisure",
+   "scope": "Elaborare risposte praticabili ai rischi identificati.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3933
+  },
+  {
+   "id": "SC-M049-01",
+   "mother": "M-49",
+   "index": 1,
+   "name": "Riconoscimento dei simboli",
+   "scope": "Identificare sistemi simbolici attraverso segni e riferimenti accessibili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3945
+  },
+  {
+   "id": "SC-M049-02",
+   "mother": "M-49",
+   "index": 2,
+   "name": "Interpretazione dei simboli",
+   "scope": "Ricostruire significati e relazioni simboliche nei limiti del materiale disponibile.",
+   "gdr": [
+    "Decifratore"
+   ],
+   "line": 3947
+  },
+  {
+   "id": "SC-M049-03",
+   "mother": "M-49",
+   "index": 3,
+   "name": "Confronto delle tradizioni",
+   "scope": "Confrontare sistemi simbolici attraverso testimonianze e conoscenze pertinenti.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3949
+  },
+  {
+   "id": "SC-M049-04",
+   "mother": "M-49",
+   "index": 4,
+   "name": "Incisione dei sigilli",
+   "scope": "Eseguire la fase simbolica di sigilli attraverso procedimenti autorizzati.",
+   "gdr": [
+    "Fabbricatore"
+   ],
+   "line": 3951
+  },
+  {
+   "id": "SC-M049-05",
+   "mother": "M-49",
+   "index": 5,
+   "name": "Incantamento degli oggetti",
+   "scope": "Eseguire le fasi M-49 di un incantamento attraverso un procedimento magico disponibile.",
+   "gdr": [
+    "Integratore"
+   ],
+   "line": 3953
+  },
+  {
+   "id": "SC-M050-01",
+   "mother": "M-50",
+   "index": 1,
+   "name": "Dottrine e credenze",
+   "scope": "Interpretare insegnamenti e sistemi religiosi conosciuti o consultabili.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3967
+  },
+  {
+   "id": "SC-M050-02",
+   "mother": "M-50",
+   "index": 2,
+   "name": "Riti e pratiche",
+   "scope": "Comprendere ed eseguire pratiche rituali consentite dal contesto e dai mezzi disponibili.",
+   "gdr": [
+    "Erudito",
+    "Performer"
+   ],
+   "line": 3969
+  },
+  {
+   "id": "SC-M050-03",
+   "mother": "M-50",
+   "index": 3,
+   "name": "Storia delle tradizioni",
+   "scope": "Ricostruire sviluppo e rapporti delle tradizioni attraverso fonti pertinenti.",
+   "gdr": [
+    "Erudito"
+   ],
+   "line": 3971
+  },
+  {
+   "id": "SC-M051-01",
+   "mother": "M-51",
+   "index": 1,
+   "name": "Documentazione delle anomalie",
+   "scope": "Registrare manifestazioni e dati accessibili mantenendone contesto e provenienza.",
+   "gdr": [
+    "Archivista"
+   ],
+   "line": 3983
+  },
+  {
+   "id": "SC-M051-02",
+   "mother": "M-51",
+   "index": 2,
+   "name": "Analisi delle manifestazioni",
+   "scope": "Esaminare caratteristiche determinabili di fenomeni anomali osservati o documentati.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3985
+  },
+  {
+   "id": "SC-M051-03",
+   "mother": "M-51",
+   "index": 3,
+   "name": "Formulazione di ipotesi anomale",
+   "scope": "Elaborare interpretazioni verificabili attraverso evidenze relative al fenomeno.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3987
+  },
+  {
+   "id": "SC-M052-01",
+   "mother": "M-52",
+   "index": 1,
+   "name": "Riconoscimento delle ricorrenze",
+   "scope": "Individuare ripetizioni e corrispondenze nei dati effettivamente disponibili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 3999
+  },
+  {
+   "id": "SC-M052-02",
+   "mother": "M-52",
+   "index": 2,
+   "name": "Contestualizzazione delle coincidenze",
+   "scope": "Interpretare coincidenze nel loro contesto e confrontarle con spiegazioni accessibili.",
+   "gdr": [
+    "Analista"
+   ],
+   "line": 4001
+  },
+  {
+   "id": "SC-M052-03",
+   "mother": "M-52",
+   "index": 3,
+   "name": "Verifica delle correlazioni",
+   "scope": "Controllare correlazioni attraverso riscontri e metodi pertinenti.",
+   "gdr": [
+    "Verificatore"
+   ],
+   "line": 4003
+  },
+  {
+   "id": "SC-M053-01",
+   "mother": "M-53",
+   "index": 1,
+   "name": "Rilevamento delle manifestazioni",
+   "scope": "Rilevare segnali paranormali che il metodo e la procedura rendono percepibili.",
+   "gdr": [
+    "Sensitivo"
+   ],
+   "line": 4015
+  },
+  {
+   "id": "SC-M053-02",
+   "mother": "M-53",
+   "index": 2,
+   "name": "Localizzazione della fonte",
+   "scope": "Determinare la provenienza di una manifestazione effettivamente rilevabile.",
+   "gdr": [
+    "Sensitivo"
+   ],
+   "line": 4017
+  },
+  {
+   "id": "SC-M053-03",
+   "mother": "M-53",
+   "index": 3,
+   "name": "Distinzione dei segnali",
+   "scope": "Discriminare manifestazioni accessibili attraverso le caratteristiche determinabili dal metodo.",
+   "gdr": [
+    "Sensitivo",
+    "Verificatore"
+   ],
+   "line": 4019
+  }
+ ]
+}

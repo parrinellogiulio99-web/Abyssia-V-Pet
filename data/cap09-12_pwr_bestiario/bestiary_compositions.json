@@ -1,0 +1,3528 @@
+{
+ "_meta": {
+  "source": "LB1 XII.14 (tipologie) e XII.15.3 (80 configurazioni di riferimento, Q=50, A=0)",
+  "types_count": 80,
+  "types_declared": 80,
+  "types_per_class": {
+   "Singolo": 40,
+   "Gruppo": 20,
+   "Mini Boss": 10,
+   "Boss": 10
+  },
+  "reference_configurations_count": 80,
+  "reference_declared": 80,
+  "notes": "types = 80 tipologie ostili (classe, corpi, PWR pubblicato, scarto, fase II). reference_configurations = 80 righe di XII.15.3."
+ },
+ "types": [
+  {
+   "id": "OST-S01",
+   "name": "Sussurratore di polvere",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 0,
+    "native": 6,
+    "total": 6
+   },
+   "body_ids": [
+    "OST-S01"
+   ],
+   "line": 1861,
+   "tactics_text": "Tattica: Si confonde fra oggetti fermi; ripete una frase per attirare un osservatore. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Confinare la sagoma dietro un contenitore rigido chiuso e portare fuori dalla sua portata le persone esposte. | Scarto: CMP-ETH-01 ×1.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S02",
+   "name": "Raschiatore di soglia",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Striker / Apripista",
+   "published_pwr": {
+    "known": 0,
+    "native": 4,
+    "total": 4
+   },
+   "body_ids": [
+    "OST-S02"
+   ],
+   "line": 1865,
+   "tactics_text": "Tattica: Attacca soltanto chi entra entro 1 m; non insegue oltre il varco custodito. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Superare un percorso alternativo lasciando intatto il varco e mettere in sicurezza tutti i destinatari dell’incontro. | Scarto: CMP-STR-01 ×1.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S03",
+   "name": "Occhio nella cenere",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 21,
+    "native": 12.5,
+    "total": 33.5
+   },
+   "body_ids": [
+    "OST-S03"
+   ],
+   "line": 1869,
+   "tactics_text": "Tattica: Spara da un ripiano e arretra se il contatto è praticabile. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere una schermatura rigida fra bulbo e percorso protetto, poi completare il transito senza un nuovo bersaglio. | Scarto: CMP-MIN-01 ×1.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S04",
+   "name": "Filo di carne",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Striker / Infiltrato",
+   "published_pwr": {
+    "known": 21,
+    "native": 6,
+    "total": 27
+   },
+   "body_ids": [
+    "OST-S04"
+   ],
+   "line": 1873,
+   "tactics_text": "Tattica: Entra da un’apertura di almeno 20 cm, conservando AP per Schivata. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Sigillare le aperture praticabili con chiusure rigide già disponibili e separare il corpo dalla zona da proteggere. | Scarto: CMP-MIN-01 ×1.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S05",
+   "name": "Portatore del nome",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Testimone anomalo",
+   "published_pwr": {
+    "known": 42,
+    "native": 4.5,
+    "total": 46.5
+   },
+   "body_ids": [
+    "OST-S05"
+   ],
+   "line": 1877,
+   "tactics_text": "Tattica: Usa F01 una volta, poi si ritira verso una parete aperta. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Isolarlo in un ambiente chiuso fuori dal percorso e far uscire tutti i soggetti a rischio; non basta resistere alla Paura. | Scarto: CMP-ETH-01 ×1.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S06",
+   "name": "Segugio di gesso",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Striker / Sopravvissuto",
+   "published_pwr": {
+    "known": 86,
+    "native": 12.5,
+    "total": 98.5
+   },
+   "body_ids": [
+    "OST-S06"
+   ],
+   "line": 1881,
+   "tactics_text": "Tattica: Segue un campione reale e cerca il bersaglio più vicino. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Lavare o contenere ermeticamente la traccia campionata e far rientrare tutti gli inseguiti in un rifugio chiuso. | Scarto: CMP-STR-01 ×1.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S07",
+   "name": "Falena del vetro",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 87,
+    "native": 10.5,
+    "total": 97.5
+   },
+   "body_ids": [
+    "OST-S07"
+   ],
+   "line": 1885,
+   "tactics_text": "Tattica: Si muove sul suolo; usa la luce come orientamento, non come bonus. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Guidarla con una fonte luminosa dentro un recinto rigido e chiudere il recinto dopo l’ultimo ingresso. | Scarto: CMP-MIN-01 ×1.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S08",
+   "name": "Custode cieco",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 88,
+    "native": 16.5,
+    "total": 104.5
+   },
+   "body_ids": [
+    "OST-S08"
+   ],
+   "line": 1889,
+   "tactics_text": "Tattica: Occupa un corridoio; alterna Presa e colpo senza attacchi gratuiti. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Attirarlo nel ramo cieco del corridoio, chiudere una barriera solida e liberare il tragitto custodito. | Scarto: CMP-STR-01 ×1.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S09",
+   "name": "Pelle rubata",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 132,
+    "native": 12.5,
+    "total": 144.5
+   },
+   "body_ids": [
+    "OST-S09"
+   ],
+   "line": 1893,
+   "tactics_text": "Tattica: Tenta M-42 prima del conflitto; un travestimento fallito non assegna sorpresa. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Dimostrare a chi custodisce l’accesso l’incompatibilità fra la frase copiata e un fatto registrato, ottenere il blocco materiale dell’accesso. | Scarto: CMP-ETH-01 ×1.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S10",
+   "name": "Nodulo pulsante",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Grid Controller / Cacciatore d’Anomalie",
+   "published_pwr": {
+    "known": 120,
+    "native": 11,
+    "total": 131
+   },
+   "body_ids": [
+    "OST-S10"
+   ],
+   "line": 1897,
+   "tactics_text": "Tattica: Emette F02 a distanza prima di una fuga ordinaria. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere la cavità con una schermatura solida dalla zona sicura e trasferire le persone fuori dal suo spazio accessibile. | Scarto: CMP-ETH-01 ×1.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-S11",
+   "name": "Artiglio di ruggine",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Bruiser / Demolitore",
+   "published_pwr": {
+    "known": 277,
+    "native": 22,
+    "total": 299
+   },
+   "body_ids": [
+    "OST-S11"
+   ],
+   "line": 1901,
+   "tactics_text": "Tattica: Cerca il contatto; il colore ruggine non causa usura o veleno. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Lasciargli un oggetto metallico inerte predisposto come esca e chiuderlo nel deposito separato: accetta l’esca e smette di inseguire. | Scarto: CMP-STR-01 ×2.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S12",
+   "name": "Sartore muto",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 218,
+    "native": 11.5,
+    "total": 229.5
+   },
+   "body_ids": [
+    "OST-S12"
+   ],
+   "line": 1905,
+   "tactics_text": "Tattica: Cura soltanto un corpo cosciente reale, poi si difende. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Restituire un corpo estraneo cosciente che stava cercando e lasciargli un percorso di allontanamento: interrompe l’ostilità. | Scarto: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S13",
+   "name": "Sentinella cava",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 263,
+    "native": 20,
+    "total": 283
+   },
+   "body_ids": [
+    "OST-S13"
+   ],
+   "line": 1909,
+   "tactics_text": "Tattica: Sorveglia una sola linea; rispetta copertura e portata. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Presentare il segnale sonoro reale indicato da un indizio predisposto: apre il passaggio e resta ferma per 1 minuto, sufficiente al transito protetto. | Scarto: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S14",
+   "name": "Giuntura errante",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Striker / Infiltrato",
+   "published_pwr": {
+    "known": 279,
+    "native": 12.5,
+    "total": 291.5
+   },
+   "body_ids": [
+    "OST-S14"
+   ],
+   "line": 1913,
+   "tactics_text": "Tattica: Usa il varco stretto per cambiare percorso; non genera membra autonome. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere tutte le uscite compatibili della stanza e completare l’evacuazione prima di riaprirle. | Scarto: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S15",
+   "name": "Maschera della sosta",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 227,
+    "native": 13,
+    "total": 240
+   },
+   "body_ids": [
+    "OST-S15"
+   ],
+   "line": 1917,
+   "tactics_text": "Tattica: Apre con Paura, poi prova a trattenere gli interlocutori con menzogne ordinarie. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Confrontare la voce con una testimonianza indipendente, convincere i destinatari a rifiutare la sosta e portarli nel luogo sicuro. | Scarto: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S16",
+   "name": "Mastino delle pareti",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Bruiser / Sopravvissuto",
+   "published_pwr": {
+    "known": 344,
+    "native": 18,
+    "total": 362
+   },
+   "body_ids": [
+    "OST-S16"
+   ],
+   "line": 1921,
+   "tactics_text": "Tattica: Colpo da 2 AP; rinuncia al colpo se deve conservare AP per uscire da una Presa. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire l’odore campionato in un contenitore ermetico remoto e chiudere la via fra predatore e bersaglio. | Scarto: CMP-STR-01 ×2.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S17",
+   "name": "Lancia di sale",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 339,
+    "native": 24,
+    "total": 363
+   },
+   "body_ids": [
+    "OST-S17"
+   ],
+   "line": 1925,
+   "tactics_text": "Tattica: Protegge una visuale, cambia posizione usando metri reali. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Interrompere la visuale con una chiusura solida e attraversare il settore usando il riparo, senza lasciare un destinatario esposto. | Scarto: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S18",
+   "name": "Ventre di nebbia",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Grid Controller / Sabotatore",
+   "published_pwr": {
+    "known": 336,
+    "native": 15.5,
+    "total": 351.5
+   },
+   "body_ids": [
+    "OST-S18"
+   ],
+   "line": 1929,
+   "tactics_text": "Tattica: Interpone F10, poi emette F02; nessuna occultazione automatica. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Confinare il corpo dietro una porta rigida e demolire o attendere la scadenza del diaframma che bloccava il percorso. | Scarto: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S19",
+   "name": "Gemello incompleto",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Burst / Infiltrato",
+   "published_pwr": {
+    "known": 348,
+    "native": 16,
+    "total": 364
+   },
+   "body_ids": [
+    "OST-S19"
+   ],
+   "line": 1933,
+   "tactics_text": "Tattica: Imita una voce; attacca solo con il profilo naturale, senza danno da sorpresa. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Usare una domanda sul passato a cui non ha assistito, ottenere una risposta incoerente e far chiudere l’accesso sotto custodia. | Scarto: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S20",
+   "name": "Campanaro spento",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 335,
+    "native": 22.5,
+    "total": 357.5
+   },
+   "body_ids": [
+    "OST-S20"
+   ],
+   "line": 1937,
+   "tactics_text": "Tattica: Sceglie un bersaglio con AP residui per F03; non raddoppia la perdita. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Introdurlo in un vano isolato e chiudere il vano; disattivare il suono senza contenere il corpo non conclude la minaccia. | Scarto: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-S21",
+   "name": "Portatore di lastre",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 425,
+    "native": 26,
+    "total": 451
+   },
+   "body_ids": [
+    "OST-S21"
+   ],
+   "line": 1941,
+   "tactics_text": "Tattica: Usa F04 contro un attacco invece della Schivata; Presa su bersagli compatibili. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Offrire la lastra contrassegnata dall’indizio locale: la porta nella cavità predisposta e vi rimane finché l’accesso viene chiuso. | Scarto: CMP-STR-01 ×3.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S22",
+   "name": "Spargitore di schegge",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 407,
+    "native": 20,
+    "total": 427
+   },
+   "body_ids": [
+    "OST-S22"
+   ],
+   "line": 1945,
+   "tactics_text": "Tattica: Due AP per proiettile; nessuna raffica o area implicita. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Far passare il gruppo dietro una schermatura continua e chiudere il settore di tiro dopo l’ultimo attraversamento. | Scarto: CMP-MIN-01 ×3.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S23",
+   "name": "Sutura ambulante",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 403,
+    "native": 20,
+    "total": 423
+   },
+   "body_ids": [
+    "OST-S23"
+   ],
+   "line": 1949,
+   "tactics_text": "Tattica: Cura gli alleati coscienti e rimuove Paura; non usa entrambe le facoltà con un solo AP. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Consegnare il campione di tessuto estraneo nominato da un indizio: abbandona la zona per custodirlo, lasciando libera l’evacuazione. | Scarto: CMP-ETH-01 ×3.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S24",
+   "name": "Custode delle chiavi",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Infiltrato",
+   "published_pwr": {
+    "known": 424,
+    "native": 28,
+    "total": 452
+   },
+   "body_ids": [
+    "OST-S24"
+   ],
+   "line": 1953,
+   "tactics_text": "Tattica: Trattiene un accesso materiale e usa Interferenza senza silenziare o disarmare. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Presentare la chiave fisica corretta già predisposta nello scenario: riconosce il passaggio e permette l’accesso richiesto. | Scarto: CMP-ETH-01 ×3.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S25",
+   "name": "Camminatore di interstizi",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Striker / Infiltrato",
+   "published_pwr": {
+    "known": 419,
+    "native": 20,
+    "total": 439
+   },
+   "body_ids": [
+    "OST-S25"
+   ],
+   "line": 1957,
+   "tactics_text": "Tattica: Sceglie varchi compatibili e insegue una traccia reale. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere con giunti rigidi i varchi di almeno 20 cm e raggiungere il rifugio isolando la traccia utile. | Scarto: CMP-MIN-01 ×3.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S26",
+   "name": "Frantumatore di nicchie",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Bruiser / Demolitore",
+   "published_pwr": {
+    "known": 496,
+    "native": 32,
+    "total": 528
+   },
+   "body_ids": [
+    "OST-S26"
+   ],
+   "line": 1961,
+   "tactics_text": "Tattica: Resiste a Stordimento; usa colpi pesanti e riserva AP per Difese. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Convogliarlo verso una nicchia sigillabile attraverso un’esca predisposta, poi chiudere la via di rientro. | Scarto: CMP-STR-01 ×3.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S27",
+   "name": "Araldo minerale",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 476,
+    "native": 24.5,
+    "total": 500.5
+   },
+   "body_ids": [
+    "OST-S27"
+   ],
+   "line": 1965,
+   "tactics_text": "Tattica: Spende F01 prima di sparare; i PM non pagano il colpo naturale. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Pronunciare il segnale autentico raccolto dagli indizi e completare il transito nei suoi 60 secondi di cessazione ostile dichiarata. | Scarto: CMP-MIN-01 ×3.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S28",
+   "name": "Veicolatore di voci",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 501,
+    "native": 24.5,
+    "total": 525.5
+   },
+   "body_ids": [
+    "OST-S28"
+   ],
+   "line": 1969,
+   "tactics_text": "Tattica: Cerca gli interlocutori; non trasmette pensieri o ordini irresistibili. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Far concordare ai destinatari un segnale mai pronunciato davanti al corpo, identificarlo e bloccare i suoi accessi alla zona protetta. | Scarto: CMP-ETH-01 ×3.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S29",
+   "name": "Cartilagine di confine",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 481,
+    "native": 27,
+    "total": 508
+   },
+   "body_ids": [
+    "OST-S29"
+   ],
+   "line": 1973,
+   "tactics_text": "Tattica: Alterna Schermo e diaframma; la barriera non aggiunge PA al corpo. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Aprire un passaggio già predisposto nel recinto che custodisce, attirarla nel ramo chiuso e completare il trasferimento degli esposti. | Scarto: CMP-STR-01 ×3.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S30",
+   "name": "Indice incarnato",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Buffer Tattico / Erudito",
+   "published_pwr": {
+    "known": 504,
+    "native": 26,
+    "total": 530
+   },
+   "body_ids": [
+    "OST-S30"
+   ],
+   "line": 1977,
+   "tactics_text": "Tattica: Sostiene altri corpi e recupera frasi; non possiede incantesimi. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Restituire il documento nominato dai segni, verificarne il sigillo reale e lasciargli un archivio separato: cessa di ostacolare l’accesso. | Scarto: CMP-ETH-01 ×3.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-S31",
+   "name": "Custode della pressione",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 567,
+    "native": 43,
+    "total": 610
+   },
+   "body_ids": [
+    "OST-S31"
+   ],
+   "line": 1981,
+   "tactics_text": "Tattica: Colpi pesanti, massimo tre per ciclo; nessuna demolizione strutturale gratuita. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il sigillo materiale del confine nella camera di contenimento predisposta e chiudere il percorso del corpo. | Scarto: CMP-STR-01 ×4.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S32",
+   "name": "Cacciatore di riflessi",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Burst / Infiltrato",
+   "published_pwr": {
+    "known": 561,
+    "native": 30,
+    "total": 591
+   },
+   "body_ids": [
+    "OST-S32"
+   ],
+   "line": 1985,
+   "tactics_text": "Tattica: Usa F13 per un aggiramento materiale e attacca da una casella libera. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Rimuovere la traccia campionata, schermare le vie di accesso e portare il bersaglio nel luogo sicuro previsto. | Scarto: CMP-MIN-01 ×4.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S33",
+   "name": "Lettore del battito",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Grid Controller / Analista",
+   "published_pwr": {
+    "known": 557,
+    "native": 28.5,
+    "total": 585.5
+   },
+   "body_ids": [
+    "OST-S33"
+   ],
+   "line": 1989,
+   "tactics_text": "Tattica: Non somma Stordimento e negazione AP come un’azione unica; sceglie quale usare. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Separare il piano di calpestio con un passaggio già presente, chiudere una schermatura sensoriale e completare il transito protetto. | Scarto: CMP-ETH-01 ×4.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S34",
+   "name": "Sparatore di osso",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 563,
+    "native": 31,
+    "total": 594
+   },
+   "body_ids": [
+    "OST-S34"
+   ],
+   "line": 1993,
+   "tactics_text": "Tattica: Custodisce una linea lunga, cambia visuale rispettando il tragitto. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere dall’area sicura le schermature rigide predisposte e far uscire tutti i soggetti dalla linea sorvegliata. | Scarto: CMP-MIN-01 ×4.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S35",
+   "name": "Madre delle cicatrici",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 559,
+    "native": 34,
+    "total": 593
+   },
+   "body_ids": [
+    "OST-S35"
+   ],
+   "line": 1997,
+   "tactics_text": "Tattica: Cura e rassicura; una facoltà non ricarica i suoi PM. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Consegnare il corpo estraneo identificato da una traccia e garantirle una via di allontanamento isolata dagli altri destinatari. | Scarto: CMP-ETH-01 ×4.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S36",
+   "name": "Mastodonte del varco",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Bruiser / Demolitore",
+   "published_pwr": {
+    "known": 634,
+    "native": 43,
+    "total": 677
+   },
+   "body_ids": [
+    "OST-S36"
+   ],
+   "line": 2001,
+   "tactics_text": "Tattica: Colpi da 2 AP; usa Presa se impedire il transito è più utile del danno. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire l’ancora materiale che custodisce nel recinto compatibile predisposto e chiudere il recinto dopo il suo ingresso. | Scarto: CMP-STR-01 ×4.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S37",
+   "name": "Lanciatore del crepuscolo",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 620,
+    "native": 35.5,
+    "total": 655.5
+   },
+   "body_ids": [
+    "OST-S37"
+   ],
+   "line": 2005,
+   "tactics_text": "Tattica: Alterna un’unica Paura e proiettili; le coperture restano efficaci. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Interrompere tutte le visuali verso l’obiettivo con i ripari predisposti e completarne il trasferimento sicuro. | Scarto: CMP-MIN-01 ×4.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S38",
+   "name": "Testimone senza volto",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 641,
+    "native": 41,
+    "total": 682
+   },
+   "body_ids": [
+    "OST-S38"
+   ],
+   "line": 2009,
+   "tactics_text": "Tattica: Dissimula e priva di un AP solo bersagli legali; resta un singolo attore. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Esibire la registrazione autentica che contraddice la sua frase, far riconoscere l’identità ai custodi e sigillare il suo accesso. | Scarto: CMP-ETH-01 ×4.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S39",
+   "name": "Colonna vivente",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 621,
+    "native": 44,
+    "total": 665
+   },
+   "body_ids": [
+    "OST-S39"
+   ],
+   "line": 2013,
+   "tactics_text": "Tattica: Chiude linee con F10, poi protegge il proprio corpo; non controlla l’ambiente intero. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Rimuovere il segno materiale che definisce il suo posto e attirarla nella camera di contenimento, poi liberare le vie interdette. | Scarto: CMP-STR-01 ×4.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-S40",
+   "name": "Messaggero della carne",
+   "class": "Singolo",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Supporto Anomalo / Sensitivo",
+   "published_pwr": {
+    "known": 627,
+    "native": 41,
+    "total": 668
+   },
+   "body_ids": [
+    "OST-S40"
+   ],
+   "line": 2017,
+   "tactics_text": "Tattica: Mantiene i compagni coscienti, senza generare evocazioni o nuovi membri. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Consegnare il messaggio autentico alla persona indicata dagli indizi e lasciargli un’uscita: cessa l’ostilità dell’istanza. | Scarto: CMP-ETH-01 ×4.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-G01",
+   "name": "Staffetta dei bisbigli",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 2,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 43,
+    "native": 10.5,
+    "total": 53.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G01-M01",
+    "OST-G01-M02"
+   ],
+   "line": 2025,
+   "tactics_text": "Tattica: Portavoce davanti, secondo membro a 3 m; coro una volta. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Presentare a entrambi la frase autentica che devono consegnare e aprire una via isolata verso il destinatario. Scarto unico: CMP-ETH-01 ×1.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-G02",
+   "name": "Branco del calpestio",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 3,
+   "role_desc": "Striker / Sopravvissuto",
+   "published_pwr": {
+    "known": 164,
+    "native": 34,
+    "total": 198
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G02-M01",
+    "OST-G02-M02",
+    "OST-G02-M03"
+   ],
+   "line": 2033,
+   "tactics_text": "Tattica: Uno presidia, due si avvicinano da caselle distinte. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Interrompere il piano di vibrazione con un percorso già predisposto e far rientrare tutti gli inseguiti nel rifugio chiuso. Scarto unico: CMP-MIN-01 ×1.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-G03",
+   "name": "Corte dei volti cancellati",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 3,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 344,
+    "native": 34,
+    "total": 378
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G03-M01",
+    "OST-G03-M02",
+    "OST-G03-M03"
+   ],
+   "line": 2043,
+   "tactics_text": "Tattica: Il portavoce negozia o usa il coro; gli altri custodiscono due accessi. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Confrontare la frase comune con il documento autentico, far riconoscere la frode e ottenere la chiusura di entrambi gli accessi. Scarto unico: CMP-ETH-01 ×1.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-G04",
+   "name": "Trituratori di strada",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Bruiser / Demolitore",
+   "published_pwr": {
+    "known": 435,
+    "native": 42.5,
+    "total": 477.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G04-M01",
+    "OST-G04-M02",
+    "OST-G04-M03",
+    "OST-G04-M04"
+   ],
+   "line": 2053,
+   "tactics_text": "Tattica: Due davanti e due dietro: nessuna Presa o attacco senza AP propri. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Aprire il transito verso un deposito-esca predisposto e chiudere il ramo dopo l’ingresso di tutti e quattro. Scarto unico: CMP-STR-01 ×1.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 1
+   }
+  },
+  {
+   "id": "OST-G05",
+   "name": "Pattuglia degli aghi bianchi",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 3,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 632,
+    "native": 46,
+    "total": 678
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G05-M01",
+    "OST-G05-M02",
+    "OST-G05-M03"
+   ],
+   "line": 2065,
+   "tactics_text": "Tattica: Portavoce e tiratore su linee diverse, custode al varco. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Schermare le tre visuali con chiusure rigide e completare il transito protetto di tutti i destinatari. Scarto unico: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G06",
+   "name": "Processione dei registri",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Buffer Tattico / Erudito",
+   "published_pwr": {
+    "known": 773,
+    "native": 60.5,
+    "total": 833.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G06-M01",
+    "OST-G06-M02",
+    "OST-G06-M03",
+    "OST-G06-M04"
+   ],
+   "line": 2075,
+   "tactics_text": "Tattica: Il coro ostacola l’avvicinamento; gli altri restano intorno al documento. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Restituire il registro autentico nella custodia nominata dagli indizi: tutti si ritirano intorno alla custodia, fuori dall’obiettivo. Scarto unico: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G07",
+   "name": "Maglia delle cerniere",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Striker / Infiltrato",
+   "published_pwr": {
+    "known": 1117,
+    "native": 60.5,
+    "total": 1177.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G07-M01",
+    "OST-G07-M02",
+    "OST-G07-M03",
+    "OST-G07-M04"
+   ],
+   "line": 2087,
+   "tactics_text": "Tattica: Il portavoce sceglie un varco, gli altri seguono con AP e metri propri. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Sigillare dall’esterno tutti i varchi compatibili dell’involucro e completare l’evacuazione senza riaprire la maglia. Scarto unico: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G08",
+   "name": "Cantiere delle ossa",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 5,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 1398,
+    "native": 73,
+    "total": 1471
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G08-M01",
+    "OST-G08-M02",
+    "OST-G08-M03",
+    "OST-G08-M04",
+    "OST-G08-M05"
+   ],
+   "line": 2099,
+   "tactics_text": "Tattica: Tre schermano il passaggio, due custodiscono le leve reali. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Azionare le leve compatibili dal lato accessibile, deviare il presidio nel recinto e chiudere il recinto completo. Scarto unico: CMP-STR-01 ×2.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G09",
+   "name": "Cerchio dei custodi muti",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 1259,
+    "native": 76.5,
+    "total": 1335.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G09-M01",
+    "OST-G09-M02",
+    "OST-G09-M03",
+    "OST-G09-M04"
+   ],
+   "line": 2113,
+   "tactics_text": "Tattica: Il portavoce conserva PM per Schermo; gli altri non ricevono la sua mitigazione. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Spostare il segno nella stanza di contenimento e sigillarla dopo che tutti i custodi vi sono entrati. Scarto unico: CMP-STR-01 ×2.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G10",
+   "name": "Tessitori dell’eco",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Grid Controller / Sabotatore",
+   "published_pwr": {
+    "known": 1272,
+    "native": 76.5,
+    "total": 1348.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G10-M01",
+    "OST-G10-M02",
+    "OST-G10-M03",
+    "OST-G10-M04"
+   ],
+   "line": 2125,
+   "tactics_text": "Tattica: Una sola perdita AP per bersaglio e ciclo, anche se più membri usano Interferenza. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere le quattro camere sonore predisposte e far uscire i destinatari attraverso il percorso schermato. Scarto unico: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G11",
+   "name": "Squadra delle scaglie",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 5,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 1732,
+    "native": 92.5,
+    "total": 1824.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G11-M01",
+    "OST-G11-M02",
+    "OST-G11-M03",
+    "OST-G11-M04",
+    "OST-G11-M05"
+   ],
+   "line": 2137,
+   "tactics_text": "Tattica: Due tiratori, portavoce e due custodi; le coperture vengono ricalcolate per ciascuna origine. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Attivare le schermature lungo l’intero percorso e far transitare tutti gli esposti fino alla chiusura finale. Scarto unico: CMP-MIN-01 ×2.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G12",
+   "name": "Nido delle cicatrici",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 1400,
+    "native": 74.5,
+    "total": 1474.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G12-M01",
+    "OST-G12-M02",
+    "OST-G12-M03",
+    "OST-G12-M04"
+   ],
+   "line": 2151,
+   "tactics_text": "Tattica: Portavoce cura, tiratore copre, custodi mantengono contatto. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Restituire il compagno estraneo nominato dalla pista, cosciente, e garantire il ritiro di tutti i membri dal luogo conteso. Scarto unico: CMP-ETH-01 ×2.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 2
+   }
+  },
+  {
+   "id": "OST-G13",
+   "name": "Fronte dei sigilli mobili",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 5,
+   "role_desc": "Grid Controller / Apripista",
+   "published_pwr": {
+    "known": 1908,
+    "native": 111.5,
+    "total": 2019.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G13-M01",
+    "OST-G13-M02",
+    "OST-G13-M03",
+    "OST-G13-M04",
+    "OST-G13-M05"
+   ],
+   "line": 2163,
+   "tactics_text": "Tattica: Un diaframma per il portavoce; i restanti membri non ne generano copie. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il sigillo nella nicchia remota predisposta, lasciar ritirare tutti i membri e attendere la scadenza dell’ultimo diaframma. Scarto unico: CMP-STR-01 ×3.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-G14",
+   "name": "Collettivo degli interlocutori",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 5,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 1925,
+    "native": 116.5,
+    "total": 2041.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G14-M01",
+    "OST-G14-M02",
+    "OST-G14-M03",
+    "OST-G14-M04",
+    "OST-G14-M05"
+   ],
+   "line": 2177,
+   "tactics_text": "Tattica: Il portavoce impiega la frase copiata; gli altri bloccano accessi materiali. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Produrre due testimonianze indipendenti concordanti sul fatto ignorato, far riconoscere l’incongruenza ai custodi e ottenere la chiusura degli accessi. Scarto unico: CMP-ETH-01 ×3.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-G15",
+   "name": "Marea delle giunture",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 6,
+   "role_desc": "Striker / Infiltrato",
+   "published_pwr": {
+    "known": 2477,
+    "native": 134.5,
+    "total": 2611.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G15-M01",
+    "OST-G15-M02",
+    "OST-G15-M03",
+    "OST-G15-M04",
+    "OST-G15-M05",
+    "OST-G15-M06"
+   ],
+   "line": 2191,
+   "tactics_text": "Tattica: Il numero di turni è sei; nessuna massa astratta colpisce come un solo attacco. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere i rami compatibili del reticolo dall’area sicura e completare il transito su quello esterno protetto. Scarto unico: CMP-MIN-01 ×3.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-G16",
+   "name": "Guardia del piano muto",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 5,
+   "role_desc": "Bruiser / Apripista",
+   "published_pwr": {
+    "known": 2248,
+    "native": 116.5,
+    "total": 2364.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G16-M01",
+    "OST-G16-M02",
+    "OST-G16-M03",
+    "OST-G16-M04",
+    "OST-G16-M05"
+   ],
+   "line": 2207,
+   "tactics_text": "Tattica: La sola immunità del portavoce non si estende ai membri. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Presentare il contrassegno fisico autentico del piano; permette a tutti i destinatari un unico transito di un minuto, poi la porta viene richiusa. Scarto unico: CMP-STR-01 ×3.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-G17",
+   "name": "Costellazione di mirini",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 6,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 2681,
+    "native": 134.5,
+    "total": 2815.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G17-M01",
+    "OST-G17-M02",
+    "OST-G17-M03",
+    "OST-G17-M04",
+    "OST-G17-M05",
+    "OST-G17-M06"
+   ],
+   "line": 2221,
+   "tactics_text": "Tattica: Distribuiscono i bersagli senza sommare tiro, dadi o munizioni in una super-raffica. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Azionare dall’area sicura le chiusure delle sei visuali e completare il trasferimento dell’obiettivo protetto. Scarto unico: CMP-MIN-01 ×3.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-G18",
+   "name": "Conclave della falsa quiete",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 5,
+   "role_desc": "Buffer Morale / Faccia",
+   "published_pwr": {
+    "known": 2432,
+    "native": 147.5,
+    "total": 2579.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G18-M01",
+    "OST-G18-M02",
+    "OST-G18-M03",
+    "OST-G18-M04",
+    "OST-G18-M05"
+   ],
+   "line": 2237,
+   "tactics_text": "Tattica: Portavoce usa una fonte di Paura per volta e rassicura gli alleati. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Riunire i destinatari, mostrare la registrazione autentica della promessa e accompagnarli fuori dall’area di tutti i membri. Scarto unico: CMP-ETH-01 ×3.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 3
+   }
+  },
+  {
+   "id": "OST-G19",
+   "name": "Officina della carne chiusa",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 6,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 3111,
+    "native": 204.5,
+    "total": 3315.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G19-M01",
+    "OST-G19-M02",
+    "OST-G19-M03",
+    "OST-G19-M04",
+    "OST-G19-M05",
+    "OST-G19-M06"
+   ],
+   "line": 2251,
+   "tactics_text": "Tattica: Il portavoce paga cure e Schermi dai propri PM; i membri agiscono separatamente. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il compagno estraneo richiesto nella camera remota e permettere il ritiro di tutti i membri, poi chiudere l’area liberata. Scarto unico: CMP-ETH-01 ×4.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-G20",
+   "name": "Presidio delle sei soglie",
+   "class": "Gruppo",
+   "structure": "Gruppo",
+   "members_declared": 6,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 3463,
+    "native": 205.5,
+    "total": 3668.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-G20-M01",
+    "OST-G20-M02",
+    "OST-G20-M03",
+    "OST-G20-M04",
+    "OST-G20-M05",
+    "OST-G20-M06"
+   ],
+   "line": 2267,
+   "tactics_text": "Tattica: Il portavoce mantiene un diaframma; i cinque custodi conservano AP per Schivata. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Portare il contrassegno centrale nel recinto predisposto, ottenere il ritiro completo del presidio e chiudere il recinto. Scarto unico: CMP-STR-01 ×4.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 4
+   }
+  },
+  {
+   "id": "OST-MB01",
+   "name": "Custode del reliquiario",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 433,
+    "native": 36,
+    "total": 469
+   },
+   "body_ids": [
+    "OST-MB01"
+   ],
+   "line": 2287,
+   "tactics_text": "Tattica: Riserva 2 AP per due risposte alternative; usa Presa soltanto su un corpo compatibile. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Portare il contenitore autentico nel recinto predisposto, lasciarlo seguire e chiudere il recinto. | Scarto: CMP-STR-01 ×5.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 5
+   }
+  },
+  {
+   "id": "OST-MB02",
+   "name": "Tiratore delle coordinate",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 463,
+    "native": 30,
+    "total": 493
+   },
+   "body_ids": [
+    "OST-MB02"
+   ],
+   "line": 2291,
+   "tactics_text": "Tattica: Cambia casella dopo un colpo se dispone di metri; non anticipa un turno. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il bersaglio assegnato dietro le schermature complete e disattivare il segnale materiale che indica la sua zona. | Scarto: CMP-MIN-01 ×5.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 5
+   }
+  },
+  {
+   "id": "OST-MB03",
+   "name": "Chirurgo delle giunture",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 490,
+    "native": 36,
+    "total": 526
+   },
+   "body_ids": [
+    "OST-MB03"
+   ],
+   "line": 2295,
+   "tactics_text": "Tattica: Cura dopo una perdita effettiva e non produce PF oltre il Massimo. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Riunire il corpo estraneo nominato dagli indizi e il suo contenitore compatibile, consentire il ritiro completo dal luogo conteso. | Scarto: CMP-ETH-01 ×5.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 5
+   }
+  },
+  {
+   "id": "OST-MB04",
+   "name": "Interprete del divieto",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 509,
+    "native": 28.5,
+    "total": 537.5
+   },
+   "body_ids": [
+    "OST-MB04"
+   ],
+   "line": 2299,
+   "tactics_text": "Tattica: Alterna Interferenza e colpo; la stessa persona perde al massimo un AP per ciclo. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Presentare il mandato materiale autentico preparato nello scenario, mostrare la contraddizione e ottenere il ritiro del divieto e del corpo. | Scarto: CMP-ETH-01 ×5.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 5
+   }
+  },
+  {
+   "id": "OST-MB05",
+   "name": "Demolitore della volta",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Bruiser / Demolitore",
+   "published_pwr": {
+    "known": 540,
+    "native": 43,
+    "total": 583
+   },
+   "body_ids": [
+    "OST-MB05"
+   ],
+   "line": 2303,
+   "tactics_text": "Tattica: Colpisce l’ostacolo o il bersaglio con il solo evento di danno registrato. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il segno che difende nel recinto rinforzato predisposto e completarne la chiusura dopo l’ingresso. | Scarto: CMP-STR-01 ×5.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 5
+   }
+  },
+  {
+   "id": "OST-MB06",
+   "name": "Nodo delle interferenze",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Grid Controller / Sabotatore",
+   "published_pwr": {
+    "known": 564,
+    "native": 33.5,
+    "total": 597.5
+   },
+   "body_ids": [
+    "OST-MB06"
+   ],
+   "line": 2307,
+   "tactics_text": "Tattica: Ogni facoltà paga il proprio costo; massimo tre azioni ostili complessive. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Isolare la stanza degli emittenti con le chiusure meccaniche predisposte e mettere in sicurezza tutti gli esposti fuori dalla loro portata. | Scarto: CMP-ETH-01 ×6.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 6
+   }
+  },
+  {
+   "id": "OST-MB07",
+   "name": "Inseguitore del falso volto",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Burst / Infiltrato",
+   "published_pwr": {
+    "known": 616,
+    "native": 39,
+    "total": 655
+   },
+   "body_ids": [
+    "OST-MB07"
+   ],
+   "line": 2311,
+   "tactics_text": "Tattica: Usa interstizi reali e conserva AP per evitare una Presa. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Eliminare la traccia utile, sigillare i varchi compatibili del percorso e condurre il destinatario nel luogo protetto. | Scarto: CMP-MIN-01 ×6.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 6
+   }
+  },
+  {
+   "id": "OST-MB08",
+   "name": "Araldo del silenzio",
+   "class": "Mini Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Cacciatore d’Anomalie",
+   "published_pwr": {
+    "known": 630,
+    "native": 47.5,
+    "total": 677.5
+   },
+   "body_ids": [
+    "OST-MB08"
+   ],
+   "line": 2315,
+   "tactics_text": "Tattica: Spende l’unico Richiamo prima delle interferenze e difende il corpo con Schermo. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Consegnare la risposta autentica all’annuncio, ottenuta dall’indizio predisposto, e permettere il ritiro dell’araldo dall’obiettivo. | Scarto: CMP-ETH-01 ×6.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 6
+   }
+  },
+  {
+   "id": "OST-MB09",
+   "name": "Triade del contrassegno",
+   "class": "Mini Boss",
+   "structure": "Gruppo",
+   "members_declared": 3,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 1596,
+    "native": 107.5,
+    "total": 1703.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-MB09-M01",
+    "OST-MB09-M02",
+    "OST-MB09-M03"
+   ],
+   "line": 2319,
+   "tactics_text": "Tattica: Portavoce interferisce, custode blocca il transito, emittente tiene una visuale. Perdere il quorum spegne il coro disponibile. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Presentare il contrassegno autentico nella stanza di ritiro e ottenere l’allontanamento di tutti e tre i membri. Scarto unico: CMP-ETH-01 ×6.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 6
+   }
+  },
+  {
+   "id": "OST-MB10",
+   "name": "Nido dei quattro custodi",
+   "class": "Mini Boss",
+   "structure": "Gruppo",
+   "members_declared": 4,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 2318,
+    "native": 137.5,
+    "total": 2455.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-MB10-M01",
+    "OST-MB10-M02",
+    "OST-MB10-M03",
+    "OST-MB10-M04"
+   ],
+   "line": 2329,
+   "tactics_text": "Tattica: Portavoce interponde un diaframma; gli altri mantengono posizioni reali senza fondere PF o AP. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il contenitore nella camera isolata, lasciare entrare tutti i custodi e chiudere la camera. Scarto unico: CMP-STR-01 ×6.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 6
+   }
+  },
+  {
+   "id": "OST-B01",
+   "name": "Re del contenitore vuoto",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 527,
+    "native": 41,
+    "total": 568
+   },
+   "body_ids": [
+    "OST-B01"
+   ],
+   "line": 2345,
+   "tactics_text": "Tattica: In fase I presidia il contenitore; in fase II sceglie il contatto più vicino. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Restituire l’oggetto autentico identificato dalle piste nel contenitore e lasciare ritirare il corpo fuori dal luogo protetto. | Scarto: CMP-STR-01 ×7. Fase II: prima volta con 0 < PF Correnti ≤ 22. Danno naturale sostituito da 3D6, stesso AP2, PEN1, Macro/portata/quota. PWR fase II nel medesimo riferimento: 571. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 7
+   },
+   "phase2_total": 571,
+   "phase2": {
+    "pf_threshold": 22,
+    "damage": "3D6",
+    "AP": 2,
+    "PEN": 1
+   }
+  },
+  {
+   "id": "OST-B02",
+   "name": "Archivista delle bocche",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Erudito",
+   "published_pwr": {
+    "known": 618,
+    "native": 40,
+    "total": 658
+   },
+   "body_ids": [
+    "OST-B02"
+   ],
+   "line": 2349,
+   "tactics_text": "Tattica: Prima negozia o interferisce; in fase II usa la bocca principale per il colpo registrato. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Ricostruire dai documenti le parole della consegna, presentare la fonte autentica e far ritirare l’archivista con il registro assegnato. | Scarto: CMP-ETH-01 ×7. Fase II: prima volta con 0 < PF Correnti ≤ 19. Danno naturale sostituito da 3D6, stesso AP2, PEN1, Macro/portata/quota. PWR fase II nel medesimo riferimento: 661. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 7
+   },
+   "phase2_total": 661,
+   "phase2": {
+    "pf_threshold": 19,
+    "damage": "3D6",
+    "AP": 2,
+    "PEN": 1
+   }
+  },
+  {
+   "id": "OST-B03",
+   "name": "Occhio del percorso chiuso",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Ranged / Sorvegliante",
+   "published_pwr": {
+    "known": 595,
+    "native": 38.5,
+    "total": 633.5
+   },
+   "body_ids": [
+    "OST-B03"
+   ],
+   "line": 2353,
+   "tactics_text": "Tattica: In fase I custodisce una linea; in fase II cerca il varco ancora esposto. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Chiudere le visuali con le schermature predisposte, disattivare il contrassegno di sorveglianza e portare fuori tutti i destinatari. | Scarto: CMP-MIN-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤22. Danno naturale sostituito da 3D6, stesso AP2, PEN2, Macro/portata/quota. PWR fase II nel medesimo riferimento: 636,5. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 8
+   },
+   "phase2_total": 636.5,
+   "phase2": {
+    "pf_threshold": 22,
+    "damage": "3D6",
+    "AP": 2,
+    "PEN": 2
+   }
+  },
+  {
+   "id": "OST-B04",
+   "name": "Matrice delle cicatrici",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Healer / Custode di corpi",
+   "published_pwr": {
+    "known": 606,
+    "native": 44,
+    "total": 650
+   },
+   "body_ids": [
+    "OST-B04"
+   ],
+   "line": 2357,
+   "tactics_text": "Tattica: Cura corpi coscienti; in fase II usa il proprio organo suturante come il solo attacco naturale. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Restituire il corpo estraneo esatto nominato dagli indizi e aprire il percorso che consente il ritiro senza persone esposte. | Scarto: CMP-ETH-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤ 21. Danno naturale sostituito da 3D6, stesso AP2, PEN1, Macro/portata/quota. PWR fase II nel medesimo riferimento: 653. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 8
+   },
+   "phase2_total": 653,
+   "phase2": {
+    "pf_threshold": 21,
+    "damage": "3D6",
+    "AP": 2,
+    "PEN": 1
+   }
+  },
+  {
+   "id": "OST-B05",
+   "name": "Porta che cammina",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Tank Fisico / Apripista",
+   "published_pwr": {
+    "known": 645,
+    "native": 50,
+    "total": 695
+   },
+   "body_ids": [
+    "OST-B05"
+   ],
+   "line": 2361,
+   "tactics_text": "Tattica: Custodisce un confine; in fase II cerca di ristabilire il contatto con il contrassegno. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Trasferire il contrassegno oltre il recinto compatibile e chiuderlo dopo il corpo, liberando definitivamente il tragitto dell’obiettivo. | Scarto: CMP-STR-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤28. Danno naturale sostituito da 3D6+2, stesso AP2, PEN2, Macro/portata/quota. PWR fase II nel medesimo riferimento: 699. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-STR-01",
+    "qty": 8
+   },
+   "phase2_total": 699,
+   "phase2": {
+    "pf_threshold": 28,
+    "damage": "3D6+2",
+    "AP": 2,
+    "PEN": 2
+   }
+  },
+  {
+   "id": "OST-B06",
+   "name": "Giudice delle voci ricopiate",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Disrupter / Faccia",
+   "published_pwr": {
+    "known": 677,
+    "native": 45.5,
+    "total": 722.5
+   },
+   "body_ids": [
+    "OST-B06"
+   ],
+   "line": 2365,
+   "tactics_text": "Tattica: Interferisce o usa il Richiamo; in fase II preferisce il contatto con chi conserva il documento. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Dimostrare con due fonti indipendenti il fatto omesso dalla sentenza, ottenere il riconoscimento dei destinatari e il ritiro del giudice. | Scarto: CMP-ETH-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤ 23. Danno naturale sostituito da 3D6+2, stesso AP2, PEN1, Macro/portata/quota. PWR fase II nel medesimo riferimento: 726,5. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 8
+   },
+   "phase2_total": 726.5,
+   "phase2": {
+    "pf_threshold": 23,
+    "damage": "3D6+2",
+    "AP": 2,
+    "PEN": 1
+   }
+  },
+  {
+   "id": "OST-B07",
+   "name": "Cacciatore del passo finale",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Burst / Infiltrato",
+   "published_pwr": {
+    "known": 688,
+    "native": 45,
+    "total": 733
+   },
+   "body_ids": [
+    "OST-B07"
+   ],
+   "line": 2369,
+   "tactics_text": "Tattica: Insegue per vie materiali; la fase II non rinnova AP o movimento. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Rimuovere il campione riconoscibile, interrompere il piano di vibrazione e chiudere ogni varco compatibile verso il rifugio. | Scarto: CMP-MIN-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤ 27. Danno naturale sostituito da 3D6+2, stesso AP2, PEN2, Macro/portata/quota. PWR fase II nel medesimo riferimento: 737. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-MIN-01",
+    "qty": 8
+   },
+   "phase2_total": 737,
+   "phase2": {
+    "pf_threshold": 27,
+    "damage": "3D6+2",
+    "AP": 2,
+    "PEN": 2
+   }
+  },
+  {
+   "id": "OST-B08",
+   "name": "Direttore delle giunture",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "Grid Controller / Sabotatore",
+   "published_pwr": {
+    "known": 706,
+    "native": 48.5,
+    "total": 754.5
+   },
+   "body_ids": [
+    "OST-B08"
+   ],
+   "line": 2373,
+   "tactics_text": "Tattica: Alterna facoltà e attacco; nessuna emanazione agisce con AP autonomi. In fase II concentra il danno sul bersaglio più vicino. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Riposizionare le leve meccaniche autentiche del luogo nella configurazione mostrata dagli indizi e chiudere la camera degli organi. | Scarto: CMP-ETH-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤26. Danno naturale sostituito da 3D6+2, stesso AP2, PEN1, Macro/portata/quota. PWR fase II nel medesimo riferimento: 758,5. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 8
+   },
+   "phase2_total": 758.5,
+   "phase2": {
+    "pf_threshold": 26,
+    "damage": "3D6+2",
+    "AP": 2,
+    "PEN": 1
+   }
+  },
+  {
+   "id": "OST-B09",
+   "name": "Custode del nono eco",
+   "class": "Boss",
+   "structure": "Singolo",
+   "members_declared": 1,
+   "role_desc": "DPS Tattico / Cacciatore d’Anomalie",
+   "published_pwr": {
+    "known": 918,
+    "native": 55,
+    "total": 973
+   },
+   "body_ids": [
+    "OST-B09"
+   ],
+   "line": 2377,
+   "tactics_text": "Tattica: Sceglie un bersaglio e un metodo legale; in fase II cerca il portatore dell’eco autentico. Non legge pensieri. | Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Ricostruire l’eco autentico attraverso le fonti predisposte, consegnarne il supporto al luogo indicato e ottenere il ritiro del corpo. | Scarto: CMP-MET-01 ×8. Fase II: prima volta con 0 < PF Correnti ≤ 30. Danno naturale sostituito da 3D6+2, stesso AP2, PEN2, Macro/portata/quota. PWR fase II nel medesimo riferimento: 977. Ricalcolare sulle risorse reali; nessuna cura o azione al passaggio.",
+   "scrap": {
+    "component": "CMP-MET-01",
+    "qty": 8
+   },
+   "phase2_total": 977,
+   "phase2": {
+    "pf_threshold": 30,
+    "damage": "3D6+2",
+    "AP": 2,
+    "PEN": 2
+   }
+  },
+  {
+   "id": "OST-B10",
+   "name": "Concordato dei tre corpi",
+   "class": "Boss",
+   "structure": "Gruppo",
+   "members_declared": 3,
+   "role_desc": "Grid Controller / Faccia",
+   "published_pwr": {
+    "known": 1768,
+    "native": 115.5,
+    "total": 1883.5
+   },
+   "collective": "NAT-F11 del Portavoce, quorum 2 entro 6 m; 2 AP e 4 PM suoi, una attivazione per istanza. Gli altri effetti restano nei membri che li possiedono. Nessun bene o risorsa condivisa ulteriore.",
+   "body_ids": [
+    "OST-B10-M01",
+    "OST-B10-M02",
+    "OST-B10-M03"
+   ],
+   "line": 2381,
+   "tactics_text": "Tattica: Fase I: portavoce interferisce, custode presidia, emittente copre. Fase II al primo membro neutralizzato: i superstiti difendono il documento; niente corpi nuovi o risorse ripristinate. Risoluzione: neutralizzare la minaccia per tutti i destinatari dell’obiettivo, oppure: Dimostrare la clausola autentica del documento ai tre membri e ottenere il ritiro completo dal luogo; una sola firma o un solo corpo contenuto non bastano. Scarto unico: CMP-ETH-01 ×8.",
+   "scrap": {
+    "component": "CMP-ETH-01",
+    "qty": 8
+   }
+  }
+ ],
+ "reference_configurations": [
+  {
+   "n": 2,
+   "reference": 1,
+   "type_ids": [
+    "OST-S04"
+   ],
+   "G": 100,
+   "budget_T": 20,
+   "T_entry": 27,
+   "rho": 0.27,
+   "bodies": 1,
+   "AP": 1,
+   "max_hits": 1,
+   "grade_entry": 2,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 40,
+   "line": 2451
+  },
+  {
+   "n": 2,
+   "reference": 2,
+   "type_ids": [
+    "OST-S02",
+    "OST-S04"
+   ],
+   "G": 100,
+   "budget_T": 30,
+   "T_entry": 31,
+   "rho": 0.31,
+   "bodies": 2,
+   "AP": 2,
+   "max_hits": 2,
+   "grade_entry": 2,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 40,
+   "line": 2453
+  },
+  {
+   "n": 2,
+   "reference": 3,
+   "type_ids": [
+    "OST-S13"
+   ],
+   "G": 100,
+   "budget_T": 40,
+   "T_entry": 283,
+   "rho": 2.83,
+   "bodies": 1,
+   "AP": 2,
+   "max_hits": 2,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2455
+  },
+  {
+   "n": 2,
+   "reference": 4,
+   "type_ids": [
+    "OST-S03",
+    "OST-S09"
+   ],
+   "G": 100,
+   "budget_T": 50,
+   "T_entry": 178,
+   "rho": 1.78,
+   "bodies": 2,
+   "AP": 2,
+   "max_hits": 2,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2457
+  },
+  {
+   "n": 2,
+   "reference": 5,
+   "type_ids": [
+    "OST-S06",
+    "OST-S14"
+   ],
+   "G": 100,
+   "budget_T": 60,
+   "T_entry": 390,
+   "rho": 3.9,
+   "bodies": 2,
+   "AP": 3,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2459
+  },
+  {
+   "n": 2,
+   "reference": 6,
+   "type_ids": [
+    "OST-S08",
+    "OST-S13"
+   ],
+   "G": 100,
+   "budget_T": 70,
+   "T_entry": 387.5,
+   "rho": 3.875,
+   "bodies": 2,
+   "AP": 3,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2461
+  },
+  {
+   "n": 2,
+   "reference": 7,
+   "type_ids": [
+    "OST-S13",
+    "OST-S13"
+   ],
+   "G": 100,
+   "budget_T": 80,
+   "T_entry": 566,
+   "rho": 5.66,
+   "bodies": 2,
+   "AP": 4,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2463
+  },
+  {
+   "n": 2,
+   "reference": 8,
+   "type_ids": [
+    "OST-S30"
+   ],
+   "G": 100,
+   "budget_T": 90,
+   "T_entry": 530,
+   "rho": 5.3,
+   "bodies": 1,
+   "AP": 6,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2465
+  },
+  {
+   "n": 2,
+   "reference": 9,
+   "type_ids": [
+    "OST-S05",
+    "OST-S27"
+   ],
+   "G": 100,
+   "budget_T": 100,
+   "T_entry": 547,
+   "rho": 5.47,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2467
+  },
+  {
+   "n": 2,
+   "reference": 10,
+   "type_ids": [
+    "OST-S01"
+   ],
+   "G": 100,
+   "budget_T": 110,
+   "T_entry": 6,
+   "rho": 0.06,
+   "bodies": 1,
+   "AP": 1,
+   "max_hits": 1,
+   "grade_entry": 1,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 40,
+   "line": 2469
+  },
+  {
+   "n": 2,
+   "reference": 11,
+   "type_ids": [
+    "OST-S15",
+    "OST-S28"
+   ],
+   "G": 100,
+   "budget_T": 120,
+   "T_entry": 765.5,
+   "rho": 7.655,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2471
+  },
+  {
+   "n": 2,
+   "reference": 12,
+   "type_ids": [
+    "OST-S11",
+    "OST-S28"
+   ],
+   "G": 100,
+   "budget_T": 130,
+   "T_entry": 824.5,
+   "rho": 8.245,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2473
+  },
+  {
+   "n": 2,
+   "reference": 13,
+   "type_ids": [
+    "OST-S03",
+    "OST-S35"
+   ],
+   "G": 100,
+   "budget_T": 140,
+   "T_entry": 626.5,
+   "rho": 6.265,
+   "bodies": 2,
+   "AP": 10,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2475
+  },
+  {
+   "n": 2,
+   "reference": 14,
+   "type_ids": [
+    "OST-S09",
+    "OST-S31"
+   ],
+   "G": 100,
+   "budget_T": 150,
+   "T_entry": 754.5,
+   "rho": 7.545,
+   "bodies": 2,
+   "AP": 9,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2477
+  },
+  {
+   "n": 2,
+   "reference": 15,
+   "type_ids": [
+    "OST-S24"
+   ],
+   "G": 100,
+   "budget_T": 160,
+   "T_entry": 452,
+   "rho": 4.52,
+   "bodies": 1,
+   "AP": 4,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2479
+  },
+  {
+   "n": 2,
+   "reference": 16,
+   "type_ids": [
+    "OST-S16",
+    "OST-S31"
+   ],
+   "G": 100,
+   "budget_T": 170,
+   "T_entry": 972,
+   "rho": 9.72,
+   "bodies": 2,
+   "AP": 10,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2481
+  },
+  {
+   "n": 3,
+   "reference": 1,
+   "type_ids": [
+    "OST-S02",
+    "OST-S04"
+   ],
+   "G": 150,
+   "budget_T": 30,
+   "T_entry": 31,
+   "rho": 0.2067,
+   "bodies": 2,
+   "AP": 2,
+   "max_hits": 2,
+   "grade_entry": 1,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 40,
+   "line": 2483
+  },
+  {
+   "n": 3,
+   "reference": 2,
+   "type_ids": [
+    "OST-S02",
+    "OST-G01"
+   ],
+   "G": 150,
+   "budget_T": 45,
+   "T_entry": 57.5,
+   "rho": 0.3833,
+   "bodies": 3,
+   "AP": 4,
+   "max_hits": 4,
+   "grade_entry": 3,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 80,
+   "line": 2485
+  },
+  {
+   "n": 3,
+   "reference": 3,
+   "type_ids": [
+    "OST-S06",
+    "OST-S14"
+   ],
+   "G": 150,
+   "budget_T": 60,
+   "T_entry": 390,
+   "rho": 2.6,
+   "bodies": 2,
+   "AP": 3,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2487
+  },
+  {
+   "n": 3,
+   "reference": 4,
+   "type_ids": [
+    "OST-S18",
+    "OST-G01"
+   ],
+   "G": 150,
+   "budget_T": 75,
+   "T_entry": 405,
+   "rho": 2.7,
+   "bodies": 3,
+   "AP": 5,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2489
+  },
+  {
+   "n": 3,
+   "reference": 5,
+   "type_ids": [
+    "OST-S30"
+   ],
+   "G": 150,
+   "budget_T": 90,
+   "T_entry": 530,
+   "rho": 3.5333,
+   "bodies": 1,
+   "AP": 6,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2491
+  },
+  {
+   "n": 3,
+   "reference": 6,
+   "type_ids": [
+    "OST-S17",
+    "OST-S20"
+   ],
+   "G": 150,
+   "budget_T": 105,
+   "T_entry": 720.5,
+   "rho": 4.8033,
+   "bodies": 2,
+   "AP": 6,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2493
+  },
+  {
+   "n": 3,
+   "reference": 7,
+   "type_ids": [
+    "OST-S15",
+    "OST-S28"
+   ],
+   "G": 150,
+   "budget_T": 120,
+   "T_entry": 765.5,
+   "rho": 5.1033,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2495
+  },
+  {
+   "n": 3,
+   "reference": 8,
+   "type_ids": [
+    "OST-S06",
+    "OST-S33"
+   ],
+   "G": 150,
+   "budget_T": 135,
+   "T_entry": 684,
+   "rho": 4.56,
+   "bodies": 2,
+   "AP": 10,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2497
+  },
+  {
+   "n": 3,
+   "reference": 9,
+   "type_ids": [
+    "OST-S09",
+    "OST-S31"
+   ],
+   "G": 150,
+   "budget_T": 150,
+   "T_entry": 754.5,
+   "rho": 5.03,
+   "bodies": 2,
+   "AP": 9,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2499
+  },
+  {
+   "n": 3,
+   "reference": 10,
+   "type_ids": [
+    "OST-S01"
+   ],
+   "G": 150,
+   "budget_T": 165,
+   "T_entry": 6,
+   "rho": 0.04,
+   "bodies": 1,
+   "AP": 1,
+   "max_hits": 1,
+   "grade_entry": 1,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 40,
+   "line": 2501
+  },
+  {
+   "n": 3,
+   "reference": 11,
+   "type_ids": [
+    "OST-S06",
+    "OST-S39"
+   ],
+   "G": 150,
+   "budget_T": 180,
+   "T_entry": 763.5,
+   "rho": 5.09,
+   "bodies": 2,
+   "AP": 13,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2503
+  },
+  {
+   "n": 3,
+   "reference": 12,
+   "type_ids": [
+    "OST-S05",
+    "OST-G08"
+   ],
+   "G": 150,
+   "budget_T": 195,
+   "T_entry": 1517.5,
+   "rho": 10.1167,
+   "bodies": 6,
+   "AP": 11,
+   "max_hits": 11,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2505
+  },
+  {
+   "n": 3,
+   "reference": 13,
+   "type_ids": [
+    "OST-S33",
+    "OST-G05"
+   ],
+   "G": 150,
+   "budget_T": 210,
+   "T_entry": 1263.5,
+   "rho": 8.4233,
+   "bodies": 4,
+   "AP": 14,
+   "max_hits": 8,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2507
+  },
+  {
+   "n": 3,
+   "reference": 14,
+   "type_ids": [
+    "OST-S39",
+    "OST-G02"
+   ],
+   "G": 150,
+   "budget_T": 225,
+   "T_entry": 863,
+   "rho": 5.7533,
+   "bodies": 4,
+   "AP": 16,
+   "max_hits": 7,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2509
+  },
+  {
+   "n": 3,
+   "reference": 15,
+   "type_ids": [
+    "OST-S30"
+   ],
+   "G": 150,
+   "budget_T": 240,
+   "T_entry": 530,
+   "rho": 3.5333,
+   "bodies": 1,
+   "AP": 6,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2511
+  },
+  {
+   "n": 3,
+   "reference": 16,
+   "type_ids": [
+    "OST-S39",
+    "OST-G05"
+   ],
+   "G": 150,
+   "budget_T": 255,
+   "T_entry": 1343,
+   "rho": 8.9533,
+   "bodies": 4,
+   "AP": 17,
+   "max_hits": 8,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2513
+  },
+  {
+   "n": 4,
+   "reference": 1,
+   "type_ids": [
+    "OST-S13"
+   ],
+   "G": 200,
+   "budget_T": 40,
+   "T_entry": 283,
+   "rho": 1.415,
+   "bodies": 1,
+   "AP": 2,
+   "max_hits": 2,
+   "grade_entry": 13,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2515
+  },
+  {
+   "n": 4,
+   "reference": 2,
+   "type_ids": [
+    "OST-S06",
+    "OST-S14"
+   ],
+   "G": 200,
+   "budget_T": 60,
+   "T_entry": 390,
+   "rho": 1.95,
+   "bodies": 2,
+   "AP": 3,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2517
+  },
+  {
+   "n": 4,
+   "reference": 3,
+   "type_ids": [
+    "OST-S13",
+    "OST-S13"
+   ],
+   "G": 200,
+   "budget_T": 80,
+   "T_entry": 566,
+   "rho": 2.83,
+   "bodies": 2,
+   "AP": 4,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2519
+  },
+  {
+   "n": 4,
+   "reference": 4,
+   "type_ids": [
+    "OST-S05",
+    "OST-S27"
+   ],
+   "G": 200,
+   "budget_T": 100,
+   "T_entry": 547,
+   "rho": 2.735,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2521
+  },
+  {
+   "n": 4,
+   "reference": 5,
+   "type_ids": [
+    "OST-S15",
+    "OST-S28"
+   ],
+   "G": 200,
+   "budget_T": 120,
+   "T_entry": 765.5,
+   "rho": 3.8275,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2523
+  },
+  {
+   "n": 4,
+   "reference": 6,
+   "type_ids": [
+    "OST-S03",
+    "OST-S35"
+   ],
+   "G": 200,
+   "budget_T": 140,
+   "T_entry": 626.5,
+   "rho": 3.1325,
+   "bodies": 2,
+   "AP": 10,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2525
+  },
+  {
+   "n": 4,
+   "reference": 7,
+   "type_ids": [
+    "OST-S24",
+    "OST-MB02"
+   ],
+   "G": 200,
+   "budget_T": 160,
+   "T_entry": 945,
+   "rho": 4.725,
+   "bodies": 2,
+   "AP": 11,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2527
+  },
+  {
+   "n": 4,
+   "reference": 8,
+   "type_ids": [
+    "OST-S06",
+    "OST-S39"
+   ],
+   "G": 200,
+   "budget_T": 180,
+   "T_entry": 763.5,
+   "rho": 3.8175,
+   "bodies": 2,
+   "AP": 13,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2529
+  },
+  {
+   "n": 4,
+   "reference": 9,
+   "type_ids": [
+    "OST-G03"
+   ],
+   "G": 200,
+   "budget_T": 200,
+   "T_entry": 378,
+   "rho": 1.89,
+   "bodies": 3,
+   "AP": 5,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2531
+  },
+  {
+   "n": 4,
+   "reference": 10,
+   "type_ids": [
+    "OST-S28",
+    "OST-G06"
+   ],
+   "G": 200,
+   "budget_T": 220,
+   "T_entry": 1359,
+   "rho": 6.795,
+   "bodies": 5,
+   "AP": 13,
+   "max_hits": 10,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2533
+  },
+  {
+   "n": 4,
+   "reference": 11,
+   "type_ids": [
+    "OST-S30",
+    "OST-MB07"
+   ],
+   "G": 200,
+   "budget_T": 240,
+   "T_entry": 1185,
+   "rho": 5.925,
+   "bodies": 2,
+   "AP": 18,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2535
+  },
+  {
+   "n": 4,
+   "reference": 12,
+   "type_ids": [
+    "OST-S33",
+    "OST-MB07"
+   ],
+   "G": 200,
+   "budget_T": 260,
+   "T_entry": 1240.5,
+   "rho": 6.2025,
+   "bodies": 2,
+   "AP": 21,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2537
+  },
+  {
+   "n": 4,
+   "reference": 13,
+   "type_ids": [
+    "OST-S33",
+    "OST-B05"
+   ],
+   "G": 200,
+   "budget_T": 280,
+   "T_entry": 1280.5,
+   "rho": 6.4025,
+   "bodies": 2,
+   "AP": 21,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": 1284.5,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2539
+  },
+  {
+   "n": 4,
+   "reference": 14,
+   "type_ids": [
+    "OST-S37",
+    "OST-B03"
+   ],
+   "G": 200,
+   "budget_T": 300,
+   "T_entry": 1289,
+   "rho": 6.445,
+   "bodies": 2,
+   "AP": 25,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": 1292,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2541
+  },
+  {
+   "n": 4,
+   "reference": 15,
+   "type_ids": [
+    "OST-S31",
+    "OST-B07"
+   ],
+   "G": 200,
+   "budget_T": 320,
+   "T_entry": 1343,
+   "rho": 6.715,
+   "bodies": 2,
+   "AP": 23,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": 1347,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2543
+  },
+  {
+   "n": 4,
+   "reference": 16,
+   "type_ids": [
+    "OST-S38",
+    "OST-G08"
+   ],
+   "G": 200,
+   "budget_T": 340,
+   "T_entry": 2153,
+   "rho": 10.765,
+   "bodies": 6,
+   "AP": 22,
+   "max_hits": 13,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2545
+  },
+  {
+   "n": 5,
+   "reference": 1,
+   "type_ids": [
+    "OST-S03",
+    "OST-S09"
+   ],
+   "G": 250,
+   "budget_T": 50,
+   "T_entry": 178,
+   "rho": 0.712,
+   "bodies": 2,
+   "AP": 2,
+   "max_hits": 2,
+   "grade_entry": 6,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 80,
+   "line": 2547
+  },
+  {
+   "n": 5,
+   "reference": 2,
+   "type_ids": [
+    "OST-S18",
+    "OST-G01"
+   ],
+   "G": 250,
+   "budget_T": 75,
+   "T_entry": 405,
+   "rho": 1.62,
+   "bodies": 3,
+   "AP": 5,
+   "max_hits": 5,
+   "grade_entry": 15,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2549
+  },
+  {
+   "n": 5,
+   "reference": 3,
+   "type_ids": [
+    "OST-S05",
+    "OST-S27"
+   ],
+   "G": 250,
+   "budget_T": 100,
+   "T_entry": 547,
+   "rho": 2.188,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2551
+  },
+  {
+   "n": 5,
+   "reference": 4,
+   "type_ids": [
+    "OST-S08",
+    "OST-MB04"
+   ],
+   "G": 250,
+   "budget_T": 125,
+   "T_entry": 642,
+   "rho": 2.568,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2553
+  },
+  {
+   "n": 5,
+   "reference": 5,
+   "type_ids": [
+    "OST-S09",
+    "OST-S31"
+   ],
+   "G": 250,
+   "budget_T": 150,
+   "T_entry": 754.5,
+   "rho": 3.018,
+   "bodies": 2,
+   "AP": 9,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2555
+  },
+  {
+   "n": 5,
+   "reference": 6,
+   "type_ids": [
+    "OST-S19",
+    "OST-S34"
+   ],
+   "G": 250,
+   "budget_T": 175,
+   "T_entry": 958,
+   "rho": 3.832,
+   "bodies": 2,
+   "AP": 15,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2557
+  },
+  {
+   "n": 5,
+   "reference": 7,
+   "type_ids": [
+    "OST-G03"
+   ],
+   "G": 250,
+   "budget_T": 200,
+   "T_entry": 378,
+   "rho": 1.512,
+   "bodies": 3,
+   "AP": 5,
+   "max_hits": 5,
+   "grade_entry": 14,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2559
+  },
+  {
+   "n": 5,
+   "reference": 8,
+   "type_ids": [
+    "OST-S39",
+    "OST-G02"
+   ],
+   "G": 250,
+   "budget_T": 225,
+   "T_entry": 863,
+   "rho": 3.452,
+   "bodies": 4,
+   "AP": 16,
+   "max_hits": 7,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2561
+  },
+  {
+   "n": 5,
+   "reference": 9,
+   "type_ids": [
+    "OST-S23",
+    "OST-B06"
+   ],
+   "G": 250,
+   "budget_T": 250,
+   "T_entry": 1145.5,
+   "rho": 4.582,
+   "bodies": 2,
+   "AP": 18,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": 1149.5,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2563
+  },
+  {
+   "n": 5,
+   "reference": 10,
+   "type_ids": [
+    "OST-S35",
+    "OST-S36"
+   ],
+   "G": 250,
+   "budget_T": 275,
+   "T_entry": 1270,
+   "rho": 5.08,
+   "bodies": 2,
+   "AP": 21,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2565
+  },
+  {
+   "n": 5,
+   "reference": 11,
+   "type_ids": [
+    "OST-S37",
+    "OST-B03"
+   ],
+   "G": 250,
+   "budget_T": 300,
+   "T_entry": 1289,
+   "rho": 5.156,
+   "bodies": 2,
+   "AP": 25,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": 1292,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2567
+  },
+  {
+   "n": 5,
+   "reference": 12,
+   "type_ids": [
+    "OST-G07",
+    "OST-G09"
+   ],
+   "G": 250,
+   "budget_T": 325,
+   "T_entry": 2513,
+   "rho": 10.052,
+   "bodies": 8,
+   "AP": 16,
+   "max_hits": 12,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2569
+  },
+  {
+   "n": 5,
+   "reference": 13,
+   "type_ids": [
+    "OST-S20",
+    "OST-G14"
+   ],
+   "G": 250,
+   "budget_T": 350,
+   "T_entry": 2399,
+   "rho": 9.596,
+   "bodies": 6,
+   "AP": 19,
+   "max_hits": 11,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2571
+  },
+  {
+   "n": 5,
+   "reference": 14,
+   "type_ids": [
+    "OST-S17",
+    "OST-MB09"
+   ],
+   "G": 250,
+   "budget_T": 375,
+   "T_entry": 2066.5,
+   "rho": 8.266,
+   "bodies": 4,
+   "AP": 25,
+   "max_hits": 12,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2573
+  },
+  {
+   "n": 5,
+   "reference": 15,
+   "type_ids": [
+    "OST-G05",
+    "OST-G14"
+   ],
+   "G": 250,
+   "budget_T": 400,
+   "T_entry": 2719.5,
+   "rho": 10.878,
+   "bodies": 8,
+   "AP": 21,
+   "max_hits": 13,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2575
+  },
+  {
+   "n": 5,
+   "reference": 16,
+   "type_ids": [
+    "OST-S34",
+    "OST-G14"
+   ],
+   "G": 250,
+   "budget_T": 425,
+   "T_entry": 2635.5,
+   "rho": 10.542,
+   "bodies": 6,
+   "AP": 27,
+   "max_hits": 11,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2577
+  },
+  {
+   "n": 6,
+   "reference": 1,
+   "type_ids": [
+    "OST-S06",
+    "OST-S14"
+   ],
+   "G": 300,
+   "budget_T": 60,
+   "T_entry": 390,
+   "rho": 1.3,
+   "bodies": 2,
+   "AP": 3,
+   "max_hits": 3,
+   "grade_entry": 12,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 120,
+   "line": 2579
+  },
+  {
+   "n": 6,
+   "reference": 2,
+   "type_ids": [
+    "OST-S30"
+   ],
+   "G": 300,
+   "budget_T": 90,
+   "T_entry": 530,
+   "rho": 1.7667,
+   "bodies": 1,
+   "AP": 6,
+   "max_hits": 3,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2581
+  },
+  {
+   "n": 6,
+   "reference": 3,
+   "type_ids": [
+    "OST-S15",
+    "OST-S28"
+   ],
+   "G": 300,
+   "budget_T": 120,
+   "T_entry": 765.5,
+   "rho": 2.5517,
+   "bodies": 2,
+   "AP": 8,
+   "max_hits": 5,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2583
+  },
+  {
+   "n": 6,
+   "reference": 4,
+   "type_ids": [
+    "OST-S09",
+    "OST-S31"
+   ],
+   "G": 300,
+   "budget_T": 150,
+   "T_entry": 754.5,
+   "rho": 2.515,
+   "bodies": 2,
+   "AP": 9,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2585
+  },
+  {
+   "n": 6,
+   "reference": 5,
+   "type_ids": [
+    "OST-S06",
+    "OST-S39"
+   ],
+   "G": 300,
+   "budget_T": 180,
+   "T_entry": 763.5,
+   "rho": 2.545,
+   "bodies": 2,
+   "AP": 13,
+   "max_hits": 4,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 160,
+   "line": 2587
+  },
+  {
+   "n": 6,
+   "reference": 6,
+   "type_ids": [
+    "OST-S33",
+    "OST-G05"
+   ],
+   "G": 300,
+   "budget_T": 210,
+   "T_entry": 1263.5,
+   "rho": 4.2117,
+   "bodies": 4,
+   "AP": 14,
+   "max_hits": 8,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2589
+  },
+  {
+   "n": 6,
+   "reference": 7,
+   "type_ids": [
+    "OST-S30",
+    "OST-MB07"
+   ],
+   "G": 300,
+   "budget_T": 240,
+   "T_entry": 1185,
+   "rho": 3.95,
+   "bodies": 2,
+   "AP": 18,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2591
+  },
+  {
+   "n": 6,
+   "reference": 8,
+   "type_ids": [
+    "OST-S24",
+    "OST-G12"
+   ],
+   "G": 300,
+   "budget_T": 270,
+   "T_entry": 1926.5,
+   "rho": 6.4217,
+   "bodies": 5,
+   "AP": 15,
+   "max_hits": 7,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2593
+  },
+  {
+   "n": 6,
+   "reference": 9,
+   "type_ids": [
+    "OST-S37",
+    "OST-B03"
+   ],
+   "G": 300,
+   "budget_T": 300,
+   "T_entry": 1289,
+   "rho": 4.2967,
+   "bodies": 2,
+   "AP": 25,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": 1292,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2595
+  },
+  {
+   "n": 6,
+   "reference": 10,
+   "type_ids": [
+    "OST-S31",
+    "OST-B08"
+   ],
+   "G": 300,
+   "budget_T": 330,
+   "T_entry": 1364.5,
+   "rho": 4.5483,
+   "bodies": 2,
+   "AP": 23,
+   "max_hits": 6,
+   "grade_entry": 16,
+   "T_phase2": 1368.5,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2597
+  },
+  {
+   "n": 6,
+   "reference": 11,
+   "type_ids": [
+    "OST-S38",
+    "OST-G12"
+   ],
+   "G": 300,
+   "budget_T": 360,
+   "T_entry": 2156.5,
+   "rho": 7.1883,
+   "bodies": 5,
+   "AP": 23,
+   "max_hits": 7,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2599
+  },
+  {
+   "n": 6,
+   "reference": 12,
+   "type_ids": [
+    "OST-G12",
+    "OST-B06"
+   ],
+   "G": 300,
+   "budget_T": 390,
+   "T_entry": 2197,
+   "rho": 7.3233,
+   "bodies": 5,
+   "AP": 25,
+   "max_hits": 7,
+   "grade_entry": 16,
+   "T_phase2": 2201,
+   "grade_max": 16,
+   "reward": 440,
+   "line": 2601
+  },
+  {
+   "n": 6,
+   "reference": 13,
+   "type_ids": [
+    "OST-G14"
+   ],
+   "G": 300,
+   "budget_T": 420,
+   "T_entry": 2041.5,
+   "rho": 6.805,
+   "bodies": 5,
+   "AP": 16,
+   "max_hits": 8,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2603
+  },
+  {
+   "n": 6,
+   "reference": 14,
+   "type_ids": [
+    "OST-G14"
+   ],
+   "G": 300,
+   "budget_T": 450,
+   "T_entry": 2041.5,
+   "rho": 6.805,
+   "bodies": 5,
+   "AP": 16,
+   "max_hits": 8,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2605
+  },
+  {
+   "n": 6,
+   "reference": 15,
+   "type_ids": [
+    "OST-S36",
+    "OST-MB09"
+   ],
+   "G": 300,
+   "budget_T": 480,
+   "T_entry": 2380.5,
+   "rho": 7.935,
+   "bodies": 4,
+   "AP": 34,
+   "max_hits": 12,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 280,
+   "line": 2607
+  },
+  {
+   "n": 6,
+   "reference": 16,
+   "type_ids": [
+    "OST-S28",
+    "OST-G17"
+   ],
+   "G": 300,
+   "budget_T": 510,
+   "T_entry": 3341,
+   "rho": 11.1367,
+   "bodies": 7,
+   "AP": 35,
+   "max_hits": 16,
+   "grade_entry": 16,
+   "T_phase2": null,
+   "grade_max": null,
+   "reward": 200,
+   "line": 2609
+  }
+ ]
+}
