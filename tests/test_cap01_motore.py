@@ -88,8 +88,10 @@ def test_gerarchia_contrapposte():
     assert compare(crit, auto) == 1 and compare(auto, succ) == 1
     a, b = result_from_R(8, 12), result_from_R(7, 10)   # MdS 4 vs 3
     assert compare(a, b) == 1
-    a, b = result_from_R(8, 11), result_from_R(9, 12)   # MdS pari 3: vince R piu' basso
-    assert compare(a, b) == 1
+    a, b = result_from_R(8, 11), result_from_R(9, 12)   # MdS pari 3
+    assert compare(a, b, "lb1") == 1                    # LB1: vince R piu' basso (= Target piu' basso)
+    assert compare(a, b) == -1                          # D1: vince il Target piu' alto
+    assert compare(result_from_R(8, 11), result_from_R(8, 11)) == 0
     a, b = result_from_R(12, 10), result_from_R(14, 13)  # fallimenti: -2 vs -1 -> b
     assert compare(a, b) == -1
     f1, f2 = result_from_R(18, 10), result_from_R(18, 14)

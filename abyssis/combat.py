@@ -30,7 +30,7 @@ INSTABILITY_START = 3        # VI.11
 # ---------------------------------------------------------------------------
 # Attacco contro Difesa (VI.4.3)
 # ---------------------------------------------------------------------------
-def attack_hits(attack: CheckResult, defense: Optional[CheckResult]) -> bool:
+def attack_hits(attack: CheckResult, defense: Optional[CheckResult], tiebreak: str = None) -> bool:
     """Colpisce se l'Attacco riesce e (nessuna Difesa oppure l'Attacco prevale).
 
     Ogni parita' persistente (stallo di I.3.4) favorisce il Difensore.
@@ -40,7 +40,7 @@ def attack_hits(attack: CheckResult, defense: Optional[CheckResult]) -> bool:
         return False
     if defense is None:
         return True
-    return compare(attack, defense) == 1
+    return compare(attack, defense, tiebreak) == 1
 
 
 def _dist(T, G, crit_max):
@@ -52,8 +52,9 @@ def _dist(T, G, crit_max):
 
 
 @lru_cache(maxsize=None)
-def hit_probability(Ta, Td=None, Ga: int = 0, Gd: int = 0, crit_a: int = 3, crit_d: int = 3) -> Fraction:
-    """P(colpo) esatta. ``Td=None``: nessuna Difesa."""
+def hit_probability(Ta, Td=None, Ga: int = 0, Gd: int = 0, crit_a: int = 3, crit_d: int = 3,
+                    tiebreak: str = None) -> Fraction:
+    """P(colpo) esatta. ``Td=None``: nessuna Difesa. ``tiebreak``: vedi resolution.compare."""
     total = Fraction(0)
     for ra, pa in _dist(Ta, Ga, crit_a):
         if not ra.success:
@@ -62,7 +63,7 @@ def hit_probability(Ta, Td=None, Ga: int = 0, Gd: int = 0, crit_a: int = 3, crit
             total += pa
             continue
         for rd, pd in _dist(Td, Gd, crit_d):
-            if attack_hits(ra, rd):
+            if attack_hits(ra, rd, tiebreak):
                 total += pa * pd
     return total
 

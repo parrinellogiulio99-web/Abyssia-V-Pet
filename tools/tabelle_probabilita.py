@@ -49,7 +49,7 @@ def main() -> str:
             "in termini relativi. Utile per tarare talenti e IA.", ""]
 
     out += ["## 4. Contrapposte generiche (I.3) a gradi neutri: P(vince A) / P(stallo)", "",
-            "Righe: Target di A; colonne: Target di B. Regola generale di I.3 (senza la parità favorevole al Difensore del Cap. VI).", "",
+            "Righe: Target di A; colonne: Target di B. Regola generale di I.3 con lo spareggio dell'errata E1-01 (a MdS pari prevale il Target più alto), senza la parità favorevole al Difensore del Cap. VI.", "",
             "| A \\ B | " + " | ".join(str(t) for t in range(6, 17, 2)) + " |", "|---|" + "---|" * 6]
     for Ta in range(6, 17, 2):
         cells = []

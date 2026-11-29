@@ -166,25 +166,42 @@ def success_probability(T: Number, G: int = 0, crit_max: int = 3) -> Fraction:
 # ---------------------------------------------------------------------------
 # Prove contrapposte (I.3.2-I.3.4)
 # ---------------------------------------------------------------------------
-def compare(a: CheckResult, b: CheckResult) -> int:
+TIEBREAK_LB1 = "lb1"            # I.3.3 come stampato in LB1: a MdS pari prevale R piu' basso
+TIEBREAK_HIGHER_T = "higher_t"   # Decisione dell'autore D1 (29/11/2026): a MdS pari prevale il Target piu' alto
+DEFAULT_TIEBREAK = TIEBREAK_HIGHER_T
+
+
+def compare(a: CheckResult, b: CheckResult, tiebreak: str = None) -> int:
     """+1 se prevale ``a``, -1 se prevale ``b``, 0 stallo.
 
     1) categoria piu' forte; 2) a parita', MdS maggiore (se entrambi presenti);
-    3) a parita' di MdS, R piu' basso; altrimenti stallo. Nessun rilancio
-    automatico (I.3.4). La parita' definitiva in Attacco/Difesa e' del Cap. VI.
+    3) a parita' di MdS: con ``tiebreak='higher_t'`` (default, decisione D1, vedi
+    reports/ERRATA.md) prevale il Target Finale piu' alto; con ``tiebreak='lb1'``
+    prevale R piu' basso (testo LB1). Altrimenti stallo. Nessun rilancio automatico
+    (I.3.4). In Attacco/Difesa lo stallo favorisce il Difensore (Cap. VI).
+
+    Nota: poiche' R = T − MdS, "R piu' basso a MdS pari" equivale a "Target piu'
+    basso": la regola LB1 premiava il contendente meno abile (anomalia C-1/VI-01).
     """
+    tiebreak = tiebreak or DEFAULT_TIEBREAK
     if a.outcome != b.outcome:
         return 1 if a.outcome < b.outcome else -1
     if a.mds is not None and b.mds is not None:
         if a.mds != b.mds:
             return 1 if a.mds > b.mds else -1
-        if a.R is not None and b.R is not None and a.R != b.R:
-            return 1 if a.R < b.R else -1
+        if tiebreak == TIEBREAK_LB1:
+            if a.R is not None and b.R is not None and a.R != b.R:
+                return 1 if a.R < b.R else -1
+        elif tiebreak == TIEBREAK_HIGHER_T:
+            if a.target != b.target:
+                return 1 if a.target > b.target else -1
+        else:
+            raise ValueError(f"Spareggio sconosciuto: {tiebreak!r}")
     return 0
 
 
 def contest_distribution(Ta: Number, Ga: int, Tb: Number, Gb: int,
-                         crit_a: int = 3, crit_b: int = 3) -> Dict[int, Fraction]:
+                         crit_a: int = 3, crit_b: int = 3, tiebreak: str = None) -> Dict[int, Fraction]:
     """Probabilita' esatte {+1: vince a, -1: vince b, 0: stallo}."""
     def dist(T, G, c):
         auto = _dice.automatic_outcome(G)
@@ -195,7 +212,7 @@ def contest_distribution(Ta: Number, Ga: int, Tb: Number, Gb: int,
     res = {1: Fraction(0), -1: Fraction(0), 0: Fraction(0)}
     for ra, pa in dist(Ta, Ga, crit_a):
         for rb, pb in dist(Tb, Gb, crit_b):
-            res[compare(ra, rb)] += pa * pb
+            res[compare(ra, rb, tiebreak)] += pa * pb
     return res
 
 

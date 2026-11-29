@@ -20,15 +20,15 @@ def test_VI_15_1_colpo_singolo():
         Ta = row["attack_target"]
         assert pct(hit_probability(Ta)) == row["no_defense"]
         for Td, v in zip(tab["defense_targets"], row["vs_defense"]):
-            assert pct(hit_probability(Ta, Td)) == v, (Ta, Td)
+            assert pct(hit_probability(Ta, Td, tiebreak='lb1')) == v, (Ta, Td)
 
 
 def test_VI_15_2_dadi_estesi_e_critici():
     for row in T["extended_VI_15_2"]["rows"]:
         G = row["G"]
-        assert pct(hit_probability(12, 12, Ga=G, crit_a=3)) == row["hit_cr3"]
-        assert pct(hit_probability(12, 12, Ga=G, crit_a=4)) == row["hit_cr3_4"]
-        assert pct(hit_probability(12, 12, Ga=G, crit_a=5)) == row["hit_cr3_5"]
+        assert pct(hit_probability(12, 12, Ga=G, crit_a=3, tiebreak='lb1')) == row["hit_cr3"]
+        assert pct(hit_probability(12, 12, Ga=G, crit_a=4, tiebreak='lb1')) == row["hit_cr3_4"]
+        assert pct(hit_probability(12, 12, Ga=G, crit_a=5, tiebreak='lb1')) == row["hit_cr3_5"]
 
 
 def test_VI_15_3_danno_netto_medio_PA3():
@@ -46,7 +46,7 @@ def _cycle(n_actions, n_def, prof, Ta=15, Td=15, pf=30, pa=3):
         nd = net_damage(g, pa, prof.pen)
         netd[nd] = netd.get(nd, F(0)) + p
     for i in range(n_actions):
-        ph = hit_probability(Ta, Td if i < n_def else None)
+        ph = hit_probability(Ta, Td if i < n_def else None, tiebreak='lb1')
         new = {}
         for lost, p in dist.items():
             if lost >= pf:
@@ -92,7 +92,22 @@ def test_anomalia_VI_01_difesa_piu_uno_inutile_a_target_pari():
     """P(colpo | Td = Ta) == P(colpo | Td = Ta+1): conseguenza dello spareggio 'R piu' basso'."""
     for Ta in range(6, 17):
         for G in range(-3, 4):
-            assert hit_probability(Ta, Ta, Ga=G) == hit_probability(Ta, Ta + 1, Ga=G)
+            assert hit_probability(Ta, Ta, Ga=G, tiebreak="lb1") == hit_probability(Ta, Ta + 1, Ga=G, tiebreak="lb1")
+
+
+def test_decisione_D1_target_piu_alto_corregge_VI_01():
+    """Con lo spareggio D1 un +1 alla Difesa riduce sempre la probabilita' di colpo."""
+    for Ta in range(6, 17):
+        for G in range(-3, 4):
+            assert hit_probability(Ta, Ta + 1, Ga=G) < hit_probability(Ta, Ta, Ga=G)
+            # a Target pari i margini pari sono stallo -> Difensore: identico alla regola LB1
+            assert hit_probability(Ta, Ta, Ga=G) == hit_probability(Ta, Ta, Ga=G, tiebreak="lb1")
+    for Ta in range(4, 19):
+        for Td in range(4, 19):
+            if Td < 18:
+                assert hit_probability(Ta, Td + 1) <= hit_probability(Ta, Td)   # monotonia in Td
+            if Ta < 17:
+                assert hit_probability(Ta + 1, Td) >= hit_probability(Ta, Td)   # monotonia in Ta
 
 
 def test_difesa_non_aumenta_mai_il_colpo():
