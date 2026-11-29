@@ -30,7 +30,7 @@ Per rieseguire tutto: `python3 tools/verifica_tutto.py`. Lo stesso comando gira 
 
 | Area | Asserzioni | Fallite | Dove |
 |---|---|---|---|
-| Motore Cap. I-II e combattimento (pytest) | 61 test | 0 | `tests/` |
+| Motore: prove, risorse, combattimento, PWR/IPC, profilo (pytest) | 75 test | 0 | `tests/` |
 | Cap. III-IV Creazione, progressione, Macro | 3.963 | 1 | `analisi/cap03-04_creazione_macro` |
 | Cap. V Talenti e Sub-Talenti | 19.068 | 0 | `analisi/cap05_talenti` |
 | Cap. VI Combattimento | 583 | 0 | `analisi/cap06_combattimento` |
@@ -77,9 +77,18 @@ Per un videogioco conviene usare il PWR **solo all'interno della stessa classe**
 - blocco del Dossier gratuito e illimitato;
 - premio di 15 PExp per Critico «in prova significativa», senza un criterio automatico.
 
-## 6. Decisioni per l'autore
+## 6. Decisioni prese il 29/11/2026
 
-L'elenco completo è in `reports/DECISIONI.md`, raccolto dalle sezioni «Decisioni per l'autore» di ogni `anomalie.md`. Le più rilevanti per il motore:
+| Tema | Decisione | Documento |
+|---|---|---|
+| Spareggio a MdS pari | Prevale il Target più alto (D1) | `reports/ERRATA.md` E1-01/E1-02; default del motore |
+| PWR e difficoltà | Revisione PWR-2 con nuovo IPC; Definizioni GDR mantenute | `reports/PWR_REVISIONE.md`. L'IPC predice l'esito nel 96,5% dei casi contro il 51,7% del PWR |
+| Decisioni della Guida nel motore | Profilo motore ufficiale | `docs/PROFILO_MOTORE.md`, `abyssis/profile.py` |
+| Correzioni al testo | Errata separata; LB1 in repo identico all'originale | `reports/ERRATA.md` |
+
+## 7. Decisioni ancora aperte
+
+L'elenco completo è in `reports/DECISIONI.md`, raccolto dalle sezioni «Decisioni per l'autore» di ogni `anomalie.md`. Le più rilevanti per il motore (le prime tre sono state decise, vedi §6):
 1. **Spareggio a MdS pari** (I.3.3, VI-01): «R più basso» equivale a «Target più basso». Favorisce il contendente meno abile e rende inutile un +1 alla Difesa quando i Target sono pari (91 casi su 91).
 2. **Riferimento Q e scala PWR** fra classi (IX-05, IX-08, IX-10).
 3. **Politiche del motore** al posto delle decisioni della Guida: Iniziativa, copertura, prove «se incerte», timer in secondi dentro i round.

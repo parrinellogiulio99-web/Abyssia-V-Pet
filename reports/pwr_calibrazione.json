@@ -1,0 +1,126 @@
+{
+ "trials_per_type": 300,
+ "seed": 7,
+ "battles": 24000,
+ "predictors": {
+  "rho_pwr": {
+   "k": 0.409,
+   "logloss": 0.6484,
+   "brier": 0.2314,
+   "accuracy": 0.5165,
+   "by_class_accuracy": {
+    "Singolo": 0.5188,
+    "Gruppo": 0.8535,
+    "Mini Boss": 0.1907,
+    "Boss": 0.159
+   }
+  },
+  "rho_cat": {
+   "k": 3.158,
+   "logloss": 0.0831,
+   "brier": 0.0255,
+   "accuracy": 0.9651,
+   "by_class_accuracy": {
+    "Singolo": 0.9594,
+    "Gruppo": 0.9528,
+    "Mini Boss": 0.9777,
+    "Boss": 1.0
+   }
+  },
+  "rho_ipc": {
+   "k": 3.629,
+   "logloss": 0.0839,
+   "brier": 0.0258,
+   "accuracy": 0.9654,
+   "by_class_accuracy": {
+    "Singolo": 0.9624,
+    "Gruppo": 0.9558,
+    "Mini Boss": 0.962,
+    "Boss": 1.0
+   }
+  }
+ },
+ "grade_table_ipc_catalog": {
+  "1": {
+   "battles": 5901,
+   "p_win": 1.0,
+   "down_share": 0.01
+  },
+  "2": {
+   "battles": 452,
+   "p_win": 0.987,
+   "down_share": 0.142
+  },
+  "3": {
+   "battles": 335,
+   "p_win": 0.937,
+   "down_share": 0.231
+  },
+  "4": {
+   "battles": 246,
+   "p_win": 0.915,
+   "down_share": 0.293
+  },
+  "5": {
+   "battles": 336,
+   "p_win": 0.845,
+   "down_share": 0.411
+  },
+  "6": {
+   "battles": 212,
+   "p_win": 0.788,
+   "down_share": 0.443
+  },
+  "7": {
+   "battles": 247,
+   "p_win": 0.761,
+   "down_share": 0.505
+  },
+  "8": {
+   "battles": 157,
+   "p_win": 0.726,
+   "down_share": 0.55
+  },
+  "9": {
+   "battles": 224,
+   "p_win": 0.531,
+   "down_share": 0.666
+  },
+  "10": {
+   "battles": 144,
+   "p_win": 0.528,
+   "down_share": 0.712
+  },
+  "11": {
+   "battles": 182,
+   "p_win": 0.429,
+   "down_share": 0.757
+  },
+  "12": {
+   "battles": 94,
+   "p_win": 0.457,
+   "down_share": 0.767
+  },
+  "13": {
+   "battles": 154,
+   "p_win": 0.318,
+   "down_share": 0.84
+  },
+  "14": {
+   "battles": 189,
+   "p_win": 0.228,
+   "down_share": 0.885
+  },
+  "15": {
+   "battles": 121,
+   "p_win": 0.281,
+   "down_share": 0.833
+  },
+  "16": {
+   "battles": 15006,
+   "p_win": 0.011,
+   "down_share": 0.995
+  }
+ },
+ "win_rate_overall": 0.344
+}

@@ -1,5 +1,13 @@
 # Decisioni per l'autore
 
+> **Già decise il 29/11/2026**:
+> - C-1/VI-01/D1: a MdS pari prevale il Target più alto (errata E1-01).
+> - PWR: revisione PWR-2 con IPC (`reports/PWR_REVISIONE.md`).
+> - Decisioni della Guida: profilo motore (`docs/PROFILO_MOTORE.md`), che dà un default anche alla maggior parte delle voci qui sotto.
+> - Correzioni: errata separata (`reports/ERRATA.md`).
+>
+> Le altre voci restano aperte per il manuale da tavolo: il motore usa il default del profilo finché l'autore non decide.
+
 Raccolte dalle sezioni «Decisioni per l'autore» di `analisi/<area>/anomalie.md`. Ogni voce rinvia all'anomalia che la motiva. Finché una decisione è aperta, il motore applica la lettura letterale del testo; dove il testo non decide, applica la politica indicata nel codice.
 
 ## Motore centrale (Cap. I-II)

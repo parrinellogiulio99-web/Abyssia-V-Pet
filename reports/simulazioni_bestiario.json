@@ -1,9 +1,9 @@
 {
- "trials": 40,
- "seed": 1,
+ "trials": 400,
+ "seed": 2026,
  "scenarios": {
   "gruppo casuale": {
-   "spearman_pwr_vs_difficulty": 0.7714750002868136,
+   "spearman_pwr_vs_difficulty": 0.7845017569251186,
    "results": [
     {
      "id": "OST-S01",
@@ -14,7 +14,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.975
+     "rounds_mean": 1.705
     },
     {
      "id": "OST-S02",
@@ -25,7 +25,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.425
+     "rounds_mean": 2.3075
     },
     {
      "id": "OST-S03",
@@ -36,7 +36,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.55
+     "rounds_mean": 1.7075
     },
     {
      "id": "OST-S04",
@@ -47,7 +47,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.65
+     "rounds_mean": 1.77
     },
     {
      "id": "OST-S05",
@@ -58,7 +58,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.575
+     "rounds_mean": 1.6575
     },
     {
      "id": "OST-S06",
@@ -67,9 +67,9 @@
      "members": 1,
      "pwr_total": 98.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.05,
-     "pc_dead_mean": 0.05,
-     "rounds_mean": 2.525
+     "pc_down_mean": 0.0225,
+     "pc_dead_mean": 0.0125,
+     "rounds_mean": 2.8025
     },
     {
      "id": "OST-S07",
@@ -78,9 +78,9 @@
      "members": 1,
      "pwr_total": 97.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.075,
-     "pc_dead_mean": 0.05,
-     "rounds_mean": 2.75
+     "pc_down_mean": 0.0575,
+     "pc_dead_mean": 0.025,
+     "rounds_mean": 2.5175
     },
     {
      "id": "OST-S08",
@@ -89,9 +89,9 @@
      "members": 1,
      "pwr_total": 104.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.1,
-     "pc_dead_mean": 0.075,
-     "rounds_mean": 5.65
+     "pc_down_mean": 0.1125,
+     "pc_dead_mean": 0.0725,
+     "rounds_mean": 5.8875
     },
     {
      "id": "OST-S09",
@@ -102,7 +102,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.9
+     "rounds_mean": 1.75
     },
     {
      "id": "OST-S10",
@@ -113,7 +113,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.375
+     "rounds_mean": 2.39
     },
     {
      "id": "OST-S11",
@@ -121,10 +121,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 299,
-     "p_win": 0.525,
-     "pc_down_mean": 2.6,
-     "pc_dead_mean": 1.55,
-     "rounds_mean": 8.725
+     "p_win": 0.6675,
+     "pc_down_mean": 1.97,
+     "pc_dead_mean": 1.155,
+     "rounds_mean": 7.6625
     },
     {
      "id": "OST-S12",
@@ -133,9 +133,9 @@
      "members": 1,
      "pwr_total": 229.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.025,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 3.0
+     "pc_down_mean": 0.0275,
+     "pc_dead_mean": 0.01,
+     "rounds_mean": 2.9475
     },
     {
      "id": "OST-S13",
@@ -143,10 +143,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 283,
-     "p_win": 0.9,
-     "pc_down_mean": 1.05,
-     "pc_dead_mean": 0.475,
-     "rounds_mean": 4.725
+     "p_win": 0.79,
+     "pc_down_mean": 1.415,
+     "pc_dead_mean": 0.775,
+     "rounds_mean": 6.0825
     },
     {
      "id": "OST-S14",
@@ -154,10 +154,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 291.5,
-     "p_win": 1.0,
-     "pc_down_mean": 0.125,
-     "pc_dead_mean": 0.025,
-     "rounds_mean": 3.775
+     "p_win": 0.9975,
+     "pc_down_mean": 0.1225,
+     "pc_dead_mean": 0.0425,
+     "rounds_mean": 3.5325
     },
     {
      "id": "OST-S15",
@@ -166,9 +166,9 @@
      "members": 1,
      "pwr_total": 240,
      "p_win": 1.0,
-     "pc_down_mean": 0.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 3.6
+     "pc_down_mean": 0.03,
+     "pc_dead_mean": 0.0125,
+     "rounds_mean": 3.0175
     },
     {
      "id": "OST-S16",
@@ -176,10 +176,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 362,
-     "p_win": 0.475,
-     "pc_down_mean": 2.7,
-     "pc_dead_mean": 1.7,
-     "rounds_mean": 8.175
+     "p_win": 0.5175,
+     "pc_down_mean": 2.6875,
+     "pc_dead_mean": 1.585,
+     "rounds_mean": 8.2675
     },
     {
      "id": "OST-S17",
@@ -187,10 +187,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 363,
-     "p_win": 0.3,
-     "pc_down_mean": 3.175,
-     "pc_dead_mean": 1.15,
-     "rounds_mean": 4.725
+     "p_win": 0.32,
+     "pc_down_mean": 3.21,
+     "pc_dead_mean": 1.015,
+     "rounds_mean": 4.7825
     },
     {
      "id": "OST-S18",
@@ -198,10 +198,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 351.5,
-     "p_win": 0.975,
-     "pc_down_mean": 0.6,
-     "pc_dead_mean": 0.25,
-     "rounds_mean": 4.625
+     "p_win": 0.95,
+     "pc_down_mean": 0.685,
+     "pc_dead_mean": 0.3275,
+     "rounds_mean": 4.835
     },
     {
      "id": "OST-S19",
@@ -209,10 +209,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 364,
-     "p_win": 0.65,
-     "pc_down_mean": 2.35,
-     "pc_dead_mean": 0.975,
-     "rounds_mean": 5.55
+     "p_win": 0.6225,
+     "pc_down_mean": 2.27,
+     "pc_dead_mean": 0.9475,
+     "rounds_mean": 5.26
     },
     {
      "id": "OST-S20",
@@ -220,10 +220,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 357.5,
-     "p_win": 0.725,
-     "pc_down_mean": 1.85,
-     "pc_dead_mean": 0.95,
-     "rounds_mean": 6.425
+     "p_win": 0.6875,
+     "pc_down_mean": 1.9825,
+     "pc_dead_mean": 1.08,
+     "rounds_mean": 7.05
     },
     {
      "id": "OST-S21",
@@ -231,10 +231,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 451,
-     "p_win": 0.2,
-     "pc_down_mean": 3.45,
-     "pc_dead_mean": 1.925,
-     "rounds_mean": 7.275
+     "p_win": 0.1925,
+     "pc_down_mean": 3.5325,
+     "pc_dead_mean": 1.9325,
+     "rounds_mean": 7.515
     },
     {
      "id": "OST-S22",
@@ -242,10 +242,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 427,
-     "p_win": 0.075,
-     "pc_down_mean": 3.875,
-     "pc_dead_mean": 0.9,
-     "rounds_mean": 3.925
+     "p_win": 0.12,
+     "pc_down_mean": 3.79,
+     "pc_dead_mean": 0.84,
+     "rounds_mean": 3.9225
     },
     {
      "id": "OST-S23",
@@ -253,10 +253,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 423,
-     "p_win": 0.25,
-     "pc_down_mean": 3.5,
-     "pc_dead_mean": 1.65,
-     "rounds_mean": 6.175
+     "p_win": 0.3025,
+     "pc_down_mean": 3.3225,
+     "pc_dead_mean": 1.4425,
+     "rounds_mean": 5.705
     },
     {
      "id": "OST-S24",
@@ -264,10 +264,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 452,
-     "p_win": 0.325,
-     "pc_down_mean": 3.275,
-     "pc_dead_mean": 1.175,
-     "rounds_mean": 5.15
+     "p_win": 0.2225,
+     "pc_down_mean": 3.52,
+     "pc_dead_mean": 1.525,
+     "rounds_mean": 5.82
     },
     {
      "id": "OST-S25",
@@ -275,10 +275,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 439,
-     "p_win": 0.1,
-     "pc_down_mean": 3.85,
-     "pc_dead_mean": 0.575,
-     "rounds_mean": 3.525
+     "p_win": 0.09,
+     "pc_down_mean": 3.845,
+     "pc_dead_mean": 0.6575,
+     "rounds_mean": 3.62
     },
     {
      "id": "OST-S26",
@@ -288,8 +288,8 @@
      "pwr_total": 528,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.15
+     "pc_dead_mean": 0.005,
+     "rounds_mean": 2.18
     },
     {
      "id": "OST-S27",
@@ -299,8 +299,8 @@
      "pwr_total": 500.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.075,
-     "rounds_mean": 2.7
+     "pc_dead_mean": 0.02,
+     "rounds_mean": 2.57
     },
     {
      "id": "OST-S28",
@@ -308,10 +308,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 525.5,
-     "p_win": 0.025,
-     "pc_down_mean": 3.975,
-     "pc_dead_mean": 0.525,
-     "rounds_mean": 3.375
+     "p_win": 0.0475,
+     "pc_down_mean": 3.94,
+     "pc_dead_mean": 0.385,
+     "rounds_mean": 3.2175
     },
     {
      "id": "OST-S29",
@@ -321,8 +321,8 @@
      "pwr_total": 508,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.65
+     "pc_dead_mean": 0.0425,
+     "rounds_mean": 2.64
     },
     {
      "id": "OST-S30",
@@ -330,10 +330,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 530,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.675,
-     "rounds_mean": 3.575
+     "p_win": 0.05,
+     "pc_down_mean": 3.9325,
+     "pc_dead_mean": 0.375,
+     "rounds_mean": 3.1925
     },
     {
      "id": "OST-S31",
@@ -344,7 +344,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.0325
     },
     {
      "id": "OST-S32",
@@ -354,8 +354,8 @@
      "pwr_total": 591,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.15
+     "pc_dead_mean": 0.0025,
+     "rounds_mean": 2.1825
     },
     {
      "id": "OST-S33",
@@ -365,8 +365,8 @@
      "pwr_total": 585.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.625
+     "pc_dead_mean": 0.08,
+     "rounds_mean": 2.715
     },
     {
      "id": "OST-S34",
@@ -377,7 +377,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.04
     },
     {
      "id": "OST-S35",
@@ -387,8 +387,8 @@
      "pwr_total": 593,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.3
+     "pc_dead_mean": 0.015,
+     "rounds_mean": 2.2975
     },
     {
      "id": "OST-S36",
@@ -399,7 +399,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.075
+     "rounds_mean": 2.0175
     },
     {
      "id": "OST-S37",
@@ -410,7 +410,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.05
+     "rounds_mean": 2.0375
     },
     {
      "id": "OST-S38",
@@ -421,7 +421,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.075
+     "rounds_mean": 2.06
     },
     {
      "id": "OST-S39",
@@ -432,7 +432,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.05
+     "rounds_mean": 2.0375
     },
     {
      "id": "OST-S40",
@@ -443,7 +443,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.0
+     "rounds_mean": 2.0375
     },
     {
      "id": "OST-G01",
@@ -454,7 +454,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 3.35
+     "rounds_mean": 3.77
     },
     {
      "id": "OST-G02",
@@ -463,9 +463,9 @@
      "members": 3,
      "pwr_total": 198,
      "p_win": 1.0,
-     "pc_down_mean": 0.2,
-     "pc_dead_mean": 0.2,
-     "rounds_mean": 7.35
+     "pc_down_mean": 0.1575,
+     "pc_dead_mean": 0.125,
+     "rounds_mean": 6.525
     },
     {
      "id": "OST-G03",
@@ -473,10 +473,10 @@
      "class": "Gruppo",
      "members": 3,
      "pwr_total": 378,
-     "p_win": 0.95,
-     "pc_down_mean": 0.825,
-     "pc_dead_mean": 0.7,
-     "rounds_mean": 8.55
+     "p_win": 0.9575,
+     "pc_down_mean": 0.6225,
+     "pc_dead_mean": 0.515,
+     "rounds_mean": 7.575
     },
     {
      "id": "OST-G04",
@@ -484,10 +484,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 477.5,
-     "p_win": 0.575,
-     "pc_down_mean": 2.4,
-     "pc_dead_mean": 1.65,
-     "rounds_mean": 9.75
+     "p_win": 0.6425,
+     "pc_down_mean": 2.165,
+     "pc_dead_mean": 1.465,
+     "rounds_mean": 9.2375
     },
     {
      "id": "OST-G05",
@@ -495,10 +495,10 @@
      "class": "Gruppo",
      "members": 3,
      "pwr_total": 678,
-     "p_win": 0.625,
-     "pc_down_mean": 2.2,
-     "pc_dead_mean": 1.4,
-     "rounds_mean": 10.475
+     "p_win": 0.645,
+     "pc_down_mean": 2.175,
+     "pc_dead_mean": 1.5775,
+     "rounds_mean": 10.6925
     },
     {
      "id": "OST-G06",
@@ -506,10 +506,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 833.5,
-     "p_win": 0.6,
-     "pc_down_mean": 2.625,
-     "pc_dead_mean": 2.0,
-     "rounds_mean": 10.925
+     "p_win": 0.535,
+     "pc_down_mean": 2.6125,
+     "pc_dead_mean": 1.8675,
+     "rounds_mean": 10.7075
     },
     {
      "id": "OST-G07",
@@ -517,10 +517,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1177.5,
-     "p_win": 0.225,
-     "pc_down_mean": 3.525,
-     "pc_dead_mean": 1.65,
-     "rounds_mean": 6.35
+     "p_win": 0.2175,
+     "pc_down_mean": 3.535,
+     "pc_dead_mean": 1.665,
+     "rounds_mean": 6.3825
     },
     {
      "id": "OST-G08",
@@ -528,10 +528,10 @@
      "class": "Gruppo",
      "members": 5,
      "pwr_total": 1471,
-     "p_win": 0.025,
-     "pc_down_mean": 3.95,
-     "pc_dead_mean": 0.725,
-     "rounds_mean": 4.025
+     "p_win": 0.0275,
+     "pc_down_mean": 3.9525,
+     "pc_dead_mean": 1.015,
+     "rounds_mean": 4.3175
     },
     {
      "id": "OST-G09",
@@ -539,10 +539,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1335.5,
-     "p_win": 0.05,
-     "pc_down_mean": 3.95,
-     "pc_dead_mean": 0.7,
-     "rounds_mean": 4.1
+     "p_win": 0.0675,
+     "pc_down_mean": 3.8925,
+     "pc_dead_mean": 0.9875,
+     "rounds_mean": 4.3725
     },
     {
      "id": "OST-G10",
@@ -550,10 +550,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1348.5,
-     "p_win": 0.05,
-     "pc_down_mean": 3.925,
-     "pc_dead_mean": 1.25,
-     "rounds_mean": 4.825
+     "p_win": 0.085,
+     "pc_down_mean": 3.835,
+     "pc_dead_mean": 1.3775,
+     "rounds_mean": 5.115
     },
     {
      "id": "OST-G11",
@@ -563,8 +563,8 @@
      "pwr_total": 1824.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.05,
-     "rounds_mean": 2.575
+     "pc_dead_mean": 0.0825,
+     "rounds_mean": 2.5625
     },
     {
      "id": "OST-G12",
@@ -572,10 +572,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1474.5,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.5,
-     "rounds_mean": 3.5
+     "p_win": 0.0175,
+     "pc_down_mean": 3.975,
+     "pc_dead_mean": 0.7975,
+     "rounds_mean": 3.97
     },
     {
      "id": "OST-G13",
@@ -586,7 +586,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.825
+     "rounds_mean": 1.8625
     },
     {
      "id": "OST-G14",
@@ -597,7 +597,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.75
+     "rounds_mean": 1.7675
     },
     {
      "id": "OST-G15",
@@ -608,7 +608,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.05
+     "rounds_mean": 1.2
     },
     {
      "id": "OST-G16",
@@ -619,7 +619,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.075
+     "rounds_mean": 1.0675
     },
     {
      "id": "OST-G17",
@@ -671,9 +671,9 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 469,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.55,
+     "p_win": 0.0325,
+     "pc_down_mean": 3.9425,
+     "pc_dead_mean": 0.5075,
      "rounds_mean": 3.825
     },
     {
@@ -684,8 +684,8 @@
      "pwr_total": 493,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.35
+     "pc_dead_mean": 0.005,
+     "rounds_mean": 2.3025
     },
     {
      "id": "OST-MB03",
@@ -693,10 +693,10 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 526,
-     "p_win": 0.025,
-     "pc_down_mean": 3.95,
-     "pc_dead_mean": 0.3,
-     "rounds_mean": 2.875
+     "p_win": 0.0025,
+     "pc_down_mean": 3.995,
+     "pc_dead_mean": 0.15,
+     "rounds_mean": 2.735
     },
     {
      "id": "OST-MB04",
@@ -704,10 +704,10 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 537.5,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.45,
-     "rounds_mean": 3.4
+     "p_win": 0.005,
+     "pc_down_mean": 3.9925,
+     "pc_dead_mean": 0.4,
+     "rounds_mean": 3.275
     },
     {
      "id": "OST-MB05",
@@ -718,7 +718,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.0
+     "rounds_mean": 2.0275
     },
     {
      "id": "OST-MB06",
@@ -728,8 +728,8 @@
      "pwr_total": 597.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.25
+     "pc_dead_mean": 0.0125,
+     "rounds_mean": 2.285
     },
     {
      "id": "OST-MB07",
@@ -740,7 +740,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.0375
     },
     {
      "id": "OST-MB08",
@@ -751,7 +751,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.075
+     "rounds_mean": 2.055
     },
     {
      "id": "OST-MB09",
@@ -783,8 +783,8 @@
      "pwr_total": 568,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.35
+     "pc_dead_mean": 0.0025,
+     "rounds_mean": 2.1625
     },
     {
      "id": "OST-B02",
@@ -794,8 +794,8 @@
      "pwr_total": 658,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.025,
-     "rounds_mean": 2.475
+     "pc_dead_mean": 0.0325,
+     "rounds_mean": 2.4525
     },
     {
      "id": "OST-B03",
@@ -806,7 +806,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.2
+     "rounds_mean": 2.1175
     },
     {
      "id": "OST-B04",
@@ -816,8 +816,8 @@
      "pwr_total": 650,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.025,
-     "rounds_mean": 2.25
+     "pc_dead_mean": 0.0075,
+     "rounds_mean": 2.295
     },
     {
      "id": "OST-B05",
@@ -828,7 +828,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.045
     },
     {
      "id": "OST-B06",
@@ -839,7 +839,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.125
+     "rounds_mean": 2.0825
     },
     {
      "id": "OST-B07",
@@ -850,7 +850,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.0225
     },
     {
      "id": "OST-B08",
@@ -861,7 +861,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.0425
     },
     {
      "id": "OST-B09",
@@ -872,7 +872,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.075
+     "rounds_mean": 2.025
     },
     {
      "id": "OST-B10",
@@ -888,7 +888,7 @@
    ]
   },
   "gruppo di combattenti": {
-   "spearman_pwr_vs_difficulty": 0.7738731961022964,
+   "spearman_pwr_vs_difficulty": 0.7936132341820841,
    "results": [
     {
      "id": "OST-S01",
@@ -910,7 +910,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.075
+     "rounds_mean": 1.0575
     },
     {
      "id": "OST-S03",
@@ -921,7 +921,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.025
+     "rounds_mean": 1.0125
     },
     {
      "id": "OST-S04",
@@ -932,7 +932,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.0
+     "rounds_mean": 1.01
     },
     {
      "id": "OST-S05",
@@ -943,7 +943,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.05
+     "rounds_mean": 1.01
     },
     {
      "id": "OST-S06",
@@ -954,7 +954,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.075
+     "rounds_mean": 1.1075
     },
     {
      "id": "OST-S07",
@@ -965,7 +965,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.025
+     "rounds_mean": 1.035
     },
     {
      "id": "OST-S08",
@@ -976,7 +976,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.575
+     "rounds_mean": 1.5375
     },
     {
      "id": "OST-S09",
@@ -987,7 +987,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.0
+     "rounds_mean": 1.01
     },
     {
      "id": "OST-S10",
@@ -998,7 +998,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.025
+     "rounds_mean": 1.045
     },
     {
      "id": "OST-S11",
@@ -1007,9 +1007,9 @@
      "members": 1,
      "pwr_total": 299,
      "p_win": 1.0,
-     "pc_down_mean": 0.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.0
+     "pc_down_mean": 0.0475,
+     "pc_dead_mean": 0.0025,
+     "rounds_mean": 2.125
     },
     {
      "id": "OST-S12",
@@ -1020,7 +1020,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.175
+     "rounds_mean": 1.15
     },
     {
      "id": "OST-S13",
@@ -1029,9 +1029,9 @@
      "members": 1,
      "pwr_total": 283,
      "p_win": 1.0,
-     "pc_down_mean": 0.05,
+     "pc_down_mean": 0.0175,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.85
+     "rounds_mean": 1.6175
     },
     {
      "id": "OST-S14",
@@ -1042,7 +1042,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.2
+     "rounds_mean": 1.2575
     },
     {
      "id": "OST-S15",
@@ -1053,7 +1053,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.225
+     "rounds_mean": 1.1675
     },
     {
      "id": "OST-S16",
@@ -1062,9 +1062,9 @@
      "members": 1,
      "pwr_total": 362,
      "p_win": 1.0,
-     "pc_down_mean": 0.25,
-     "pc_dead_mean": 0.075,
-     "rounds_mean": 2.5
+     "pc_down_mean": 0.22,
+     "pc_dead_mean": 0.035,
+     "rounds_mean": 2.635
     },
     {
      "id": "OST-S17",
@@ -1072,10 +1072,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 363,
-     "p_win": 0.85,
-     "pc_down_mean": 1.35,
-     "pc_dead_mean": 0.2,
-     "rounds_mean": 2.425
+     "p_win": 0.9025,
+     "pc_down_mean": 1.1675,
+     "pc_dead_mean": 0.285,
+     "rounds_mean": 2.5825
     },
     {
      "id": "OST-S18",
@@ -1084,9 +1084,9 @@
      "members": 1,
      "pwr_total": 351.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.0,
+     "pc_down_mean": 0.03,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.625
+     "rounds_mean": 1.57
     },
     {
      "id": "OST-S19",
@@ -1095,9 +1095,9 @@
      "members": 1,
      "pwr_total": 364,
      "p_win": 1.0,
-     "pc_down_mean": 0.275,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 1.75
+     "pc_down_mean": 0.43,
+     "pc_dead_mean": 0.005,
+     "rounds_mean": 1.91
     },
     {
      "id": "OST-S20",
@@ -1106,9 +1106,9 @@
      "members": 1,
      "pwr_total": 357.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.05,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "pc_down_mean": 0.11,
+     "pc_dead_mean": 0.0075,
+     "rounds_mean": 1.995
     },
     {
      "id": "OST-S21",
@@ -1116,10 +1116,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 451,
-     "p_win": 0.775,
-     "pc_down_mean": 1.75,
-     "pc_dead_mean": 0.8,
-     "rounds_mean": 5.075
+     "p_win": 0.7925,
+     "pc_down_mean": 1.675,
+     "pc_dead_mean": 0.795,
+     "rounds_mean": 4.82
     },
     {
      "id": "OST-S22",
@@ -1127,10 +1127,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 427,
-     "p_win": 0.325,
-     "pc_down_mean": 3.325,
-     "pc_dead_mean": 1.1,
-     "rounds_mean": 4.175
+     "p_win": 0.34,
+     "pc_down_mean": 3.185,
+     "pc_dead_mean": 1.0275,
+     "rounds_mean": 4.05
     },
     {
      "id": "OST-S23",
@@ -1138,10 +1138,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 423,
-     "p_win": 0.9,
-     "pc_down_mean": 1.375,
-     "pc_dead_mean": 0.5,
-     "rounds_mean": 3.425
+     "p_win": 0.915,
+     "pc_down_mean": 1.4075,
+     "pc_dead_mean": 0.3725,
+     "rounds_mean": 3.12
     },
     {
      "id": "OST-S24",
@@ -1150,9 +1150,9 @@
      "members": 1,
      "pwr_total": 452,
      "p_win": 0.8,
-     "pc_down_mean": 1.575,
-     "pc_dead_mean": 0.55,
-     "rounds_mean": 3.375
+     "pc_down_mean": 1.8425,
+     "pc_dead_mean": 0.62,
+     "rounds_mean": 3.7075
     },
     {
      "id": "OST-S25",
@@ -1160,10 +1160,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 439,
-     "p_win": 0.275,
-     "pc_down_mean": 3.425,
-     "pc_dead_mean": 1.2,
-     "rounds_mean": 4.25
+     "p_win": 0.4125,
+     "pc_down_mean": 3.025,
+     "pc_dead_mean": 0.815,
+     "rounds_mean": 3.71
     },
     {
      "id": "OST-S26",
@@ -1173,8 +1173,8 @@
      "pwr_total": 528,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.025,
-     "rounds_mean": 2.675
+     "pc_dead_mean": 0.0125,
+     "rounds_mean": 2.64
     },
     {
      "id": "OST-S27",
@@ -1182,10 +1182,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 500.5,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.075,
-     "rounds_mean": 2.95
+     "p_win": 0.0075,
+     "pc_down_mean": 3.98,
+     "pc_dead_mean": 0.1275,
+     "rounds_mean": 3.08
     },
     {
      "id": "OST-S28",
@@ -1193,10 +1193,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 525.5,
-     "p_win": 0.1,
-     "pc_down_mean": 3.825,
-     "pc_dead_mean": 0.525,
-     "rounds_mean": 3.675
+     "p_win": 0.155,
+     "pc_down_mean": 3.6725,
+     "pc_dead_mean": 0.65,
+     "rounds_mean": 3.66
     },
     {
      "id": "OST-S29",
@@ -1207,7 +1207,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.25,
-     "rounds_mean": 3.15
+     "rounds_mean": 3.1975
     },
     {
      "id": "OST-S30",
@@ -1215,10 +1215,10 @@
      "class": "Singolo",
      "members": 1,
      "pwr_total": 530,
-     "p_win": 0.175,
-     "pc_down_mean": 3.625,
-     "pc_dead_mean": 0.825,
-     "rounds_mean": 3.925
+     "p_win": 0.1275,
+     "pc_down_mean": 3.7275,
+     "pc_dead_mean": 0.85,
+     "rounds_mean": 3.8475
     },
     {
      "id": "OST-S31",
@@ -1229,7 +1229,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.15
+     "rounds_mean": 2.2325
     },
     {
      "id": "OST-S32",
@@ -1239,8 +1239,8 @@
      "pwr_total": 591,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.55
+     "pc_dead_mean": 0.015,
+     "rounds_mean": 2.6475
     },
     {
      "id": "OST-S33",
@@ -1250,8 +1250,8 @@
      "pwr_total": 585.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.3,
-     "rounds_mean": 3.25
+     "pc_dead_mean": 0.3675,
+     "rounds_mean": 3.3375
     },
     {
      "id": "OST-S34",
@@ -1262,7 +1262,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.25
+     "rounds_mean": 2.21
     },
     {
      "id": "OST-S35",
@@ -1272,8 +1272,8 @@
      "pwr_total": 593,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.025,
-     "rounds_mean": 2.825
+     "pc_dead_mean": 0.115,
+     "rounds_mean": 2.875
     },
     {
      "id": "OST-S36",
@@ -1284,7 +1284,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.225
+     "rounds_mean": 2.16
     },
     {
      "id": "OST-S37",
@@ -1295,7 +1295,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.125
+     "rounds_mean": 2.2325
     },
     {
      "id": "OST-S38",
@@ -1306,7 +1306,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.1
+     "rounds_mean": 2.22
     },
     {
      "id": "OST-S39",
@@ -1317,7 +1317,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.15
+     "rounds_mean": 2.23
     },
     {
      "id": "OST-S40",
@@ -1328,7 +1328,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.275
+     "rounds_mean": 2.265
     },
     {
      "id": "OST-G01",
@@ -1339,7 +1339,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.425
+     "rounds_mean": 1.37
     },
     {
      "id": "OST-G02",
@@ -1350,7 +1350,7 @@
      "p_win": 1.0,
      "pc_down_mean": 0.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "rounds_mean": 2.035
     },
     {
      "id": "OST-G03",
@@ -1359,9 +1359,9 @@
      "members": 3,
      "pwr_total": 378,
      "p_win": 1.0,
-     "pc_down_mean": 0.0,
+     "pc_down_mean": 0.0075,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.0
+     "rounds_mean": 2.105
     },
     {
      "id": "OST-G04",
@@ -1370,9 +1370,9 @@
      "members": 4,
      "pwr_total": 477.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.175,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.925
+     "pc_down_mean": 0.1575,
+     "pc_dead_mean": 0.03,
+     "rounds_mean": 3.08
     },
     {
      "id": "OST-G05",
@@ -1381,9 +1381,9 @@
      "members": 3,
      "pwr_total": 678,
      "p_win": 1.0,
-     "pc_down_mean": 0.075,
-     "pc_dead_mean": 0.05,
-     "rounds_mean": 3.375
+     "pc_down_mean": 0.1375,
+     "pc_dead_mean": 0.0625,
+     "rounds_mean": 3.505
     },
     {
      "id": "OST-G06",
@@ -1392,9 +1392,9 @@
      "members": 4,
      "pwr_total": 833.5,
      "p_win": 1.0,
-     "pc_down_mean": 0.325,
-     "pc_dead_mean": 0.25,
-     "rounds_mean": 4.25
+     "pc_down_mean": 0.275,
+     "pc_dead_mean": 0.1575,
+     "rounds_mean": 4.12
     },
     {
      "id": "OST-G07",
@@ -1402,10 +1402,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1177.5,
-     "p_win": 0.7,
-     "pc_down_mean": 1.975,
-     "pc_dead_mean": 1.375,
-     "rounds_mean": 7.075
+     "p_win": 0.825,
+     "pc_down_mean": 1.65,
+     "pc_dead_mean": 1.0975,
+     "rounds_mean": 6.515
     },
     {
      "id": "OST-G08",
@@ -1413,10 +1413,10 @@
      "class": "Gruppo",
      "members": 5,
      "pwr_total": 1471,
-     "p_win": 0.15,
-     "pc_down_mean": 3.65,
-     "pc_dead_mean": 2.075,
-     "rounds_mean": 6.65
+     "p_win": 0.2375,
+     "pc_down_mean": 3.4825,
+     "pc_dead_mean": 1.99,
+     "rounds_mean": 6.6425
     },
     {
      "id": "OST-G09",
@@ -1424,10 +1424,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1335.5,
-     "p_win": 0.225,
-     "pc_down_mean": 3.425,
-     "pc_dead_mean": 1.55,
-     "rounds_mean": 6.075
+     "p_win": 0.235,
+     "pc_down_mean": 3.4675,
+     "pc_dead_mean": 1.76,
+     "rounds_mean": 6.1375
     },
     {
      "id": "OST-G10",
@@ -1435,10 +1435,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1348.5,
-     "p_win": 0.45,
-     "pc_down_mean": 2.725,
-     "pc_dead_mean": 1.475,
-     "rounds_mean": 6.2
+     "p_win": 0.49,
+     "pc_down_mean": 2.755,
+     "pc_dead_mean": 1.615,
+     "rounds_mean": 6.67
     },
     {
      "id": "OST-G11",
@@ -1448,8 +1448,8 @@
      "pwr_total": 1824.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.275,
-     "rounds_mean": 3.0
+     "pc_dead_mean": 0.2375,
+     "rounds_mean": 3.0525
     },
     {
      "id": "OST-G12",
@@ -1457,10 +1457,10 @@
      "class": "Gruppo",
      "members": 4,
      "pwr_total": 1474.5,
-     "p_win": 0.075,
-     "pc_down_mean": 3.825,
-     "pc_dead_mean": 1.275,
-     "rounds_mean": 5.225
+     "p_win": 0.065,
+     "pc_down_mean": 3.875,
+     "pc_dead_mean": 1.385,
+     "rounds_mean": 5.21
     },
     {
      "id": "OST-G13",
@@ -1470,8 +1470,8 @@
      "pwr_total": 2019.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.025
+     "pc_dead_mean": 0.01,
+     "rounds_mean": 2.1475
     },
     {
      "id": "OST-G14",
@@ -1482,7 +1482,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.1
+     "rounds_mean": 2.105
     },
     {
      "id": "OST-G15",
@@ -1493,7 +1493,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.525
+     "rounds_mean": 1.575
     },
     {
      "id": "OST-G16",
@@ -1504,7 +1504,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.275
+     "rounds_mean": 1.2325
     },
     {
      "id": "OST-G17",
@@ -1515,7 +1515,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.025
+     "rounds_mean": 1.055
     },
     {
      "id": "OST-G18",
@@ -1556,10 +1556,10 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 469,
-     "p_win": 0.075,
-     "pc_down_mean": 3.8,
-     "pc_dead_mean": 0.95,
-     "rounds_mean": 4.375
+     "p_win": 0.105,
+     "pc_down_mean": 3.7725,
+     "pc_dead_mean": 0.8975,
+     "rounds_mean": 4.14
     },
     {
      "id": "OST-MB02",
@@ -1567,10 +1567,10 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 493,
-     "p_win": 0.025,
-     "pc_down_mean": 3.925,
-     "pc_dead_mean": 0.025,
-     "rounds_mean": 2.6
+     "p_win": 0.0025,
+     "pc_down_mean": 3.995,
+     "pc_dead_mean": 0.035,
+     "rounds_mean": 2.7275
     },
     {
      "id": "OST-MB03",
@@ -1578,10 +1578,10 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 526,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.475,
-     "rounds_mean": 3.4
+     "p_win": 0.005,
+     "pc_down_mean": 3.99,
+     "pc_dead_mean": 0.3975,
+     "rounds_mean": 3.3125
     },
     {
      "id": "OST-MB04",
@@ -1589,10 +1589,10 @@
      "class": "Mini Boss",
      "members": 1,
      "pwr_total": 537.5,
-     "p_win": 0.0,
-     "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.8,
-     "rounds_mean": 3.9
+     "p_win": 0.025,
+     "pc_down_mean": 3.9475,
+     "pc_dead_mean": 0.775,
+     "rounds_mean": 3.91
     },
     {
      "id": "OST-MB05",
@@ -1602,8 +1602,8 @@
      "pwr_total": 583,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.225
+     "pc_dead_mean": 0.0025,
+     "rounds_mean": 2.28
     },
     {
      "id": "OST-MB06",
@@ -1613,8 +1613,8 @@
      "pwr_total": 597.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.1,
-     "rounds_mean": 2.9
+     "pc_dead_mean": 0.045,
+     "rounds_mean": 2.75
     },
     {
      "id": "OST-MB07",
@@ -1624,8 +1624,8 @@
      "pwr_total": 655,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.225
+     "pc_dead_mean": 0.0025,
+     "rounds_mean": 2.23
     },
     {
      "id": "OST-MB08",
@@ -1635,8 +1635,8 @@
      "pwr_total": 677.5,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.325
+     "pc_dead_mean": 0.0025,
+     "rounds_mean": 2.32
     },
     {
      "id": "OST-MB09",
@@ -1647,7 +1647,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 1.0
+     "rounds_mean": 1.01
     },
     {
      "id": "OST-MB10",
@@ -1668,8 +1668,8 @@
      "pwr_total": 568,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.0,
-     "rounds_mean": 2.65
+     "pc_dead_mean": 0.0175,
+     "rounds_mean": 2.6025
     },
     {
      "id": "OST-B02",
@@ -1679,8 +1679,8 @@
      "pwr_total": 658,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.2,
-     "rounds_mean": 2.975
+     "pc_dead_mean": 0.1575,
+     "rounds_mean": 2.9975
     },
     {
      "id": "OST-B03",
@@ -1691,7 +1691,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.5
+     "rounds_mean": 2.49
     },
     {
      "id": "OST-B04",
@@ -1701,8 +1701,8 @@
      "pwr_total": 650,
      "p_win": 0.0,
      "pc_down_mean": 4.0,
-     "pc_dead_mean": 0.075,
-     "rounds_mean": 2.7
+     "pc_dead_mean": 0.105,
+     "rounds_mean": 2.82
     },
     {
      "id": "OST-B05",
@@ -1713,7 +1713,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.225
+     "rounds_mean": 2.1725
     },
     {
      "id": "OST-B06",
@@ -1724,7 +1724,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.4
+     "rounds_mean": 2.3175
     },
     {
      "id": "OST-B07",
@@ -1735,7 +1735,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.2
+     "rounds_mean": 2.2425
     },
     {
      "id": "OST-B08",
@@ -1746,7 +1746,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.3
+     "rounds_mean": 2.2725
     },
     {
      "id": "OST-B09",
@@ -1757,7 +1757,7 @@
      "p_win": 0.0,
      "pc_down_mean": 4.0,
      "pc_dead_mean": 0.0,
-     "rounds_mean": 2.15
+     "rounds_mean": 2.1875
     },
     {
      "id": "OST-B10",

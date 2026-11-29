@@ -1,0 +1,1013 @@
+{
+ "_meta": {
+  "source": "Calcolato da abyssis.pressure (proposta PWR-2) su dati XII.14 e III.2.2/VIII.5",
+  "reference": "Combattente R: Attacco 10, Schivata 10, PA 1, 1D6 PEN 0, PF 10, AP 2; IPC(R)=1",
+  "model_limits": "niente incantesimi, Talenti attivi, facolta' NAT, seconde fasi, movimento",
+  "count_types": 80,
+  "count_pcs": 25
+ },
+ "types": [
+  {
+   "id": "OST-S01",
+   "name": "Sussurratore di polvere",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 6,
+   "offense_rel": 0.002,
+   "toughness_rel": 0.273,
+   "ipc": 0.001
+  },
+  {
+   "id": "OST-S02",
+   "name": "Raschiatore di soglia",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 4,
+   "offense_rel": 0.016,
+   "toughness_rel": 0.39,
+   "ipc": 0.006
+  },
+  {
+   "id": "OST-S03",
+   "name": "Occhio nella cenere",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 33.5,
+   "offense_rel": 0.087,
+   "toughness_rel": 0.306,
+   "ipc": 0.027
+  },
+  {
+   "id": "OST-S04",
+   "name": "Filo di carne",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 27,
+   "offense_rel": 0.007,
+   "toughness_rel": 0.306,
+   "ipc": 0.002
+  },
+  {
+   "id": "OST-S05",
+   "name": "Portatore del nome",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 46.5,
+   "offense_rel": 0.002,
+   "toughness_rel": 0.304,
+   "ipc": 0.001
+  },
+  {
+   "id": "OST-S06",
+   "name": "Segugio di gesso",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 98.5,
+   "offense_rel": 0.154,
+   "toughness_rel": 0.456,
+   "ipc": 0.07
+  },
+  {
+   "id": "OST-S07",
+   "name": "Falena del vetro",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 97.5,
+   "offense_rel": 0.308,
+   "toughness_rel": 0.347,
+   "ipc": 0.107
+  },
+  {
+   "id": "OST-S08",
+   "name": "Custode cieco",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 104.5,
+   "offense_rel": 0.154,
+   "toughness_rel": 0.77,
+   "ipc": 0.119
+  },
+  {
+   "id": "OST-S09",
+   "name": "Pelle rubata",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 144.5,
+   "offense_rel": 0.018,
+   "toughness_rel": 0.306,
+   "ipc": 0.005
+  },
+  {
+   "id": "OST-S10",
+   "name": "Nodulo pulsante",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 131,
+   "offense_rel": 0.018,
+   "toughness_rel": 0.393,
+   "ipc": 0.007
+  },
+  {
+   "id": "OST-S11",
+   "name": "Artiglio di ruggine",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 299,
+   "offense_rel": 1.242,
+   "toughness_rel": 1.129,
+   "ipc": 1.403
+  },
+  {
+   "id": "OST-S12",
+   "name": "Sartore muto",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 229.5,
+   "offense_rel": 0.174,
+   "toughness_rel": 0.539,
+   "ipc": 0.094
+  },
+  {
+   "id": "OST-S13",
+   "name": "Sentinella cava",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 283,
+   "offense_rel": 0.966,
+   "toughness_rel": 0.819,
+   "ipc": 0.792
+  },
+  {
+   "id": "OST-S14",
+   "name": "Giuntura errante",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 291.5,
+   "offense_rel": 0.308,
+   "toughness_rel": 0.624,
+   "ipc": 0.192
+  },
+  {
+   "id": "OST-S15",
+   "name": "Maschera della sosta",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 240,
+   "offense_rel": 0.174,
+   "toughness_rel": 0.539,
+   "ipc": 0.094
+  },
+  {
+   "id": "OST-S16",
+   "name": "Mastino delle pareti",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 362,
+   "offense_rel": 1.497,
+   "toughness_rel": 1.548,
+   "ipc": 2.317
+  },
+  {
+   "id": "OST-S17",
+   "name": "Lancia di sale",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 363,
+   "offense_rel": 3.384,
+   "toughness_rel": 1.28,
+   "ipc": 4.33
+  },
+  {
+   "id": "OST-S18",
+   "name": "Ventre di nebbia",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 351.5,
+   "offense_rel": 0.656,
+   "toughness_rel": 0.914,
+   "ipc": 0.6
+  },
+  {
+   "id": "OST-S19",
+   "name": "Gemello incompleto",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 364,
+   "offense_rel": 1.449,
+   "toughness_rel": 1.056,
+   "ipc": 1.53
+  },
+  {
+   "id": "OST-S20",
+   "name": "Campanaro spento",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 357.5,
+   "offense_rel": 0.985,
+   "toughness_rel": 1.1,
+   "ipc": 1.083
+  },
+  {
+   "id": "OST-S21",
+   "name": "Portatore di lastre",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 451,
+   "offense_rel": 2.38,
+   "toughness_rel": 3.019,
+   "ipc": 7.185
+  },
+  {
+   "id": "OST-S22",
+   "name": "Spargitore di schegge",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 427,
+   "offense_rel": 4.761,
+   "toughness_rel": 2.107,
+   "ipc": 10.032
+  },
+  {
+   "id": "OST-S23",
+   "name": "Sutura ambulante",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 423,
+   "offense_rel": 2.24,
+   "toughness_rel": 1.721,
+   "ipc": 3.853
+  },
+  {
+   "id": "OST-S24",
+   "name": "Custode delle chiavi",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 452,
+   "offense_rel": 2.531,
+   "toughness_rel": 1.721,
+   "ipc": 4.355
+  },
+  {
+   "id": "OST-S25",
+   "name": "Camminatore di interstizi",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 439,
+   "offense_rel": 4.491,
+   "toughness_rel": 2.107,
+   "ipc": 9.463
+  },
+  {
+   "id": "OST-S26",
+   "name": "Frantumatore di nicchie",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 528,
+   "offense_rel": 10.237,
+   "toughness_rel": 4.729,
+   "ipc": 48.413
+  },
+  {
+   "id": "OST-S27",
+   "name": "Araldo minerale",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 500.5,
+   "offense_rel": 8.351,
+   "toughness_rel": 4.054,
+   "ipc": 33.855
+  },
+  {
+   "id": "OST-S28",
+   "name": "Veicolatore di voci",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 525.5,
+   "offense_rel": 6.226,
+   "toughness_rel": 2.808,
+   "ipc": 17.483
+  },
+  {
+   "id": "OST-S29",
+   "name": "Cartilagine di confine",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 508,
+   "offense_rel": 8.351,
+   "toughness_rel": 4.729,
+   "ipc": 39.495
+  },
+  {
+   "id": "OST-S30",
+   "name": "Indice incarnato",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 530,
+   "offense_rel": 5.397,
+   "toughness_rel": 2.942,
+   "ipc": 15.878
+  },
+  {
+   "id": "OST-S31",
+   "name": "Custode della pressione",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 610,
+   "offense_rel": 11.672,
+   "toughness_rel": 7.638,
+   "ipc": 89.15
+  },
+  {
+   "id": "OST-S32",
+   "name": "Cacciatore di riflessi",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 591,
+   "offense_rel": 10.237,
+   "toughness_rel": 6.039,
+   "ipc": 61.819
+  },
+  {
+   "id": "OST-S33",
+   "name": "Lettore del battito",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 585.5,
+   "offense_rel": 7.844,
+   "toughness_rel": 5.224,
+   "ipc": 40.975
+  },
+  {
+   "id": "OST-S34",
+   "name": "Sparatore di osso",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 594,
+   "offense_rel": 11.672,
+   "toughness_rel": 6.039,
+   "ipc": 70.487
+  },
+  {
+   "id": "OST-S35",
+   "name": "Madre delle cicatrici",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 593,
+   "offense_rel": 8.792,
+   "toughness_rel": 5.224,
+   "ipc": 45.931
+  },
+  {
+   "id": "OST-S36",
+   "name": "Mastodonte del varco",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 677,
+   "offense_rel": 11.762,
+   "toughness_rel": 9.285,
+   "ipc": 109.217
+  },
+  {
+   "id": "OST-S37",
+   "name": "Lanciatore del crepuscolo",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 655.5,
+   "offense_rel": 11.762,
+   "toughness_rel": 8.901,
+   "ipc": 104.698
+  },
+  {
+   "id": "OST-S38",
+   "name": "Testimone senza volto",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 682,
+   "offense_rel": 11.406,
+   "toughness_rel": 7.402,
+   "ipc": 84.434
+  },
+  {
+   "id": "OST-S39",
+   "name": "Colonna vivente",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 665,
+   "offense_rel": 11.762,
+   "toughness_rel": 10.13,
+   "ipc": 119.146
+  },
+  {
+   "id": "OST-S40",
+   "name": "Messaggero della carne",
+   "class": "Singolo",
+   "members": 1,
+   "pwr_total": 668,
+   "offense_rel": 11.406,
+   "toughness_rel": 8.182,
+   "ipc": 93.321
+  },
+  {
+   "id": "OST-G01",
+   "name": "Staffetta dei bisbigli",
+   "class": "Gruppo",
+   "members": 2,
+   "pwr_total": 53.5,
+   "offense_rel": 0.02,
+   "toughness_rel": 0.694,
+   "ipc": 0.014
+  },
+  {
+   "id": "OST-G02",
+   "name": "Branco del calpestio",
+   "class": "Gruppo",
+   "members": 3,
+   "pwr_total": 198,
+   "offense_rel": 0.26,
+   "toughness_rel": 1.108,
+   "ipc": 0.288
+  },
+  {
+   "id": "OST-G03",
+   "name": "Corte dei volti cancellati",
+   "class": "Gruppo",
+   "members": 3,
+   "pwr_total": 378,
+   "offense_rel": 0.549,
+   "toughness_rel": 1.151,
+   "ipc": 0.631
+  },
+  {
+   "id": "OST-G04",
+   "name": "Trituratori di strada",
+   "class": "Gruppo",
+   "members": 4,
+   "pwr_total": 477.5,
+   "offense_rel": 1.049,
+   "toughness_rel": 1.741,
+   "ipc": 1.825
+  },
+  {
+   "id": "OST-G05",
+   "name": "Pattuglia degli aghi bianchi",
+   "class": "Gruppo",
+   "members": 3,
+   "pwr_total": 678,
+   "offense_rel": 1.058,
+   "toughness_rel": 1.942,
+   "ipc": 2.055
+  },
+  {
+   "id": "OST-G06",
+   "name": "Processione dei registri",
+   "class": "Gruppo",
+   "members": 4,
+   "pwr_total": 833.5,
+   "offense_rel": 1.098,
+   "toughness_rel": 2.366,
+   "ipc": 2.597
+  },
+  {
+   "id": "OST-G07",
+   "name": "Maglia delle cerniere",
+   "class": "Gruppo",
+   "members": 4,
+   "pwr_total": 1177.5,
+   "offense_rel": 2.28,
+   "toughness_rel": 3.312,
+   "ipc": 7.553
+  },
+  {
+   "id": "OST-G08",
+   "name": "Cantiere delle ossa",
+   "class": "Gruppo",
+   "members": 5,
+   "pwr_total": 1471,
+   "offense_rel": 3.516,
+   "toughness_rel": 4.429,
+   "ipc": 15.575
+  },
+  {
+   "id": "OST-G09",
+   "name": "Cerchio dei custodi muti",
+   "class": "Gruppo",
+   "members": 4,
+   "pwr_total": 1335.5,
+   "offense_rel": 4.956,
+   "toughness_rel": 4.516,
+   "ipc": 22.381
+  },
+  {
+   "id": "OST-G10",
+   "name": "Tessitori dell’eco",
+   "class": "Gruppo",
+   "members": 4,
+   "pwr_total": 1348.5,
+   "offense_rel": 3.875,
+   "toughness_rel": 4.15,
+   "ipc": 16.084
+  },
+  {
+   "id": "OST-G11",
+   "name": "Squadra delle scaglie",
+   "class": "Gruppo",
+   "members": 5,
+   "pwr_total": 1824.5,
+   "offense_rel": 8.714,
+   "toughness_rel": 6.964,
+   "ipc": 60.684
+  },
+  {
+   "id": "OST-G12",
+   "name": "Nido delle cicatrici",
+   "class": "Gruppo",
+   "members": 4,
+   "pwr_total": 1474.5,
+   "offense_rel": 5.355,
+   "toughness_rel": 5.295,
+   "ipc": 28.357
+  },
+  {
+   "id": "OST-G13",
+   "name": "Fronte dei sigilli mobili",
+   "class": "Gruppo",
+   "members": 5,
+   "pwr_total": 2019.5,
+   "offense_rel": 13.265,
+   "toughness_rel": 11.386,
+   "ipc": 151.028
+  },
+  {
+   "id": "OST-G14",
+   "name": "Collettivo degli interlocutori",
+   "class": "Gruppo",
+   "members": 5,
+   "pwr_total": 2041.5,
+   "offense_rel": 13.468,
+   "toughness_rel": 10.606,
+   "ipc": 142.839
+  },
+  {
+   "id": "OST-G15",
+   "name": "Marea delle giunture",
+   "class": "Gruppo",
+   "members": 6,
+   "pwr_total": 2611.5,
+   "offense_rel": 21.276,
+   "toughness_rel": 16.206,
+   "ipc": 344.799
+  },
+  {
+   "id": "OST-G16",
+   "name": "Guardia del piano muto",
+   "class": "Gruppo",
+   "members": 5,
+   "pwr_total": 2364.5,
+   "offense_rel": 25.405,
+   "toughness_rel": 18.348,
+   "ipc": 466.139
+  },
+  {
+   "id": "OST-G17",
+   "name": "Costellazione di mirini",
+   "class": "Gruppo",
+   "members": 6,
+   "pwr_total": 2815.5,
+   "offense_rel": 31.739,
+   "toughness_rel": 20.548,
+   "ipc": 652.175
+  },
+  {
+   "id": "OST-G18",
+   "name": "Conclave della falsa quiete",
+   "class": "Gruppo",
+   "members": 5,
+   "pwr_total": 2579.5,
+   "offense_rel": 51.629,
+   "toughness_rel": 21.315,
+   "ipc": 1100.456
+  },
+  {
+   "id": "OST-G19",
+   "name": "Officina della carne chiusa",
+   "class": "Gruppo",
+   "members": 6,
+   "pwr_total": 3315.5,
+   "offense_rel": 65.769,
+   "toughness_rel": 32.472,
+   "ipc": 2135.674
+  },
+  {
+   "id": "OST-G20",
+   "name": "Presidio delle sei soglie",
+   "class": "Gruppo",
+   "members": 6,
+   "pwr_total": 3668.5,
+   "offense_rel": 70.128,
+   "toughness_rel": 45.916,
+   "ipc": 3219.974
+  },
+  {
+   "id": "OST-MB01",
+   "name": "Custode del reliquiario",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 469,
+   "offense_rel": 5.836,
+   "toughness_rel": 3.806,
+   "ipc": 22.211
+  },
+  {
+   "id": "OST-MB02",
+   "name": "Tiratore delle coordinate",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 493,
+   "offense_rel": 9.615,
+   "toughness_rel": 4.279,
+   "ipc": 41.142
+  },
+  {
+   "id": "OST-MB03",
+   "name": "Chirurgo delle giunture",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 526,
+   "offense_rel": 7.631,
+   "toughness_rel": 4.279,
+   "ipc": 32.656
+  },
+  {
+   "id": "OST-MB04",
+   "name": "Interprete del divieto",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 537.5,
+   "offense_rel": 6.226,
+   "toughness_rel": 4.608,
+   "ipc": 28.69
+  },
+  {
+   "id": "OST-MB05",
+   "name": "Demolitore della volta",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 583,
+   "offense_rel": 11.406,
+   "toughness_rel": 7.488,
+   "ipc": 85.416
+  },
+  {
+   "id": "OST-MB06",
+   "name": "Nodo delle interferenze",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 597.5,
+   "offense_rel": 9.615,
+   "toughness_rel": 6.343,
+   "ipc": 60.99
+  },
+  {
+   "id": "OST-MB07",
+   "name": "Inseguitore del falso volto",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 655,
+   "offense_rel": 11.406,
+   "toughness_rel": 9.118,
+   "ipc": 104.006
+  },
+  {
+   "id": "OST-MB08",
+   "name": "Araldo del silenzio",
+   "class": "Mini Boss",
+   "members": 1,
+   "pwr_total": 677.5,
+   "offense_rel": 11.406,
+   "toughness_rel": 9.285,
+   "ipc": 105.912
+  },
+  {
+   "id": "OST-MB09",
+   "name": "Triade del contrassegno",
+   "class": "Mini Boss",
+   "members": 3,
+   "pwr_total": 1703.5,
+   "offense_rel": 33.107,
+   "toughness_rel": 16.572,
+   "ipc": 548.666
+  },
+  {
+   "id": "OST-MB10",
+   "name": "Nido dei quattro custodi",
+   "class": "Mini Boss",
+   "members": 4,
+   "pwr_total": 2455.5,
+   "offense_rel": 46.693,
+   "toughness_rel": 31.289,
+   "ipc": 1460.981
+  },
+  {
+   "id": "OST-B01",
+   "name": "Re del contenitore vuoto",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 568,
+   "offense_rel": 10.237,
+   "toughness_rel": 7.437,
+   "ipc": 76.134
+  },
+  {
+   "id": "OST-B02",
+   "name": "Archivista delle bocche",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 658,
+   "offense_rel": 8.754,
+   "toughness_rel": 6.698,
+   "ipc": 58.629
+  },
+  {
+   "id": "OST-B03",
+   "name": "Occhio del percorso chiuso",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 633.5,
+   "offense_rel": 10.901,
+   "toughness_rel": 9.496,
+   "ipc": 103.525
+  },
+  {
+   "id": "OST-B04",
+   "name": "Matrice delle cicatrici",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 650,
+   "offense_rel": 9.615,
+   "toughness_rel": 8.489,
+   "ipc": 81.619
+  },
+  {
+   "id": "OST-B05",
+   "name": "Porta che cammina",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 695,
+   "offense_rel": 11.762,
+   "toughness_rel": 11.319,
+   "ipc": 133.134
+  },
+  {
+   "id": "OST-B06",
+   "name": "Giudice delle voci ricopiate",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 722.5,
+   "offense_rel": 10.961,
+   "toughness_rel": 9.918,
+   "ipc": 108.718
+  },
+  {
+   "id": "OST-B07",
+   "name": "Cacciatore del passo finale",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 733,
+   "offense_rel": 11.672,
+   "toughness_rel": 11.941,
+   "ipc": 139.375
+  },
+  {
+   "id": "OST-B08",
+   "name": "Direttore delle giunture",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 754.5,
+   "offense_rel": 11.406,
+   "toughness_rel": 10.974,
+   "ipc": 125.169
+  },
+  {
+   "id": "OST-B09",
+   "name": "Custode del nono eco",
+   "class": "Boss",
+   "members": 1,
+   "pwr_total": 973,
+   "offense_rel": 11.762,
+   "toughness_rel": 13.026,
+   "ipc": 153.216
+  },
+  {
+   "id": "OST-B10",
+   "name": "Concordato dei tre corpi",
+   "class": "Boss",
+   "members": 3,
+   "pwr_total": 1883.5,
+   "offense_rel": 34.931,
+   "toughness_rel": 22.641,
+   "ipc": 790.882
+  }
+ ],
+ "archetypes": [
+  {
+   "id": "BO-01",
+   "name": "Combattente",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.501,
+   "toughness_rel": 1.477,
+   "ipc": 0.74
+  },
+  {
+   "id": "BO-02",
+   "name": "Atleta",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.501,
+   "toughness_rel": 0.674,
+   "ipc": 0.338
+  },
+  {
+   "id": "BO-03",
+   "name": "Studioso",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-04",
+   "name": "Investigatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-05",
+   "name": "Artigiano",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.589,
+   "ipc": 0.058
+  },
+  {
+   "id": "BO-06",
+   "name": "Tecnico",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.589,
+   "ipc": 0.058
+  },
+  {
+   "id": "BO-07",
+   "name": "Mediatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-08",
+   "name": "Infiltrato",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.533,
+   "ipc": 0.035
+  },
+  {
+   "id": "BO-09",
+   "name": "Ritualista",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-10",
+   "name": "Canalizzatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-11",
+   "name": "Esploratore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.984,
+   "toughness_rel": 0.655,
+   "ipc": 0.645
+  },
+  {
+   "id": "BO-12",
+   "name": "Operatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.589,
+   "ipc": 0.058
+  },
+  {
+   "id": "BO-13",
+   "name": "Guardiano",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.501,
+   "toughness_rel": 1.1,
+   "ipc": 0.551
+  },
+  {
+   "id": "BO-14",
+   "name": "Combattente mistico",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.276,
+   "toughness_rel": 0.555,
+   "ipc": 0.153
+  },
+  {
+   "id": "BO-15",
+   "name": "Ricercatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-16",
+   "name": "Interprete",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-17",
+   "name": "Studioso dell’anomalo",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-18",
+   "name": "Agente tecnico",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-19",
+   "name": "Specialista alieno",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-20",
+   "name": "Suggestore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-21",
+   "name": "Soccorritore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.589,
+   "ipc": 0.038
+  },
+  {
+   "id": "BO-22",
+   "name": "Coordinatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-23",
+   "name": "Custode di reliquie",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.098,
+   "toughness_rel": 0.458,
+   "ipc": 0.045
+  },
+  {
+   "id": "BO-24",
+   "name": "Ricognitore anomalo",
+   "pwr_subtotal": 359,
+   "offense_rel": 0.065,
+   "toughness_rel": 0.458,
+   "ipc": 0.03
+  },
+  {
+   "id": "BO-25",
+   "name": "Cacciatore",
+   "pwr_subtotal": 359,
+   "offense_rel": 2.632,
+   "toughness_rel": 0.655,
+   "ipc": 1.724
+  }
+ ]
+}
