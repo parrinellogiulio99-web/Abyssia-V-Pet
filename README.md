@@ -62,6 +62,6 @@ Risultato attuale: 75 test superati; 40.032 asserzioni superate e 16 fallite. Le
 
 ## Principi del motore
 
-- **Fedeltà**: ogni funzione cita il paragrafo LB1 che implementa. Dove il manuale delega alla Guida, il motore non inventa: espone un parametro o una politica esplicita.
+- **Fedeltà**: ogni funzione cita il paragrafo LB1 che implementa. Dove il manuale delega alla Guida, il motore applica il default documentato del Profilo motore (PM-xx), sempre sovrascrivibile.
 - **Determinismo**: nessuno stato globale nascosto; probabilità esatte con `fractions.Fraction`.
 - **Dati separati dal codice**: i cataloghi vivono in `data/` e si caricano in qualunque motore.
