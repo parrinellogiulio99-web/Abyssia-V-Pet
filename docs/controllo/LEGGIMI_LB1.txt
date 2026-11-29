@@ -1,0 +1,13 @@
+3D6 ABYSSIS — REVISIONE LB1 — 16 OTTOBRE 2026
+
+Il gioco è raccolto nelle sette sezioni, con tutti i Capitoli I–XV e i cataloghi incorporati. Consultare l’Indice generale; le sue pagine si riferiscono alla paginazione interna di ciascun file.
+
+Le appendici DOCX e il PDF compilabile raccolgono i moduli di gioco. Schermo e griglie sono supporti di consultazione e stampa. Per le griglie usare dimensioni effettive 100% e controllare il quadrato da 25 mm.
+
+La sezione 07 comprende il raccordo quantitativo dei PWR nativi, le composizioni ricalcolate e gli esempi corretti. I file operativi in questa cartella costituiscono il corpus corrente. I documenti nella cartella Controllo descrivono verifiche e provenienza; gli stati storici del registro e del prompt non prevalgono sul mandato corrente.
+
+LB1 è un candidato completo per beta test con verifiche documentali e deterministiche. L’attestazione precisa esattamente il perimetro verificato e i limiti: nessun playtest umano o equilibrio empirico universale è dichiarato. Il Lock Beta empirico richiede osservazioni di gioco reali.
+
+Non sono aggiunti o eliminati elementi giocabili. La tipografia delle fonti e i cataloghi descrittivi sono conservati. Le riserve generiche ND continuano ad applicarsi ai dati Custom non determinabili; i profili nativi del Bestiario qui pubblicato sono valorizzati.
+
+ELENCO_FONTI_E_IMPRONTE.txt permette di verificare i file del pacchetto. Le evidenze JSON in Controllo sono risultati dei controlli, non regole aggiuntive.

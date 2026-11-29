@@ -1,0 +1,4478 @@
+CAPITOLO
+MAGICA
+
+VII
+
+—
+
+INFRASTRUTTURA
+
+VII.1 — PRINCIPI DELLA MAGIA
+VII.1.1 — Funzione dell'Infrastruttura Magica
+La Magia costituisce un sottosistema del Core 3-ABYSSIS.
+Non costituisce un sistema separato dai principi fondamentali del gioco: utilizza le strutture
+generali del sistema e aggiunge specifici requisiti di accesso, Gradi, risorse, procedure di
+lancio e condizioni.
+Il Capitolo VII organizza queste componenti in una sequenza normativa dedicata:
+1.​ Principi della Magia;
+2.​ Gradi I–V;
+3.​ Lancio Magia;
+4.​ PM e AP;
+5.​ CAP e accesso ai Gradi;
+6.​ Malus di Grado;
+7.​ Scuole/rami magici;
+8.​ procedure rituali e componenti;
+9.​ Resistenze, Immunità e Vulnerabilità;
+10.​Registro degli Incantesimi;
+11.​Registro degli Oggetti/Catalizzatori Magici.
+
+VII.1.2 — La Magia come sistema a più
+livelli
+L'accesso alla Magia non deve essere considerato un semplice acquisto di Incantesimi.
+La struttura prevista dal sistema è composta da più livelli di accesso:
+Pilastri → Scuola → Grado → Incantesimo → Esecuzione
+Ogni livello costituisce un controllo distinto.
+Il possesso di una componente non sostituisce automaticamente le altre.
+
+VII.1.3 — Pilastri
+I nove Pilastri biologici costituiscono la base del sistema di accesso.
+La Magia non crea nuovi Pilastri.
+L'accesso e la capacità di utilizzo delle diverse forme di Magia dipendono dai requisiti
+biologici previsti dalla relativa Scuola e dal relativo Grado.
+La specifica associazione:
+Scuola → Pilastro/Pilastri
+non viene ridefinita in VII.1.
+Essa deve essere stabilita nei blocchi dedicati alle singole Scuole.
+
+VII.1.4 — Scuola
+La Scuola rappresenta il livello di specializzazione magica necessario per accedere a una
+determinata famiglia di effetti.
+Il Programmer Core prevede sei rami nell'architettura del Polo V:
+1.​ White
+2.​ Black
+3.​ Elemental
+4.​ Alien Technology
+5.​ Innate Occult
+6.​ Transversal
+Questi rami sono identificati nell'architettura dei Talenti e nella struttura del Capitolo VII.
+
+VII.1.5 — La Scuola come gate
+La Scuola costituisce un gate di accesso.
+Non è una delle 48 Competenze canoniche.
+Non costituisce quindi un 49° nodo del Competence Graph.
+La Scuola determina invece quali percorsi magici sono disponibili al Personaggio.
+
+Il sistema mantiene pertanto separati:
+●​
+●​
+●​
+●​
+●​
+
+Competenza;
+Talent;
+Scuola;
+Grado;
+Incantesimo.
+
+VII.1.6 — Gradi Magici
+La Magia utilizza cinque Gradi:
+Grado I → Grado II → Grado III → Grado IV → Grado V
+La struttura dei Gradi è una sezione autonoma del Capitolo VII:
+VII.2 — Gradi I–V.
+Le condizioni specifiche per accedere a ciascun Grado non vengono anticipate in questa
+sezione.
+
+VII.1.7 — Progressione sequenziale
+La struttura corrente prevede una progressione sequenziale:
+I → II → III → IV → V
+Non viene quindi introdotto un accesso libero a un Grado superiore soltanto perché il
+Personaggio possiede sufficienti PExp.
+PExp, CAP, prerequisiti e progressione rimangono sistemi distinti.
+Le eventuali eccezioni devono essere esplicitamente autorizzate dal relativo ramo o record.
+
+VII.1.8 — PExp e Magia
+La Magia utilizza la stessa risorsa universale di sviluppo del Personaggio:
+PExp
+
+PExp e BP sono la stessa risorsa.
+Non viene quindi creata una valuta magica separata.
+Il costo di un Talent magico o di un'altra componente acquistabile attraverso PExp viene
+sottratto dallo stesso pool utilizzato per lo sviluppo generale del Personaggio.
+
+VII.1.9 — CAP
+Il CAP rappresenta un requisito di accesso e non una valuta.
+Il possesso dei PExp necessari per un determinato elemento magico non permette quindi di
+bypassare il CAP richiesto.
+La relazione generale rimane:
+PExp ≠ CAP
+e:
+PExp non sostituisce un requisito di accesso.
+La procedura dettagliata dei CAP magici appartiene a:
+VII.5 — CAP e accesso ai Gradi.
+
+VII.1.10 — Competenze di Lancio Magia
+Il sistema possiede cinque Competenze dedicate:
+●​
+●​
+●​
+●​
+●​
+
+M01 — Lancio Incantesimi I
+M02 — Lancio Incantesimi II
+M03 — Lancio Incantesimi III
+M04 — Lancio Incantesimi IV
+M05 — Lancio Incantesimi V
+
+Queste sono parte delle 48 Competenze canoniche.
+La progressione delle Competenze magiche deve quindi essere distinta dall'accesso alla
+Scuola e dall'accesso ai singoli Incantesimi.
+
+VII.1.11 — Competenza ≠ Scuola
+Il possesso di:
+M01–M05
+non costituisce automaticamente accesso a ogni Scuola.
+Analogamente, l'accesso a una Scuola non sostituisce automaticamente la Competenza di
+Lancio richiesta.
+Il sistema mantiene quindi separati:
+Competenza di Lancio
+e
+Gate della Scuola.
+
+VII.1.12 — Incantesimo
+L'Incantesimo costituisce l'unità operativa finale del sistema magico.
+Il Registro degli Incantesimi è previsto autonomamente in:
+VII.16 — Registro degli Incantesimi.
+Un Incantesimo dovrà quindi essere trattato come un record specifico e non come semplice
+sinonimo di Talent.
+
+VII.1.13 — Talent e Incantesimo
+Il sistema deve mantenere distinta la struttura dei Talenti dalla struttura degli Incantesimi.
+Il Polo V contiene Talenti organizzati per rami magici, mentre il Capitolo VII contiene il
+Registro degli Incantesimi.
+Un ID appartenente al catalogo degli Incantesimi non deve quindi essere automaticamente
+interpretato come ID di Talent.
+La distinzione è necessaria per mantenere coerenti:
+
+●​
+●​
+●​
+●​
+●​
+●​
+
+PExp;
+CAP;
+prerequisiti;
+effetti;
+Gradi;
+registri.
+
+VII.1.14 — Esecuzione
+Il possesso dell'accesso a un Incantesimo non esaurisce necessariamente la procedura
+magica.
+Il Capitolo VII prevede infatti una sezione specifica:
+VII.13 — Rituali, gesti, vocalizzazione e catalizzatori
+e una seconda sezione:
+VII.14 — Erbe, oli, incensi e componenti.
+Pertanto le modalità di esecuzione appartengono alla fase operativa del sistema e non
+devono essere assunte come universali in VII.1.
+
+VII.1.15 — PM
+I PM — Punti Magia costituiscono una risorsa del sistema magico.
+La gestione dei PM è prevista nella sezione:
+VII.4 — PM e AP.
+Il valore di PM deriva dal Motore Biologico già definito nel Capitolo II.
+VII.1 non modifica quindi la formula generale dei PM.
+
+VII.1.16 — AP
+Gli AP — Action Points rappresentano una risorsa operativa distinta dai PM.
+
+La Magia può utilizzare AP secondo le regole del lancio, ma AP e PM non sono
+intercambiabili.
+La loro interazione specifica viene demandata a:
+VII.4 — PM e AP.
+
+VII.1.17 — PM ≠ AP
+La separazione fondamentale è:
+PM = risorsa magica
+AP = risorsa d'azione
+Un costo in PM non diventa automaticamente un costo in AP.
+Un costo in AP non diventa automaticamente un costo in PM.
+Qualsiasi conversione o relazione speciale deve essere esplicitamente prevista dalla
+procedura di lancio.
+
+VII.1.18 — Malus di Grado
+I Gradi superiori possono comportare specifici Malus di Grado.
+Il sistema prevede una sezione autonoma:
+VII.6 — Malus di Grado.
+VII.1 non assegna quindi qui valori numerici ai malus.
+La loro applicazione sarà definita in VII.6.
+
+VII.1.19 — Eccezioni
+Il sistema può prevedere eccezioni a una progressione o a un gate soltanto quando esse
+sono esplicitamente definite.
+Un'eccezione non deve essere trasformata in una regola generale.
+
+Questo principio è particolarmente importante per il ramo:
+Transversal
+che costituisce un ramo distinto dell'architettura del Polo V e deve essere valutato secondo
+le proprie regole.
+
+VII.1.20 — Anti-Stacking nella Magia
+Le regole generali di Anti-Stacking si applicano anche al sottosistema magico.
+Effetti che modificano lo stesso:
+●​
+●​
+●​
+●​
+●​
+
+parametro;
+effetto;
+procedura;
+beneficio;
+limite strutturale;
+
+non si sommano automaticamente.
+Un Incantesimo, un Talent, un oggetto o un effetto esterno non può quindi essere
+considerato cumulabile con un altro effetto semplicemente perché entrambi producono un
+bonus dello stesso tipo.
+La cumulabilità deve essere autorizzata esplicitamente.
+
+VII.1.21 — Nessun bypass dei gate
+Nessun singolo elemento della Magia può automaticamente sostituire:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+CAP;
+Competenza;
+Scuola;
+Grado;
+prerequisiti;
+costo PExp;
+costo PM;
+costo AP;
+condizioni di esecuzione.
+
+Questa è l'applicazione magica del principio generale secondo cui i diversi livelli del sistema
+non sono intercambiabili.
+
+VII.1.22 — Resistenze,
+Vulnerabilità
+
+Immunità
+
+e
+
+La Magia interagisce con:
+●​ Resistenze;
+●​ Immunità;
+●​ Vulnerabilità.
+Il sistema prevede una sezione dedicata:
+VII.15 — Resistenze, immunità e vulnerabilità.
+Le formule e le interazioni specifiche non vengono anticipate in VII.1.
+
+VII.1.23 — Oggetti e Catalizzatori
+Gli oggetti magici e i catalizzatori costituiscono una categoria distinta dagli Incantesimi.
+Il Programmer Core prevede:
+VII.17 — Registro degli Oggetti/Catalizzatori Magici.
+Un catalizzatore non viene quindi considerato automaticamente un Incantesimo né un
+Talent.
+La sua funzione dipende dal relativo record.
+
+VII.1.24 — Principio di non-invenzione
+Quando una Scuola, un Grado, un Incantesimo o un Catalizzatore non possiede ancora una
+procedura verificata:
+la voce rimane OPEN.
+
+Non vengono introdotti automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costi;
+danni;
+gittate;
+durate;
+Target;
+componenti;
+rituali;
+effetti;
+immunità;
+eccezioni.
+
+Questo mantiene il sistema coerente con il principio generale di non-invenzione del
+Programmer Core.
+
+VII.1.25 — Architettura complessiva
+La struttura del sottosistema magico può essere rappresentata come:
+PILASTRI
+↓
+SCUOLA
+↓
+GRADO
+↓
+COMPETENZA DI LANCIO
+↓
+INCANTESIMO
+↓
+REQUISITI DI ESECUZIONE
+↓
+PM / AP
+↓
+
+EFFETTO
+↓
+RESISTENZA / IMMUNITÀ / VULNERABILITÀ
+Questa è la struttura architetturale di riferimento.
+I singoli passaggi saranno definiti nelle sezioni successive del Capitolo VII.
+
+VII.1.26 — Stato normativo
+CONSOLIDATO
+Sono confermati dall'architettura del Programmer Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Capitolo VII come infrastruttura magica;
+sei rami/Scuole di riferimento del Polo V;
+cinque Gradi I–V;
+cinque Competenze Lancio Magia;
+distinzione Scuola / Competenza;
+distinzione Talent / Incantesimo;
+PM e AP come risorse distinte;
+CAP come gate;
+PExp come unica risorsa di sviluppo;
+presenza di procedure specifiche per lancio, malus, componenti, R/I/V e registri.
+
+OPEN
+Restano da definire nei blocchi successivi:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+matrice Scuola → Pilastri;
+requisiti numerici dei Gradi;
+procedura di Lancio;
+costi PM;
+costi AP;
+Malus di Grado;
+procedure specifiche delle sei Scuole;
+rituali;
+gesti;
+vocalizzazione;
+catalizzatori;
+componenti;
+Resistenze/Immunità/Vulnerabilità;
+Registro degli Incantesimi;
+
+●​ Registro degli Oggetti/Catalizzatori.
+
+VERDETTO
+VII.1 — PRINCIPI DELLA MAGIA: ARCHITETTURA CONSOLIDATA / DETTAGLI
+PROCEDURALI OPEN.
+La struttura da utilizzare per il resto del Capitolo VII è quindi:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione →
+Risoluzione dell'effetto.
+Il prossimo blocco logico è:
+VII.2 — GRADI I–V
+dove verificheremo esclusivamente l'accesso e la progressione dei cinque Gradi, senza
+anticipare ancora i malus o i costi di lancio.
+
+VII.2 — GRADI I–V
+VII.2.1 — Struttura dei Gradi
+La progressione magica di 3-ABYSSIS è organizzata in cinque Gradi:
+Grado I → Grado II → Grado III → Grado IV → Grado V
+I Gradi rappresentano la profondità progressiva dell'accesso e dell'esecuzione magica.
+La progressione è sequenziale e costituisce una catena distinta all'interno delle 48
+Competenze del sistema.
+
+VII.2.2 — Le cinque Competenze di Lancio
+I cinque Gradi corrispondono alle cinque Competenze di Lancio Magico:
+Grado
+
+ID
+
+Competenza
+
+I
+
+M01
+
+Lancio Incantesimi I
+
+II
+
+M02
+
+Lancio Incantesimi II
+
+III
+
+M03
+
+Lancio Incantesimi III
+
+IV
+
+M04
+
+Lancio Incantesimi IV
+
+V
+
+M05
+
+Lancio Incantesimi V
+
+La documentazione identifica esplicitamente queste cinque Competenze come un
+sottosistema specializzato della Magia.
+
+VII.2.3 — Gate iniziale
+Il percorso magico non parte direttamente da M01.
+La struttura canonica del sotto-grafo è:
+Scuola Magica → M01 → M02 → M03 → M04 → M05
+La Scuola Magica costituisce quindi un gate esterno e non viene conteggiata come uno dei
+48 nodi delle Competenze.
+
+VII.2.4 — Grado I
+Grado I — M01: Lancio Incantesimi I
+Costituisce il primo livello tecnico del percorso magico.
+Per accedere a M01 è necessario possedere una Scuola Magica valida.
+Il riferimento biologico di M01 è il Pilastro Primario della Scuola utilizzata.
+M01 non possiede quindi un Pilastro biologico universale proprio.
+Il suo riferimento è dinamico e dipende dalla Scuola.
+
+VII.2.5 — Grado II
+Grado II — M02: Lancio Incantesimi II
+M02 costituisce il secondo livello della progressione.
+Per accedervi è necessario aver completato il livello precedente:
+M01 → M02
+Il riferimento della Competenza passa dal solo Pilastro Primario alla combinazione prevista
+dalla Scuola per i suoi due Pilastri dominanti.
+La formula numerica definitiva e l'eventuale costo specifico di M02 sono trattati nei blocchi
+dedicati alla matematica e all'economia della Magia.
+
+VII.2.6 — Grado III
+Grado III — M03: Lancio Incantesimi III
+M03 costituisce il terzo livello della progressione:
+M01 → M02 → M03
+M03 utilizza il riferimento biologico della Scuola previsto per il percorso di Lancio.
+La documentazione disponibile conferma la progressione M01 → M02 → M03, ma non
+fornisce in questa sezione un costo economico definitivo specifico per M03.
+
+VII.2.7 — Grado IV
+Grado IV — M04: Lancio Incantesimi IV
+M04 costituisce il quarto livello:
+M01 → M02 → M03 → M04
+Le versioni precedenti della documentazione descrivevano per M04 l'utilizzo di Primario +
+Secondario + Terziario della Scuola.
+Questa struttura non viene però trasferita automaticamente nel Programmer Core corrente,
+perché la nuova architettura generale stabilisce il limite di uno o massimo due Pilastri per
+la matrice delle Competenze.
+Di conseguenza, l'eventuale utilizzo del terzo parametro della Scuola deve essere definito
+come meccanica specifica della Magia e non introdotto implicitamente nella formula base
+della Competenza.
+Stato: OPEN per la definizione matematica definitiva.
+
+VII.2.8 — Grado V
+Grado V — M05: Lancio Incantesimi V
+M05 costituisce il vertice della progressione:
+M01 → M02 → M03 → M04 → M05
+Come per M04, le versioni storiche associavano il Grado V a tre Pilastri della Scuola. Tale
+formulazione non viene assunta come definitiva nel Programmer Core corrente.
+Il Grado V deve quindi utilizzare esclusivamente la struttura matematica che sarà
+formalmente chiusa dall'Audit Magia.
+Stato: OPEN per la definizione matematica definitiva.
+
+VII.2.9 — Nessun salto di Grado
+La progressione ordinaria non permette di saltare un Grado.
+Non è quindi possibile passare direttamente:
+
+●​ da M01 a M03;
+●​ da M02 a M04;
+●​ da M03 a M05;
+senza aver completato i passaggi precedenti.
+La struttura canonica è:
+M01 → M02 → M03 → M04 → M05
+Il possesso di PExp sufficienti non costituisce, da solo, autorizzazione a ignorare un livello
+precedente.
+
+VII.2.10 — PExp e progressione dei Gradi
+I PExp rappresentano la risorsa economica universale del sistema.
+Il loro possesso è però distinto dall'autorizzazione ad accedere a un Grado.
+Pertanto:
+PExp non sostituisce il gate di progressione.
+Per acquistare o sviluppare una Competenza magica devono essere rispettati tutti i requisiti
+previsti dal relativo sistema.
+La documentazione conferma inoltre che le cinque Competenze magiche costituiscono un
+sottosistema economico separato dalle 43 Competenze standard: il loro costo definitivo
+deve essere stabilito nell'Audit Magia.
+
+VII.2.11 — CAP e Gradi
+Il CAP costituisce un requisito biologico.
+Non è una risorsa spendibile e non viene consumato per ottenere un Grado.
+La relazione fondamentale rimane:
+CAP = requisito biologico
+PExp = costo economico
+I due elementi non sono intercambiabili.
+La definizione numerica dei CAP associati ai singoli Gradi è demandata a:
+
+VII.5 — CAP e accesso ai Gradi.
+
+VII.2.12 — Grado ≠ Incantesimo
+Il Grado identifica la profondità tecnica raggiunta dal Personaggio.
+Non identifica automaticamente un singolo Incantesimo.
+Un Incantesimo è invece un record specifico del Registro degli Incantesimi.
+Pertanto:
+Grado → determina il livello di accesso
+mentre:
+Incantesimo → determina l'effetto specifico.
+La struttura del Registro degli Incantesimi è prevista successivamente nel Capitolo VII.
+
+VII.2.13 — Grado ≠ Scuola
+La Scuola e il Grado sono due gate differenti.
+La Scuola determina il dominio magico al quale il Personaggio ha accesso.
+Il Grado determina la profondità raggiunta all'interno del percorso di Lancio.
+La struttura è quindi:
+Scuola → Grado I → Grado II → Grado III → Grado IV → Grado V
+
+VII.2.14 — Grado e Pilastri
+Il riferimento ai Pilastri non deve essere interpretato come creazione di nuovi Pilastri.
+Le cinque Competenze di Lancio sono dinamiche:
+M01 = Pilastro Primario della Scuola
+mentre i livelli successivi utilizzano i Pilastri associati alla Scuola secondo la matrice magica
+vigente.
+
+La documentazione più recente segnala esplicitamente il conflitto fra la precedente struttura
+a tre Pilastri e la nuova regola generale a massimo due Pilastri.
+Il Programmer Core non deve risolvere tale conflitto inventando una nuova formula.
+
+VII.2.15 — Eccezioni alla progressione
+Un'eventuale eccezione
+esplicitamente come:
+
+alla
+
+progressione
+
+sequenziale
+
+deve
+
+essere
+
+dichiarata
+
+Eccezione di Sistema
+Non è ammesso trasformare un'eccezione specifica di Scuola, Talent o ramo in una regola
+universale.
+L'eventuale eccezione White/Black prevista dal Polo V deve pertanto essere trattata nella
+relativa sezione e non modificare automaticamente la struttura generale M01–M05.
+
+VII.2.16 — Tabella di riferimento
+Grado
+
+Competenza
+
+Posizione
+
+Stato
+
+I
+
+M01
+—
+Lancio Primo livello
+Incantesimi I
+
+CONSOLIDATO
+
+II
+
+M02
+—
+Lancio Secondo livello
+Incantesimi II
+
+CONSOLIDATO
+
+III
+
+M03
+—
+Lancio Terzo livello
+Incantesimi III
+
+CONSOLIDATO
+
+IV
+
+M04
+—
+Lancio Quarto livello
+Incantesimi IV
+
+CONSOLIDATO
+/
+matematica OPEN
+
+V
+
+M05
+—
+Lancio Quinto livello
+Incantesimi V
+
+CONSOLIDATO
+/
+matematica OPEN
+
+VII.2.17 — Stato normativo
+LOCK / VERIFIED
+
+Sono confermati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+cinque Gradi;
+cinque Competenze M01–M05;
+progressione sequenziale I → V;
+gate esterno della Scuola;
+catena Scuola → M01 → M02 → M03 → M04 → M05;
+impossibilità di saltare automaticamente i livelli;
+distinzione fra Grado, Scuola e Incantesimo;
+natura dinamica dei Pilastri delle Competenze magiche.
+
+OPEN
+Restano da chiudere:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costo PExp definitivo di M01–M05;
+CAP numerico dei singoli Gradi;
+formula definitiva per M02–M05;
+eventuale utilizzo del terzo parametro della Scuola;
+relazione precisa fra Grado e disponibilità degli Incantesimi;
+Malus di Grado;
+costi PM/AP.
+
+Questi elementi appartengono alle sezioni successive e non vengono anticipati.
+
+VERDETTO
+VII.2 — GRADI I–V: ARCHITETTURA LOCK / PROCEDURE NUMERICHE OPEN.
+La catena normativa da mantenere è:
+SCUOLA → M01 → M02 → M03 → M04 → M05
+senza introdurre salti o costi non ancora verificati.
+
+VII.3 — LANCIO MAGIA
+VII.3.1 — Funzione
+Il Lancio Magia è la procedura attraverso cui un Personaggio utilizza un Incantesimo al
+quale possiede accesso.
+Il lancio appartiene alla fase di Esecuzione del sistema magico.
+La struttura generale rimane:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione → Effetto
+
+VII.3.2 — Requisiti preliminari
+Prima di tentare un lancio devono essere verificati i requisiti applicabili:
+1.​ Scuola;
+2.​ Grado;
+3.​ Competenza di Lancio;
+4.​ eventuali prerequisiti dell'Incantesimo;
+5.​ eventuale CAP richiesto;
+6.​ eventuali componenti o catalizzatori;
+7.​ risorse richieste;
+8.​ condizioni specifiche di esecuzione.
+Il possesso di un singolo requisito non sostituisce automaticamente gli altri.
+
+VII.3.3 — Identificazione dell'Incantesimo
+Il lanciatore deve dichiarare l'Incantesimo che intende utilizzare.
+L'Incantesimo deve appartenere al Registro degli Incantesimi e deve essere compatibile con
+il percorso magico del Personaggio.
+Il Registro completo degli Incantesimi è previsto nella sezione VII.16.
+
+VII.3.4 — Competenza di Lancio
+Il lancio utilizza una delle cinque Competenze dedicate:
+
+●​
+●​
+●​
+●​
+●​
+
+M01 — Lancio Incantesimi I
+M02 — Lancio Incantesimi II
+M03 — Lancio Incantesimi III
+M04 — Lancio Incantesimi IV
+M05 — Lancio Incantesimi V
+
+La Competenza richiesta dipende dal Grado dell'Incantesimo.
+La Competenza di Lancio non viene sostituita automaticamente da un'altra Competenza.
+
+VII.3.5 — Scuola e Grado
+Prima della risoluzione devono essere verificati:
+Scuola valida → Grado valido → Incantesimo valido.
+La progressione ordinaria dei Gradi rimane:
+I → II → III → IV → V
+Il Lancio non consente quindi di aggirare la progressione definita in VII.2.
+
+VII.3.6 — Risorse
+Il Lancio Magia può richiedere l'impiego di risorse del Personaggio.
+Le due risorse fondamentali del sistema sono:
+●​ PM — Punti Magia
+●​ AP — Action Points
+PM e AP rimangono risorse distinte.
+I loro costi specifici appartengono a:
+VII.4 — PM e AP.
+Non viene introdotta in VII.3 alcuna conversione automatica tra le due risorse.
+
+VII.3.7 — Componenti ed esecuzione
+Un Incantesimo può prevedere specifiche condizioni di esecuzione.
+
+Il Programmer Core dedica sezioni separate a:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+rituali;
+gesti;
+vocalizzazione;
+catalizzatori;
+erbe;
+oli;
+incensi;
+componenti.
+
+Tali requisiti devono essere letti dal relativo record o dalla procedura della Scuola.
+Non viene assunto che tutti gli Incantesimi condividano automaticamente le stesse
+componenti.
+
+VII.3.8 — Risoluzione del Lancio
+La risoluzione definitiva del Lancio Magia deve stabilire almeno:
+1.​ se il lancio richiede una prova;
+2.​ quale Competenza viene utilizzata;
+3.​ quale Target viene utilizzato;
+4.​ quali modificatori si applicano;
+5.​ eventuale Vantaggio/Svantaggio;
+6.​ costo AP;
+7.​ costo PM;
+8.​ conseguenze di successo;
+9.​ conseguenze di fallimento;
+10.​eventuali interazioni con Critico e Fumble.
+La struttura universale delle prove 3D6 rimane quella del Core.
+Tuttavia, la documentazione attualmente recuperata non fornisce una procedura magica
+completa sufficiente per fissare tutti questi valori.
+Stato: OPEN.
+
+VII.3.9 — Successo
+In caso di successo, l'Incantesimo viene risolto secondo il proprio record.
+L'effetto non deve essere dedotto dal solo Grado.
+
+Due Incantesimi dello stesso Grado possono avere effetti differenti.
+La definizione dell'effetto appartiene quindi al singolo record dell'Incantesimo.
+
+VII.3.10 — Fallimento
+Il fallimento di un Lancio deve essere trattato secondo la procedura specifica stabilita dal
+sistema o dall'Incantesimo.
+Non viene introdotta automaticamente una conseguenza universale quale:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+perdita aggiuntiva di PM;
+perdita aggiuntiva di AP;
+danno al lanciatore;
+interruzione automatica;
+avanzamento del Clock;
+Trauma;
+Fumble magico.
+
+Queste conseguenze richiedono una regola esplicita.
+Stato: OPEN.
+
+VII.3.11 — Critico e Fumble
+Il sistema generale identifica:
+●​ Natural 3 = Critico
+●​ Natural 18 = Fumble
+Il loro comportamento specifico durante un Lancio Magia non viene automaticamente
+ridefinito da VII.3.
+Qualsiasi conseguenza speciale deve essere verificata nel sottosistema magico.
+Stato: NEEDS CROSS-SYSTEM VALIDATION.
+
+VII.3.12 — Interruzione del Lancio
+Non viene introdotta una regola universale per l'interruzione di un lancio.
+Restano da verificare le condizioni relative a:
+
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+danno subito durante l'esecuzione;
+perdita di concentrazione;
+movimento;
+condizioni;
+incapacità;
+morte;
+interferenze esterne;
+componenti mancanti.
+
+Stato: OPEN.
+
+VII.3.13 — Lancio e Azioni
+Il Lancio Magia utilizza il sistema temporale generale del Core.
+Gli AP necessari per un'azione magica sono però determinati dalle regole della Magia.
+Non si assume che ogni Incantesimo abbia automaticamente lo stesso costo AP.
+Il costo deve essere definito dal relativo Grado, dalla procedura o dal record
+dell'Incantesimo, secondo quanto verrà chiuso in VII.4 e VII.16.
+
+VII.3.14 — Lancio e Movimento
+Non viene introdotto automaticamente un divieto universale di movimento durante il Lancio.
+Allo stesso modo, non viene introdotta automaticamente la possibilità di muoversi durante
+ogni Incantesimo.
+La relazione fra movimento ed esecuzione deve essere determinata dalle specifiche
+procedure magiche.
+Stato: OPEN.
+
+VII.3.15 — Lancio e Anti-Stacking
+Le regole generali di Anti-Stacking si applicano anche al Lancio Magia.
+Un Talent, un Incantesimo, un Oggetto o un effetto esterno non può modificare
+automaticamente lo stesso parametro più volte semplicemente perché le fonti sono
+differenti.
+
+La cumulabilità deve essere esplicitamente autorizzata.
+
+VII.3.16 — Lancio e Anti-Chain
+Anche il sottosistema magico è soggetto all'Anti-Chain.
+Un Incantesimo non genera automaticamente:
+●​
+●​
+●​
+●​
+●​
+
+un secondo lancio;
+una reazione infinita;
+un nuovo turno;
+un reset degli AP;
+un nuovo utilizzo della stessa reazione.
+
+Un'eccezione deve essere esplicitamente autorizzata dal relativo effetto.
+
+VII.3.17 — Ordine operativo provvisorio
+Fino alla chiusura delle procedure numeriche, il Lancio Magia può essere rappresentato dal
+seguente ordine:
+1. Dichiarazione dell'Incantesimo​
+↓​
+2. Verifica Scuola​
+↓​
+3. Verifica Grado​
+↓​
+4. Verifica Competenza​
+↓​
+5. Verifica CAP e prerequisiti​
+↓​
+6. Verifica componenti/esecuzione​
+↓​
+7. Verifica PM/AP​
+↓​
+8. Risoluzione del Lancio​
+↓​
+9. Successo / Fallimento / Critico / Fumble​
+↓​
+10. Risoluzione dell'Effetto
+Questa è una struttura operativa, non una sostituzione delle formule ancora OPEN.
+
+VII.3.18 — Stato normativo
+CONSOLIDATO
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Il Lancio Magia è la procedura operativa del sottosistema.
+Utilizza le cinque Competenze M01–M05.
+Richiede la verifica di Scuola e Grado.
+Scuola, Grado, Competenza e Incantesimo restano gate distinti.
+PM e AP sono risorse distinte.
+Componenti e modalità di esecuzione sono trattate in sezioni dedicate.
+Il Registro degli Incantesimi è separato dalla struttura dei Talenti.
+
+OPEN / NEEDS TEST
+Restano da chiudere:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Target del Lancio;
+eventuale prova obbligatoria;
+costo AP;
+costo PM;
+gestione del fallimento;
+gestione di Critico/Fumble;
+interruzione;
+concentrazione;
+movimento durante il lancio;
+eventuali conseguenze del lancio fallito;
+interazioni speciali con Talenti e condizioni.
+
+VERDETTO
+VII.3 — LANCIO MAGIA: ARCHITETTURA CONSOLIDATA / PROCEDURA NUMERICA E
+CASISTICA OPEN.
+Non vengono importate in questa sezione formule storiche non recuperate dalla fonte
+corrente.
+
+VII.4 — PM E AP
+VII.4.1 — Le due risorse
+Il Lancio Magia può utilizzare due risorse operative distinte:
+●​ PM — Punti Magia
+●​ AP — Action Points
+Le due risorse non
+automaticamente.
+
+costituiscono
+
+un'unica
+
+riserva
+
+e
+
+non
+
+sono
+
+intercambiabili
+
+La distinzione è fondamentale:
+PM = risorsa magica.
+AP = risorsa d'azione.
+
+VII.4.2 — Punti Magia
+I PM rappresentano la risorsa specificamente associata all'utilizzo della Magia.
+Il valore massimo di PM del Personaggio è determinato dal Motore Biologico del Capitolo II.
+La formula corrente è:
+PM = floor(FAT / 2) + floor((INT + EGO + CAR + COG) / 4)
+Il PM non è quindi una caratteristica indipendente e non costituisce una nuova statistica
+biologica.
+
+VII.4.3 — Recupero dei PM
+Il recupero naturale attualmente consolidato prevede:
++1 PM ogni 24 ore.
+Il recupero non modifica il valore massimo di PM del Personaggio.
+Eventuali forme di recupero accelerato devono essere esplicitamente previste da una
+regola, Talent, Incantesimo, Oggetto o altra fonte autorizzata.
+
+VII.4.4 — Action Points
+Gli AP rappresentano la risorsa utilizzata per compiere azioni durante il Round.
+Il valore generale degli AP è:
+AP = floor((COO + INT) / 5) + 2
+Gli AP sono quindi determinati dal Motore Biologico e non costituiscono una risorsa
+esclusivamente magica.
+
+VII.4.5 — AP nel sistema magico
+Quando un Incantesimo richiede AP, il costo viene sottratto dalla riserva AP disponibile nel
+Round.
+Gli AP utilizzati per la Magia seguono le regole generali degli AP:
+●​
+●​
+●​
+●​
+
+appartengono al Round corrente;
+non vengono conservati automaticamente;
+non generano una riserva separata;
+non possono diventare negativi.
+
+VII.4.6 — Nessun trasferimento automatico
+Non è prevista una conversione universale:
+PM → AP
+né:
+AP → PM
+Un effetto che permetta tale conversione deve essere esplicitamente autorizzato.
+
+VII.4.7 — Costo PM
+Un Incantesimo può prevedere un costo in PM.
+Il costo deve essere letto dal relativo record o dalla regola specifica applicabile.
+Non viene introdotto in VII.4 un costo universale identico per tutti gli Incantesimi.
+
+La tabella definitiva dei costi deve essere verificata nel Registro degli Incantesimi.
+Stato: OPEN.
+
+VII.4.8 — Costo AP
+Analogamente, il costo AP di un Incantesimo non viene fissato automaticamente in questa
+sezione.
+La documentazione corrente individua VII.4 come sezione deputata a PM e AP, ma non
+recupera una matrice definitiva Grado → costo AP sufficiente per promuovere i valori storici
+a regola canonica.
+Stato: OPEN.
+
+VII.4.9 — AP e PM sono indipendenti
+Il costo di un Incantesimo può quindi essere espresso, quando previsto dal relativo record,
+attraverso:
+●​
+●​
+●​
+●​
+
+PM;
+AP;
+PM + AP;
+eventuali condizioni aggiuntive.
+
+La presenza di una delle due risorse non implica automaticamente la presenza dell'altra.
+
+VII.4.10 — Esaurimento dei PM
+Se il Personaggio non possiede sufficienti PM per soddisfare un costo esplicito, il costo non
+può essere pagato normalmente.
+Non viene introdotto automaticamente un sistema di:
+●​
+●​
+●​
+●​
+●​
+●​
+
+PM negativi;
+debito magico;
+perdita automatica di PF;
+perdita automatica di PS;
+Trauma;
+Shock.
+
+Qualsiasi procedura di questo tipo richiede una regola esplicita.
+
+VII.4.11 — Esaurimento degli AP
+Analogamente, se il Personaggio non possiede sufficienti AP per completare un'azione
+magica con costo AP, l'azione non può essere eseguita secondo quella procedura.
+Gli AP non possono diventare negativi.
+Non è ammesso utilizzare un costo AP non disponibile semplicemente perché il
+Personaggio possiede PM sufficienti.
+
+VII.4.12 — AP e sequenza del Round
+Nel combattimento, la Magia utilizza la stessa economia temporale delle altre azioni.
+Gli AP sono quindi parte del budget operativo del Round.
+La Magia non crea automaticamente un Round separato.
+Non crea inoltre automaticamente un nuovo turno o una nuova riserva AP.
+Questo mantiene valida la regola generale di Anti-Chain.
+
+VII.4.13 — PM e riposo
+Il recupero dei PM è distinto dal recupero degli AP.
+Gli AP vengono gestiti per Round.
+I PM appartengono invece alla riserva magica del Personaggio e seguono il loro specifico
+ciclo di recupero.
+Non devono quindi essere trattati come due versioni della stessa risorsa.
+
+VII.4.14 — Talenti e modificatori delle risorse
+Un Talent può modificare PM o AP soltanto quando il relativo effetto lo autorizza
+esplicitamente.
+Non è possibile dedurre automaticamente che un Talent:
+
+●​
+●​
+●​
+●​
+●​
+●​
+
+aumenti il PM massimo;
+riduca il costo PM;
+riduca il costo AP;
+generi AP;
+recuperi PM;
+trasformi PM in AP.
+
+Questi sono effetti distinti e devono essere dichiarati nel relativo record.
+
+VII.4.15 — Anti-Stacking
+Gli effetti che modificano lo stesso costo o parametro non si sommano automaticamente.
+Esempio strutturale:
+due effetti che riducono il costo PM di uno stesso Incantesimo non generano
+automaticamente una riduzione cumulativa.
+La cumulabilità deve essere esplicitamente autorizzata.
+
+VII.4.16 — Zero-Reserve Casting
+La documentazione storica del sistema contempla una modalità denominata Zero-Reserve
+Casting.
+La procedura completa non è sufficientemente recuperata nella fonte corrente per essere
+promossa in questa sezione.
+Pertanto:
+Zero-Reserve Casting = OPEN
+Non vengono inventate conseguenze per il lancio effettuato senza PM disponibili.
+La regola potrà essere chiusa successivamente nel blocco appropriato senza modificare la
+distinzione fondamentale PM/AP.
+
+VII.4.17 — Relazione con il Grado
+Il Grado di un Incantesimo può influenzare il costo delle risorse.
+
+Tuttavia, la documentazione disponibile per VII.4 non consente di fissare qui una tabella
+definitiva.
+Pertanto non vengono canonizzati automaticamente valori quali:
+●​
+●​
+●​
+●​
+●​
+
+Grado I = X AP;
+Grado II = X AP;
+Grado III = X AP;
+Grado IV = X AP;
+Grado V = X AP.
+
+La relazione definitiva dovrà derivare dall'Audit Magia e dal Registro degli Incantesimi.
+
+VII.4.18 — Ordine operativo
+Quando un Incantesimo richiede risorse, la procedura generale è:
+Verifica accesso → verifica requisiti → verifica costo → verifica PM → verifica AP →
+esecuzione → risoluzione.
+Il pagamento delle risorse non sostituisce i requisiti precedenti.
+
+VII.4.19 — Tabella di riferimento
+Elemento
+
+Regola corrente
+
+Stato
+
+PM massimo
+
+Formula biologica del Core
+
+LOCK
+
+Recupero PM
+
++1 PM / 24 h
+
+LOCK
+
+AP
+
+floor((COO+INT)/5)+2
+
+LOCK
+
+AP negativi
+
+Non ammessi
+
+LOCK
+
+AP separati dai PM
+
+Sì
+
+LOCK
+
+Conversione PM ↔ AP
+
+Nessuna automatica
+
+LOCK
+
+Costi PM per Incantesimo
+
+Da record/procedura
+
+OPEN
+
+Costi AP per Incantesimo
+
+Da record/procedura
+
+OPEN
+
+Costi per Grado
+
+Da verificare
+
+OPEN
+
+Zero-Reserve Casting
+
+Procedura incompleta
+
+OPEN
+
+VII.4.20 — Stato normativo
+LOCK / CONSOLIDATO
+Sono consolidati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+distinzione PM/AP;
+formula PM del Motore Biologico;
+recupero naturale di 1 PM ogni 24 ore;
+formula AP;
+impossibilità di AP negativi;
+assenza di conversione automatica PM/AP;
+utilizzo degli AP all'interno dell'economia generale del Round;
+applicazione dell'Anti-Stacking.
+
+OPEN
+Restano da chiudere:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costo PM dei singoli Incantesimi;
+costo AP dei singoli Incantesimi;
+eventuale matrice Grado → costo;
+Zero-Reserve Casting;
+modificatori di costo;
+eventuali Talent che modificano PM/AP;
+interazioni speciali con Critico/Fumble.
+
+VERDETTO
+VII.4 — PM E AP: STRUTTURA LOCK / COSTI MAGICI SPECIFICI OPEN.
+
+VII.5 — CAP E ACCESSO AI GRADI
+VII.5.1 — Funzione del CAP
+Il CAP rappresenta il limite biologico di accesso del Personaggio.
+Nel sistema 3-ABYSSIS il CAP non è una valuta e non viene speso.
+Esso stabilisce invece se il Personaggio possiede la capacità biologica necessaria per
+accedere a una determinata progressione.
+
+VII.5.2 — CAP di Creazione
+Il Personaggio viene creato con:
+CAP di Creazione = 14
+Il valore rappresenta il limite iniziale della progressione biologica e dei relativi accessi.
+Il CAP di Creazione non deve essere confuso con il valore dei PExp disponibili alla
+creazione.
+Le due strutture sono indipendenti:
+PExp = risorsa di sviluppo
+CAP = requisito biologico
+
+VII.5.3 — CAP assoluto
+Il limite massimo biologico previsto dal Core è:
+CAP assoluto = 18
+Il superamento del CAP assoluto non è previsto dalla struttura corrente del sistema.
+
+VII.5.4 — CAP come gate magico
+Nella Magia il CAP costituisce uno dei gate di accesso.
+La struttura generale è:
+
+Pilastri → Scuola → Grado → Competenza → Incantesimo
+Il CAP deve quindi essere verificato quando il relativo Grado o elemento magico lo richiede.
+Il possesso di PExp sufficienti non autorizza automaticamente l'accesso se il CAP richiesto
+non è soddisfatto.
+
+VII.5.5 — CAP ≠ PExp
+Il CAP non può essere acquistato spendendo PExp.
+Analogamente, i PExp non possono sostituire un requisito CAP.
+Esempio strutturale:
+Se un elemento richiede un determinato CAP e il Personaggio non lo possiede, la
+disponibilità dei PExp non elimina il requisito.
+
+VII.5.6 — CAP ≠ Grado
+Il valore del CAP e il Grado magico sono concetti distinti.
+Il Grado identifica la posizione nella progressione:
+I → II → III → IV → V
+Il CAP determina invece se il Personaggio possiede il requisito biologico necessario per
+accedere al relativo elemento.
+Pertanto:
+Grado = livello della progressione
+CAP = requisito biologico
+
+VII.5.7 — CAP e cinque Gradi
+Il sistema prevede cinque Gradi Magici e cinque Competenze corrispondenti:
+Grado
+I
+
+Competenza
+M01 — Lancio Incantesimi I
+
+II
+
+M02 — Lancio Incantesimi II
+
+III
+
+M03 — Lancio Incantesimi III
+
+IV
+
+M04 — Lancio Incantesimi IV
+
+V
+
+M05 — Lancio Incantesimi V
+
+La fonte corrente conferma la presenza della sezione VII.5 dedicata proprio al rapporto fra
+CAP e accesso ai Gradi, ma non fornisce una tabella definitiva Grado → CAP.
+Pertanto la matrice numerica rimane:
+OPEN — DA VERIFICARE
+
+VII.5.8 — Nessuna assegnazione automatica
+Non viene assunta automaticamente la seguente corrispondenza:
+Grado I = CAP 14​
+Grado II = CAP 15​
+Grado III = CAP 16​
+Grado IV = CAP 17​
+Grado V = CAP 18
+Questa progressione è matematicamente plausibile, ma non viene promossa come regola
+canonica senza una fonte normativa che la stabilisca.
+Il Programmer Core mantiene quindi il dato come possibile candidato, non come regola
+definitiva.
+
+VII.5.9 — Relazione con la progressione dei Talenti
+Il fatto che il Polo V utilizzi una progressione di Talenti distribuita nell'intervallo CAP 14–18
+non costituisce, da solo, prova sufficiente per trasferire la stessa tabella agli Incantesimi.
+La struttura dei Talenti e quella degli Incantesimi rimangono distinte.
+Questa distinzione evita di creare una falsa equivalenza:
+Talent CAP ≠ automaticamente Incantesimo CAP
+
+VII.5.10 — Pilastri e CAP
+Il CAP deve essere verificato rispetto ai Pilastri richiesti dal relativo elemento magico.
+La Magia non introduce nuovi Pilastri.
+La specifica combinazione dei Pilastri dipende dalla Scuola e dalla relativa matrice magica.
+La matrice completa Scuola → Pilastri → Grado non viene definita in questa sezione se
+non è supportata dal relativo record.
+
+VII.5.11 — Due Pilastri massimo
+La regola generale delle Competenze stabilisce che una Competenza utilizza uno o, al
+massimo, due Pilastri; nel caso di due Pilastri viene utilizzata la media arrotondata per
+difetto.
+Questa regola non deve essere automaticamente trasformata in una nuova formula per ogni
+Scuola Magica.
+La specifica struttura dei Pilastri magici deve essere verificata nel relativo sottosistema.
+
+VII.5.12 — Accesso e acquisto
+Il raggiungimento del CAP richiesto non concede automaticamente il relativo elemento
+magico.
+Devono essere rispettati anche gli altri gate applicabili:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Scuola;
+Grado;
+Competenza;
+prerequisiti;
+eventuale Talent precedente;
+eventuali condizioni specifiche;
+PExp;
+eventuali costi di esecuzione.
+
+Il CAP è quindi una condizione necessaria quando prevista, non un'autorizzazione
+universale.
+
+VII.5.13 — Progressione sequenziale
+L'accesso ai Gradi segue la struttura:
+M01 → M02 → M03 → M04 → M05
+Il CAP non permette di saltare automaticamente un livello della progressione.
+Anche qualora un Personaggio possieda un CAP biologico elevato, rimangono validi i
+prerequisiti della progressione magica.
+
+VII.5.14 — CAP e PExp nella pratica
+La procedura generale deve essere letta nell'ordine:
+1. Verifica CAP​
+↓​
+2. Verifica Scuola​
+↓​
+3. Verifica progressione del Grado​
+↓​
+4. Verifica Competenza​
+↓​
+5. Verifica prerequisiti​
+↓​
+6. Verifica PExp​
+↓​
+7. Acquisto/accesso
+Questo ordine evita che la disponibilità economica venga utilizzata come sostituto dei
+requisiti biologici o strutturali.
+
+VII.5.15 — Nessun consumo del CAP
+Il CAP non viene consumato quando:
+●​
+●​
+●​
+●​
+●​
+
+si acquisisce una Competenza;
+si acquisisce un Talent;
+si accede a un Grado;
+si apprende un Incantesimo;
+si effettua un Lancio.
+
+Il CAP rimane un valore/requisito del Personaggio.
+
+VII.5.16 — Eccezioni
+Un'eventuale eccezione a un requisito CAP deve essere esplicitamente indicata dalla regola
+che la introduce.
+Non è ammesso dedurre un bypass dal semplice possesso di:
+●​
+●​
+●​
+●​
+●​
+
+un Talent;
+un Incantesimo;
+un Oggetto;
+un Catalizzatore;
+PExp aggiuntivi.
+
+VII.5.17 — Matrice attualmente verificata
+Elemento
+
+Valore/Stato
+
+CAP di Creazione
+
+14 — LOCK
+
+CAP assoluto
+
+18 — LOCK
+
+CAP come valuta
+
+No — LOCK
+
+CAP come gate
+
+Sì — LOCK
+
+PExp come sostituto del CAP
+
+No — LOCK
+
+Gradi Magici
+
+I–V — LOCK
+
+Progressione M01→M05
+
+LOCK
+
+Grado → CAP numerico
+
+OPEN
+
+Scuola → CAP
+
+OPEN
+
+Scuola → Pilastri → Grado
+
+OPEN
+
+Eccezioni al CAP
+
+OPEN / record-specific
+
+VII.5.18 — Stato normativo
+LOCK / CONSOLIDATO
+
+Sono confermati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+CAP di Creazione 14;
+CAP assoluto 18;
+CAP come gate e non come valuta;
+distinzione CAP/PExp;
+cinque Gradi Magici;
+progressione M01 → M05;
+impossibilità di utilizzare i PExp per sostituire automaticamente un requisito
+biologico.
+
+La struttura del Capitolo VII conferma inoltre che CAP e accesso ai Gradi costituiscono una
+sezione autonoma del sistema.
+
+OPEN
+Restano da recuperare/verificare:
+●​
+●​
+●​
+●​
+●​
+●​
+
+tabella definitiva Grado → CAP;
+requisiti CAP specifici delle Scuole;
+eventuali requisiti multipli;
+interazione precisa fra CAP e matrice dei Pilastri magici;
+eventuali eccezioni;
+relazione fra CAP e singoli Incantesimi.
+
+VERDETTO
+VII.5 — CAP E ACCESSO AI GRADI: STRUTTURA LOCK / MATRICE NUMERICA DEI
+GRADI OPEN.
+Non viene canonizzata la semplice progressione 14→15→16→17→18 per i Gradi Magici
+finché non viene recuperata una fonte che la stabilisca esplicitamente.
+
+CAPITOLO
+MAGICA
+
+VII
+
+—
+
+INFRASTRUTTURA
+
+VII.1 — PRINCIPI DELLA MAGIA
+VII.1.1 — Funzione dell'Infrastruttura Magica
+La Magia costituisce un sottosistema del Core 3-ABYSSIS.
+Non costituisce un sistema separato dai principi fondamentali del gioco: utilizza le strutture
+generali del sistema e aggiunge specifici requisiti di accesso, Gradi, risorse, procedure di
+lancio e condizioni.
+Il Capitolo VII organizza queste componenti in una sequenza normativa dedicata:
+1.​ Principi della Magia;
+2.​ Gradi I–V;
+3.​ Lancio Magia;
+4.​ PM e AP;
+5.​ CAP e accesso ai Gradi;
+6.​ Malus di Grado;
+7.​ Scuole/rami magici;
+8.​ procedure rituali e componenti;
+9.​ Resistenze, Immunità e Vulnerabilità;
+10.​Registro degli Incantesimi;
+11.​Registro degli Oggetti/Catalizzatori Magici.
+
+VII.1.2 — La Magia come sistema a più
+livelli
+L'accesso alla Magia non deve essere considerato un semplice acquisto di Incantesimi.
+La struttura prevista dal sistema è composta da più livelli di accesso:
+Pilastri → Scuola → Grado → Incantesimo → Esecuzione
+Ogni livello costituisce un controllo distinto.
+
+Il possesso di una componente non sostituisce automaticamente le altre.
+
+VII.1.3 — Pilastri
+I nove Pilastri biologici costituiscono la base del sistema di accesso.
+La Magia non crea nuovi Pilastri.
+L'accesso e la capacità di utilizzo delle diverse forme di Magia dipendono dai requisiti
+biologici previsti dalla relativa Scuola e dal relativo Grado.
+La specifica associazione:
+Scuola → Pilastro/Pilastri
+non viene ridefinita in VII.1.
+Essa deve essere stabilita nei blocchi dedicati alle singole Scuole.
+
+VII.1.4 — Scuola
+La Scuola rappresenta il livello di specializzazione magica necessario per accedere a una
+determinata famiglia di effetti.
+Il Programmer Core prevede sei rami nell'architettura del Polo V:
+1.​ White
+2.​ Black
+3.​ Elemental
+4.​ Alien Technology
+5.​ Innate Occult
+6.​ Transversal
+Questi rami sono identificati nell'architettura dei Talenti e nella struttura del Capitolo VII.
+
+VII.1.5 — La Scuola come gate
+La Scuola costituisce un gate di accesso.
+
+Non è una delle 48 Competenze canoniche.
+Non costituisce quindi un 49° nodo del Competence Graph.
+La Scuola determina invece quali percorsi magici sono disponibili al Personaggio.
+Il sistema mantiene pertanto separati:
+●​
+●​
+●​
+●​
+●​
+
+Competenza;
+Talent;
+Scuola;
+Grado;
+Incantesimo.
+
+VII.1.6 — Gradi Magici
+La Magia utilizza cinque Gradi:
+Grado I → Grado II → Grado III → Grado IV → Grado V
+La struttura dei Gradi è una sezione autonoma del Capitolo VII:
+VII.2 — Gradi I–V.
+Le condizioni specifiche per accedere a ciascun Grado non vengono anticipate in questa
+sezione.
+
+VII.1.7 — Progressione sequenziale
+La struttura corrente prevede una progressione sequenziale:
+I → II → III → IV → V
+Non viene quindi introdotto un accesso libero a un Grado superiore soltanto perché il
+Personaggio possiede sufficienti PExp.
+PExp, CAP, prerequisiti e progressione rimangono sistemi distinti.
+Le eventuali eccezioni devono essere esplicitamente autorizzate dal relativo ramo o record.
+
+VII.1.8 — PExp e Magia
+La Magia utilizza la stessa risorsa universale di sviluppo del Personaggio:
+PExp
+PExp e BP sono la stessa risorsa.
+Non viene quindi creata una valuta magica separata.
+Il costo di un Talent magico o di un'altra componente acquistabile attraverso PExp viene
+sottratto dallo stesso pool utilizzato per lo sviluppo generale del Personaggio.
+
+VII.1.9 — CAP
+Il CAP rappresenta un requisito di accesso e non una valuta.
+Il possesso dei PExp necessari per un determinato elemento magico non permette quindi di
+bypassare il CAP richiesto.
+La relazione generale rimane:
+PExp ≠ CAP
+e:
+PExp non sostituisce un requisito di accesso.
+La procedura dettagliata dei CAP magici appartiene a:
+VII.5 — CAP e accesso ai Gradi.
+
+VII.1.10 — Competenze di Lancio Magia
+Il sistema possiede cinque Competenze dedicate:
+●​
+●​
+●​
+●​
+●​
+
+M01 — Lancio Incantesimi I
+M02 — Lancio Incantesimi II
+M03 — Lancio Incantesimi III
+M04 — Lancio Incantesimi IV
+M05 — Lancio Incantesimi V
+
+Queste sono parte delle 48 Competenze canoniche.
+La progressione delle Competenze magiche deve quindi essere distinta dall'accesso alla
+Scuola e dall'accesso ai singoli Incantesimi.
+
+VII.1.11 — Competenza ≠ Scuola
+Il possesso di:
+M01–M05
+non costituisce automaticamente accesso a ogni Scuola.
+Analogamente, l'accesso a una Scuola non sostituisce automaticamente la Competenza di
+Lancio richiesta.
+Il sistema mantiene quindi separati:
+Competenza di Lancio
+e
+Gate della Scuola.
+
+VII.1.12 — Incantesimo
+L'Incantesimo costituisce l'unità operativa finale del sistema magico.
+Il Registro degli Incantesimi è previsto autonomamente in:
+VII.16 — Registro degli Incantesimi.
+Un Incantesimo dovrà quindi essere trattato come un record specifico e non come semplice
+sinonimo di Talent.
+
+VII.1.13 — Talent e Incantesimo
+Il sistema deve mantenere distinta la struttura dei Talenti dalla struttura degli Incantesimi.
+
+Il Polo V contiene Talenti organizzati per rami magici, mentre il Capitolo VII contiene il
+Registro degli Incantesimi.
+Un ID appartenente al catalogo degli Incantesimi non deve quindi essere automaticamente
+interpretato come ID di Talent.
+La distinzione è necessaria per mantenere coerenti:
+●​
+●​
+●​
+●​
+●​
+●​
+
+PExp;
+CAP;
+prerequisiti;
+effetti;
+Gradi;
+registri.
+
+VII.1.14 — Esecuzione
+Il possesso dell'accesso a un Incantesimo non esaurisce necessariamente la procedura
+magica.
+Il Capitolo VII prevede infatti una sezione specifica:
+VII.13 — Rituali, gesti, vocalizzazione e catalizzatori
+e una seconda sezione:
+VII.14 — Erbe, oli, incensi e componenti.
+Pertanto le modalità di esecuzione appartengono alla fase operativa del sistema e non
+devono essere assunte come universali in VII.1.
+
+VII.1.15 — PM
+I PM — Punti Magia costituiscono una risorsa del sistema magico.
+La gestione dei PM è prevista nella sezione:
+VII.4 — PM e AP.
+Il valore di PM deriva dal Motore Biologico già definito nel Capitolo II.
+VII.1 non modifica quindi la formula generale dei PM.
+
+VII.1.16 — AP
+Gli AP — Action Points rappresentano una risorsa operativa distinta dai PM.
+La Magia può utilizzare AP secondo le regole del lancio, ma AP e PM non sono
+intercambiabili.
+La loro interazione specifica viene demandata a:
+VII.4 — PM e AP.
+
+VII.1.17 — PM ≠ AP
+La separazione fondamentale è:
+PM = risorsa magica
+AP = risorsa d'azione
+Un costo in PM non diventa automaticamente un costo in AP.
+Un costo in AP non diventa automaticamente un costo in PM.
+Qualsiasi conversione o relazione speciale deve essere esplicitamente prevista dalla
+procedura di lancio.
+
+VII.1.18 — Malus di Grado
+I Gradi superiori possono comportare specifici Malus di Grado.
+Il sistema prevede una sezione autonoma:
+VII.6 — Malus di Grado.
+VII.1 non assegna quindi qui valori numerici ai malus.
+La loro applicazione sarà definita in VII.6.
+
+VII.1.19 — Eccezioni
+Il sistema può prevedere eccezioni a una progressione o a un gate soltanto quando esse
+sono esplicitamente definite.
+Un'eccezione non deve essere trasformata in una regola generale.
+Questo principio è particolarmente importante per il ramo:
+Transversal
+che costituisce un ramo distinto dell'architettura del Polo V e deve essere valutato secondo
+le proprie regole.
+
+VII.1.20 — Anti-Stacking nella Magia
+Le regole generali di Anti-Stacking si applicano anche al sottosistema magico.
+Effetti che modificano lo stesso:
+●​
+●​
+●​
+●​
+●​
+
+parametro;
+effetto;
+procedura;
+beneficio;
+limite strutturale;
+
+non si sommano automaticamente.
+Un Incantesimo, un Talent, un oggetto o un effetto esterno non può quindi essere
+considerato cumulabile con un altro effetto semplicemente perché entrambi producono un
+bonus dello stesso tipo.
+La cumulabilità deve essere autorizzata esplicitamente.
+
+VII.1.21 — Nessun bypass dei gate
+Nessun singolo elemento della Magia può automaticamente sostituire:
+●​
+●​
+●​
+●​
+
+CAP;
+Competenza;
+Scuola;
+Grado;
+
+●​
+●​
+●​
+●​
+●​
+
+prerequisiti;
+costo PExp;
+costo PM;
+costo AP;
+condizioni di esecuzione.
+
+Questa è l'applicazione magica del principio generale secondo cui i diversi livelli del sistema
+non sono intercambiabili.
+
+VII.1.22 — Resistenze,
+Vulnerabilità
+
+Immunità
+
+e
+
+La Magia interagisce con:
+●​ Resistenze;
+●​ Immunità;
+●​ Vulnerabilità.
+Il sistema prevede una sezione dedicata:
+VII.15 — Resistenze, immunità e vulnerabilità.
+Le formule e le interazioni specifiche non vengono anticipate in VII.1.
+
+VII.1.23 — Oggetti e Catalizzatori
+Gli oggetti magici e i catalizzatori costituiscono una categoria distinta dagli Incantesimi.
+Il Programmer Core prevede:
+VII.17 — Registro degli Oggetti/Catalizzatori Magici.
+Un catalizzatore non viene quindi considerato automaticamente un Incantesimo né un
+Talent.
+La sua funzione dipende dal relativo record.
+
+VII.1.24 — Principio di non-invenzione
+
+Quando una Scuola, un Grado, un Incantesimo o un Catalizzatore non possiede ancora una
+procedura verificata:
+la voce rimane OPEN.
+Non vengono introdotti automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costi;
+danni;
+gittate;
+durate;
+Target;
+componenti;
+rituali;
+effetti;
+immunità;
+eccezioni.
+
+Questo mantiene il sistema coerente con il principio generale di non-invenzione del
+Programmer Core.
+
+VII.1.25 — Architettura complessiva
+La struttura del sottosistema magico può essere rappresentata come:
+PILASTRI
+↓
+SCUOLA
+↓
+GRADO
+↓
+COMPETENZA DI LANCIO
+↓
+INCANTESIMO
+↓
+REQUISITI DI ESECUZIONE
+
+↓
+PM / AP
+↓
+EFFETTO
+↓
+RESISTENZA / IMMUNITÀ / VULNERABILITÀ
+Questa è la struttura architetturale di riferimento.
+I singoli passaggi saranno definiti nelle sezioni successive del Capitolo VII.
+
+VII.1.26 — Stato normativo
+CONSOLIDATO
+Sono confermati dall'architettura del Programmer Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Capitolo VII come infrastruttura magica;
+sei rami/Scuole di riferimento del Polo V;
+cinque Gradi I–V;
+cinque Competenze Lancio Magia;
+distinzione Scuola / Competenza;
+distinzione Talent / Incantesimo;
+PM e AP come risorse distinte;
+CAP come gate;
+PExp come unica risorsa di sviluppo;
+presenza di procedure specifiche per lancio, malus, componenti, R/I/V e registri.
+
+OPEN
+Restano da definire nei blocchi successivi:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+matrice Scuola → Pilastri;
+requisiti numerici dei Gradi;
+procedura di Lancio;
+costi PM;
+costi AP;
+Malus di Grado;
+procedure specifiche delle sei Scuole;
+rituali;
+gesti;
+
+●​
+●​
+●​
+●​
+●​
+●​
+
+vocalizzazione;
+catalizzatori;
+componenti;
+Resistenze/Immunità/Vulnerabilità;
+Registro degli Incantesimi;
+Registro degli Oggetti/Catalizzatori.
+
+VERDETTO
+VII.1 — PRINCIPI DELLA MAGIA: ARCHITETTURA CONSOLIDATA / DETTAGLI
+PROCEDURALI OPEN.
+La struttura da utilizzare per il resto del Capitolo VII è quindi:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione →
+Risoluzione dell'effetto.
+Il prossimo blocco logico è:
+VII.2 — GRADI I–V
+dove verificheremo esclusivamente l'accesso e la progressione dei cinque Gradi, senza
+anticipare ancora i malus o i costi di lancio.
+
+VII.6 — MALUS DI GRADO
+VII.6.1 — Funzione
+Il Malus di Grado rappresenta la penalità associata all'utilizzo di livelli magici superiori
+rispetto alla capacità ordinaria del Personaggio.
+Costituisce una componente specifica dell'Infrastruttura Magica e deve essere distinto da:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+CAP;
+PExp;
+costo PM;
+costo AP;
+modificatore al Target;
+Vantaggio/Svantaggio;
+fallimento del Lancio;
+conseguenze di Critico o Fumble.
+
+VII.6.2 — Posizione nella procedura
+Il Malus di Grado viene verificato durante la procedura di Lancio.
+La struttura generale rimane:
+Scuola → Grado → Competenza → Incantesimo → Requisiti → Risorse → Malus →
+Risoluzione
+Il Malus non sostituisce quindi i requisiti precedenti.
+
+VII.6.3 — Natura del Malus
+Il Malus di Grado è un modificatore specifico del sottosistema magico.
+Non costituisce:
+●​
+●​
+●​
+●​
+●​
+
+un costo in PExp;
+un consumo aggiuntivo di CAP;
+una riduzione permanente della Competenza;
+una perdita permanente di Pilastro;
+una nuova risorsa.
+
+La sua funzione precisa deve essere definita dalla regola numerica del Grado.
+
+VII.6.4 — Separazione dal CAP
+CAP e Malus svolgono funzioni differenti.
+Il CAP determina l'accesso biologico.
+Il Malus modifica invece la difficoltà o la gestione operativa del Lancio quando la relativa
+regola lo prevede.
+Pertanto:
+CAP = gate
+Malus = modificatore/procedura
+Il Malus non può essere utilizzato per permettere un accesso che il CAP nega.
+
+VII.6.5 — Separazione dal costo PExp
+Il Malus non sostituisce il costo di sviluppo.
+Un Personaggio deve quindi continuare a rispettare i requisiti economici previsti per la
+Competenza, il Talent o l'elemento magico interessato.
+Non è ammesso utilizzare un Malus maggiore come compensazione per un costo PExp
+inferiore.
+
+VII.6.6 — Separazione da PM e AP
+Il Malus di Grado non deve essere confuso con il costo di lancio.
+Le due categorie sono indipendenti:
+Costo PM/AP = risorsa consumata
+Malus = penalità applicata dalla procedura
+Un eventuale effetto che modifichi contemporaneamente costo e Malus deve dichiararlo
+esplicitamente.
+
+VII.6.7 — Applicazione per Grado
+Il sistema prevede cinque Gradi:
+Grado
+
+Competenza
+
+Malus
+
+I
+
+M01
+
+OPEN
+
+II
+
+M02
+
+OPEN
+
+III
+
+M03
+
+OPEN
+
+IV
+
+M04
+
+OPEN
+
+V
+
+M05
+
+OPEN
+
+La documentazione attualmente recuperata non fornisce valori numerici sufficienti per
+compilare questa tabella senza ricorrere a materiale storico non verificato.
+Pertanto i valori rimangono OPEN.
+
+VII.6.8 — Nessun Malus inventato
+Non viene stabilita automaticamente una progressione numerica del tipo:
+Grado II = −1​
+Grado III = −2​
+Grado IV = −3​
+Grado V = −3
+né qualsiasi altra sequenza.
+Tale progressione potrà essere promossa soltanto quando sarà recuperata e verificata una
+fonte normativa appartenente alla versione corrente del Core.
+
+VII.6.9 — Malus e Target
+Se il Malus di Grado viene definito come modificatore al Target, dovrà essere applicato
+secondo la procedura generale dei modificatori:
+Target base → modificatori → Vantaggio/Svantaggio → 3D6 → esito
+La documentazione attuale non consente però di stabilire definitivamente che il Malus di
+Grado debba necessariamente operare sul Target.
+
+Stato: OPEN.
+
+VII.6.10 — Malus e Vantaggio/Svantaggio
+Il Malus di Grado non deve essere confuso con Svantaggio.
+Sono meccaniche differenti.
+●​ Malus = modificatore/procedura specifica;
+●​ Svantaggio = modifica dell'estrazione 3D6.
+Un eventuale Lancio potrebbe quindi, quando previsto dalle regole, possedere
+contemporaneamente un Malus e uno Svantaggio.
+La loro interazione numerica non viene però definita in questa sezione senza fonte.
+
+VII.6.11 — Malus e Critico/Fumble
+Il sistema generale identifica:
+Natural 3 = Critico
+Natural 18 = Fumble
+Il Malus di Grado non modifica automaticamente questa identificazione.
+Un Natural 3 rimane un Critico e un Natural 18 rimane un Fumble secondo la regola
+generale.
+Le eventuali conseguenze specifiche di Critico/Fumble durante un Lancio Magia rimangono
+da verificare nel relativo sottosistema.
+
+VII.6.12 — Malus e progressione
+L'incremento del Grado non implica automaticamente la cancellazione del Malus.
+Analogamente, il raggiungimento di un Grado superiore non deve essere interpretato come
+autorizzazione a ignorare tutti i malus precedenti.
+La relazione fra:
+●​ Grado;
+
+●​ capacità raggiunta;
+●​ Malus;
+●​ eventuali Talenti di riduzione;
+deve essere esplicitamente definita.
+
+VII.6.13 — Talenti e riduzione del Malus
+Un Talent può modificare un Malus di Grado soltanto quando il relativo record lo autorizza
+esplicitamente.
+Non viene introdotta una riduzione universale attraverso:
+●​
+●​
+●​
+●​
+●​
+
+CAP;
+Competenza;
+PExp;
+Scuola;
+equipaggiamento.
+
+Eventuali Talenti Transversal o specifici della Scuola che intervengano sul Malus dovranno
+essere verificati individualmente.
+
+VII.6.14 — Anti-Stacking
+Gli effetti che riducono o modificano lo stesso Malus non si sommano automaticamente.
+Se più fonti intervengono sul medesimo parametro:
+non si presume il cumulo.
+La cumulabilità deve essere esplicitamente autorizzata.
+Questa regola è un'applicazione diretta dell'Anti-Stacking generale.
+
+VII.6.15 — Malus e Scuola
+Il Malus appartiene alla procedura del Grado, ma un'eventuale Scuola può prevedere
+eccezioni.
+Una regola specifica di Scuola può quindi modificare il comportamento generale soltanto nel
+proprio ambito.
+
+L'eccezione non diventa automaticamente una regola per le altre Scuole.
+
+VII.6.16 — Malus e Transversal
+Il ramo Transversal costituisce un'eccezione architetturale del Polo V e non deve essere
+utilizzato per dedurre automaticamente una riduzione universale dei Malus.
+Eventuali effetti Transversal devono essere letti dai relativi record.
+
+VII.6.17 — Ordine di verifica
+In assenza della futura definizione numerica, l'ordine strutturale da utilizzare è:
+1. Verifica Scuola​
+↓​
+2. Verifica Grado​
+↓​
+3. Verifica Competenza​
+↓​
+4. Verifica CAP e prerequisiti​
+↓​
+5. Identifica Incantesimo​
+↓​
+6. Determina costo PM/AP​
+↓​
+7. Applica eventuale Malus di Grado​
+↓​
+8. Risolvi il Lancio
+L'ordine definitivo potrà essere raffinato quando saranno chiuse le procedure di VII.3 e VII.4,
+senza modificare la distinzione fra i diversi gate.
+
+VII.6.18 — Registro provvisorio dei Malus
+Grado
+
+Stato
+
+I
+
+Nessun valore promosso / OPEN
+
+II
+
+Valore numerico OPEN
+
+III
+
+Valore numerico OPEN
+
+IV
+
+Valore numerico OPEN
+
+V
+
+Valore numerico OPEN
+
+Interazioni
+Interazione
+
+Stato
+
+Malus → Target
+
+OPEN
+
+Malus → Vantaggio/Svantaggio
+
+OPEN
+
+Malus → Critico/Fumble
+
+OPEN
+
+Talent → riduzione Malus
+
+Record-specific / OPEN
+
+Transversal → Malus
+
+Record-specific / OPEN
+
+Cumulo di riduzioni
+
+Anti-Stacking
+
+VII.6.19 — Stato normativo
+LOCK / CONSOLIDATO
+È consolidata la presenza del blocco VII.6 — Malus di Grado all'interno dell'Infrastruttura
+Magica.
+Sono inoltre consolidati a livello architetturale:
+●​
+●​
+●​
+●​
+●​
+●​
+
+distinzione Malus/CAP;
+distinzione Malus/PExp;
+distinzione Malus/PM;
+distinzione Malus/AP;
+applicazione dell'Anti-Stacking;
+impossibilità di utilizzare il Malus come bypass di un gate.
+
+OPEN
+Restano da verificare dalla fonte normativa:
+●​
+●​
+●​
+●​
+●​
+
+valore del Malus per ciascun Grado;
+parametro sul quale viene applicato;
+interazione precisa con Target;
+interazione con Vantaggio/Svantaggio;
+riduzioni dei Malus;
+
+●​ eventuali eccezioni per Scuola;
+●​ eventuali eccezioni Transversal;
+●​ comportamento specifico con Critico/Fumble.
+
+VERDETTO
+VII.6 — MALUS DI GRADO: ARCHITETTURA CONSOLIDATA / VALORI E PROCEDURA
+NUMERICA OPEN.
+
+VII.8 — BLACK MAGIC
+Stato: ARCHITETTURA CONFERMATA / REGOLE SPECIFICHE OPEN
+La Black Magic costituisce uno dei rami della struttura magica di 3-ABYSSIS ed è inserita
+nel Polo V — Esoterico/Anomalo.
+La Black Magic non costituisce una Competenza aggiuntiva rispetto alle 48 Competenze
+canoniche. L'accesso alla magia continua a utilizzare la struttura generale del sistema:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione → Effetto
+
+VII.8.1 — Posizione nella struttura magica
+Black Magic è una Scuola della magia, non un nuovo nodo della matrice delle 48
+Competenze.
+La progressione dei Gradi utilizza la struttura generale:
+I → II → III → IV → V
+corrispondente alle cinque Competenze di Lancio Magia:
+●​
+●​
+●​
+●​
+●​
+
+M01 — Lancio Incantesimi I
+M02 — Lancio Incantesimi II
+M03 — Lancio Incantesimi III
+M04 — Lancio Incantesimi IV
+M05 — Lancio Incantesimi V
+
+La Scuola costituisce un cancello esterno alla matrice delle 48 Competenze e non può
+essere sostituita semplicemente spendendo PExp.
+
+VII.8.2 — Accesso
+Per utilizzare Black Magic devono essere rispettati i requisiti previsti dalla struttura generale
+della magia:
+1.​ accesso alla Scuola;
+2.​ accesso al Grado appropriato;
+3.​ possesso della relativa Competenza di Lancio Magia;
+4.​ eventuali requisiti del singolo Incantesimo;
+5.​ eventuali requisiti di CAP;
+6.​ eventuali requisiti di esecuzione, materiali o catalizzatori;
+7.​ disponibilità delle risorse richieste.
+La spesa di PExp non sostituisce automaticamente uno di questi requisiti.
+
+VII.8.3 — Pilastri
+Il materiale attualmente recuperato non fornisce una matrice sufficientemente verificabile per
+fissare definitivamente i Pilastri associati alla Black Magic.
+Pertanto non viene inserita nel presente testo una nuova combinazione numerica.
+La relazione:
+Black Magic → Pilastri → Gradi
+rimane OPEN fino al recupero del record normativo corrispondente.
+
+VII.8.4 — Gradi e progressione
+La Black Magic utilizza la struttura generale dei cinque Gradi magici.
+Non viene però trasferita automaticamente alla magia la progressione dei CAP documentata
+per alcuni percorsi dei Talenti di Polo V.
+In particolare, non viene assunta senza fonte specifica la corrispondenza:
+Grado I = CAP 14​
+Grado II = CAP 15​
+Grado III = CAP 16​
+Grado IV = CAP 17​
+Grado V = CAP 18
+La tabella definitiva di accesso ai Gradi della Black Magic rimane quindi OPEN, in attesa del
+relativo record normativo.
+
+VII.8.5 — Esecuzione
+La Black Magic segue la struttura generale dell'esecuzione magica.
+Eventuali requisiti relativi a:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+gesti;
+vocalizzazione;
+rituali;
+catalizzatori;
+erbe;
+oli;
+incensi;
+componenti;
+condizioni speciali;
+
+devono essere determinati dal relativo regolamento o dal singolo Incantesimo.
+
+Non vengono introdotte in questa sezione combinazioni obbligatorie non documentate.
+
+VII.8.6 — PM e AP
+Black Magic utilizza le risorse generali del sistema.
+PM e AP rimangono risorse distinte e non intercambiabili automaticamente.
+Le formule generali delle risorse sono quelle definite nel Motore Biologico:
+PM = floor(FAT/2) + floor((INT+EGO+CAR+COG)/4)
+con recupero ordinario di 1 PM ogni 24 ore.
+AP = floor((COO+INT)/5)+2
+Gli eventuali costi specifici di PM e AP dei singoli Incantesimi Black Magic devono essere
+definiti nel Registro degli Incantesimi.
+
+VII.8.7 — Malus di Grado
+La Black Magic è soggetta alla struttura generale dei Malus di Grado.
+La tabella numerica definitiva e le eventuali riduzioni ottenibili tramite Talenti o altre
+eccezioni non vengono duplicate qui finché il relativo sistema non è stato chiuso.
+
+VII.8.8 — Rapporto con White Magic
+L'eventuale accesso combinato White Magic / Black Magic deve essere trattato come
+eccezione specifica della struttura magica.
+Non costituisce una nuova Scuola e non modifica il numero delle 48 Competenze.
+Eventuali requisiti, limiti di Grado, costi, malus e condizioni della combinazione White/Black
+devono essere riportati esclusivamente quando supportati dal relativo record normativo.
+
+VII.8.9 — Incantesimi
+Gli Incantesimi non vengono catalogati all'interno di questa sezione.
+Il Registro degli Incantesimi costituisce il riferimento previsto per gli elementi specifici della
+singola magia; l'Indice Master colloca infatti il relativo registro in VII.16.
+Questo evita inoltre di confondere gli identificativi degli Incantesimi con quelli dei Talenti.
+
+VII.8.10 — Regola di non-invenzione
+
+In assenza del record specifico recuperato, non vengono fissati come definitivi:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+nomi dei Talenti Black Magic;
+costi PExp individuali;
+CAP individuali;
+effetti;
+requisiti;
+matrice definitiva dei Pilastri;
+costi PM/AP dei singoli Incantesimi;
+Malus numerici specifici;
+procedure speciali;
+effetti di Critico/Fumble;
+interazioni speciali con White Magic.
+
+Questi elementi restano OPEN e dovranno essere recuperati o ricostruiti esclusivamente
+sulla base di materiale normativo verificabile.
+Stato finale VII.8:​
+ARCHITETTURA CONSOLIDATA — BLACK MAGIC RULESET OPEN
+
+VII.9 — ELEMENTAL MAGIC
+Stato: ARCHITETTURA CONFERMATA / REGOLAMENTO SPECIFICO OPEN
+La Elemental Magic costituisce uno dei rami della struttura magica di Polo V —
+Esoterico/Anomalo.
+È una Scuola magica e non una Competenza aggiuntiva. La struttura delle Competenze
+rimane quindi quella canonica delle 48 Competenze, mentre l'accesso alla Scuola opera
+come requisito esterno al grafo.
+La collocazione di Elemental Magic è esplicitamente prevista nel Master Core tra White
+Magic, Black Magic, Alien Technology, Innate Occult e Transversal.
+
+VII.9.1 — Struttura di accesso
+Elemental Magic segue la struttura generale del sistema magico:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione → Effetto
+L'accesso a un Incantesimo Elementale richiede quindi il rispetto dei cancelli previsti dal
+sistema generale.
+La spesa di PExp non sostituisce automaticamente un requisito di Scuola, Grado, CAP,
+Competenza o altro prerequisito.
+
+VII.9.2 — Gradi
+Elemental Magic utilizza la struttura generale dei cinque Gradi magici:
+●​
+●​
+●​
+●​
+●​
+
+Grado I — M01
+Grado II — M02
+Grado III — M03
+Grado IV — M04
+Grado V — M05
+
+La progressione rimane sequenziale.
+Non viene introdotto alcun bypass dei Gradi in assenza di una specifica eccezione
+normativa.
+
+VII.9.3 — Pilastri
+Il materiale attualmente recuperato non contiene una matrice normativa sufficientemente
+completa per fissare definitivamente i Pilastri associati a Elemental Magic.
+Pertanto il presente blocco non stabilisce nuovi valori.
+
+La relazione:
+Elemental Magic → Pilastri → Gradi
+rimane OPEN fino al recupero del relativo record verificabile.
+
+VII.9.4 — Elementi
+Il nome della Scuola identifica una struttura Elemental, ma il materiale recuperato in questa
+ricerca non fornisce un registro normativo completo degli elementi disponibili e delle relative
+limitazioni.
+Non vengono quindi canonizzati in questa sezione:
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco definitivo degli elementi;
+corrispondenza elemento → Incantesimo;
+limiti per elemento;
+interazioni tra elementi;
+effetti speciali;
+resistenze o vulnerabilità specifiche.
+
+Questi dati dovranno provenire dal relativo materiale normativo o dal Registro degli
+Incantesimi.
+
+VII.9.5 — Esecuzione
+Elemental Magic utilizza la struttura generale dell'esecuzione magica.
+Eventuali requisiti relativi a:
+●​
+●​
+●​
+●​
+●​
+●​
+
+gesti;
+vocalizzazione;
+catalizzatori;
+componenti;
+condizioni ambientali;
+materiali specifici;
+
+non vengono fissati in assenza del relativo record.
+La presente sezione non introduce quindi procedure obbligatorie non documentate.
+
+VII.9.6 — PM e AP
+Elemental Magic utilizza le risorse generali del sistema.
+PM e AP rimangono risorse distinte e non sono automaticamente convertibili l'una nell'altra.
+La formula generale del PM rimane:
+
+PM = floor(FAT/2) + floor((INT+EGO+CAR+COG)/4)
+con recupero ordinario di 1 PM ogni 24 ore.
+La formula generale degli AP rimane:
+AP = floor((COO+INT)/5)+2
+Gli eventuali costi specifici degli Incantesimi Elementali devono essere definiti nei relativi
+record.
+
+VII.9.7 — CAP e Malus
+Elemental Magic è soggetta ai cancelli generali di CAP e ai Malus di Grado.
+Non viene trasferita automaticamente alla magia una tabella CAP proveniente dai Talenti di
+Polo V.
+Analogamente, non viene introdotta una nuova sequenza numerica dei Malus senza una
+fonte specifica.
+Entrambi gli aspetti rimangono OPEN per la parte specifica della Scuola.
+
+VII.9.8 — Incantesimi
+Gli Incantesimi Elementali devono essere trattati nel Registro degli Incantesimi, previsto
+dal Master Core alla sezione VII.16.
+Il presente blocco definisce quindi la posizione della Scuola nell'architettura, non il catalogo
+completo degli Incantesimi.
+Gli identificativi degli Incantesimi non devono essere confusi con gli identificativi dei Talenti.
+
+VII.9.9 — Interazioni
+Si applicano le regole generali di:
+●​
+●​
+●​
+●​
+●​
+●​
+
+Anti-Stacking;
+Anti-Chain;
+priorità delle regole;
+CAP come cancello;
+PExp come risorsa di sviluppo;
+separazione tra Competenza, Talento, Scuola e Incantesimo.
+
+Eventuali eccezioni Elemental-specifiche devono essere esplicitamente autorizzate dal
+relativo record.
+
+VII.9.10 — Stato del blocco
+Il materiale attualmente recuperato consente di confermare:
+Elemental Magic = Scuola del Polo V / Infrastruttura Magica.
+Non consente invece di promuovere a LOCK:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+matrice dei Pilastri;
+accesso numerico ai Gradi;
+Malus specifici;
+catalogo degli elementi;
+requisiti di esecuzione;
+costi specifici PM/AP;
+interazioni elemento/elemento;
+effetti speciali;
+resistenze e vulnerabilità;
+Talenti Elemental specifici.
+
+Questi elementi restano OPEN.
+STATO FINALE VII.9:​
+ARCHITETTURA CONSOLIDATA — ELEMENTAL MAGIC RULESET OPEN
+
+VII.9 — ELEMENTAL MAGIC
+Stato: ARCHITETTURA CONFERMATA / REGOLAMENTO SPECIFICO OPEN
+La Elemental Magic costituisce uno dei rami della struttura magica di Polo V —
+Esoterico/Anomalo.
+È una Scuola magica e non una Competenza aggiuntiva. La struttura delle Competenze
+rimane quindi quella canonica delle 48 Competenze, mentre l'accesso alla Scuola opera
+come requisito esterno al grafo.
+La collocazione di Elemental Magic è esplicitamente prevista nel Master Core tra White
+Magic, Black Magic, Alien Technology, Innate Occult e Transversal.
+
+VII.9.1 — Struttura di accesso
+Elemental Magic segue la struttura generale del sistema magico:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione → Effetto
+L'accesso a un Incantesimo Elementale richiede quindi il rispetto dei cancelli previsti dal
+sistema generale.
+La spesa di PExp non sostituisce automaticamente un requisito di Scuola, Grado, CAP,
+Competenza o altro prerequisito.
+
+VII.9.2 — Gradi
+Elemental Magic utilizza la struttura generale dei cinque Gradi magici:
+●​
+●​
+●​
+●​
+●​
+
+Grado I — M01
+Grado II — M02
+Grado III — M03
+Grado IV — M04
+Grado V — M05
+
+La progressione rimane sequenziale.
+Non viene introdotto alcun bypass dei Gradi in assenza di una specifica eccezione
+normativa.
+
+VII.9.3 — Pilastri
+Il materiale attualmente recuperato non contiene una matrice normativa sufficientemente
+completa per fissare definitivamente i Pilastri associati a Elemental Magic.
+Pertanto il presente blocco non stabilisce nuovi valori.
+
+La relazione:
+Elemental Magic → Pilastri → Gradi
+rimane OPEN fino al recupero del relativo record verificabile.
+
+VII.9.4 — Elementi
+Il nome della Scuola identifica una struttura Elemental, ma il materiale recuperato in questa
+ricerca non fornisce un registro normativo completo degli elementi disponibili e delle relative
+limitazioni.
+Non vengono quindi canonizzati in questa sezione:
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco definitivo degli elementi;
+corrispondenza elemento → Incantesimo;
+limiti per elemento;
+interazioni tra elementi;
+effetti speciali;
+resistenze o vulnerabilità specifiche.
+
+Questi dati dovranno provenire dal relativo materiale normativo o dal Registro degli
+Incantesimi.
+
+VII.9.5 — Esecuzione
+Elemental Magic utilizza la struttura generale dell'esecuzione magica.
+Eventuali requisiti relativi a:
+●​
+●​
+●​
+●​
+●​
+●​
+
+gesti;
+vocalizzazione;
+catalizzatori;
+componenti;
+condizioni ambientali;
+materiali specifici;
+
+non vengono fissati in assenza del relativo record.
+La presente sezione non introduce quindi procedure obbligatorie non documentate.
+
+VII.9.6 — PM e AP
+Elemental Magic utilizza le risorse generali del sistema.
+PM e AP rimangono risorse distinte e non sono automaticamente convertibili l'una nell'altra.
+La formula generale del PM rimane:
+
+PM = floor(FAT/2) + floor((INT+EGO+CAR+COG)/4)
+con recupero ordinario di 1 PM ogni 24 ore.
+La formula generale degli AP rimane:
+AP = floor((COO+INT)/5)+2
+Gli eventuali costi specifici degli Incantesimi Elementali devono essere definiti nei relativi
+record.
+
+VII.9.7 — CAP e Malus
+Elemental Magic è soggetta ai cancelli generali di CAP e ai Malus di Grado.
+Non viene trasferita automaticamente alla magia una tabella CAP proveniente dai Talenti di
+Polo V.
+Analogamente, non viene introdotta una nuova sequenza numerica dei Malus senza una
+fonte specifica.
+Entrambi gli aspetti rimangono OPEN per la parte specifica della Scuola.
+
+VII.9.8 — Incantesimi
+Gli Incantesimi Elementali devono essere trattati nel Registro degli Incantesimi, previsto
+dal Master Core alla sezione VII.16.
+Il presente blocco definisce quindi la posizione della Scuola nell'architettura, non il catalogo
+completo degli Incantesimi.
+Gli identificativi degli Incantesimi non devono essere confusi con gli identificativi dei Talenti.
+
+VII.9.9 — Interazioni
+Si applicano le regole generali di:
+●​
+●​
+●​
+●​
+●​
+●​
+
+Anti-Stacking;
+Anti-Chain;
+priorità delle regole;
+CAP come cancello;
+PExp come risorsa di sviluppo;
+separazione tra Competenza, Talento, Scuola e Incantesimo.
+
+Eventuali eccezioni Elemental-specifiche devono essere esplicitamente autorizzate dal
+relativo record.
+
+VII.9.10 — Stato del blocco
+Il materiale attualmente recuperato consente di confermare:
+Elemental Magic = Scuola del Polo V / Infrastruttura Magica.
+Non consente invece di promuovere a LOCK:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+matrice dei Pilastri;
+accesso numerico ai Gradi;
+Malus specifici;
+catalogo degli elementi;
+requisiti di esecuzione;
+costi specifici PM/AP;
+interazioni elemento/elemento;
+effetti speciali;
+resistenze e vulnerabilità;
+Talenti Elemental specifici.
+
+Questi elementi restano OPEN.
+STATO FINALE VII.9:​
+ARCHITETTURA CONSOLIDATA — ELEMENTAL MAGIC RULESET OPEN
+
+VII.11 — INNATE OCCULT
+Stato: ARCHITETTURA CONFERMATA / REGOLAMENTO SPECIFICO OPEN
+Innate Occult costituisce uno dei rami del Polo V — Esoterico/Anomalo.
+La Scuola è collocata nella struttura ufficiale dell'Infrastruttura Magica tra Alien Technology
+e Transversal.
+Innate Occult è una Scuola magica, non una Competenza aggiuntiva. Il numero delle
+Competenze canoniche rimane quindi 48.
+
+VII.11.1 — Struttura della Scuola
+Innate Occult utilizza la struttura generale della magia:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione → Effetto
+La Scuola non sostituisce la relativa Competenza di Lancio Magia.
+La spesa di PExp non consente automaticamente di ignorare i cancelli di Scuola, Grado,
+CAP, Competenza o prerequisiti.
+
+VII.11.2 — Gradi
+La progressione magica utilizza i cinque Gradi:
+●​
+●​
+●​
+●​
+●​
+
+Grado I — M01
+Grado II — M02
+Grado III — M03
+Grado IV — M04
+Grado V — M05
+
+La progressione ordinaria rimane sequenziale.
+Non viene introdotto alcun salto di Grado in assenza di una specifica eccezione
+documentata.
+
+VII.11.3 — Natura Innata
+La denominazione Innate Occult identifica una Scuola distinta dalle altre branche del Polo
+V.
+Il termine non viene però utilizzato per introdurre automaticamente nuove meccaniche quali:
+●​ attivazione automatica;
+●​ assenza di componenti;
+
+●​
+●​
+●​
+●​
+●​
+
+assenza di rituali;
+costo ridotto;
+lancio istintivo;
+immunità ai Malus;
+conversione di PM/AP.
+
+Eventuali proprietà specifiche devono provenire dai relativi record normativi.
+
+VII.11.4 — Pilastri
+Il materiale attualmente recuperato non fornisce una matrice completa e verificabile dei
+Pilastri associati a Innate Occult.
+Pertanto non viene fissata una combinazione numerica in questo blocco.
+La relazione:
+Innate Occult → Pilastri → Gradi
+rimane OPEN.
+
+VII.11.5 — Accesso ai Gradi
+Il CAP di Creazione rimane 14, mentre il CAP assoluto del sistema rimane 18.
+Questi valori costituiscono i limiti generali del sistema e non stabiliscono automaticamente il
+CAP richiesto da ciascun Grado di Innate Occult.
+Non viene quindi trasferita per analogia la progressione CAP documentata per alcuni
+percorsi di Talenti del Polo V.
+La tabella specifica di accesso ai Gradi rimane OPEN.
+
+VII.11.6 — Esecuzione
+Innate Occult utilizza la struttura generale dell'esecuzione magica.
+Eventuali requisiti relativi a:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+gesti;
+vocalizzazione;
+rituali;
+catalizzatori;
+componenti;
+condizioni ambientali;
+condizioni personali;
+particolari modalità di attivazione;
+
+devono essere definiti dal relativo record.
+Non viene assunta automaticamente alcuna caratteristica speciale derivante dal solo
+concetto di magia innata.
+
+VII.11.7 — PM e AP
+Innate Occult utilizza le risorse generali del sistema.
+PM e AP rimangono risorse separate.
+La formula generale del PM è:
+PM = floor(FAT/2) + floor((INT+EGO+CAR+COG)/4)
+con recupero ordinario di 1 PM ogni 24 ore.
+La formula generale degli AP è:
+AP = floor((COO+INT)/5)+2
+Gli eventuali costi specifici di PM e AP appartengono ai singoli record degli Incantesimi.
+Non viene introdotta alcuna conversione automatica PM ↔ AP.
+
+VII.11.8 — Malus di Grado
+Innate Occult è soggetta alla struttura generale dei Malus di Grado.
+La sequenza numerica specifica non viene duplicata o ricostruita per analogia.
+Eventuali riduzioni, immunità o modificatori propri della Scuola devono essere esplicitamente
+documentati.
+In assenza del relativo record, tali interazioni rimangono OPEN.
+
+VII.11.9 — Incantesimi
+Gli effetti individuali di Innate Occult appartengono al Registro degli Incantesimi e non
+vengono inventati in questa sezione.
+Il Master Core prevede infatti una sezione dedicata al Registro degli Incantesimi.
+Gli eventuali identificativi degli Incantesimi devono rimanere distinti dagli identificativi dei
+Talenti.
+
+VII.11.10 — Interazioni
+
+Si applicano le regole generali del sistema:
+●​
+●​
+●​
+●​
+●​
+●​
+
+Anti-Stacking;
+Anti-Chain;
+priorità delle regole;
+CAP come cancello;
+PExp come risorsa di sviluppo;
+separazione tra Scuola, Competenza, Talento e Incantesimo.
+
+Un eventuale Talento Innate Occult può modificare una procedura soltanto nei limiti
+esplicitamente stabiliti dal suo record.
+Non vengono introdotti bypass generali.
+
+VII.11.11 — Stato del blocco
+Sono confermati:
+Innate Occult = Scuola del Polo V / ramo dell'Infrastruttura Magica.
+Rimangono OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+matrice definitiva dei Pilastri;
+CAP specifici dei Gradi;
+Malus numerici;
+modalità di esecuzione;
+requisiti speciali;
+costi PM/AP specifici;
+catalogo degli Incantesimi;
+eventuali Talenti specifici;
+interazioni speciali;
+eventuali eccezioni proprie della Scuola.
+
+STATO FINALE VII.11:​
+ARCHITETTURA CONSOLIDATA — INNATE OCCULT RULESET OPEN
+
+VII.12 — TRANSVERSAL
+Stato: ARCHITETTURA CONFERMATA / REGOLAMENTO SPECIFICO OPEN
+Transversal costituisce il sesto ramo nominale del Polo V — Esoterico/Anomalo, accanto
+a White, Black, Elemental, Alien Technology e Innate Occult.
+Transversal deve tuttavia essere trattato come eccezione strutturale e non come una
+normale Scuola equivalente alle altre cinque.
+
+VII.12.1 — Natura di Transversal
+Transversal rappresenta una struttura destinata a operare attraverso più ambiti della
+magia.
+Non viene quindi istituita una nuova Competenza per Transversal.
+Il sistema conserva le 48 Competenze canoniche e le cinque Competenze di Lancio
+Magia:
+●​
+●​
+●​
+●​
+●​
+
+M01 — Lancio Incantesimi I
+M02 — Lancio Incantesimi II
+M03 — Lancio Incantesimi III
+M04 — Lancio Incantesimi IV
+M05 — Lancio Incantesimi V
+
+Transversal non aggiunge un sesto nodo alla sequenza M01–M05.
+
+VII.12.2 — Eccezione alla struttura ordinaria
+La progressione ordinaria della magia è sequenziale:
+I → II → III → IV → V
+Transversal costituisce un'eccezione a questa struttura soltanto nei limiti in cui tale
+eccezione sia esplicitamente prevista dal relativo record.
+Non viene quindi introdotto un bypass universale dei Gradi.
+In particolare, il solo possesso di una capacità Transversal non consente automaticamente
+di:
+●​
+●​
+●​
+●​
+●​
+
+saltare un Grado;
+ignorare un prerequisito;
+superare il CAP;
+sostituire una Competenza;
+eliminare un costo PExp;
+
+●​ ignorare PM/AP;
+●​ annullare automaticamente un Malus.
+
+VII.12.3 — Relazione con le Scuole
+Transversal non viene trattato come una nuova Scuola indipendente con una propria matrice
+completamente separata.
+La sua funzione deve essere determinata dai singoli record e dalle eventuali interazioni
+esplicitamente autorizzate con le altre branche:
+●​
+●​
+●​
+●​
+●​
+
+White Magic;
+Black Magic;
+Elemental Magic;
+Alien Technology;
+Innate Occult.
+
+Non viene quindi stabilita una relazione automatica tra Transversal e una o più Scuole.
+
+VII.12.4 — Pilastri
+Il materiale attualmente recuperato non fornisce una matrice normativa completa dei Pilastri
+associati a Transversal.
+Non viene pertanto introdotta una nuova combinazione numerica.
+La relazione:
+Transversal → Pilastri → Grado
+rimane OPEN.
+
+VII.12.5 — Costi e progressione
+Transversal utilizza PExp, che costituisce la stessa risorsa indicata storicamente anche
+come BP.
+PExp = BP
+Non sono due valute differenti.
+I costi specifici delle capacità Transversal devono essere determinati dai relativi record.
+Non viene applicata automaticamente la progressione di costo di una diversa Scuola o dei
+Talenti documentati.
+
+VII.12.6 — CAP
+
+Il CAP rimane un cancello di accesso e non una valuta.
+Sono confermati i limiti generali del sistema:
+●​ CAP di Creazione: 14
+●​ CAP Assoluto: 18
+Il CAP specifico richiesto da una capacità Transversal rimane però OPEN se non
+esplicitamente documentato.
+
+VII.12.7 — PM, AP e Malus
+Transversal utilizza le risorse generali della magia.
+PM e AP restano distinti.
+Formula PM:
+PM = floor(FAT/2) + floor((INT+EGO+CAR+COG)/4)
+Formula AP:
+AP = floor((COO+INT)/5)+2
+Eventuali riduzioni, aumenti o conversioni specifiche devono essere esplicitamente
+autorizzati dal relativo record.
+Lo stesso principio vale per i Malus di Grado: non vengono automaticamente eliminati o
+ridotti dal solo fatto che una capacità appartenga a Transversal.
+
+VII.12.8 — Funzione trasversale
+La caratteristica fondamentale di Transversal è quindi la capacità di interagire con
+strutture diverse, non l'introduzione di una nuova categoria di risorsa o di una nuova
+Competenza.
+Qualsiasi effetto trasversale deve essere espresso nel relativo record attraverso una
+modifica chiaramente definita di:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+accesso;
+requisito;
+esecuzione;
+costo;
+interazione;
+effetto;
+compatibilità tra Scuole.
+
+In assenza di una definizione esplicita, non si presume alcuna eccezione.
+
+VII.12.9 — Anti-Stacking
+Le capacità Transversal sono soggette alla regola generale di Anti-Stacking.
+Un effetto Transversal che modifica un parametro già modificato da un'altra fonte non
+produce automaticamente una somma dei modificatori.
+La cumulabilità deve essere autorizzata esplicitamente.
+Transversal non costituisce quindi un bypass dell'Anti-Stacking.
+
+VII.12.10 — Anti-Chain
+Si applica inoltre la regola generale di Anti-Chain.
+Una capacità Transversal non genera automaticamente azioni, reazioni o ulteriori procedure
+concatenate.
+Eventuali azioni aggiuntive devono essere esplicitamente previste dal relativo record e
+rispettare i limiti dell'Action Economy.
+
+VII.12.11 — Registro
+Gli effetti individuali di Transversal non vengono inventati in questa sezione.
+Dovranno essere recuperati nei relativi registri dei Talenti e degli Incantesimi,
+mantenendo separate le due categorie.
+L'Indice Master prevede infatti un registro dedicato ai Talenti e, nell'Infrastruttura Magica, un
+Registro degli Incantesimi.
+
+VII.12.12 — Stato del blocco
+Sono confermati:
+Transversal = ramo speciale del Polo V / struttura trasversale della magia.
+Rimangono OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco dei record Transversal;
+costi PExp individuali;
+CAP individuali;
+Pilastri;
+requisiti;
+relazione precisa con le cinque Scuole;
+eventuali eccezioni ai Gradi;
+Malus;
+
+●​
+●​
+●​
+●​
+
+costi PM/AP;
+effetti;
+procedure di esecuzione;
+interazioni specifiche.
+
+STATO FINALE VII.12:​
+ARCHITETTURA CONSOLIDATA
+EXCEPTION-BASED
+
+—
+
+TRANSVERSAL
+
+RULESET
+
+OPEN
+
+/
+
+VII.13
+—
+RITUALI,
+GESTI,
+VOCALIZZAZIONE E CATALIZZATORI
+Stato: ARCHITETTURA CONFERMATA / PROCEDURE SPECIFICHE OPEN
+La presente sezione definisce la posizione dei requisiti di esecuzione all'interno
+dell'Infrastruttura Magica di 3-ABYSSIS.
+Rituali, gesti, vocalizzazione e catalizzatori non costituiscono nuove Competenze e non
+modificano il numero delle 48 Competenze canoniche.
+La loro funzione appartiene alla fase di Esecuzione dell'azione magica.
+
+VII.13.1 — Posizione nella sequenza magica
+La struttura generale rimane:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Esecuzione → Effetto
+Rituali, gesti, vocalizzazione e catalizzatori operano quindi dopo la determinazione
+dell'Incantesimo e prima della sua risoluzione finale, quando il relativo record li prevede.
+Non costituiscono automaticamente requisiti universali per ogni forma di magia.
+
+VII.13.2 — Rituali
+Un Rituale rappresenta una modalità di esecuzione che richiede una procedura specifica
+anziché una semplice attivazione immediata.
+La fonte attualmente recuperata non stabilisce:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+durata universale;
+numero di fasi;
+costo aggiuntivo;
+area;
+interruzione;
+preparazione obbligatoria;
+conseguenze del rituale fallito.
+
+Questi elementi rimangono OPEN e devono essere definiti dal relativo regolamento o dal
+singolo record.
+
+VII.13.3 — Gesti
+I Gesti costituiscono una possibile componente dell'esecuzione magica.
+
+Non viene stabilito un costo universale in AP né un modificatore automatico al test.
+Non viene inoltre assunto che ogni Scuola richieda necessariamente gesti.
+Eventuali requisiti relativi a movimento delle mani, postura, immobilità o possibilità di essere
+interrotti devono essere esplicitamente indicati dal relativo record.
+
+VII.13.4 — Vocalizzazione
+La Vocalizzazione costituisce un'altra possibile componente dell'esecuzione.
+Non viene fissato un requisito universale di parlare, pronunciare formule o mantenere una
+vocalizzazione continua.
+Restano OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+durata della vocalizzazione;
+volume;
+possibilità di essere uditi;
+interruzione;
+impedimenti fisici;
+eventuali modificatori;
+conseguenze della perdita della vocalizzazione.
+
+VII.13.5 — Catalizzatori
+Un Catalizzatore è un possibile requisito materiale o strumentale dell'esecuzione magica.
+Il catalizzatore non viene trattato automaticamente come una nuova risorsa universale.
+Il relativo record deve stabilire, quando applicabile:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+quale oggetto viene utilizzato;
+se è consumato;
+se è riutilizzabile;
+se è sostituibile;
+eventuale costo;
+eventuali requisiti di possesso;
+eventuali conseguenze della sua perdita o distruzione.
+
+La catalogazione degli Oggetti/Catalizzatori Magici è prevista separatamente nel Master
+Core.
+
+VII.13.6 — Combinazione dei requisiti
+Rituale, gesto, vocalizzazione e catalizzatore sono categorie distinte.
+La presenza di una categoria non implica automaticamente la presenza delle altre.
+
+Pertanto non viene stabilita una formula universale del tipo:
+Rituale + Gesto + Vocalizzazione + Catalizzatore = magia completa.
+La combinazione effettiva deve essere determinata dalla Scuola, dall'Incantesimo o dal
+relativo record quando tale informazione è disponibile.
+
+VII.13.7 — Interruzione dell'esecuzione
+La fonte attuale non fornisce una procedura definitiva per l'interruzione di un'esecuzione
+magica.
+Non vengono quindi canonizzate conseguenze automatiche quali:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+perdita di PM;
+perdita di AP;
+Fumble;
+danno;
+collasso magico;
+avanzamento del Clock;
+distruzione del catalizzatore.
+
+Qualunque conseguenza dovrà essere definita dal relativo sistema.
+
+VII.13.8 — Relazione con PM e AP
+I requisiti di esecuzione non modificano automaticamente i costi di PM o AP.
+PM e AP rimangono risorse distinte.
+Un eventuale costo aggiuntivo derivante da una procedura rituale, da un catalizzatore o da
+una particolare modalità di esecuzione deve essere esplicitamente indicato.
+
+VII.13.9 — Relazione con Talenti
+Un Talento può modificare una procedura di esecuzione soltanto se il relativo record lo
+autorizza esplicitamente.
+Non viene quindi assunto che un Talento possa:
+●​
+●​
+●​
+●​
+●​
+
+eliminare automaticamente un rituale;
+eliminare la vocalizzazione;
+sostituire un catalizzatore;
+ridurre automaticamente i costi;
+ignorare un requisito di Scuola o Grado.
+
+Si applicano inoltre le regole generali di Anti-Stacking.
+
+VII.13.10 — Stato del blocco
+La struttura concettuale è confermata:
+Rituali, Gesti, Vocalizzazione e Catalizzatori = possibili requisiti della fase di
+Esecuzione della magia.
+Rimangono OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+requisiti per Scuola;
+requisiti per Grado;
+durata;
+costi;
+AP;
+interruzione;
+modificatori;
+conseguenze del fallimento;
+consumo dei catalizzatori;
+sostituzione dei catalizzatori;
+interazioni con Talenti;
+interazioni con Incantesimi;
+procedure rituali specifiche.
+
+STATO FINALE VII.13:​
+ARCHITETTURA CONSOLIDATA — PROCEDURE DI ESECUZIONE OPEN
+
+VII.14 — ERBE,
+COMPONENTI
+
+OLI,
+
+INCENSI
+
+E
+
+Stato: ARCHITETTURA CONFERMATA / REGOLE SPECIFICHE OPEN
+Erbe, oli, incensi e componenti costituiscono una categoria di possibili requisiti materiali
+dell'esecuzione magica.
+La sezione è distinta da VII.13 — Rituali, gesti, vocalizzazione e catalizzatori e non
+introduce nuove Competenze o nuove risorse fondamentali.
+La struttura delle 48 Competenze canoniche rimane invariata.
+
+VII.14.1 — Funzione
+Un componente materiale può essere richiesto da una Scuola, da un Incantesimo o da una
+specifica procedura magica.
+La presenza di questa categoria non implica però che ogni Incantesimo richieda
+automaticamente un componente.
+La struttura generale rimane:
+Pilastri → Scuola → Grado → Competenza → Incantesimo → Requisiti → Esecuzione
+→ Effetto
+Erbe, oli, incensi e componenti appartengono alla fase dei Requisiti/Esecuzione quando
+esplicitamente previsti.
+
+VII.14.2 — Erbe
+Le erbe possono costituire componenti materiali di una procedura magica.
+Il materiale attualmente recuperato non permette di fissare:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco delle erbe;
+ID;
+rarità;
+costo;
+quantità;
+consumo;
+durata;
+effetti;
+sostituzioni;
+reperibilità.
+
+Questi elementi rimangono OPEN.
+
+VII.14.3 — Oli
+Gli oli costituiscono una seconda categoria di componente materiale.
+Non viene assunto automaticamente che un olio sia consumato durante ogni utilizzo.
+Non vengono inoltre stabiliti senza fonte:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+tipi di olio;
+quantità;
+prezzo;
+durata;
+modalità di applicazione;
+effetti;
+requisiti di conservazione;
+possibilità di sostituzione.
+
+Tali dati rimangono OPEN.
+
+VII.14.4 — Incensi
+Gli incensi costituiscono una possibile componente materiale o procedurale.
+Il loro utilizzo non implica automaticamente una durata rituale determinata.
+Non viene quindi canonizzata alcuna regola universale relativa a:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+durata della combustione;
+area interessata;
+quantità;
+consumo;
+tempo di preparazione;
+effetti;
+interruzione;
+sostituzione.
+
+Questi aspetti rimangono OPEN.
+
+VII.14.5 — Componenti
+Il termine componente identifica in modo generale un requisito materiale associato a
+un'operazione magica.
+Un componente può essere specifico di:
+●​ una Scuola;
+
+●​
+●​
+●​
+●​
+
+un Grado;
+un Incantesimo;
+una procedura;
+una particolare condizione di esecuzione.
+
+Non viene quindi istituito un componente universale valido per tutta la magia.
+
+VII.14.6 — Consumo
+Non viene stabilita una regola universale secondo cui tutti i componenti vengono consumati.
+Il singolo record dovrà specificare, quando necessario, se il componente è:
+●​
+●​
+●​
+●​
+●​
+●​
+
+consumabile;
+riutilizzabile;
+parzialmente consumato;
+sostituibile;
+indispensabile;
+opzionale.
+
+In assenza di tale specificazione, il comportamento del componente rimane OPEN.
+
+VII.14.7 — Costo e reperibilità
+Erbe, oli, incensi e componenti possono avere un valore economico e una reperibilità
+variabile.
+Tuttavia il materiale attualmente recuperato non fornisce una matrice sufficiente per stabilire
+una scala universale.
+Non vengono quindi introdotti prezzi, rarità o difficoltà di reperimento.
+L'eventuale valore economico dovrà essere integrato nei registri dell'Equipment/Materiali e
+nel sistema di Censo e prezzi.
+
+VII.14.8 — Sostituzione
+Non viene introdotta una regola generale di sostituzione.
+Un componente alternativo può essere utilizzato soltanto se il relativo regolamento o
+Incantesimo lo autorizza.
+Non si presume quindi che un componente raro possa essere sostituito automaticamente da
+uno comune mediante un test o una spesa di PExp.
+
+VII.14.9 — Rapporto con Catalizzatori
+
+Componente e Catalizzatore non vengono automaticamente considerati sinonimi.
+Il catalizzatore è trattato nella sezione VII.13 e nel relativo registro degli Oggetti/Catalizzatori
+Magici.
+Erbe, oli, incensi e componenti costituiscono invece una categoria materiale distinta.
+Un singolo oggetto può eventualmente svolgere più funzioni soltanto quando ciò sia
+esplicitamente stabilito dal relativo record.
+
+VII.14.10 — Rapporto con Talenti
+Un Talento può modificare l'utilizzo dei componenti soltanto quando il relativo record lo
+stabilisce.
+Non viene quindi assunto automaticamente che un Talento possa:
+●​
+●​
+●​
+●​
+●​
+●​
+
+eliminare un componente;
+ridurne il costo;
+renderlo riutilizzabile;
+sostituirlo;
+ignorarne la disponibilità;
+trasformarlo in un'altra categoria.
+
+Si applicano inoltre le regole generali di Anti-Stacking.
+
+VII.14.11 — Rapporto con PM e AP
+La presenza di un componente non modifica automaticamente i costi di PM o AP.
+PM e AP rimangono risorse distinte.
+Un eventuale costo aggiuntivo o una riduzione dovuti al componente devono essere
+esplicitamente indicati dal relativo record.
+
+VII.14.12 — Catalogazione
+Gli eventuali componenti dotati di ID, costo, proprietà o funzione propria dovranno essere
+registrati nei cataloghi appropriati.
+La struttura del Programmer Core prevede registri separati per:
+●​
+●​
+●​
+●​
+
+Materiali;
+Oggetti;
+Incantesimi;
+Equipment.
+
+La catalogazione specifica dovrà rispettare la categoria effettiva dell'elemento e non
+confondere componenti, catalizzatori, Talenti e Incantesimi.
+
+VII.14.13 — Stato del blocco
+È confermato:
+Erbe, Oli, Incensi e Componenti = possibili requisiti materiali della magia.
+Rimangono OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+catalogo;
+ID;
+costi;
+rarità;
+reperibilità;
+quantità;
+consumo;
+sostituzione;
+durata;
+effetti;
+relazione specifica con Scuole e Gradi;
+interazioni con Talenti;
+interazioni con Incantesimi;
+eventuali modificatori a PM/AP.
+
+STATO FINALE VII.14:​
+ARCHITETTURA CONSOLIDATA — COMPONENTI MATERIALI OPEN
+
+VII.15 — RESISTENZE, IMMUNITÀ E
+VULNERABILITÀ
+Stato: ARCHITETTURA CONFERMATA / REGOLAMENTO SPECIFICO OPEN
+Resistenze, immunità e vulnerabilità costituiscono un livello di interazione tra Incantesimi,
+effetti e bersagli dell'Infrastruttura Magica.
+La sezione è collocata dopo i requisiti materiali e prima del Registro degli Incantesimi,
+come previsto dall'Indice Master.
+
+VII.15.1 — Distinzione concettuale
+Le tre categorie devono essere mantenute distinte:
+Resistenza​
+indica una capacità del bersaglio di ridurre o contrastare un effetto.
+Immunità​
+indica l'assenza di applicazione di uno specifico effetto nei limiti stabiliti dal relativo record.
+Vulnerabilità​
+indica una condizione nella quale un determinato effetto risulta particolarmente efficace
+secondo le regole applicabili.
+Queste definizioni sono architetturali.
+Il materiale attualmente recuperato non consente di fissare una formula numerica universale
+per nessuna delle tre categorie.
+
+VII.15.2 — Resistenza
+Una Resistenza può essere associata a un bersaglio, a una condizione, a una creatura, a
+un oggetto o a una specifica categoria di effetto.
+Non viene stabilito automaticamente che una Resistenza:
+●​
+●​
+●​
+●​
+●​
+
+dimezzi il danno;
+riduca un valore di una percentuale;
+conceda un bonus al Target;
+annulli un effetto;
+richieda un tiro contrapposto.
+
+La modalità concreta deve essere definita dal relativo record.
+
+VII.15.3 — Immunità
+Un'Immunità deve essere considerata specifica per l'effetto o per la categoria
+espressamente indicata.
+Non viene quindi introdotta una regola secondo cui un'immunità generica protegga
+automaticamente da tutte le conseguenze correlate.
+Quando un record dichiara un'immunità, devono essere identificati chiaramente:
+●​
+●​
+●​
+●​
+●​
+
+l'effetto interessato;
+l'ambito dell'immunità;
+eventuali eccezioni;
+eventuale durata;
+eventuale condizione necessaria.
+
+In assenza di tali dati, l'interazione rimane OPEN.
+
+VII.15.4 — Vulnerabilità
+Una Vulnerabilità costituisce una proprietà specifica del bersaglio o della situazione.
+Non viene stabilito automaticamente un moltiplicatore del danno o dell'effetto.
+Non vengono quindi canonizzati valori quali ×2, +50%, +1 grado o equivalenti senza una
+fonte normativa esplicita.
+La modalità di applicazione deve essere definita dal relativo record.
+
+VII.15.5 — Resistenza non significa Immunità
+Una Resistenza non viene interpretata automaticamente come Immunità.
+Allo stesso modo:
+Vulnerabilità ≠ assenza di Resistenza
+e
+Immunità ≠ Resistenza numericamente elevata.
+Le tre categorie
+separatamente.
+
+rappresentano
+
+proprietà
+
+differenti
+
+e
+
+devono
+
+essere
+
+registrate
+
+VII.15.6 — Interazione con il danno
+Quando un Incantesimo produce danno, l'eventuale Resistenza o Vulnerabilità deve essere
+applicata nel punto previsto dalla procedura specifica dell'effetto.
+
+Non viene introdotta una nuova fase universale che sostituisca il pipeline già definito per il
+combattimento.
+In particolare, non viene assunto automaticamente che una Resistenza magica modifichi:
+●​
+●​
+●​
+●​
+●​
+
+Danno Lordo;
+PEN;
+PA;
+Danno Netto;
+PF.
+
+La posizione esatta deve essere stabilita dal relativo record.
+
+VII.15.7 — Interazione con le Condizioni
+Resistenze, Immunità e Vulnerabilità possono riguardare anche effetti non direttamente
+classificati come danno.
+Tra le categorie di condizioni previste dal Master Core rientrano, fra le altre, Shock, Trauma,
+Ferite, Veleni, Malattie, Corruzione e condizioni mentali/anomale.
+Non viene però trasferita automaticamente una Resistenza da una categoria all'altra.
+Una Resistenza a un determinato effetto deve essere interpretata secondo il suo record.
+
+VII.15.8 — Interazione con Scuole e Gradi
+Una Resistenza, Immunità o Vulnerabilità può essere specifica per:
+●​
+●​
+●​
+●​
+●​
+●​
+
+Scuola;
+Grado;
+Incantesimo;
+categoria di effetto;
+bersaglio;
+condizione.
+
+Non viene introdotta una regola universale secondo cui una Scuola è automaticamente
+resistente o vulnerabile a un'altra.
+Eventuali relazioni tra:
+White / Black / Elemental / Alien Technology / Innate Occult / Transversal
+devono essere esplicitamente documentate.
+
+VII.15.9 — Anti-Stacking
+
+Le modifiche derivanti da Resistenze, Immunità e Vulnerabilità sono soggette al principio
+generale di Anti-Stacking.
+Due effetti che modificano lo stesso parametro non si sommano automaticamente.
+La cumulabilità deve essere esplicitamente autorizzata.
+Non viene introdotto un limite numerico universale al numero di Resistenze possedibili.
+
+VII.15.10 — Priorità
+In caso di interazione tra un effetto e una Resistenza, Immunità o Vulnerabilità, si applica la
+gerarchia generale:
+Regola specifica → Regola generale → Eccezione applicabile → Gestione esplicita del
+conflitto
+Se nessuna fonte stabilisce la priorità, il conflitto deve essere registrato e non risolto
+arbitrariamente.
+
+VII.15.11 — Catalogazione
+Le Resistenze, Immunità e Vulnerabilità non costituiscono automaticamente nuove
+Competenze o Talenti.
+Devono essere registrate nel record dell'entità alla quale appartengono oppure nel record
+dell'effetto che le produce.
+Il Registro degli Incantesimi costituisce il riferimento per gli effetti magici individuali; i
+registri delle creature, NPC e altri elementi del sistema mantengono invece le proprietà dei
+rispettivi bersagli.
+
+VII.15.12 — Stato del blocco
+È confermato:
+Resistenze, Immunità e Vulnerabilità = livello di interazione tra effetti e bersagli.
+Rimangono OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+formule numeriche;
+percentuali;
+moltiplicatori;
+bonus/malus al Target;
+ordine esatto di applicazione;
+interazioni con PEN/PA;
+interazioni con PF;
+interazioni con Condizioni;
+
+●​
+●​
+●​
+●​
+●​
+●​
+
+durata;
+cumulabilità specifica;
+resistenze per Scuola;
+immunità per Scuola;
+vulnerabilità per Scuola;
+catalogo individuale.
+
+STATO FINALE VII.15:​
+ARCHITETTURA CONSOLIDATA — REGOLE NUMERICHE E CASISTICHE OPEN
+
+VII.16 — REGISTRO DEGLI INCANTESIMI
+Stato: STRUTTURA CONFERMATA / REGISTRO OPERATIVO OPEN
+Il Registro degli Incantesimi costituisce il catalogo tecnico degli effetti magici utilizzabili nel
+sistema 3-ABYSSIS.
+La sua funzione è distinta dalle sezioni che definiscono l'architettura generale della magia.
+Le sezioni VII.1–VII.15 definiscono infatti i principi, i Gradi, l'accesso, le risorse, le Scuole, le
+procedure di esecuzione e le interazioni generali.
+Il Registro contiene invece i singoli record degli Incantesimi.
+
+VII.16.1 — Separazione tra regola e record
+La distinzione fondamentale è:
+Regola di sistema → definisce come funziona la magia.
+Record dell'Incantesimo → definisce cosa fa quello specifico Incantesimo.
+Il Registro non deve quindi duplicare integralmente le regole generali di VII.1–VII.15.
+Ogni record deve richiamare le regole generali applicabili e specificare solamente gli
+elementi propri dell'Incantesimo.
+
+VII.16.2 — Identificativo
+Ogni Incantesimo deve possedere un ID tecnico univoco.
+L'ID deve permettere di distinguere almeno:
+●​ Scuola;
+●​ categoria del record;
+●​ numero progressivo.
+Gli identificativi eventualmente presenti nei materiali precedenti non vengono promossi
+automaticamente a catalogo definitivo senza verifica del relativo record.
+In particolare, un identificativo MGK-* non deve essere interpretato automaticamente come
+Talento.
+Talenti, Incantesimi e Oggetti/Catalizzatori Magici sono registri distinti.
+
+VII.16.3 — Campi del record
+
+Il formato definitivo del Registro dovrà contenere almeno le informazioni necessarie alla
+risoluzione dell'Incantesimo.
+Campi strutturali previsti:
+Campo
+
+Funzione
+
+ID
+
+Identificativo tecnico univoco
+
+Nome
+
+Nome dell'Incantesimo
+
+Scuola
+
+White, Black, Elemental, Alien Technology,
+Innate Occult o eventuale Transversal
+
+Grado
+
+Grado I–V
+
+Competenza
+
+M01–M05 richiesta
+
+Effetto
+
+Risultato prodotto dall'Incantesimo
+
+PExp
+
+Eventuale costo/requisito documentato
+
+PM
+
+Costo in PM, se previsto
+
+AP
+
+Costo in AP, se previsto
+
+CAP
+
+Requisito di CAP, se previsto
+
+Prerequisiti
+
+Eventuali condizioni aggiuntive
+
+Esecuzione
+
+Modalità richiesta
+
+Componenti
+
+Eventuali materiali
+
+Durata
+
+Se prevista
+
+Portata/Area
+
+Se prevista
+
+Bersaglio
+
+Se previsto
+
+Resistenze
+
+Eventuali interazioni
+
+Stato
+
+LOCK / BETA / NEEDS TEST / OPEN /
+ecc.
+
+La presenza di un campo non significa che ogni record debba necessariamente avere un
+valore diverso da N/A.
+
+VII.16.4 — Scuola
+Ogni Incantesimo deve essere associato alla relativa Scuola quando questa è prevista dal
+record.
+
+Le Scuole riconosciute dalla struttura di Polo V sono:
+●​
+●​
+●​
+●​
+●​
+●​
+
+White Magic
+Black Magic
+Elemental Magic
+Alien Technology
+Innate Occult
+Transversal
+
+Transversal mantiene la propria natura eccezionale già definita in VII.12 e non deve essere
+trasformata automaticamente in una normale sesta Scuola.
+
+VII.16.5 — Grado
+Ogni Incantesimo deve indicare il proprio Grado.
+La struttura generale utilizza:
+I → II → III → IV → V
+con le relative Competenze:
+M01 → M02 → M03 → M04 → M05
+Il Grado dell'Incantesimo non viene dedotto esclusivamente dal nome o dall'effetto.
+Deve essere presente nel relativo record.
+
+VII.16.6 — Effetto
+L'Effetto rappresenta il risultato concreto dell'Incantesimo.
+Il testo dell'effetto deve essere sufficientemente preciso da permettere alla Guida di risolvere
+l'Incantesimo senza dover creare una nuova regola durante il gioco.
+Quando un effetto introduce una procedura non ancora definita dal sistema generale, quella
+procedura deve essere identificata come OPEN o NEEDS TEST, anziché essere completata
+arbitrariamente.
+
+VII.16.7 — Costi
+Il Registro deve distinguere chiaramente:
+●​
+●​
+●​
+●​
+●​
+
+PExp;
+PM;
+AP;
+eventuali costi materiali;
+eventuali altri requisiti.
+
+Questi valori non devono essere confusi tra loro.
+In particolare:
+PExp = BP
+e rappresentano la stessa risorsa.
+PM e AP rimangono invece risorse operative distinte.
+
+VII.16.8 — Requisiti
+Un Incantesimo può possedere requisiti specifici.
+Tra questi possono rientrare, quando esplicitamente previsti:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Scuola;
+Grado;
+CAP;
+Competenza;
+Talento;
+materiale;
+catalizzatore;
+rituale;
+gesto;
+vocalizzazione;
+condizione speciale.
+
+Un requisito non deve essere inventato per completare un record incompleto.
+
+VII.16.9 — Esecuzione
+Il campo Esecuzione deve indicare come l'Incantesimo viene attivato.
+Quando applicabile, il record può richiamare le categorie definite in VII.13 e VII.14:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Rituale;
+Gesto;
+Vocalizzazione;
+Catalizzatore;
+Erba;
+Olio;
+Incenso;
+Componente.
+
+Il Registro non deve però trasformare automaticamente queste categorie in requisiti
+universali.
+
+VII.16.10 — Resistenze, immunità e vulnerabilità
+Quando un Incantesimo interagisce con Resistenze, Immunità o Vulnerabilità, il relativo
+record deve indicare tale interazione.
+Non vengono introdotti automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+
+moltiplicatori;
+percentuali;
+riduzioni;
+bonus;
+penalità;
+annullamenti.
+
+La procedura deve provenire dal record o dalle regole generali già LOCK.
+
+VII.16.11 — Stati del record
+Ogni Incantesimo deve conservare il proprio stato normativo.
+Gli stati riconosciuti dal Programmer Core comprendono:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un Incantesimo OPEN rimane visibile nel Registro.
+Lo stato OPEN indica che il record esiste o è previsto ma non è ancora sufficientemente
+definito per essere trattato come regola definitiva.
+
+VII.16.12 — Record incompleti
+Un record incompleto non deve essere completato mediante inferenza.
+Esempio:
+se sono noti:
+ID + Nome + Scuola + Grado
+ma non sono noti:
+
+Effetto + PM + AP + requisiti
+il record rimane presente con i campi mancanti marcati OPEN.
+Questo mantiene la tracciabilità del catalogo senza trasformare un'ipotesi in una regola.
+
+VII.16.13 — Separazione dai Talenti
+Un Incantesimo non è un Talento.
+Un Talento può modificare una procedura magica se il suo record lo autorizza, ma i due
+elementi appartengono a registri differenti.
+Analogamente:
+Incantesimo ≠ Catalizzatore
+e
+Incantesimo ≠ Oggetto Magico.
+Questa separazione è necessaria per mantenere coerenti gli ID e le responsabilità dei
+diversi registri.
+
+VII.16.14 — Registro tecnico e manuale
+Il Registro degli Incantesimi è un catalogo tecnico.
+Il manuale giocabile deve presentare al giocatore soltanto le informazioni necessarie
+all'utilizzo dell'Incantesimo.
+La tracciabilità completa può essere mantenuta nel Registro Master, senza appesantire la
+sezione regolamentare.
+Il Programmer Core prevede inoltre una Scheda Incantesimo dedicata tra gli strumenti di
+gioco.
+
+VII.16.15 — Stato attuale del catalogo
+La struttura del Registro è confermata.
+Non viene invece dichiarato completo il catalogo degli Incantesimi.
+La ricerca attuale non consente di promuovere a catalogo definitivo:
+●​ numero totale degli Incantesimi;
+●​ distribuzione definitiva per Scuola;
+●​ nomenclatura completa;
+
+●​
+●​
+●​
+●​
+
+costi individuali;
+effetti individuali;
+prerequisiti individuali;
+matrice completa Scuola → Grado → Incantesimo.
+
+Questi elementi rimangono OPEN fino al recupero e alla verifica dei record effettivi.
+STATO FINALE VII.16:​
+REGISTRO STRUTTURALMENTE DEFINITO — CATALOGO DEGLI INCANTESIMI
+OPEN
+
+VII.17
+—
+REGISTRO
+DEGLI
+OGGETTI/CATALIZZATORI MAGICI
+Stato: STRUTTURA CONFERMATA / REGISTRO OPERATIVO OPEN
+Il Registro degli Oggetti/Catalizzatori Magici costituisce il catalogo tecnico degli oggetti
+destinati a interagire direttamente con l'Infrastruttura Magica.
+La sezione è distinta sia dal Registro degli Incantesimi sia dal successivo sistema
+generale di Equipment, Oggetti e Materiali del Capitolo VIII.
+
+VII.17.1 — Funzione
+Il Registro raccoglie gli oggetti che possiedono una funzione specificamente collegata alla
+magia.
+Un oggetto può agire, quando il relativo record lo stabilisce, come:
+●​
+●​
+●​
+●​
+●​
+●​
+
+catalizzatore;
+requisito di esecuzione;
+componente speciale;
+strumento magico;
+supporto di un Incantesimo;
+altro oggetto con funzione magica esplicitamente definita.
+
+Non viene però attribuita automaticamente una funzione magica a un normale oggetto di
+Equipment.
+
+VII.17.2 — Separazione dai registri
+Devono essere mantenute distinte almeno quattro categorie:
+Incantesimo → definisce l'effetto magico.
+Talento → definisce una capacità del Personaggio.
+Oggetto/Catalizzatore Magico → definisce il supporto materiale o strumentale.
+Equipment → definisce l'equipaggiamento generale.
+La presenza di un oggetto in questo Registro non lo trasforma quindi in un Incantesimo o in
+un Talento.
+
+VII.17.3 — Identificativo
+Ogni record deve possedere un ID tecnico univoco.
+
+Gli eventuali identificativi già presenti nei materiali precedenti devono essere verificati prima
+di essere promossi nel Registro definitivo.
+Non viene effettuata alcuna conversione automatica degli ID provenienti dai cataloghi degli
+Incantesimi.
+
+VII.17.4 — Struttura del record
+Il record tecnico dovrebbe contenere almeno:
+Campo
+
+Funzione
+
+ID
+
+Identificativo univoco
+
+Nome
+
+Nome dell'oggetto
+
+Categoria
+
+Tipo di oggetto/catalizzatore
+
+Funzione
+
+Funzione magica
+
+Scuola
+
+Scuola/e compatibili, se previste
+
+Grado
+
+Grado eventualmente richiesto
+
+CAP
+
+Requisito eventualmente previsto
+
+Competenza
+
+Competenza eventualmente richiesta
+
+PExp
+
+Eventuale costo documentato
+
+PM/AP
+
+Eventuale modifica o costo
+
+Materiale
+
+Materiale costitutivo, se rilevante
+
+Consumo
+
+Se viene consumato
+
+Durata
+
+Se applicabile
+
+Requisiti
+
+Condizioni di utilizzo
+
+Effetto
+
+Effetto specifico
+
+Stato
+
+LOCK / BETA / OPEN / ecc.
+
+La presenza del campo non implica che ogni record debba necessariamente avere un
+valore.
+
+VII.17.5 — Catalizzatore
+Un Catalizzatore è un oggetto utilizzato dalla procedura magica quando il relativo record lo
+richiede.
+
+Non viene stabilito che tutti i Catalizzatori siano consumabili.
+Ogni record deve specificare, quando necessario, se il Catalizzatore è:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+permanente;
+riutilizzabile;
+consumabile;
+parzialmente consumabile;
+sostituibile;
+indispensabile;
+opzionale.
+
+In assenza del dato, lo stato rimane OPEN.
+
+VII.17.6 — Compatibilità con le Scuole
+Un Oggetto/Catalizzatore può essere associato a una specifica Scuola quando il relativo
+record lo stabilisce.
+Le Scuole riconosciute dalla struttura magica sono:
+●​
+●​
+●​
+●​
+●​
+●​
+
+White Magic;
+Black Magic;
+Elemental Magic;
+Alien Technology;
+Innate Occult;
+Transversal.
+
+Non viene però assunto che un Catalizzatore sia automaticamente compatibile con una
+Scuola soltanto per analogia tematica.
+
+VII.17.7 — Grado e CAP
+Un Oggetto/Catalizzatore può possedere requisiti di Grado o CAP.
+Questi requisiti devono essere esplicitamente presenti nel record.
+Non vengono trasferiti automaticamente dai requisiti dell'Incantesimo con cui l'oggetto può
+essere utilizzato.
+Analogamente, un Oggetto non può bypassare automaticamente un requisito di Grado o
+CAP.
+
+VII.17.8 — Costi e risorse
+Il Registro deve mantenere separati:
+●​ PExp;
+
+●​
+●​
+●​
+●​
+●​
+
+PM;
+AP;
+Censo/prezzo;
+eventuali materiali;
+eventuali costi di manutenzione.
+
+PExp = BP e costituisce un'unica risorsa di sviluppo.
+PM e AP rimangono risorse operative distinte.
+La presenza di un Catalizzatore non produce automaticamente uno sconto in PM o AP.
+
+VII.17.9 — Componenti e Catalizzatori
+Un Catalizzatore e un Componente non sono automaticamente sinonimi.
+Un Componente può essere un requisito materiale consumabile di un'azione magica.
+Un Catalizzatore può invece essere uno strumento destinato a facilitare o permettere
+l'esecuzione.
+Un singolo elemento può svolgere entrambe le funzioni solo se il relativo record lo stabilisce
+esplicitamente.
+
+VII.17.10 — Interazione con gli Incantesimi
+Un Oggetto/Catalizzatore può essere associato a uno o più Incantesimi.
+L'associazione deve essere registrata esplicitamente.
+Non si presume che un oggetto utilizzabile con un Incantesimo sia automaticamente
+utilizzabile con tutti gli Incantesimi della stessa Scuola.
+La relazione deve essere verificata a livello di record.
+
+VII.17.11 — Effetti speciali
+Un Oggetto/Catalizzatore può possedere un effetto speciale.
+Tale effetto deve essere definito nel relativo record.
+Non vengono introdotti automaticamente:
+●​
+●​
+●​
+●​
+●​
+
+bonus al Target;
+riduzioni di Malus;
+aumento del danno;
+riduzione dei costi;
+aumento dei PM;
+
+●​
+●​
+●​
+●​
+
+aumento degli AP;
+bypass di CAP;
+bypass di Grado;
+eliminazione di componenti.
+
+Qualunque modifica deve essere esplicitamente autorizzata.
+
+VII.17.12 — Anti-Stacking
+Gli effetti degli Oggetti/Catalizzatori sono soggetti alla regola generale di Anti-Stacking.
+Due oggetti che modificano lo stesso parametro non producono automaticamente una
+somma degli effetti.
+La cumulabilità deve essere esplicitamente autorizzata.
+Non viene introdotto un limite numerico universale al numero di oggetti magici possedibili.
+
+VII.17.13 — Stato dei record
+Ogni record deve mantenere il proprio stato normativo.
+Sono utilizzabili gli stati generali del Programmer Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un record OPEN resta nel Registro e non deve essere cancellato per il solo fatto di non
+essere ancora completo.
+
+VII.17.14 — Relazione con il Capitolo VIII
+Il Capitolo VIII tratta l'Equipment generale, comprendendo:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Equipaggiamento;
+Armi;
+Armature;
+Oggetti;
+Munizioni;
+Censo e prezzi;
+Materiali;
+
+●​
+●​
+●​
+●​
+●​
+
+Crafting;
+Ricette;
+Scavenging;
+Mercato;
+Registro Equipment.
+
+VII.17 deve quindi rimanere focalizzato sugli elementi aventi una funzione direttamente
+collegata all'Infrastruttura Magica.
+Quando un Oggetto/Catalizzatore possiede anche una funzione di Equipment generale, i
+due aspetti devono essere collegati tramite ID senza duplicare inutilmente il record.
+
+VII.17.15 — Stato attuale
+La struttura del Registro è confermata.
+Non viene invece dichiarato completo il catalogo degli Oggetti/Catalizzatori Magici.
+Rimangono OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+catalogo completo;
+ID definitivi;
+categorie;
+compatibilità con le Scuole;
+requisiti di Grado;
+requisiti CAP;
+costi PExp;
+costi PM/AP;
+consumabilità;
+durata;
+effetti individuali;
+compatibilità con gli Incantesimi;
+prezzi;
+materiali;
+interazioni speciali.
+
+STATO FINALE VII.17:​
+REGISTRO STRUTTURALMENTE DEFINITO — CATALOGO OGGETTI/CATALIZZATORI
+MAGICI OPEN
+
+

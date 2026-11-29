@@ -1,0 +1,4839 @@
+VIII.1 — EQUIPAGGIAMENTO
+Stato: ARCHITETTURA CONFERMATA / REGOLAMENTO SPECIFICO OPEN
+Il Capitolo VIII costituisce l'infrastruttura dedicata all'Equipment, al Mercato e al Crafting di
+3-ABYSSIS.
+La struttura ufficiale separa l'Equipaggiamento generale dalle categorie specialistiche
+successive:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+VIII.1 — Equipaggiamento
+VIII.2 — Armi
+VIII.3 — Armature
+VIII.4 — Oggetti
+VIII.5 — Munizioni
+VIII.6 — Censo e prezzi
+VIII.7 — Materiali
+VIII.8 — Crafting
+VIII.9 — Ricette
+VIII.10 — Scavenging
+VIII.11 — Reputation
+VIII.12 — Mercato
+VIII.13 — Registro Equipment.
+
+VIII.1.1 — Funzione dell'Equipaggiamento
+L'Equipaggiamento comprende gli elementi materiali utilizzati dal Personaggio durante il
+gioco.
+La presente sezione definisce la struttura generale.
+Le caratteristiche specifiche delle singole categorie vengono sviluppate nelle sezioni
+successive.
+In particolare:
+Armi → VIII.2
+Armature → VIII.3
+Oggetti → VIII.4
+Munizioni → VIII.5
+Materiali → VIII.7
+
+VIII.1.2 — Separazione delle categorie
+
+Un elemento di Equipment deve essere classificato secondo la propria funzione.
+Non devono essere confusi:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Equipaggiamento;
+Arma;
+Armatura;
+Oggetto;
+Munizione;
+Materiale;
+Catalizzatore/Oggetto Magico;
+Incantesimo;
+Talento.
+
+La classificazione tecnica deve essere mantenuta anche nei relativi Registri.
+
+VIII.1.3 — Equipment e Character Engine
+L'Equipaggiamento fa parte della Creazione e gestione del Personaggio, ma non
+costituisce automaticamente una nuova Competenza, un Pilastro o una risorsa PExp.
+La sezione III.2 prevede infatti l'Equipaggiamento iniziale come fase distinta della
+creazione del Personaggio.
+Le regole specifiche per determinare cosa riceve un Personaggio alla creazione non
+vengono però riaperte in questa sezione se non supportate da un record aggiornato.
+
+VIII.1.4 — Carico e trasporto
+L'Equipment è soggetto alle regole biologiche relative al Carico Massimo.
+La capacità di trasporto deriva dai Pilastri e non costituisce una proprietà arbitraria
+dell'Equipaggiamento.
+La regola specifica di:
+Carico Massimo = (STR × 2) + (TAG × 3) kg
+rimane quella definita nel Motore Biologico.
+Le conseguenze dell'eccesso di carico devono essere applicate secondo le relative fasce già
+definite dal sistema e non ricreate nel Registro Equipment.
+
+VIII.1.5 — Equipment e Censo
+Il possesso di Equipment e la sua disponibilità economica devono essere mantenuti distinti.
+Equipment identifica ciò che il Personaggio possiede o trasporta.
+
+Censo rappresenta la capacità economica/sociale del Personaggio.
+Prezzo identifica il valore economico di un elemento quando tale valore è definito.
+La sezione VIII.6 — Censo e prezzi costituisce il riferimento per la parte economica.
+Non viene quindi introdotta in VIII.1 una nuova formula monetaria.
+
+VIII.1.6 — Equipment iniziale
+L'Equipaggiamento iniziale deve essere determinato attraverso le regole di creazione
+previste dal Master Core.
+La struttura della creazione prevede esplicitamente:
+Pilastri → Origine → Occupation → Competenze → Talenti → Equipaggiamento
+iniziale → Censo.
+La ricerca attuale non recupera però una matrice definitiva e completa per:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+kit iniziali;
+quantità;
+prezzi;
+alternative;
+equipaggiamento derivante dall'Occupation;
+equipaggiamento derivante dall'Origine;
+sostituzioni.
+
+Questi elementi rimangono OPEN.
+
+VIII.1.7 — Equipaggiamento e PExp
+L'Equipment non utilizza automaticamente la stessa economia dei Talenti o delle
+Competenze.
+PExp = BP rimane la risorsa universale di sviluppo del Personaggio, ma non viene stabilito
+che ogni elemento di Equipment debba essere acquistato con PExp.
+L'acquisto ordinario dell'Equipment appartiene invece al sistema economico di Censo e
+prezzi, quando previsto.
+Eventuali Equipment acquistabili tramite PExp costituiscono eccezioni che devono essere
+esplicitamente documentate.
+
+VIII.1.8 — Equipment e Combat Core
+Gli elementi di Equipment possono interagire con il Combat Core.
+
+Tuttavia le proprietà specifiche non vengono anticipate in VIII.1.
+Per esempio:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+danno;
+PA;
+PEN;
+protezione;
+portata;
+costo AP;
+numero di attacchi;
+proprietà speciali;
+
+devono essere definiti nelle sezioni specialistiche di Armi, Armature e relative procedure
+del Combat Core.
+VIII.1 non crea quindi una seconda versione delle regole di combattimento.
+
+VIII.1.9 — Equipment e Magia
+Gli oggetti aventi una funzione direttamente magica devono essere distinti dall'Equipment
+ordinario.
+Il Registro degli Oggetti/Catalizzatori Magici di VII.17 mantiene la propria funzione
+specifica.
+Quando un oggetto appartiene anche all'Equipment generale, i due registri devono essere
+collegati senza duplicare arbitrariamente le proprietà.
+
+VIII.1.10 — Registro Equipment
+Il Master Core prevede un Registro Equipment specifico in VIII.13 e, separatamente, i
+registri di categoria nel Capitolo XII.
+Il Registro deve garantire almeno:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+ID univoco;
+nome;
+categoria;
+proprietà;
+eventuale costo;
+eventuali requisiti;
+stato normativo.
+
+I singoli record non devono essere completati mediante inferenza quando i dati non sono
+recuperati.
+
+VIII.1.11 — Stati dei record
+Anche i record Equipment devono mantenere il proprio stato.
+Sono disponibili gli stati generali del Programmer Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un record OPEN rimane tracciato nel Registro e non viene trasformato artificialmente in un
+record definitivo.
+
+VIII.1.12 — Anti-Stacking
+Le proprietà dell'Equipment sono soggette alla regola generale di Anti-Stacking.
+Due elementi che modificano lo stesso parametro non producono automaticamente una
+somma degli effetti.
+La cumulabilità deve essere esplicitamente autorizzata dal relativo regolamento o record.
+
+VIII.1.13 — Stato attuale
+È confermata la struttura generale di VIII.1 — Equipaggiamento.
+Non sono invece sufficientemente recuperati per essere promossi a regola definitiva:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+catalogo Equipment;
+ID completi;
+kit iniziali;
+prezzi;
+quantità;
+proprietà individuali;
+requisiti;
+modificatori;
+regole economiche specifiche;
+procedure di acquisto;
+interazioni speciali.
+
+Questi elementi rimangono OPEN e saranno sviluppati nelle sezioni specialistiche e nei
+registri successivi.
+
+STATO FINALE VIII.1:​
+ARCHITETTURA CONSOLIDATA — EQUIPMENT RULESET OPEN
+
+VIII.2 — ARMI
+Stato: ARCHITETTURA CONSOLIDATA / REGISTRO SPECIFICO OPEN
+Le Armi costituiscono una categoria specialistica dell'Equipment di 3-ABYSSIS.
+La sezione VIII.2 definisce la posizione delle armi nel sistema generale e il rapporto con il
+Combat Core.
+Il catalogo dei singoli modelli, invece, appartiene al relativo Registro Equipment e deve
+essere verificato record per record.
+
+VIII.2.1 — Funzione
+Un'Arma è un elemento di Equipment destinato a produrre o supportare un'azione offensiva.
+L'Arma non costituisce:
+●​
+●​
+●​
+●​
+●​
+
+una nuova Competenza;
+un nuovo Pilastro;
+un Talento;
+una risorsa PExp;
+una categoria autonoma del Character Engine.
+
+L'utilizzo dell'Arma avviene attraverso le Competenze Combat già definite.
+
+VIII.2.2 — Competenze Combat
+Le principali Competenze coinvolte nella gestione delle armi sono:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+C01 — Combattimento in Mischia
+C02 — Combattimento Disarmato
+C03 — Armi da Fuoco
+C04 — Armi a Distanza
+C05 — Difesa da Combattimento
+C06 — Lotta e Controllo
+C07 — Tattica di Combattimento
+
+L'Arma non crea automaticamente una nuova Competenza.
+La Competenza richiesta deve essere determinata dal relativo tipo di arma e dal record
+normativo.
+
+VIII.2.3 — Azione e AP
+L'utilizzo delle Armi è soggetto all'Action Economy del Combat Core.
+
+Le regole già consolidate stabiliscono:
+●​
+●​
+●​
+●​
+
+Attacco Standard = 2 AP
+Attacco Pesante = 3 AP
+Difesa Attiva = 1 AP
+massimo 2 Attacchi Standard con la stessa arma per Round
+
+La disponibilità di AP non elimina automaticamente gli altri limiti strutturali del Combat Core.
+Eventuali eccezioni devono essere esplicitamente autorizzate dal relativo Talento, Arma o
+procedura.
+
+VIII.2.4 — Proprietà dell'Arma
+Ogni arma del Registro Equipment può possedere proprietà specifiche.
+Tra i parametri che devono essere mantenuti distinti rientrano, quando presenti:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+tipo di danno;
+valore di danno;
+PEN;
+eventuale PA;
+portata;
+categoria;
+requisiti;
+costo;
+peso;
+proprietà speciali;
+stato del record.
+
+Non viene però attribuito automaticamente un valore a questi campi in assenza del relativo
+record.
+
+VIII.2.5 — Tipologia del danno
+Il Combat Core riconosce le categorie:
+●​ Tagliente
+●​ Contundente
+●​ Penetrante
+Il tipo di danno non deve essere confuso con il valore numerico del danno né con la PEN.
+Pertanto:
+Penetrante ≠ PEN
+La categoria di danno deve essere indicata dal record dell'Arma quando applicabile.
+
+VIII.2.6 — Danno
+Il danno prodotto da un'Arma entra nel normale pipeline del Combat Core:
+Attacco → Successo → Danno Lordo → Tipologia → PA/PEN → Danno Netto → PF →
+Conseguenze
+VIII.2 non introduce una seconda formula del danno.
+Le regole di Danno, Armatura, Penetrazione e Breakpoint appartengono al Combat Core e
+devono essere richiamate senza duplicazioni.
+
+VIII.2.7 — Penetrazione
+La PEN è una proprietà distinta dal tipo di danno.
+Quando un'Arma possiede PEN, questa viene utilizzata secondo la procedura di
+Penetrazione del Combat Core.
+Non viene introdotta in VIII.2 una nuova formula di PEN.
+Il valore della singola Arma deve essere letto dal relativo record.
+
+VIII.2.8 — Armatura e Armi
+L'Arma e l'Armatura svolgono funzioni differenti.
+L'Arma produce l'attacco e le relative proprietà offensive.
+L'Armatura interviene nella fase di mitigazione prevista dal Combat Core.
+Non viene quindi attribuita automaticamente all'Arma una capacità di ignorare l'Armatura.
+Eventuali proprietà speciali devono essere esplicitamente indicate nel record.
+
+VIII.2.9 — Portata
+La Portata è una proprietà specifica dell'Arma quando prevista.
+Il valore e le categorie di portata non vengono ricostruiti per analogia.
+Eventuali differenze tra:
+●​
+●​
+●​
+●​
+
+mischia;
+distanza;
+armi da fuoco;
+armi a distanza;
+
+devono essere definite dai relativi record e dalle procedure del Combat Core.
+
+VIII.2.10 — Munizioni
+Le Armi che utilizzano Munizioni devono essere collegate al relativo sistema di VIII.5 —
+Munizioni.
+Un'Arma non deve incorporare automaticamente nel proprio record tutte le proprietà della
+Munizione.
+La relazione deve essere tracciata attraverso i rispettivi ID.
+Questo consente di mantenere separati:
+Arma → strumento offensivo
+Munizione → consumabile associato
+
+VIII.2.11 — Requisiti
+Un'Arma può possedere requisiti specifici.
+Questi possono includere, quando esplicitamente documentati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Competenza;
+valore minimo di un Pilastro;
+Talento;
+categoria di utilizzatore;
+munizione;
+condizione;
+altro requisito tecnico.
+
+Un requisito non deve essere inventato per completare un record incompleto.
+
+VIII.2.12 — Costo e disponibilità
+Il valore economico dell'Arma appartiene al sistema di Censo e prezzi quando definito.
+L'acquisto ordinario di un'Arma non richiede automaticamente PExp.
+PExp = BP rimane la valuta universale di sviluppo del Personaggio, mentre il prezzo
+dell'Equipment appartiene all'economia materiale del gioco.
+Eventuali Armi acquistabili o ottenibili tramite PExp costituiscono eccezioni e devono essere
+documentate.
+
+VIII.2.13 — Peso e Carico
+
+Il peso dell'Arma concorre al carico del Personaggio quando il relativo record lo specifica.
+Si applica quindi il sistema generale:
+Carico Massimo = (STR × 2) + (TAG × 3) kg
+Le conseguenze dell'eventuale sovraccarico sono quelle definite dal Motore Biologico.
+VIII.2 non introduce una seconda formula del Carico Massimo.
+
+VIII.2.14 — Talenti e Armi
+Un Talento può modificare l'utilizzo di un'Arma soltanto quando il relativo record lo autorizza.
+Non viene quindi assunto automaticamente che un Talento possa:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+aumentare il danno;
+ignorare PEN;
+ignorare Armatura;
+aumentare gli attacchi;
+ridurre AP;
+eliminare requisiti;
+ignorare il limite dei 2 Attacchi Standard.
+
+Si applicano inoltre Anti-Stacking e Anti-Chain.
+
+VIII.2.15 — Registro delle Armi
+Il catalogo delle Armi appartiene al Registro Equipment e deve mantenere ID univoci.
+Ogni record dovrebbe contenere almeno:
+Campo
+
+Funzione
+
+ID
+
+Identificativo tecnico
+
+Nome
+
+Nome dell'Arma
+
+Categoria
+
+Tipologia
+
+Competenza
+
+Competenza Combat associata
+
+Danno
+
+Valore documentato
+
+Tipo
+
+Tagliente / Contundente / Penetrante
+
+PEN
+
+Penetrazione, se presente
+
+PA
+
+Proprietà specifica, se presente
+
+Portata
+
+Se applicabile
+
+Munizione
+
+Se richiesta
+
+Peso
+
+Se previsto
+
+Prezzo
+
+Valore economico
+
+Requisiti
+
+Condizioni d'uso
+
+Proprietà speciali
+
+Regole individuali
+
+Stato
+
+LOCK / BETA / OPEN / ecc.
+
+La presenza del campo non implica che il dato sia già disponibile.
+
+VIII.2.16 — Stato dei record
+Ogni Arma deve conservare il proprio stato normativo.
+Sono validi gli stati generali del Programmer Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un record OPEN non viene eliminato: rimane tracciato fino alla sua verifica, ricostruzione o
+eventuale ritiro.
+
+VIII.2.17 — Stato attuale del catalogo
+La struttura di VIII.2 — Armi è consolidata.
+La ricerca corrente non permette invece di promuovere a LOCK il catalogo completo dei
+singoli modelli.
+Restano OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco definitivo delle Armi;
+ID completi;
+danni individuali;
+PEN individuale;
+PA individuale;
+portata;
+
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+peso;
+prezzi;
+munizioni compatibili;
+requisiti;
+proprietà speciali;
+stato di ogni record;
+eventuali eccezioni al Combat Core.
+
+STATO FINALE VIII.2:​
+ARCHITETTURA CONSOLIDATA — REGISTRO ARMI OPEN
+
+VIII.3 — ARMATURE
+Stato: ARCHITETTURA CONSOLIDATA / REGOLAMENTO SPECIFICO OPEN
+Le Armature costituiscono una categoria specialistica dell'Equipment di 3-ABYSSIS.
+La sezione VIII.3 definisce il loro ruolo nel sistema e il collegamento con il Combat Core.
+Il catalogo dei singoli modelli e i relativi valori tecnici devono essere mantenuti nei registri
+appropriati.
+
+VIII.3.1 — Funzione
+L'Armatura rappresenta la protezione materiale indossata dal Personaggio o da un'altra
+entità.
+La sua funzione appartiene alla fase di mitigazione del danno e non sostituisce:
+●​
+●​
+●​
+●​
+●​
+●​
+
+Difesa;
+Parata;
+Schivata;
+Movimento;
+Competenza Combat;
+Talento.
+
+In particolare:
+Difesa evita o contrasta l'attacco.
+Armatura interviene dopo il successo dell'attacco, nella fase di mitigazione.
+
+VIII.3.2 — Separazione dalla Difesa
+L'Armatura non costituisce una seconda forma di Difesa.
+Un attacco riuscito non viene trasformato automaticamente in un fallimento perché il
+bersaglio indossa un'Armatura.
+La sequenza rimane:
+Attacco → Successo → Danno Lordo → Tipologia → PA/PEN → Danno Netto → PF →
+Conseguenze
+L'Armatura opera all'interno della fase PA/PEN.
+
+VIII.3.3 — PA
+
+La PA rappresenta la proprietà protettiva dell'Armatura utilizzata dal sistema di mitigazione
+del danno.
+Il valore specifico della PA appartiene al record dell'Armatura.
+Non viene introdotta in VIII.3 una nuova formula di assorbimento.
+La procedura definitiva deve essere quella stabilita dal Combat Core e dalla relativa sezione
+VI.12 — Armatura.
+
+VIII.3.4 — Penetrazione
+La PEN dell'attacco e la PA dell'Armatura sono proprietà differenti.
+In termini strutturali:
+PEN → capacità offensiva di superare la protezione
+PA → capacità protettiva dell'Armatura
+Non viene introdotta una nuova formula PEN/PA in questa sezione.
+La relazione numerica deve essere recuperata dalla procedura definitiva di VI.13 —
+Penetrazione.
+
+VIII.3.5 — Danno Netto
+L'Armatura non determina direttamente il danno finale.
+Il suo effetto deve essere applicato prima della determinazione del Danno Netto.
+La sequenza resta:
+Danno Lordo → Tipologia → PEN/PA → Danno Netto → PF
+Il Danno Netto viene quindi applicato ai PF secondo le regole del Combat Core.
+
+VIII.3.6 — Breakpoint
+L'Armatura è collegata al sistema di Breakpoint.
+Il Breakpoint è una soglia strutturale distinta dal semplice valore di PA.
+La regola già consolidata del Combat Core stabilisce la soglia del 25% dei PF massimi per
+il relativo evento di deterioramento.
+La conseguenza documentata è la riduzione della PA di 1 per il trigger strutturale previsto.
+Il presente blocco non introduce una seconda soglia né una seconda procedura.
+
+VIII.3.7 — PA e deterioramento
+Quando un evento di Breakpoint modifica la PA, la variazione deve essere applicata al
+valore corrente dell'Armatura.
+Il deterioramento non costituisce automaticamente:
+●​
+●​
+●​
+●​
+●​
+
+distruzione completa;
+perdita dell'oggetto;
+penalità alla Difesa;
+penalità al movimento;
+aumento del danno subito.
+
+Eventuali ulteriori conseguenze devono essere esplicitamente previste.
+
+VIII.3.8 — Riparazione
+La riparazione dell'Armatura costituisce una procedura distinta dal combattimento.
+Il materiale attualmente recuperato non fornisce una procedura completa e definitiva per:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costo;
+tempo;
+materiali;
+Competenza richiesta;
+difficoltà;
+recupero della PA;
+condizioni di riparazione;
+riparazione sul campo.
+
+Questi elementi rimangono OPEN e saranno eventualmente trattati nel sistema di
+Crafting/Equipment.
+
+VIII.3.9 — Peso e Carico
+Il peso dell'Armatura concorre al sistema generale di Carico quando previsto dal relativo
+record.
+La capacità di trasporto rimane:
+Carico Massimo = (STR × 2) + (TAG × 3) kg
+Le conseguenze dell'eventuale sovraccarico sono quelle definite nel Motore Biologico.
+VIII.3 non introduce una seconda formula.
+
+VIII.3.10 — Movimento
+
+L'Armatura non modifica automaticamente il Movimento.
+Eventuali penalità o modificatori derivanti da una specifica Armatura devono essere
+esplicitamente presenti nel relativo record.
+Non vengono quindi reintrodotte automaticamente vecchie penalità basate su peso,
+categoria o tipo di armatura.
+
+VIII.3.11 — AP
+L'Armatura non modifica automaticamente gli AP.
+La formula generale rimane:
+AP = floor((COO+INT)/5)+2
+Eventuali modificatori agli AP derivanti da una specifica Armatura costituiscono eccezioni
+record-specifiche e devono essere documentati.
+
+VIII.3.12 — Requisiti
+Un'Armatura può possedere requisiti specifici.
+Possono essere previsti, quando documentati:
+●​
+●​
+●​
+●​
+●​
+●​
+
+valore di STR;
+valore di TAG;
+Competenza;
+Talento;
+categoria di utilizzatore;
+altro requisito tecnico.
+
+Non viene introdotto alcun requisito universale non presente nel relativo record.
+
+VIII.3.13 — Tipologie
+Il presente blocco non stabilisce una classificazione numerica definitiva delle Armature.
+Eventuali categorie quali:
+●​
+●​
+●​
+●​
+●​
+●​
+
+leggere;
+medie;
+pesanti;
+specialistiche;
+tecnologiche;
+anomale;
+
+devono essere promosse soltanto se presenti nei relativi registri.
+
+La categoria di un'Armatura non determina automaticamente PA, peso o penalità.
+
+VIII.3.14 — Equipaggiamento e Censo
+Le Armature fanno parte dell'Equipment.
+Il loro valore economico appartiene al sistema di Censo e prezzi quando definito.
+Il prezzo non deve essere confuso con PExp.
+PExp = BP è la risorsa di sviluppo del Personaggio.
+Il prezzo dell'Armatura appartiene invece all'economia materiale del gioco.
+
+VIII.3.15 — Talenti e Armature
+Un Talento può modificare l'utilizzo o l'effetto di un'Armatura soltanto quando il relativo
+record lo autorizza.
+Non viene quindi assunto automaticamente che un Talento possa:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+aumentare PA;
+impedire il Breakpoint;
+annullare PEN;
+riparare l'Armatura;
+eliminare il peso;
+eliminare eventuali requisiti;
+creare protezione aggiuntiva.
+
+Si applicano Anti-Stacking e Anti-Chain.
+
+VIII.3.16 — Registro delle Armature
+Ogni Armatura deve possedere un ID tecnico univoco.
+Il record dovrebbe contenere almeno:
+Campo
+
+Funzione
+
+ID
+
+Identificativo tecnico
+
+Nome
+
+Nome dell'Armatura
+
+Categoria
+
+Tipologia
+
+PA
+
+Protezione
+
+Peso
+
+Peso
+
+Requisiti
+
+Condizioni d'uso
+
+Prezzo
+
+Valore economico
+
+Materiale
+
+Se rilevante
+
+Proprietà speciali
+
+Effetti individuali
+
+Stato PA
+
+Valore corrente/deterioramento, se previsto
+
+Stato
+
+LOCK / BETA / OPEN / ecc.
+
+La presenza di un campo non significa che il dato sia già disponibile.
+
+VIII.3.17 — Stato dei record
+Ogni record deve conservare il proprio stato normativo:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un record OPEN rimane tracciato e non viene completato mediante inferenza.
+
+VIII.3.18 — Stato attuale
+La struttura di VIII.3 — Armature è consolidata.
+Non risultano invece sufficientemente recuperati per la promozione a catalogo definitivo:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco completo delle Armature;
+ID SHD-* verificati;
+PA individuali;
+peso;
+prezzi;
+requisiti;
+categorie;
+proprietà speciali;
+procedure di riparazione;
+interazioni specifiche con PEN;
+eventuali modificatori di Movimento/AP.
+
+STATO FINALE VIII.3:​
+ARCHITETTURA CONSOLIDATA — REGISTRO ARMATURE OPEN
+
+VIII.4 — OGGETTI
+Stato: ARCHITETTURA CONSOLIDATA / CATALOGO OPEN
+
+VIII.4.1 — Definizione
+Gli Oggetti costituiscono una categoria generale dell'Equipment di 3-ABYSSIS.
+Sono distinti da:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Armi;
+Armature;
+Munizioni;
+Materiali;
+Oggetti/Catalizzatori Magici;
+Incantesimi;
+Talenti;
+Competenze.
+
+La sezione VIII.4 disciplina quindi gli oggetti di utilizzo generale e il relativo registro.
+
+VIII.4.2 — Funzione
+Un Oggetto può fornire una funzione materiale, pratica, tecnica, narrativa o di supporto.
+La sua funzione deve essere determinata dal relativo record.
+Un Oggetto non acquisisce automaticamente proprietà di combattimento, magiche o
+tecnologiche soltanto perché appartiene all'Equipment.
+
+VIII.4.3 — Separazione dalle altre categorie
+La classificazione deve essere esplicita.
+Un elemento che possiede una funzione primaria di:
+●​
+●​
+●​
+●​
+●​
+
+arma → VIII.2;
+protezione → VIII.3;
+munizione → VIII.5;
+materiale → VIII.7;
+catalizzatore magico → VII.17;
+
+non deve essere duplicato nel catalogo generale degli Oggetti senza una ragione tecnica
+documentata.
+
+Quando un elemento svolge più funzioni, il relativo record deve specificare quale categoria e
+quali proprietà sono applicabili.
+
+VIII.4.4 — Utilizzo
+L'utilizzo di un Oggetto dipende dal relativo record.
+Un record può definire, quando necessario:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+modalità d'uso;
+requisito;
+durata;
+consumo;
+numero di utilizzi;
+effetto;
+condizioni d'impiego;
+eventuale Competenza richiesta;
+eventuale Talento richiesto;
+eventuale interazione con altri sistemi.
+
+In assenza di una regola esplicita, non deve essere inventata una procedura universale.
+
+VIII.4.5 — PExp e Oggetti
+Gli Oggetti appartengono all'Equipment e non costituiscono automaticamente una spesa in
+PExp.
+PExp e BP sono la stessa risorsa di sviluppo del Personaggio.
+Il valore economico di un Oggetto appartiene invece al sistema di Censo e prezzi, quando il
+relativo prezzo è definito.
+Non deve quindi essere introdotto un costo PExp per un Oggetto semplicemente perché
+possiede un effetto utile.
+
+VIII.4.6 — Peso e Carico
+Quando un Oggetto possiede un peso definito, tale peso contribuisce al sistema generale di
+Carico.
+Il riferimento del sistema è:
+Carico Massimo = (STR × 2) + (TAG × 3) kg
+Eventuali proprietà speciali relative a peso, ingombro o trasporto devono essere specificate
+nel record.
+Non viene introdotta una penalità universale aggiuntiva per il semplice possesso di Oggetti.
+
+VIII.4.7 — Requisiti
+Un Oggetto può possedere requisiti specifici.
+Questi possono comprendere, quando esplicitamente definiti:
+●​
+●​
+●​
+●​
+●​
+
+Pilastro;
+Competenza;
+Talento;
+condizione;
+altro requisito tecnico.
+
+Il requisito non deve essere dedotto dalla categoria dell'Oggetto.
+
+VIII.4.8 — Consumabili
+Gli Oggetti consumabili devono essere trattati come tali esclusivamente quando il relativo
+record lo stabilisce.
+Il record deve indicare, quando disponibile:
+●​
+●​
+●​
+●​
+●​
+●​
+
+quantità;
+numero di utilizzi;
+consumo per utilizzo;
+eventuale durata;
+eventuale sostituzione;
+eventuale recuperabilità.
+
+Non viene introdotta una regola universale secondo cui tutti gli Oggetti vengono consumati
+dopo un utilizzo.
+
+VIII.4.9 — Effetti
+Gli effetti degli Oggetti devono essere record-specifici.
+Un Oggetto può avere un effetto:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+fisico;
+tecnico;
+medico;
+esplorativo;
+investigativo;
+sociale;
+logistico;
+altro effetto esplicitamente documentato.
+
+Gli effetti non devono essere duplicati attraverso regole generali quando appartengono
+invece al singolo record.
+
+VIII.4.10 — Interazioni con Talenti e Competenze
+Un Oggetto può richiedere o interagire con una Competenza o un Talento.
+Tale interazione deve essere esplicita.
+Non viene introdotta una regola secondo cui un Talento:
+●​
+●​
+●​
+●​
+●​
+●​
+
+migliora automaticamente tutti gli Oggetti;
+aumenta automaticamente il loro effetto;
+ne riduce il consumo;
+ne elimina i requisiti;
+ne elimina il peso;
+ne aumenta il numero di utilizzi.
+
+Eventuali eccezioni devono essere registrate nel relativo Talento o Oggetto.
+
+VIII.4.11 — Interazioni con la Magia
+Gli Oggetti ordinari devono rimanere distinti dagli Oggetti/Catalizzatori Magici previsti dal
+Capitolo VII.
+Un oggetto non viene classificato automaticamente come magico perché interagisce con
+una regola magica.
+La classificazione e le proprietà magiche devono essere esplicitamente registrate.
+
+VIII.4.12 — Registro degli Oggetti
+Ogni Oggetto deve possedere un identificativo tecnico univoco.
+Il record dovrebbe contenere almeno:
+Campo
+
+Funzione
+
+ID
+
+Identificativo tecnico
+
+Nome
+
+Nome dell'Oggetto
+
+Categoria
+
+Categoria funzionale
+
+Funzione
+
+Utilità principale
+
+Effetto
+
+Effetto dell'utilizzo
+
+Requisiti
+
+Condizioni d'uso
+
+Peso
+
+Peso/ingombro
+
+Prezzo
+
+Valore economico
+
+Consumo
+
+Se applicabile
+
+Durata
+
+Se applicabile
+
+Usi
+
+Numero di utilizzi, se applicabile
+
+Interazioni
+
+Collegamenti con altri sistemi
+
+Stato
+
+LOCK / BETA / OPEN / ecc.
+
+La presenza di un campo nel modello non implica che il relativo dato sia già canonizzato.
+
+VIII.4.13 — Stati del Registro
+Ogni record deve mantenere il proprio stato normativo.
+Sono ammessi gli stati già utilizzati dal Master Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un record non recuperato non deve essere ricostruito arbitrariamente.
+
+VIII.4.14 — Catalogo attuale
+Il Master Index conferma VIII.4 — Oggetti e il successivo XII.8 — Oggetti come sede del
+relativo registro tecnico.
+Il materiale attualmente recuperato non è tuttavia sufficiente per promuovere a catalogo
+definitivo:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco completo degli Oggetti;
+identificativi individuali;
+proprietà individuali;
+costi;
+pesi;
+requisiti;
+consumi;
+durate;
+effetti;
+
+●​ stato di ciascun record.
+Pertanto tali elementi rimangono OPEN.
+
+VIII.4.15 — Regola di non-invenzione
+Fino al recupero del registro effettivo, VIII.4 non autorizza la creazione di nuovi Oggetti
+presentati come canonici.
+Eventuali nuovi record prodotti durante il Beta devono essere marcati come NUOVO o altro
+stato appropriato e mantenuti separati dai record storici da verificare.
+
+VIII.4.16 — Stato finale
+VIII.4 — OGGETTI
+ARCHITETTURA: CONSOLIDATA
+REGISTRO: OPEN
+CATALOGO: DA RECUPERARE/VERIFICARE
+Nessun dato individuale non recuperato viene promosso a LOCK ALPHA.
+
+VIII.5 — MUNIZIONI
+Stato: ARCHITETTURA PASS / AMM-LOT-10 LOCK TECNICO / PREZZO BETA
+
+VIII.5.1 — Definizione
+Le Munizioni costituiscono una categoria specifica dell'Equipment e sono utilizzate dagli
+armamenti compatibili.
+La compatibilità tecnica delle munizioni rimane distinta dall'unità commerciale.
+La documentazione stabilisce tre livelli da non confondere:
+1.​ Munizione fisica — singolo elemento;
+2.​ Unità produttiva — output del relativo processo di Crafting;
+3.​ Unità commerciale — lotto utilizzato per il mercato.
+
+VIII.5.2 — AMM-LOT-10
+La definizione tecnica canonizzata è:
+AMM-LOT-10 = 10 munizioni fisiche = 1 unità commerciale.
+La stessa unità costituisce il riferimento dell'output nominale della ricetta CRA-MEC-02.
+Questa definizione è LOCK tecnica.
+Non deve essere interpretata come una moltiplicazione automatica di un eventuale prezzo
+della singola munizione.
+
+VIII.5.3 — Produzione
+La ricetta di riferimento CRA-MEC-02 utilizza:
+Materiale
+
+Quantità
+
+Costo
+documentato
+
+Peso documentato
+
+MAT-BAL-01
+
+×1
+
+2 Cr
+
+0,10 kg
+
+MAT-CHI-01
+
+×1
+
+2 Cr
+
+0,05 kg
+
+MAT-MET-02
+
+0,5 kg
+
+0,5 Cr
+
+0,50 kg
+
+Totale
+
+—
+
+4,5 Cr
+
+0,65 kg
+
+Parametri documentati:
+
+●​
+●​
+●​
+●​
+
+Tempo: 2 ore;
+Difficoltà: +1;
+Output nominale: 10 munizioni;
+equivalente commerciale: 1 AMM-LOT-10.
+
+Il costo di 4,5 Cr dei materiali è attualmente un valore quantitativo di riferimento e non deve
+essere confuso con il prezzo commerciale.
+
+VIII.5.4 — Produzione effettiva
+La produzione reale può differire dall'output nominale a causa dell'esito del Test.
+Gli stress test documentano, per CRA-MEC-02, produzioni medie differenti in funzione del
+Target.
+Questi valori sono medie statistiche e non quantità garantite.
+Non viene quindi introdotta una regola secondo cui ogni tentativo riuscito produce
+necessariamente una quantità superiore o identica a quella nominale.
+
+VIII.5.5 — Compatibilità
+La compatibilità tecnica è indipendente dall'unità commerciale.
+La catena corretta è:
+AMM → compatibilità WPNF → utilizzo → attacco
+Un AMM-LOT-10 non può combinare arbitrariamente proprietà appartenenti a differenti tipi di
+munizione.
+Il lotto identifica quindi una quantità commerciale, non una nuova categoria universale di
+munizione.
+
+VIII.5.6 — Prezzo
+Il prezzo di AMM-LOT-10 deve essere
+automaticamente alla singola munizione.
+
+applicato
+
+al
+
+lotto
+
+commerciale,
+
+non
+
+La documentazione più recente recuperata indica come valore quantitativo Beta attualmente
+testato:
+6 Cr per AMM-LOT-10
+con costo MAT di riferimento:
+4,5 Cr
+
+e quindi margine lordo teorico:
+6 − 4,5 = 1,5 Cr
+prima di considerare tempo, Kit, rischio e fallimenti.
+STATO DEL PREZZO: BETA
+Il valore di 6 Cr non deve quindi essere presentato come prezzo LOCK definitivo.
+
+VIII.5.7 — Crafting e Scavenging
+Il recupero dei materiali non elimina automaticamente i requisiti produttivi.
+Il materiale ottenuto tramite Scavenging può ridurre il costo monetario del Crafting, ma non
+elimina automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+peso;
+consumo;
+tempo;
+Kit;
+Test;
+rischio;
+necessità di materiali compatibili.
+
+La catena normativa rimane:
+Fonte ambientale → Scavenging → MAT → Inventario → Crafting → Output →
+Inventario.
+
+VIII.5.8 — Economia
+La produzione di munizioni non garantisce automaticamente un profitto.
+Il sistema deve considerare:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costo dei MAT;
+tempo;
+rischio;
+fallimento;
+Fumble;
+disponibilità;
+domanda;
+possibilità effettiva di vendita.
+
+Il semplice possesso di un AMM-LOT-10 non equivale quindi automaticamente a Crediti.
+
+VIII.5.9 — Separazione da PExp
+Le Munizioni appartengono all'Equipment e all'economia materiale.
+Il loro acquisto non utilizza automaticamente PExp.
+PExp = BP rimane la risorsa universale di sviluppo del Personaggio.
+Il prezzo delle munizioni appartiene invece al sistema economico in Crediti/Censo/Mercato.
+
+VIII.5.10 — Stato del record
+La definizione di AMM-LOT-10 è:
+LOCK TECNICO
+Il prezzo di AMM-LOT-10 è:
+BETA
+Il costo dei MAT utilizzati da CRA-MEC-02 è:
+BETA
+Eventuali ulteriori tipi di munizione, relative proprietà, compatibilità, ricette e prezzi devono
+essere recuperati dai registri prima di essere promossi.
+
+VIII.5.11 — Elementi ancora OPEN/BETA
+Restano da verificare o completare:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+catalogo completo delle munizioni;
+eventuali sottotipi AMM-*;
+compatibilità individuale con i WPN/WPNF;
+prezzi definitivi;
+eventuali ricette aggiuntive;
+conversione completa delle ricette legacy;
+valori economici definitivi dei materiali;
+eventuali regole specifiche di mercato.
+
+La documentazione di progetto conferma esplicitamente che il prezzo di AMM-LOT-10
+rimane BETA.
+
+VIII.5.12 — Stato finale
+VIII.5 — MUNIZIONI
+
+Elemento
+
+Stato
+
+Architettura
+
+PASS
+
+AMM-LOT-10
+
+LOCK tecnico
+
+10 munizioni fisiche/loto
+
+LOCK tecnico
+
+CRA-MEC-02
+
+documentata
+
+Costo MAT 4,5 Cr
+
+BETA
+
+Prezzo 6 Cr/lotto
+
+BETA
+
+Catalogo completo
+
+OPEN
+
+Compatibilità individuale
+
+OPEN/PASS architetturale
+
+Ricette ulteriori
+
+OPEN
+
+VERDETTO: VIII.5 è manual-ready a livello strutturale e per AMM-LOT-10, ma il catalogo
+economico completo delle munizioni rimane BETA/OPEN.
+
+VIII.6 — CENSO E PREZZI
+Stato: ARCHITETTURA CONSOLIDATA / VALORI ECONOMICI BETA-OPEN
+
+VIII.6.1 — Funzione
+Il Censo rappresenta la capacità economica e la disponibilità materiale del Personaggio.
+Il sistema economico deve distinguere:
+●​
+●​
+●​
+●​
+
+PExp/BP → risorsa di sviluppo del Personaggio;
+Censo → capacità economica/sociale;
+Crediti/denaro → valore monetario utilizzabile;
+Prezzo → valore economico di uno specifico bene o servizio.
+
+Queste grandezze non devono essere trattate come equivalenti.
+
+VIII.6.2 — Separazione da PExp
+PExp = BP.
+PExp/BP costituisce una singola risorsa destinata alla crescita del Personaggio.
+Il Censo non è una seconda forma di PExp e non deve essere utilizzato come valuta
+alternativa per acquistare automaticamente Competenze o Talenti.
+Analogamente, il possesso di PExp non determina automaticamente la disponibilità
+economica del Personaggio.
+
+VIII.6.3 — Scala del Censo
+La documentazione storica recuperata utilizza una scala a cinque livelli:
+Censo
+
+Fascia economica documentata
+
+1
+
+0–5/mese
+
+2
+
+10–20/mese
+
+3
+
+30–40/mese
+
+4
+
+60–90/mese
+
+5
+
+150+/mese
+
+Questa tabella è da considerare valore documentato da verificare, non ancora una
+matrice economica LOCK.
+
+In particolare, la fonte disponibile non è sufficiente per stabilire definitivamente:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+unità monetaria;
+periodo esatto di riferimento;
+reddito netto/lordo;
+costo della vita;
+disponibilità liquida;
+patrimonio;
+conversione Censo → acquisto.
+
+VIII.6.4 — Censo e reddito
+Il Censo può rappresentare una fascia economica generale del Personaggio.
+Non deve però essere interpretato automaticamente come denaro disponibile in qualsiasi
+momento.
+Il sistema definitivo dovrà distinguere, quando necessario:
+capacità economica ≠ liquidità immediata ≠ patrimonio ≠ prezzo dell'oggetto.
+
+VIII.6.5 — Prezzi
+Il prezzo appartiene al singolo bene o servizio.
+La presenza di un prezzo non implica automaticamente che il bene sia sempre disponibile.
+La disponibilità può dipendere da:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+mercato;
+località;
+scarsità;
+reputazione;
+situazione della campagna;
+condizioni narrative;
+eventuali regole specifiche del Mercato.
+
+Queste interazioni rimangono da definire nelle sezioni successive.
+
+VIII.6.6 — Equipment
+I prezzi degli Equipment devono essere registrati nei relativi cataloghi.
+In particolare:
+●​ Armi → VIII.2;
+●​ Armature → VIII.3;
+●​ Oggetti → VIII.4;
+
+●​ Munizioni → VIII.5;
+●​ Materiali → VIII.7.
+VIII.6 fornisce il quadro economico generale e non deve duplicare integralmente i cataloghi.
+
+VIII.6.7 — Munizioni
+Il caso già verificato di AMM-LOT-10 dimostra la distinzione tra prezzo e PExp.
+Il prezzo del lotto è un valore economico e non un costo di sviluppo del Personaggio.
+Il valore attualmente documentato di 6 Cr per AMM-LOT-10 rimane BETA, non LOCK.
+
+VIII.6.8 — Costo di produzione e prezzo
+Il costo dei materiali e il prezzo commerciale non sono necessariamente identici.
+La relazione economica può essere rappresentata come:
+Costo MAT → Costo di produzione → Prezzo commerciale
+Il prezzo commerciale può quindi includere, quando il sistema lo prevede:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+materiali;
+tempo;
+lavoro;
+rischio;
+disponibilità;
+mercato;
+margine.
+
+Non viene introdotta una formula universale di determinazione del prezzo.
+
+VIII.6.9 — Servizi
+Il sistema economico non riguarda esclusivamente gli oggetti.
+Possono avere un prezzo anche:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+servizi;
+alloggio;
+trasporto;
+cure;
+riparazioni;
+informazioni;
+accessi;
+prestazioni professionali.
+
+I relativi valori devono essere documentati nei registri o nelle sezioni specifiche.
+
+VIII.6.10 — Censo e Occupation
+Il Censo può essere associato all'Occupation durante la creazione del Personaggio.
+Il valore economico iniziale fornito da un'Occupation deve essere quello definito dal relativo
+record.
+Non viene applicata una conversione universale tra Occupation e PExp.
+
+VIII.6.11 — Censo e Mercato
+Il Censo definisce la posizione economica del Personaggio.
+Il Mercato determina invece la concreta possibilità di acquistare, vendere o reperire un
+bene.
+Pertanto:
+Censo ≠ Mercato.
+Le procedure dettagliate del Mercato appartengono a VIII.12 — Mercato.
+
+VIII.6.12 — Stato attuale
+Sono consolidati a livello architetturale:
+●​
+●​
+●​
+●​
+●​
+●​
+
+distinzione Censo/PExp;
+funzione economica del Censo;
+separazione tra prezzo e sviluppo;
+collegamento con Equipment;
+collegamento con Mercato;
+necessità di registri economici separati.
+
+Rimangono BETA/OPEN:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+scala economica definitiva;
+unità monetaria canonica;
+reddito associato ai livelli di Censo;
+costo della vita;
+patrimonio;
+prezzi completi Equipment;
+prezzi dei servizi;
+conversioni economiche;
+procedure di acquisto/vendita.
+
+VIII.6.13 — Stato finale
+VIII.6 — CENSO E PREZZI
+ARCHITETTURA: CONSOLIDATA
+SCALA CENSO: DOCUMENTATA / DA VERIFICARE
+PREZZI: BETA/OPEN
+MATRICE ECONOMICA COMPLETA: OPEN
+La sezione è quindi manual-ready come struttura, ma non autorizza ancora la promozione
+dei valori economici non verificati a LOCK.
+
+VIII.7 — MATERIALI
+Stato: ARCHITETTURA CONSOLIDATA / REGISTRO PARZIALMENTE RECUPERATO /
+CATALOGO OPEN
+
+VIII.7.1 — Definizione
+I Materiali costituiscono una categoria tecnica dell'Equipment e rappresentano le risorse
+fisiche utilizzabili, tra le altre funzioni, nei processi di Crafting.
+Sono distinti da:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Oggetti finiti;
+Armi;
+Armature;
+Munizioni;
+Ricette;
+componenti magici;
+prodotti ottenuti tramite Crafting.
+
+La presenza di un materiale nel registro non implica che esso possieda automaticamente un
+utilizzo universale.
+
+VIII.7.2 — Identificativo tecnico
+I Materiali utilizzano identificativi tecnici della famiglia:
+MAT-*
+Il catalogo definitivo deve associare ogni ID a un singolo materiale verificato.
+Non devono essere creati nuovi MAT-* come se fossero record canonici quando la relativa
+fonte non è stata recuperata.
+
+VIII.7.3 — Funzione
+Un Materiale può essere utilizzato come:
+●​
+●​
+●​
+●​
+●​
+●​
+
+componente di una Ricetta;
+risorsa di Crafting;
+risorsa recuperata tramite Scavenging;
+componente tecnica;
+materia prima;
+altro utilizzo esplicitamente definito dal relativo record.
+
+L'effetto del materiale dipende dal suo record e dalla procedura nella quale viene utilizzato.
+
+VIII.7.4 — Materiali già documentati
+Tra i materiali effettivamente recuperati nelle fonti del Programmer Core compaiono:
+●​ MAT-BAL-01
+●​ MAT-CHI-01
+●​ MAT-MET-02
+Questi ID sono documentati come componenti della ricetta CRA-MEC-02, utilizzata per la
+produzione di munizioni.
+La loro presenza nella ricetta non è sufficiente, da sola, per ricostruire l'intero catalogo dei
+Materiali.
+
+VIII.7.5 — Quantità
+La quantità di un Materiale deve essere specificata nella relativa Ricetta o procedura.
+Nella ricetta CRA-MEC-02 sono documentati:
+Materiale
+
+Quantità
+
+MAT-BAL-01
+
+×1
+
+MAT-CHI-01
+
+×1
+
+MAT-MET-02
+
+0,5 kg
+
+Il valore di quantità appartiene quindi alla procedura di Crafting e non deve essere
+trasformato automaticamente in una proprietà universale del Materiale.
+
+VIII.7.6 — Peso
+Il peso può essere associato al Materiale e deve essere considerato quando il materiale
+viene trasportato.
+Per CRA-MEC-02 sono documentati:
+●​ MAT-BAL-01 → 0,10 kg
+●​ MAT-CHI-01 → 0,05 kg
+●​ MAT-MET-02 → 0,50 kg
+Totale documentato:
+0,65 kg.
+Questi valori appartengono ai dati recuperati della ricetta e non
+automaticamente l'estensione dello stesso peso ad altri materiali non verificati.
+
+autorizzano
+
+VIII.7.7 — Valore economico
+Un Materiale può possedere un costo o un valore economico.
+Nella CRA-MEC-02 sono documentati:
+●​ MAT-BAL-01 → 2 Cr
+●​ MAT-CHI-01 → 2 Cr
+●​ MAT-MET-02 → 0,5 Cr
+Totale:
+4,5 Cr.
+Questo valore rappresenta il costo dei materiali impiegati nella specifica produzione
+documentata.
+Non deve essere confuso con:
+●​ prezzo commerciale del prodotto finito;
+●​ valore di vendita;
+●​ PExp/BP.
+
+VIII.7.8 — Materiali e PExp
+I Materiali appartengono all'economia materiale e al sistema Equipment/Crafting.
+Il loro acquisto o consumo non costituisce automaticamente una spesa di PExp.
+PExp = BP rimane la risorsa universale di sviluppo del Personaggio.
+Materiali, Crediti e PExp devono quindi rimanere separati.
+
+VIII.7.9 — Materiali e Crafting
+La relazione fondamentale è:
+Materiale → Ricetta → Crafting → Output
+La Ricetta determina:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+quali materiali sono necessari;
+quantità;
+tempo;
+difficoltà;
+eventuale Kit;
+output nominale;
+eventuali ulteriori condizioni.
+
+Un Materiale non determina quindi da solo il risultato del Crafting.
+
+VIII.7.10 — Materiali e Scavenging
+I Materiali possono essere ottenuti anche attraverso Scavenging, quando la relativa
+procedura lo consente.
+La catena di sistema è:
+Fonte → Scavenging → Materiale → Inventario → Crafting
+Lo Scavenging non autorizza automaticamente il recupero di qualsiasi MAT-*.
+La disponibilità deve essere determinata dalla fonte, dalla procedura o dal relativo registro.
+
+VIII.7.11 — Materiali e Equipment
+Un Materiale non diventa automaticamente un Oggetto finito.
+La trasformazione deve essere esplicitamente prevista da una Ricetta o da una procedura di
+produzione.
+Analogamente, un'arma, un'armatura o un Oggetto finito non deve essere trattato come
+semplice Materiale soltanto perché può essere smontato o riutilizzato.
+
+VIII.7.12 — Registro Materiali
+Il registro definitivo dovrebbe contenere almeno:
+Campo
+
+Funzione
+
+ID
+
+Identificativo MAT-*
+
+Nome
+
+Nome del materiale
+
+Categoria
+
+Tipologia
+
+Unità
+
+kg, pezzo, unità, ecc.
+
+Peso
+
+Peso per unità
+
+Costo
+
+Valore economico
+
+Fonti
+
+Origine/reperibilità
+
+Utilizzi
+
+Ricette/procedure compatibili
+
+Scavenging
+
+Eventuale ottenibilità
+
+Proprietà
+
+Proprietà speciali
+
+Stato
+
+LOCK / BETA / OPEN / ecc.
+
+La presenza di un campo non significa che il dato sia già canonizzato.
+
+VIII.7.13 — Stati dei Materiali
+Ogni record deve mantenere il proprio stato normativo.
+Sono ammessi gli stati standard del Programmer Core:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+LOCK
+LOCK ALPHA
+BETA
+NEEDS TEST
+OPEN
+CONFLICT
+SUPERSEDED
+LEGACY
+
+Un Materiale non recuperato rimane OPEN.
+
+VIII.7.14 — Separazione tra catalogo e ricette
+Il catalogo MAT-* e il catalogo delle Ricette sono registri differenti.
+Il Materiale definisce che cosa è disponibile.
+La Ricetta definisce come viene utilizzato.
+Non devono essere fusi in un unico record.
+
+VIII.7.15 — Stato del catalogo
+Il materiale recuperato consente di confermare l'esistenza e l'utilizzo di almeno:
+MAT-BAL-01​
+MAT-CHI-01​
+MAT-MET-02
+nell'ambito di CRA-MEC-02.
+Non è invece sufficientemente supportato il catalogo completo MAT-*.
+Restano quindi da recuperare/verificare:
+
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+elenco completo;
+nomi;
+categorie;
+unità;
+pesi;
+costi;
+fonti;
+proprietà;
+compatibilità con Ricette;
+reperibilità tramite Scavenging;
+stato normativo individuale.
+
+VIII.7.16 — Stato finale
+VIII.7 — MATERIALI
+Elemento
+
+Stato
+
+Architettura
+
+CONSOLIDATA
+
+Famiglia ID MAT-*
+
+CONFERMATA
+
+MAT-BAL-01
+
+DOCUMENTATO
+
+MAT-CHI-01
+
+DOCUMENTATO
+
+MAT-MET-02
+
+DOCUMENTATO
+
+Utilizzo in CRA-MEC-02
+
+DOCUMENTATO
+
+Catalogo completo
+
+OPEN
+
+Prezzi completi
+
+OPEN/BETA
+
+Proprietà individuali
+
+OPEN
+
+Registro definitivo
+
+DA RECUPERARE/VERIFICARE
+
+VERDETTO: VIII.7 è manual-ready a livello architetturale, con tre Materiali effettivamente
+recuperati e tracciati, ma il catalogo completo MAT-* resta OPEN.
+
+VIII.8 — CRAFTING
+Stato: ARCHITETTURA PASS / PROCEDURA OPERATIVA
+QUANTITATIVI DEI SINGOLI PROGETTI BETA-OPEN
+
+CONSOLIDATA
+
+/
+
+VIII.8.1 — Principio generale
+Il Crafting è il sistema attraverso il quale materiali fisici vengono trasformati in un prodotto
+definito da un progetto tecnico.
+Il Crafting non è una conversione astratta di peso o risorse.
+Ogni progetto richiede una combinazione concreta di:
+1.​ Competenza appropriata;
+2.​ progetto/Ricetta;
+3.​ materiali compatibili;
+4.​ quantità richiesta;
+5.​ Kit o infrastruttura appropriata;
+6.​ tempo;
+7.​ eventuali Crediti;
+8.​ Test di Crafting;
+9.​ gestione dell'esito;
+10.​gestione delle conseguenze.
+
+VIII.8.2 — Flusso fisico
+Il flusso canonico è:
+AMBIENTE → SCAVENGING → MAT → INVENTARIO → CRAFTING → OUTPUT →
+INVENTARIO
+In alternativa:
+CREDITI → ACQUISTO MAT → INVENTARIO → CRAFTING → OUTPUT → INVENTARIO
+Il sistema mantiene separati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+materiali;
+quantità;
+peso;
+strumenti;
+tempo;
+Competenze;
+produzione;
+Crediti;
+Mercato.
+
+VIII.8.3 — Progetto Crafting
+Ogni progetto Crafting possiede un ID tecnico univoco nel formato:
+CRA-[CATEGORIA]-[NUMERO]
+Esempi documentati:
+●​ CRA-MEC-01
+●​ CRA-MEC-02
+●​ CRA-MEC-03
+●​ CRA-CHI-01
+●​ CRA-CHI-02
+●​ CRA-CHI-03
+●​ CRA-ING-01
+●​ CRA-OCC-01
+●​ CRA-OCC-02
+La Ricetta costituisce l'autorità tecnica del progetto.
+
+VIII.8.4 — Aree operative
+Il catalogo Crafting è organizzato nelle seguenti aree:
+
+Meccanico / Balistico / Fucina
+Comprende, tra l'altro:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+riparazione;
+manutenzione;
+lavorazione meccanica;
+lavorazione di armi;
+lavorazione di armature;
+produzione e sintesi di munizioni;
+interventi di emergenza;
+lavorazioni da officina o fucina.
+
+Chimico / Medico
+Comprende:
+●​
+●​
+●​
+●​
+●​
+
+sintesi;
+distillazione;
+purificazione;
+preparazione di sostanze;
+composti medici;
+
+●​ composti tossicologici;
+●​ lavorazioni di laboratorio.
+
+Ingegneria / Esplosivistica
+Comprende:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+dispositivi;
+ordigni;
+trappole;
+meccanismi;
+esplosivi;
+sistemi improvvisati;
+interventi tecnici complessi.
+
+Occulto / Talismani
+Comprende:
+●​
+●​
+●​
+●​
+●​
+●​
+
+talismani;
+cerchi;
+dispositivi rituali;
+lavorazioni eteriche;
+oggetti di ancoraggio;
+strumenti di contenimento.
+
+VIII.8.5 — Competenza
+Ogni progetto utilizza la Macro-Competenza tecnica pertinente.
+Il passaggio alla struttura delle 36 Macro-Competenze elimina la necessità di utilizzare
+simultaneamente le numerose abilità specialistiche legacy.
+Le vecchie abilità rimangono sorgente di contenuti durante la migrazione, ma non
+costituiscono un secondo sistema di risoluzione.
+La Competenza effettivamente richiesta deve essere quella indicata dalla Ricetta.
+
+VIII.8.6 — Kit
+Quando una Ricetta richiede un Kit, il Kit costituisce una condizione tecnica del progetto.
+Il possesso dei soli materiali non è sufficiente.
+La documentazione operativa stabilisce inoltre una procedura specifica per l'assenza del Kit:
+senza Kit → Soglia −4 e Fumble 16–18.
+
+Questa regola deve essere applicata esclusivamente nei casi in cui il progetto preveda il
+relativo Kit.
+
+VIII.8.7 — Materiali
+I materiali devono essere:
+●​ quelli richiesti dalla Ricetta;
+●​ nella quantità richiesta;
+●​ compatibili con il progetto.
+Il peso non può essere utilizzato come sostituto universale del materiale.
+Non è quindi ammesso sostituire un MAT richiesto semplicemente perché si possiede una
+quantità equivalente di un materiale differente.
+Il peso è un vincolo logistico, non una valuta universale.
+
+VIII.8.8 — Quantità
+Ogni Ricetta definisce, quando pertinente, la quantità di ogni MAT necessaria per un ciclo
+produttivo.
+La quantità deve essere registrata fisicamente nell'Inventario.
+Il consumo avviene secondo la Ricetta effettivamente eseguita.
+
+VIII.8.9 — Tempo
+Ogni progetto definisce il proprio tempo di lavorazione.
+Il tempo non viene sostituito automaticamente da PExp, Crediti o quantità di materiale.
+Esempi documentati:
+●​ CRA-MEC-01 → 4 ore;
+●​ CRA-MEC-02 → 2 ore;
+●​ CRA-MEC-03 → 2 turni.
+
+VIII.8.10 — Test di Crafting
+Normalmente viene effettuato un Test a fine lavorazione, salvo diversa indicazione della
+Ricetta.
+La procedura rapida stabilisce:
+
+Esito
+
+Procedura
+
+Successo
+
+Output della Ricetta
+
+Fallimento
+
+Conseguenza prevista dalla Ricetta
+
+Fumble
+
+Conseguenza
+matrice/Ricetta
+
+critica
+
+prevista
+
+dalla
+
+Il 18 naturale costituisce Fumble Reale secondo le regole generali.
+
+VIII.8.11 — Fallimento
+Il fallimento non deve essere interpretato automaticamente come distruzione totale dei
+materiali o dell'oggetto.
+La conseguenza è quella stabilita dal progetto.
+Una Ricetta può quindi prevedere, quando documentato:
+●​
+●​
+●​
+●​
+●​
+
+output ridotto;
+perdita di materiali;
+mancata produzione;
+necessità di ripetere il progetto;
+altro risultato specifico.
+
+Non viene introdotta una conseguenza universale non presente nella Ricetta.
+
+VIII.8.12 — Fumble
+Il Fumble applica la conseguenza critica prevista dalla matrice o dalla Ricetta.
+Non tutti i progetti devono necessariamente avere la stessa conseguenza.
+La procedura specifica del progetto rimane prioritaria.
+
+VIII.8.13 — Output
+L'output è determinato dalla Ricetta.
+L'output nominale non deve essere confuso con una quantità garantita quando il progetto
+possiede produzione variabile in funzione dell'esito.
+Il caso CRA-MEC-02 dimostra questa distinzione: l'output nominale è 10 munizioni, ma gli
+stress test mostrano produzioni medie inferiori o prossime al valore nominale in funzione del
+Target.
+
+VIII.8.14 — CRA-MEC-02 come riferimento
+CRA-MEC-02 — Sintesi Munizioni ×10 è il caso di riferimento documentato.
+Parametri:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+MAT-BAL-01 ×1;
+MAT-CHI-01 ×1;
+MAT-MET-02 0,5 kg;
+costo MAT: 4,5 Cr [BETA];
+tempo: 2 ore;
+difficoltà: +1;
+output nominale: 10 munizioni.
+
+Il progetto produce nominalmente:
+1 AMM-LOT-10 = 10 munizioni fisiche.
+
+VIII.8.15 — Riparazione
+Il Crafting può comprendere progetti di riparazione.
+La documentazione recuperata include:
+CRA-MEC-01 — Ripristino Corazza
+e
+CRA-MEC-03 — Riparazione Arma Inceppata.
+CRA-MEC-01 è classificata BETA quantitativa / PASS architetturale.
+La riparazione della corazza recupera 1 PA secondo la relativa Ricetta legacy e non
+trasforma automaticamente l'Armatura in un modello superiore.
+CRA-MEC-03 è invece:
+PASS per WPNF / OPEN per estensione automatica a tutte le WPN.
+La riparazione non aumenta automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+
+danno;
+gittata;
+precisione;
+affidabilità;
+Tier;
+proprietà speciali.
+
+VIII.8.16 — Crafting e Scavenging
+Il materiale recuperato tramite Scavenging può ridurre il costo monetario della produzione.
+Non elimina però:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+peso;
+consumo;
+tempo;
+Kit;
+Test;
+rischio;
+necessità di materiali compatibili.
+
+Il materiale recuperato rimane quindi una risorsa fisica dell'Inventario.
+
+VIII.8.17 — Crafting e Mercato
+La capacità di produrre un oggetto non garantisce la possibilità di venderlo.
+La vendita dipende, tra l'altro, da:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+domanda;
+compratore;
+mercato;
+Reputazione;
+Censo;
+disponibilità locale;
+condizioni economiche;
+eventuale saturazione.
+
+Pertanto:
+Produrre ≠ vendere.
+
+VIII.8.18 — Prezzo di vendita
+Il prezzo di vendita di un prodotto Crafting non deve essere derivato automaticamente dal
+costo dei MAT.
+La relazione canonica documentata è:
+Prezzo di vendita ≠ Costo MAT
+e:
+Crafting non garantisce profitto.
+
+Una Ricetta può quindi risultare:
+●​ conveniente;
+●​ neutra;
+●​ sconveniente;
+a seconda delle condizioni del Mercato.
+
+VIII.8.19 — Anti-arbitraggio
+Il sistema contiene barriere indipendenti contro i loop economici.
+Sono documentate cinque protezioni principali:
+1.​ Acquisto → vendita: la vendita ordinaria non genera profitto automatico.
+2.​ Riparazione → vendita: il modello documentato impedisce il profitto strutturale.
+3.​ Scavenging → vendita: il MAT deve essere recuperato, trasportato, registrato,
+eventualmente trasformato ed effettivamente venduto.
+4.​ Crafting → vendita: il Crafting richiede MAT, tempo, Kit, Test e rischio.
+5.​ Mercato: non garantisce vendita illimitata.
+Il VII-F ha rilevato nessun loop economico strutturale.
+
+VIII.8.20 — Divieto di improvvisazione
+Non è consentito improvvisare una Ricetta come se fosse un progetto canonico.
+La tabella operativa stabilisce esplicitamente:
+Posso improvvisare una Ricetta? → No.
+Un nuovo progetto deve quindi essere registrato come nuovo CRA-* e possedere il proprio
+stato normativo.
+
+VIII.8.21 — Registro minimo del progetto
+Ogni Ricetta/Progetto deve poter specificare:
+Campo
+
+Funzione
+
+ID
+
+Identificativo tecnico
+
+Nome
+
+Nome leggibile
+
+Categoria
+
+Area Crafting
+
+Competenza
+
+Test richiesto
+
+Difficoltà
+
+Modificatore del Test
+
+Kit
+
+Strumento necessario
+
+MAT
+
+Materiali richiesti
+
+Quantità
+
+Quantità per ciclo
+
+Tempo
+
+Durata
+
+Crediti
+
+Eventuale costo operativo
+
+Successo
+
+Prodotto ottenuto
+
+Fallimento
+
+Risultato alternativo
+
+Fumble
+
+Conseguenza critica
+
+Output
+
+Prodotto finale
+
+Note
+
+Limitazioni
+
+Stato
+
+Stato normativo
+
+VIII.8.22 — Procedura operativa
+La procedura standard di Crafting è:
+1. Identifica il progetto CRA.​
+2. Verifica lo stato del progetto.​
+3. Verifica la Macro-Competenza.​
+4. Verifica il Kit.​
+5. Verifica i MAT.​
+6. Verifica quantità e peso.​
+7. Applica il tempo.​
+8. Effettua il Test.​
+9. Applica Successo/Fallimento/Fumble.​
+10. Aggiorna l'Inventario e lo stato dell'output.
+La procedura di riparazione documentata segue la stessa logica generale.
+
+VIII.8.23 — Stati dei progetti
+Ogni progetto deve mantenere il proprio stato.
+Sono già documentati, tra gli altri:
+●​ CRA-MEC-01 → BETA quantitativa / PASS architetturale;
+●​ CRA-MEC-02 → LOCK tecnico / quantitativi MAT BETA / prezzo lotto BETA;
+
+●​ CRA-MEC-03 → PASS per WPNF / OPEN per estensione automatica;
+●​ CRA-CHI-01 → BETA quantitativa.
+Lo stato del singolo progetto rimane quindi autoritativo.
+
+VIII.8.24 — Unità legacy
+Le precedenti U.S. — Unità di Scarto appartengono al modello legacy.
+La migrazione sostituisce l'astrazione con materiali concreti:
+MAT fisico → quantità → peso → Inventario
+senza modificare automaticamente la funzione originaria della Ricetta.
+La U.S. non costituisce quindi una valuta o un materiale utilizzabile nel nuovo sistema.
+
+VIII.8.25 — Stato finale
+VIII.8 — CRAFTING
+Elemento
+
+Stato
+
+Architettura
+
+PASS
+
+Flusso MAT → Crafting → Output
+
+CONSOLIDATO
+
+Struttura CRA-*
+
+CONSOLIDATA
+
+Ricetta come autorità tecnica
+
+CONSOLIDATA
+
+Test di Crafting
+
+CONSOLIDATO
+
+Gestione Successo/Fallimento/Fumble
+
+CONSOLIDATA
+
+Anti-arbitraggio
+
+PASS
+
+U.S. legacy
+
+SUPERSEDED
+
+Singoli progetti
+
+stato individuale
+
+Quantitativi completi
+
+BETA/OPEN
+
+Catalogo completo CRA
+
+OPEN
+
+VERDETTO: VIII.8 È MANUAL-READY A LIVELLO PROCEDURALE.
+I valori quantitativi dei singoli progetti non vengono promossi automaticamente a LOCK:
+resta valido lo stato individuale di ogni CRA-*.
+
+VIII.9 — RICETTE
+Stato: ARCHITETTURA CONSOLIDATA / REGISTRO PARZIALMENTE RECUPERATO /
+CATALOGO COMPLETO OPEN
+
+VIII.9.1 — Funzione
+La Ricetta è il documento tecnico che definisce come un progetto di Crafting viene eseguito.
+La Ricetta costituisce l'autorità per:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+materiali;
+quantità;
+Competenza;
+difficoltà;
+Kit;
+tempo;
+output;
+gestione dell'esito;
+eventuali condizioni speciali.
+
+La Ricetta non sostituisce il sistema generale di Crafting: ne costituisce il record operativo.
+
+VIII.9.2 — Identificativo
+Ogni Ricetta utilizza un identificativo tecnico della famiglia:
+CRA-[CATEGORIA]-[NUMERO]
+La struttura CRA-* è quindi il riferimento del registro dei progetti di Crafting.
+
+VIII.9.3 — Categorie documentate
+Il materiale recuperato documenta almeno le seguenti famiglie:
+●​
+●​
+●​
+●​
+
+CRA-MEC — Meccanico;
+CRA-CHI — Chimico/Medico;
+CRA-ING — Ingegneria/Esplosivistica;
+CRA-OCC — Occulto/Talismani.
+
+La presenza della categoria non implica che tutti i relativi record siano stati recuperati.
+
+VIII.9.4 — Autorità della Ricetta
+
+Quando una Ricetta specifica un valore o una procedura, quel dato è applicato al relativo
+progetto.
+Non devono essere sostituiti arbitrariamente:
+●​
+●​
+●​
+●​
+●​
+●​
+
+materiali;
+quantità;
+tempi;
+difficoltà;
+Kit;
+output.
+
+Un'eventuale sostituzione deve essere prevista dalla Ricetta o da una regola superiore
+esplicita.
+
+VIII.9.5 — Struttura minima
+Il record canonico di una Ricetta deve poter contenere almeno:
+Campo
+
+Funzione
+
+ID
+
+Identificativo CRA-*
+
+Nome
+
+Nome del progetto
+
+Categoria
+
+Famiglia della Ricetta
+
+Competenza
+
+Competenza utilizzata
+
+Difficoltà
+
+Modificatore/Soglia previsto
+
+Kit
+
+Strumento o infrastruttura
+
+MAT
+
+Materiali richiesti
+
+Quantità
+
+Quantità per ciclo
+
+Tempo
+
+Durata
+
+Costo
+
+Eventuale costo operativo
+
+Successo
+
+Output normale
+
+Fallimento
+
+Esito alternativo
+
+Fumble
+
+Esito critico
+
+Note
+
+Limitazioni/interazioni
+
+Stato
+
+Stato normativo
+
+La presenza di un campo non significa che il relativo valore sia già verificato.
+
+VIII.9.6 — Ricette recuperate
+CRA-MEC-01 — Ripristino Corazza
+Record documentato.
+Funzione:
+ripristino di un'Armatura/Corazza.
+Stato:
+BETA quantitativa / PASS architetturale.
+La Ricetta è collegata al sistema di PA e alla procedura di riparazione dell'Equipment.
+I valori quantitativi completi devono essere mantenuti nello stato documentato e non
+promossi automaticamente a LOCK.
+
+CRA-MEC-02 — Sintesi Munizioni ×10
+Record documentato.
+Parametri recuperati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+MAT-BAL-01 ×1;
+MAT-CHI-01 ×1;
+MAT-MET-02 0,5 kg;
+costo MAT: 4,5 Cr;
+tempo: 2 ore;
+difficoltà: +1;
+output nominale: 10 munizioni.
+
+L'output corrisponde a:
+1 AMM-LOT-10 = 10 munizioni fisiche.
+Stato:
+LOCK tecnico per la struttura del progetto; quantitativi MAT BETA; prezzo
+commerciale BETA.
+Il prezzo documentato di riferimento di AMM-LOT-10 è 6 Cr, ma rimane BETA.
+
+CRA-MEC-03 — Riparazione Arma Inceppata
+Record documentato.
+
+Funzione:
+riparazione di un'arma inceppata.
+Stato:
+PASS per WPNF / OPEN per estensione automatica a tutte le WPN.
+La Ricetta non autorizza automaticamente il miglioramento dell'arma.
+Non implica quindi automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+
+aumento del danno;
+aumento della gittata;
+aumento della precisione;
+aumento dell'affidabilità;
+aumento del Tier;
+acquisizione di proprietà speciali.
+
+VIII.9.7 — Altri record documentati
+Il registro recuperato documenta inoltre l'esistenza di:
+●​
+●​
+●​
+●​
+●​
+●​
+
+CRA-CHI-01
+CRA-CHI-02
+CRA-CHI-03
+CRA-ING-01
+CRA-OCC-01
+CRA-OCC-02
+
+La loro presenza nel registro non è sufficiente, nel materiale attualmente recuperato, per
+ricostruire integralmente i relativi parametri.
+Pertanto i valori non recuperati rimangono OPEN.
+
+VIII.9.8 — Test
+La Ricetta stabilisce il contesto del Test di Crafting.
+La procedura generale è:
+Ricetta → requisiti → lavorazione → Test → Successo/Fallimento/Fumble → Output.
+Normalmente il Test viene effettuato alla conclusione della lavorazione, salvo diversa
+indicazione della Ricetta.
+Il 18 naturale mantiene il significato generale di Fumble.
+
+VIII.9.9 — Fallimento
+Il fallimento non riceve una conseguenza universale inventata dal registro.
+Quando la Ricetta specifica una conseguenza, questa viene applicata.
+Quando il relativo record non è recuperato, il campo rimane OPEN.
+Non è quindi consentito ricostruire automaticamente una perdita percentuale dei materiali o
+una distruzione dell'output.
+
+VIII.9.10 — Fumble
+Il Fumble utilizza la conseguenza prevista dalla Ricetta o dalla relativa matrice di Crafting.
+Il registro non introduce una conseguenza universale per tutti i progetti.
+Questo mantiene la possibilità che differenti categorie di Crafting abbiano conseguenze
+differenti.
+
+VIII.9.11 — Output nominale
+L'output indicato nella Ricetta è l'output nominale del progetto.
+Non deve essere confuso con un risultato garantito quando la Ricetta possiede una
+procedura di produzione variabile.
+CRA-MEC-02 costituisce il riferimento documentato:
+Output nominale = 10 munizioni.
+Gli stress test mostrano che la produzione effettiva può variare in funzione del Target e
+dell'esito.
+
+VIII.9.12 — Materiali
+La Ricetta determina quali MAT-* sono utilizzabili.
+Il materiale deve essere presente nell'Inventario nella quantità richiesta.
+Non è ammessa una sostituzione automatica basata esclusivamente sul peso.
+Peso ≠ materiale equivalente.
+
+VIII.9.13 — Kit
+Se il record richiede un Kit, il Kit è parte dei requisiti della Ricetta.
+
+L'assenza del Kit applica la procedura prevista dal sistema di Crafting:
+Soglia −4 e Fumble 16–18, nei casi in cui tale regola sia applicabile.
+Non deve essere applicata a una Ricetta che non richiede Kit.
+
+VIII.9.14 — Tempo
+Il tempo di lavorazione appartiene alla singola Ricetta.
+Non deve essere sostituito automaticamente da:
+●​
+●​
+●​
+●​
+
+PExp;
+Crediti;
+quantità superiore di materiali;
+Competenza superiore.
+
+Eventuali riduzioni del tempo devono essere esplicitamente autorizzate.
+
+VIII.9.15 — Costo
+Il costo dei Materiali e il prezzo commerciale del prodotto sono valori distinti.
+Schema:
+MAT → costo di produzione → prodotto → prezzo di mercato
+Non esiste una conversione universale:
+Costo MAT = Prezzo di vendita.
+Il prezzo deve quindi rimanere un parametro economico separato.
+
+VIII.9.16 — Scavenging
+I Materiali ottenuti tramite Scavenging possono essere utilizzati quando corrispondono ai
+requisiti della Ricetta.
+Lo Scavenging non modifica automaticamente la Ricetta.
+Non elimina automaticamente:
+●​
+●​
+●​
+●​
+●​
+●​
+
+tempo;
+Kit;
+Test;
+difficoltà;
+consumo;
+rischio.
+
+VIII.9.17 — Vendita
+Il completamento di una Ricetta non garantisce la vendita dell'output.
+La vendita appartiene al sistema economico e al Mercato.
+Pertanto:
+CRA completata ≠ profitto garantito.
+Il prezzo commerciale e la domanda devono essere trattati separatamente.
+
+VIII.9.18 — Nuove Ricette
+Una nuova Ricetta non deve essere presentata come canonica semplicemente perché il suo
+progetto appare coerente con il sistema.
+Ogni nuova Ricetta deve ricevere:
+1.​ un ID CRA-*;
+2.​ un record completo;
+3.​ uno stato normativo;
+4.​ eventuale verifica;
+5.​ eventuale test;
+6.​ eventuale promozione a LOCK/LOCK ALPHA.
+Fino a quel momento è NUOVO/OPEN.
+
+VIII.9.19 — Registro degli Stati
+Il registro deve mantenere separati:
+LOCK​
+Regola/progetto verificato e congelato.
+LOCK ALPHA​
+Record pronto per il Master Core secondo il gate Alpha.
+BETA​
+Utilizzabile nel Playtest, ma ancora modificabile.
+NEEDS TEST​
+Struttura definita, verifica pratica necessaria.
+OPEN​
+Dato o procedura non ancora risolta.
+
+SUPERSEDED​
+Versione sostituita.
+LEGACY​
+Dato storico mantenuto per tracciabilità.
+
+VIII.9.20 — Stato del catalogo
+Record/area
+
+Stato recuperato
+
+CRA-MEC-01
+
+BETA quantitativa / PASS architetturale
+
+CRA-MEC-02
+
+LOCK tecnico / quantitativi BETA
+
+CRA-MEC-03
+
+PASS WPNF / OPEN estensione WPN
+
+CRA-CHI-01
+
+BETA quantitativa
+
+CRA-CHI-02
+
+presenza documentata / parametri OPEN
+
+CRA-CHI-03
+
+presenza documentata / parametri OPEN
+
+CRA-ING-01
+
+presenza documentata / parametri OPEN
+
+CRA-OCC-01
+
+presenza documentata / parametri OPEN
+
+CRA-OCC-02
+
+presenza documentata / parametri OPEN
+
+Catalogo completo
+
+OPEN
+
+VIII.9.21 — Stato finale
+VIII.9 — RICETTE
+ARCHITETTURA: CONSOLIDATA
+STRUTTURA DEL RECORD: CONSOLIDATA
+CRA- REGISTRY: PARZIALMENTE RECUPERATO*
+CATALOGO COMPLETO: OPEN
+DATI INDIVIDUALI: MANTENGONO IL PROPRIO STATO
+La sezione è quindi manual-ready come struttura di registro, senza falsificare come
+completi i record che non sono stati effettivamente recuperati.
+
+VIII.10 — SCAVENGING
+Stato: ARCHITETTURA CONSOLIDATA / PROCEDURA OPERATIVA RECUPERATA /
+CATALOGO DELLE FONTI OPEN
+
+VIII.10.1 — Definizione
+Lo Scavenging è la procedura attraverso la quale un Personaggio individua, recupera e
+registra risorse fisiche presenti nell'ambiente.
+Il risultato dello Scavenging deve essere un elemento concreto e registrabile.
+La procedura non utilizza più le precedenti U.S. — Unità di Scarto come rappresentazione
+della risorsa.
+Il modello attuale utilizza invece materiali fisici identificati tramite il catalogo *MAT- **.
+
+VIII.10.2 — Flusso operativo
+La procedura standard è:
+INDIVIDUAZIONE → RECUPERO → IDENTIFICAZIONE → QUANTIFICAZIONE → PESO
+→ INVENTARIO
+Ogni fase rappresenta un passaggio distinto del recupero.
+
+VIII.10.3 — Individuazione
+La Guida determina ciò che è effettivamente presente nella scena o nella fonte di recupero.
+Una risorsa può essere:
+●​
+●​
+●​
+●​
+●​
+●​
+
+evidente;
+nascosta;
+difficile da individuare;
+compromessa;
+contaminata;
+non recuperabile.
+
+La presenza di una risorsa non implica automaticamente che il Personaggio possa
+identificarla o recuperarla.
+
+VIII.10.4 — Risorsa evidente
+Una risorsa evidente e non contestata può essere recuperata automaticamente.
+
+In questo caso non è necessario introdurre artificialmente un Test.
+La procedura passa direttamente al recupero e alla successiva registrazione.
+Questa regola evita di trasformare ogni semplice raccolta materiale in una prova.
+
+VIII.10.5 — Risorsa nascosta o difficile
+Una risorsa nascosta o difficile da recuperare richiede il Test sulla Macro-Competenza
+appropriata.
+La Competenza utilizzata dipende dalla natura dell'operazione.
+Non viene introdotta una Macro-Competenza universale denominata "Scavenging".
+La risoluzione deve utilizzare la matrice delle 48 Competenze.
+
+VIII.10.6 — Risultato concreto
+Il risultato dello Scavenging deve produrre un elemento fisico concreto.
+Esempi documentati:
+Recuperati 2 ingranaggi MAT-MEC.
+Recuperata 1 piastra MAT-STR.
+Recuperate 3 fiale MAT-CHI.
+Non:
+Recuperate 3 U.S.
+La seconda formulazione appartiene al modello legacy e non al sistema attuale.
+
+VIII.10.7 — Catalogo MAT
+Lo Scavenging può produrre direttamente elementi appartenenti al Catalogo MAT.
+Il risultato deve quindi essere associato a un ID materiale appropriato.
+Il Catalogo MAT costituisce il collegamento tecnico tra:
+SCAVENGING → MAT → INVENTARIO → CRAFTING.
+
+VIII.10.8 — Quantificazione
+Dopo il recupero, la quantità deve essere determinata e registrata.
+
+La quantità può essere espressa, secondo il relativo Materiale, in:
+●​
+●​
+●​
+●​
+
+pezzi;
+dosi;
+kg;
+altra unità specificata dal catalogo.
+
+La quantità non deve essere convertita automaticamente in peso equivalente.
+
+VIII.10.9 — Peso
+Il peso appartiene al materiale fisico.
+Il Personaggio registra quindi il peso effettivamente trasportato.
+Il sistema non utilizza il peso come valuta.
+La quantità recuperata deve essere compatibile con:
+●​
+●​
+●​
+●​
+●​
+
+capacità di Carico;
+Inventario;
+trasporto;
+sovraccarico;
+logistica del gruppo.
+
+Recuperare una grande quantità di materiale non significa quindi che il gruppo possa
+automaticamente trasportarla.
+
+VIII.10.10 — Inventario
+Ogni materiale recuperato deve essere registrato nell'Inventario secondo la propria natura.
+Formato minimo:
+ID MAT — Nome — Quantità — Peso — Stato
+Esempio documentato:
+MAT-MEC — Ingranaggio di precisione — 2 pezzi — peso complessivo registrato —
+R3.
+La distinzione fondamentale è:
+Inventario = cosa possiedo
+Carico = quanto pesa ciò che possiedo.
+
+VIII.10.11 — Stato del materiale recuperato
+
+Il materiale recuperato deve conservare il proprio stato di integrità/recuperabilità.
+Il sistema documenta almeno gli stati:
+●​
+●​
+●​
+●​
+
+R0
+R1
+R2
+R3
+
+La classificazione determina se e come il materiale possa essere registrato e utilizzato.
+
+VIII.10.12 — Scarti
+Uno scarto non viene automaticamente aggiunto all'Inventario.
+La procedura determina se esso:
+●​
+●​
+●​
+●​
+●​
+
+viene completamente consumato;
+rimane come residuo;
+può essere recuperato;
+mantiene una funzione tecnica;
+viene distrutto.
+
+VIII.10.13 — Recuperabilità degli scarti
+La regola documentata è:
+●​ R3 → può essere registrato come materiale utile;
+●​ R2 → può essere registrato come materiale utile;
+●​ R1 → può essere registrato soltanto quando la Guida o la scheda del progetto
+stabilisce che possiede utilità contestuale;
+●​ R0 → non viene registrato.
+La classificazione non deve quindi essere interpretata come una percentuale universale di
+materiale perso.
+
+VIII.10.14 — Tipologia dello scarto
+La tipologia dello scarto dipende dalla natura del materiale e dal procedimento.
+Il catalogo documenta esempi quali:
+Classe MAT
+MAT-MET
+
+Scarti tipici
+limatura, trucioli, sfridi, frammenti
+
+MAT-BAL
+
+bossoli deformati, ogive difettose, molle
+spezzate
+
+MAT-MEC
+
+ingranaggi
+usurati,
+componenti rotti
+
+MAT-ELE
+
+cavi recisi, circuiti bruciati, componenti
+guasti
+
+MAT-STR
+
+sfridi, frammenti, sezioni deformate
+
+MAT-VET
+
+vetro rotto, contenitori contaminati
+
+MAT-TES
+
+ritagli, fibre, tessuto contaminato
+
+MAT-CHI
+
+residui, precipitati, reagenti contaminati
+
+MAT-MIN
+
+polvere, frammenti, materiale fratturato
+
+MAT-ETH
+
+residui eterici, polveri, frammenti instabili,
+catalizzatori scaricati
+
+molle
+
+deformate,
+
+Questi esempi costituiscono dati del catalogo recuperato; non equivalgono automaticamente
+a un catalogo completo dei MAT-*.
+
+VIII.10.15 — Materiale recuperato e Crafting
+Un materiale recuperato tramite Scavenging può essere utilizzato nel Crafting soltanto se:
+1.​ appartiene alla classe richiesta;
+2.​ possiede uno stato di integrità compatibile;
+3.​ possiede la quantità necessaria;
+4.​ non è contaminato o compromesso oltre il limite consentito dal progetto.
+Esempio documentato:
+R3 può normalmente essere utilizzato come componente.
+R2 può essere utilizzato quando la procedura lo consente.
+R1 non è automaticamente equivalente a materiale nuovo.
+
+VIII.10.16 — Materiali e Crafting
+Ogni progetto di Crafting deve richiamare gli ID MAT-* necessari.
+Formato:
+MAT-ID + quantità richiesta
+
+Esempi:
+MAT-MET ×1
+MAT-MEC ×2
+MAT-CHI ×1 dose
+Un progetto avanzato può richiedere uno specifico sottotipo invece della classe generica.
+Questa struttura consente di mantenere semplice il Catalogo MAT senza perdere precisione
+nei progetti avanzati.
+
+VIII.10.17 — Materiali e Censo/Economia
+I Materiali non costituiscono una valuta.
+Il loro possesso non sostituisce:
+●​
+●​
+●​
+●​
+
+Crediti;
+PExp/BP;
+REP;
+altre risorse regolamentari.
+
+Un Materiale possiede un valore commerciale soltanto quando il Catalogo Economico o una
+specifica voce di Mercato lo stabilisce.
+In assenza di un valore definito, il materiale non possiede automaticamente un prezzo
+convertibile in Crediti.
+
+VIII.10.18 — Eliminazione delle U.S. legacy
+Le precedenti U.S. — Unità di Scarto appartengono all'astrazione legacy.
+La migrazione sostituisce:
+U.S. → materiale astratto
+con:
+MAT → materiale fisico concreto.
+La migrazione conserva, quando verificati:
+●​
+●​
+●​
+●​
+●​
+
+progetto;
+categoria;
+Competenza;
+difficoltà;
+tempo;
+
+●​
+●​
+●​
+●​
+
+Kit;
+successo;
+fallimento;
+Fumble.
+
+Viene invece eliminata l'astrazione U.S. e il relativo riferimento universale di 1 kg/U.S..
+
+VIII.10.19 — Integrazione con il sistema generale
+Il collegamento completo è:
+SCAVENGING​
+↓​
+recupero del materiale
+MAT​
+↓​
+identità fisica
+INVENTARIO​
+↓​
+quantità + peso + stato
+CRAFTING​
+↓​
+consumo e trasformazione
+OUTPUT​
+↓​
+nuovo oggetto/prodotto
+INVENTARIO​
+↓​
+registrazione del prodotto
+ECONOMIA​
+↓​
+eventuale acquisto o vendita.
+Il sistema mantiene quindi una separazione netta tra:
+materiale fisico
+e
+valore economico.
+
+VIII.10.20 — Matrice operativa
+
+La matrice MAT → Crafting → Scavenging → Economia deve essere letta nel seguente
+ordine:
+MAT → quantità → peso → fonte → progetto → output → valore
+Ogni Ricetta deve poter rispondere almeno alle domande:
+1.​ Quali MAT richiede?
+2.​ In quale quantità?
+3.​ Quanto pesano?
+4.​ Dove possono essere recuperati?
+5.​ Possono essere acquistati?
+6.​ A quale condizione?
+7.​ Quale progetto li utilizza?
+8.​ Quale output producono?
+9.​ Quanto tempo richiede il progetto?
+10.​Quale rischio comporta?
+11.​Qual è il valore di mercato dell'output?
+
+VIII.10.21 — Regola di non-invenzione
+Lo Scavenging non autorizza la Guida a creare arbitrariamente nuovi materiali durante il
+gioco e trattarli come elementi già canonici.
+Quando una risorsa non appartiene al Catalogo MAT, deve essere:
+●​
+●​
+●​
+●​
+
+identificata come elemento nuovo;
+registrata;
+assegnata a un ID;
+sottoposta allo stato normativo appropriato.
+
+Fino alla sua validazione rimane NUOVO/OPEN.
+
+VIII.10.22 — Stato finale
+VIII.10 — SCAVENGING
+Elemento
+
+Stato
+
+Flusso operativo
+
+CONSOLIDATO
+
+MAT come output concreto
+
+CONSOLIDATO
+
+Individuazione/recupero
+
+CONSOLIDATO
+
+Inventario
+
+CONSOLIDATO
+
+Peso e Carico
+
+CONSOLIDATO
+
+Stati R0–R3
+
+DOCUMENTATI
+
+Recuperabilità degli scarti
+
+CONSOLIDATA
+
+Integrazione MAT → Crafting
+
+CONSOLIDATA
+
+Separazione materiale/economia
+
+CONSOLIDATA
+
+U.S. legacy
+
+SUPERSEDED
+
+Catalogo completo delle fonti di Scavenging
+
+OPEN
+
+Matrice completa MAT → fonte
+
+OPEN
+
+VERDETTO: VIII.10 È MANUAL-READY A LIVELLO PROCEDURALE.
+La parte ancora aperta è il catalogo delle fonti di recupero e delle quantità associate,
+non la struttura della procedura.
+
+VIII.11 — REPUTATION
+Status: BETA / NEEDS TEST​
+Registro: REP-001​
+Funzione: parametro sociale e di accesso collegato a fazioni, Censo e Mercato.
+
+VIII.11.1 — Funzione
+La Reputation (REP) rappresenta la posizione riconosciuta di un Personaggio nei confronti
+di una specifica organizzazione, fazione, comunità o rete di interesse.
+La REP non rappresenta direttamente il Censo, la liquidità o il valore economico del
+Personaggio.
+La struttura economica mantiene quindi distinti:
+●​
+●​
+●​
+●​
+
+Censo → posizione economica e capacità reddituale;
+Crediti → disponibilità materiale immediata;
+Mercato → disponibilità concreta di beni e servizi;
+Reputation → rapporto sociale e accesso presso il contesto interessato.
+
+Un Personaggio con Censo elevato e ampia disponibilità di Crediti può quindi essere
+escluso da un determinato mercato se la sua Reputation nei confronti della relativa fazione è
+sufficientemente negativa. La documentazione conferma esplicitamente questa interazione
+tra REP × Censo × Mercato.
+
+VIII.11.2 — Scala REP
+La Reputation utilizza una scala compresa tra:
+−5 e +5
+con:
+●​ −5 = estremo negativo;
+●​ 0 = posizione neutrale/sconosciuta;
+●​ +5 = estremo positivo.
+Gli estremi −5, 0 e +5 risultano confermati nella documentazione. I valori intermedi sono
+invece ancora soggetti a validazione.
+
+VIII.11.3 — Matrice REP-001
+REP
+
+Stato relazionale
+
+Effetto documentato
+
++5
+
+Molto ben voluto
+
+Accesso privilegiato; sconto
+massimo proposto, non
+ancora canonizzato
+
++3 / +4
+
+Fidato
+
+Accesso facilitato; eventuale
+sconto proposto
+
++1 / +2
+
+Accettato
+
+Condizioni
+generalmente
+standard;
+atteggiamento
+collaborativo
+
+0
+
+Neutrale / Sconosciuto
+
+Nessun
+vantaggio
+svantaggio sistemico
+
+o
+
+−1 / −2
+
+Diffidente
+
+Possibili
+ostacoli
+sovrapprezzo proposto
+
+e
+
+−3 / −4
+
+Ostile / Ricercato
+
+Possibile esclusione dai
+mercati della fazione e
+ostilità
+
+−5
+
+Acerrimo Nemico
+
+Esclusione
+persecuzione
+contesto
+
+totale
+secondo
+
+/
+il
+
+Importante: le percentuali economiche indicate nelle fonti per i valori intermedi sono
+DESIGN PROPOSAL e non costituiscono ancora valori normativi del Beta.
+
+VIII.11.4 — REP e Mercato
+La Reputation modifica dinamicamente la possibilità di interagire con il Mercato.
+L'effetto della REP non è limitato al prezzo.
+Può incidere su:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+accesso a un mercato;
+disponibilità di determinati beni;
+disponibilità di servizi;
+atteggiamento dei commercianti;
+necessità di intermediari;
+accesso a risorse rare;
+possibilità di ottenere informazioni;
+eventuali condizioni economiche favorevoli o sfavorevoli.
+
+La disponibilità effettiva di un bene deve quindi essere considerata nel contesto:
+Censo × Reputation × Mercato × disponibilità locale.
+
+Questa relazione è documentata anche per le munizioni e per altri beni dell'economia del
+sistema.
+
+VIII.11.5 — REP non sostituisce il Censo
+La Reputation non modifica automaticamente il livello di Censo.
+Analogamente:
+●​
+●​
+●​
+●​
+
+il Censo non annulla una REP negativa;
+la liquidità non garantisce l'accesso a un mercato;
+una REP positiva non crea automaticamente Crediti;
+il Mercato non converte automaticamente Reputation in denaro.
+
+Un Personaggio può quindi essere economicamente molto potente e contemporaneamente
+essere escluso da uno specifico mercato a causa della propria Reputation presso quella
+fazione.
+
+VIII.11.6 — Tracciamento
+La REP viene registrata dalla Guida e può essere mantenuta dietro lo schermo.
+La Reputation deve essere considerata nel contesto dell'organizzazione o della comunità
+interessata: una buona reputazione presso una fazione non implica automaticamente una
+buona reputazione presso un'altra.
+La fonte recuperata conferma il principio di tracciamento della REP-001 da parte della
+Guida.
+
+VIII.11.7 — Limiti della Reputation
+La Reputation non:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+sostituisce una Competenza;
+garantisce automaticamente il successo di una prova sociale;
+crea autorità inesistente;
+crea documenti o identità;
+garantisce automaticamente la disponibilità di qualsiasi bene;
+converte direttamente in Crediti;
+modifica automaticamente il Censo.
+
+I Talenti sociali documentati mantengono infatti esplicitamente la separazione tra i propri
+effetti e la modifica strutturale della Reputation.
+
+VIII.11.8 — Stati estremi
+
+REP +5 — Molto ben voluto
+Rappresenta il massimo livello positivo della scala.
+La documentazione propone:
+●​
+●​
+●​
+●​
+
+accesso privilegiato;
+disponibilità di risorse rare;
+condizioni economiche favorevoli;
+sostegno diretto della fazione.
+
+Il valore numerico dello sconto non è ancora canonizzato.
+
+REP 0 — Neutrale / Sconosciuto
+Rappresenta l'assenza di una relazione positiva o negativa sufficientemente significativa.
+Non applica automaticamente un vantaggio o uno svantaggio sistemico.
+
+REP −5 — Acerrimo Nemico
+Rappresenta il massimo livello negativo.
+Può comportare:
+●​
+●​
+●​
+●​
+
+esclusione totale dal mercato della fazione;
+persecuzione attiva;
+taglia;
+aggressione o risposta ostile, quando coerente con il contesto.
+
+L'effetto concreto dipende dal contesto della fazione e non deve essere trasformato in una
+conseguenza universale applicabile a ogni situazione.
+
+VIII.11.9 — Procedura Beta
+Quando un Personaggio tenta di utilizzare un mercato o un servizio collegato a una fazione:
+1.​ la Guida identifica il Mercato interessato;
+2.​ verifica il Censo pertinente;
+3.​ verifica la REP del Personaggio verso quel contesto;
+4.​ determina la disponibilità del bene o servizio;
+5.​ applica gli eventuali effetti economici o sociali già validati;
+6.​ se un valore o una conseguenza non è ancora validato, la Guida registra l'esito per il
+Beta Test invece di inventare una formula universale.
+La REP deve quindi funzionare come modificatore di accesso e relazione, non come
+semplice bonus/malus numerico applicato indiscriminatamente.
+
+VIII.11.10 — Conflitti individuali e di gruppo
+La documentazione contiene un caso di test nel quale la Reputation individuale e quella del
+gruppo possono entrare in conflitto.
+Il caso documentato propone che, quando un Personaggio fortemente ricercato
+compromette una trattativa di gruppo, possa prevalere la condizione più negativa, salvo che
+il Personaggio rimanga effettivamente nascosto durante la trattativa.
+Questo comportamento è però parte del materiale NEEDS TEST e non viene promosso a
+regola universale del Core in questa fase.
+
+VIII.11.11 — Stato di validazione
+REP-001 — Stato: NEEDS TEST
+Sono considerati confermati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+scala −5 / +5;
+valore neutrale 0;
+estremi della scala;
+natura relazionale della Reputation;
+interazione con Censo;
+interazione con Mercato;
+possibilità di esclusione dall'accesso indipendentemente dalla liquidità;
+gestione da parte della Guida.
+
+Restano invece da validare:
+●​
+●​
+●​
+●​
+●​
+
+percentuali esatte di sconto;
+percentuali esatte di rincaro;
+effetti quantitativi dei valori intermedi;
+eventuali modificatori universali;
+procedura definitiva per conflitti REP individuale/gruppo.
+
+La documentazione identifica espressamente come Open Issue la conferma delle
+percentuali economiche per i valori REP intermedi.
+Regola di non-invenzione: fino alla validazione, i valori intermedi di REP non ricevono una
+percentuale economica obbligatoria.
+
+VIII.11.12 — Collegamento con VIII.12
+REP-001 non determina da sola il prezzo finale di un bene.
+Il prezzo e l'accesso devono essere trattati all'interno del sistema economico più ampio:
+Censo + Crediti + Mercato + disponibilità locale + Reputation.
+
+Il blocco successivo è quindi VIII.12 — Mercato, nel quale potranno essere formalizzati il
+Prezzo di Riferimento, acquisto, vendita, disponibilità e modulazione economica,
+mantenendo REP-001 come parametro esterno di accesso e relazione.
+
+VIII.12 — MERCATO
+Status: ARCHITECTURE PASS / BETA
+Il Mercato rappresenta il sistema attraverso il quale il Personaggio può acquistare beni e
+materiali utilizzando Crediti e, quando esiste un compratore effettivamente interessato,
+trasformare beni o materiali in Crediti.
+Il Mercato non costituisce una conversione automatica tra risorse.
+La catena normativa è:
+Crediti → Bene
+oppure:
+Bene / MAT → Mercato → Crediti
+La seconda trasformazione richiede sempre una transazione effettiva. Il semplice possesso
+o recupero di un MAT non produce Crediti automaticamente.
+
+VIII.12.1 — Prezzo di Riferimento
+Ogni bene commercializzato può possedere un Prezzo di Riferimento (PR).
+Il PR rappresenta il valore economico standard del bene prima dell'applicazione delle
+condizioni specifiche del Mercato.
+La scala economica Beta recuperata è:
+Fascia
+
+Prezzo di Riferimento
+
+Comune
+
+1–3 Cr
+
+Tecnico
+
+4–10 Cr
+
+Avanzato
+
+10–20 Cr
+
+Raro
+
+20–50 Cr
+
+Anomalo
+
+Specifico / non standard
+
+Questa scala è una base economica Beta e non costituisce una conversione automatica
+applicabile a ogni MAT o a ogni oggetto.
+
+VIII.12.2 — Prezzo di Acquisto
+Il Prezzo di Acquisto è il valore pagato dal Personaggio al Mercato.
+La struttura concettuale è:
+Prezzo Acquisto = PR × modificatori del Mercato
+I modificatori derivanti da REP e Censo appartengono all'interazione economica
+formalizzata nel blocco precedente e non devono essere duplicati nella definizione del PR.
+Il PR rimane quindi il riferimento di base, mentre le condizioni locali e commerciali
+determinano il prezzo effettivo.
+
+VIII.12.3 — Prezzo di Vendita
+Il prezzo al quale un Personaggio può cedere un bene non coincide automaticamente con il
+Prezzo di Acquisto.
+Il compratore sostiene infatti:
+●​
+●​
+●​
+●​
+●​
+●​
+
+rischio;
+stoccaggio;
+trasporto;
+rivendita;
+domanda locale;
+eventuale verifica della provenienza.
+
+La regola strutturale è quindi:
+Prezzo Vendita ≤ Prezzo Acquisto
+salvo situazioni speciali determinate dal tipo di Mercato o dalle condizioni narrative.
+Il coefficiente numerico definitivo della vendita rimane OPEN e non viene inventato in
+questa sezione. La documentazione lo identifica esplicitamente come valore ancora da
+calibrare.
+
+VIII.12.4 — Classi di Mercato
+Il sistema utilizza cinque classi funzionali:
+ID
+
+Mercato
+
+Funzione
+
+MKT-1
+
+Comune
+
+Beni e MAT comuni
+
+MKT-2
+
+Tecnico
+
+Strumenti, componenti
+materiali tecnici
+
+MKT-3
+
+Specializzato
+
+Armi, armature, chimica,
+componenti avanzati
+
+MKT-4
+
+Raro/Clandestino
+
+Beni
+rari,
+materiali
+condizionati, beni illegali o
+difficili
+
+MKT-5
+
+Anomalo
+
+Reperti, materiali anomali,
+oggetti unici
+
+e
+
+La classe MKT non determina automaticamente il possesso dell'oggetto né il suo
+prezzo.
+Determina la categoria di accesso commerciale potenziale.
+
+VIII.12.5 — Disponibilità
+Prezzo e disponibilità sono parametri distinti.
+Un bene può essere:
+●​
+●​
+●​
+●​
+●​
+
+economicamente accessibile ma non disponibile;
+disponibile ma economicamente inaccessibile;
+disponibile soltanto in un Mercato superiore;
+disponibile soltanto attraverso una determinata fazione o un compratore specifico;
+né disponibile né normalmente acquistabile.
+
+Il Mercato non garantisce quindi automaticamente l'esistenza del bene richiesto.
+La regola impedisce di interpretare:
+“Ho abbastanza Crediti”
+come:
+“Posso acquistare qualsiasi cosa.”
+
+VIII.12.6 — Mercato e MAT
+I MAT non possiedono tutti lo stesso livello di commerciabilità.
+
+Normalmente commerciabili
+Sono documentati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+MAT-MET;
+MAT-BAL;
+MAT-MEC;
+MAT-ELE;
+MAT-STR;
+MAT-VET;
+MAT-TES;
+MAT-CHI comuni;
+MAT-MIN comuni.
+
+Condizionatamente commerciabili
+Sono documentati:
+●​
+●​
+●​
+●​
+●​
+
+MAT-CHI rari/pericolosi;
+MAT-ELE avanzati;
+MAT-MEC avanzati;
+MAT-MIN rari;
+MAT-STR specializzati.
+
+La loro disponibilità dipende dal tipo di esercizio commerciale e dalle condizioni del
+compratore.
+
+Non normalmente commerciabili
+Rientrano in questa categoria:
+●​
+●​
+●​
+●​
+
+MAT-ETH;
+materiali anomali unici;
+reperti esclusivi di Dossier;
+componenti legati a eventi specifici.
+
+Per MAT-ETH non viene introdotto un prezzo universale.
+
+VIII.12.7 — Censo e Mercato
+Il Censo determina la capacità economica e logistica strutturale del Personaggio.
+Le fasce documentate sono:
+Censo
+
+Reddito mensile
+
+I
+
+0–5 Cr
+
+II
+
+10–20 Cr
+
+III
+
+30–40 Cr
+
+IV
+
+60–90 Cr
+
+V
+
+150+ Cr
+
+Le fasce intermedie non generano automaticamente un nuovo livello di Censo: il
+Personaggio rimane nella fascia precedente ottenendo eventuali vantaggi progressivi
+previsti dal sistema.
+Il Censo non equivale al diritto automatico di acquistare un bene.
+
+VIII.12.8 — Reputation e Mercato
+La Reputation determina il trattamento commerciale e l'accesso relazionale al Mercato.
+La struttura risultante è:
+Censo → posso sostenerlo?
+REP → mi fanno accedere e a quale trattamento?
+MKT → il bene appartiene a questo livello di mercato?
+Disponibilità → il bene è effettivamente presente?
+Transazione → acquisto/vendita
+La REP è quindi separata dal Censo e dal livello MKT.
+La REP non sostituisce inoltre una prova sociale: una buona Reputation non equivale a
+successo automatico in Persuasione, Negoziazione, Intimidazione, Inganno o altre
+competenze sociali.
+
+VIII.12.9 — Vendita del MAT recuperato
+Lo Scavenging non produce denaro direttamente.
+Il flusso corretto è:
+Scavenging → MAT → Inventario
+
+Da qui il MAT può:
+●​
+●​
+●​
+●​
+●​
+
+essere utilizzato nel Crafting;
+essere conservato;
+essere trasportato;
+essere proposto a un compratore;
+essere venduto, quando esiste una transazione valida.
+
+Solo quest'ultimo passaggio produce Crediti.
+Quindi:
+Scavenging → MAT → Crafting
+oppure:
+Scavenging → MAT → Mercato → Crediti
+Non esiste:
+Scavenging → Crediti automatici.
+
+VIII.12.10 — Anti-Arbitraggio
+Il Mercato deve impedire la generazione di profitto automatico attraverso cicli artificiali.
+Sono documentate quattro barriere principali:
+
+A — Acquisto → Vendita
+L'acquisto di un bene e la sua immediata rivendita non devono generare profitto sistematico.
+
+B — Scavenging → Vendita
+Il recupero di MAT non garantisce un valore monetario equivalente.
+Devono esistere:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+materiale concreto;
+peso;
+Inventario;
+compratore;
+Mercato compatibile;
+disponibilità;
+transazione effettiva.
+
+C — Crafting → Vendita
+
+La produzione non garantisce automaticamente un valore di vendita pari o superiore al costo
+dei componenti.
+Devono essere considerati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+costo MAT;
+tempo;
+Kit;
+Test;
+rischio;
+fallimento;
+Fumble;
+disponibilità;
+domanda del prodotto.
+
+D — Riparazione → Vendita
+La riparazione commerciale non deve creare profitto sistematico.
+Gli stress test documentati considerano questa barriera PASS, inclusa l'interazione con
+WPN, WPNF, ARM, MAT, Kit, Crafting, Crediti, Censo, REP e disponibilità del Mercato.
+
+VIII.12.11 — Munizioni
+Le munizioni utilizzano:
+AMM-LOT-10 = 10 munizioni fisiche = 1 unità commerciale
+La distinzione tra:
+●​
+●​
+●​
+●​
+
+singola munizione fisica;
+unità produttiva;
+unità commerciale;
+prezzo;
+
+rimane obbligatoria.
+Il prezzo Beta attualmente documentato per AMM-LOT-10 è 6 Cr, ma questo valore rimane
+BETA e non viene promosso a LOCK.
+La compatibilità delle munizioni rimane inoltre indipendente dal prezzo e dalla dimensione
+commerciale del lotto.
+
+VIII.12.12 — Principio economico generale
+
+Il sistema mantiene separati:
+MAT
+Peso
+Crediti
+Prodotti
+Prezzo
+Disponibilità
+Censo
+Reputation
+Mercato
+Nessuna di queste risorse o proprietà può essere convertita automaticamente in un'altra.
+La struttura complessiva è:
+MONDO → SCAVENGING → MAT → INVENTARIO → CRAFTING → OUTPUT →
+MERCATO → CREDITS
+Il Mercato determina se il prodotto o materiale può essere effettivamente acquistato o
+venduto e a quali condizioni.
+Questa separazione costituisce una delle principali protezioni economiche del sistema.
+
+VIII.12.13 — Stato di validazione
+
+🟢 ARCHITECTURE PASS
+Sono consolidati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Crediti come valuta;
+separazione MAT/Crediti;
+Prezzo di Riferimento;
+distinzione acquisto/vendita;
+cinque classi MKT;
+disponibilità separata dal prezzo;
+cinque fasce di Censo;
+MAT-ETH senza prezzo universale;
+struttura anti-arbitraggio;
+integrazione con Scavenging;
+
+●​ integrazione con Crafting;
+●​ interazione strutturale con REP.
+
+🟡 BETA / OPEN
+
+Restano da calibrare:
+●​
+●​
+●​
+●​
+●​
+●​
+
+coefficiente definitivo di vendita;
+alcuni prezzi economici dei MAT;
+prezzi di mercato degli output;
+eventuali modificatori locali;
+interazioni con Mercati particolarmente specializzati;
+valori economici definitivi ancora sottoposti a stress test.
+
+La documentazione specifica che questi valori non devono essere inventati per chiudere
+artificialmente il capitolo.
+
+VERDETTO
+VIII.12 — MERCATO: ARCHITECTURE PASS
+Matrice economica: BETA
+Coefficiente vendita: OPEN
+REP × Censo: integrato strutturalmente, calibrazione quantitativa ancora aperta
+Anti-arbitraggio: PASS
+
+VIII.12.14 — Collegamento successivo
+Il prossimo blocco previsto dall'indice Master è:
+VIII.13 — REGISTRO EQUIPMENT
+Il Registro dovrà raccogliere in forma tecnica i record già definiti per Equipaggiamento, Armi,
+Armature, Oggetti, Munizioni e relativi stati, senza riaprire le architetture già superate o già
+validate. L'indice Master conferma VIII.13 come sezione successiva a Mercato.
+
+VIII.13 — REGISTRO EQUIPMENT
+Status: LOCK ALPHA per il catalogo ITM recuperato / OPEN per eventuali estensioni
+non recuperate
+
+VIII.13.1 — Funzione del Registro
+Il Registro Equipment costituisce il livello di catalogazione tecnica degli oggetti utilizzabili
+nel sistema.
+Il registro non sostituisce le regole dei singoli sottosistemi.
+La distinzione fondamentale è:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Competenza = capacità del Personaggio;
+Talento = specializzazione;
+ITM = strumento materiale;
+U.S. = risorsa materiale astratta;
+Crediti = costo economico;
+Censo = capacità/accessibilità economica;
+Downtime = tempo disponibile.
+
+Il possesso di un ITM non conferisce automaticamente Competenza, Talento, Vantaggio,
+bonus numerici, AP, PF, PA, CAP, PExp o PM.
+
+VIII.13.2 — Confini del Registro ITM
+Gli ITM — Item rappresentano gli oggetti non magici normalmente utilizzabili dai
+Personaggi.
+Comprendono:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+strumenti;
+kit professionali;
+kit medici;
+strumenti tecnici;
+equipaggiamento di sopravvivenza;
+oggetti comuni;
+contenitori;
+consumabili;
+oggetti di valore;
+tesori;
+componenti da Crafting;
+dotazioni professionali;
+strumenti specializzati;
+
+●​ tecnologia non magica.
+Sono invece esclusi dal registro ITM:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+WPN;
+WPN-R;
+WPNF;
+ARM;
+SHD;
+AMM;
+EXP;
+TRP;
+oggetti magici;
+catalizzatori propriamente magici.
+
+Quando un oggetto appartiene funzionalmente a una categoria specialistica già esistente,
+prevale quella categoria.
+
+VIII.13.3 — Categorie ITM
+Il catalogo utilizza le seguenti categorie:
+Codice
+
+Categoria
+
+K
+
+Kit specialistici
+
+M
+
+Medicina e sanità
+
+T
+
+Strumenti tecnici
+
+S
+
+Sopravvivenza e logistica
+
+C
+
+Consumabili
+
+V
+
+Valore e tesori
+
+CF
+
+Componenti di Crafting
+
+P
+
+Dotazioni professionali
+
+X
+
+Speciali non magici
+
+La codifica permette di distinguere l'oggetto materiale dalla funzione che svolge nel sistema.
+
+VIII.13.4 — Record standard
+
+Ogni ITM può essere descritto attraverso i seguenti campi:
+Campo
+
+Funzione
+
+ID
+
+Identificativo tecnico univoco
+
+Nome
+
+Nome dell'oggetto
+
+Categoria
+
+Codice K/M/T/S/C/V/CF/P/X
+
+Peso
+
+Peso fisico
+
+Censo
+
+Fascia economica/accessibilità
+
+Prezzo
+
+Valore economico di riferimento
+
+Funzione
+
+Utilizzo principale
+
+Consumo
+
+Eventuale consumo
+
+Competenza
+
+Eventuale Competenza richiesta
+
+CAP
+
+Eventuale requisito di CAP
+
+Talento
+
+Eventuale requisito di Talento
+
+U.S.
+
+Eventuali risorse necessarie
+
+Tempo di produzione
+
+Se producibile
+
+Durata
+
+Se pertinente
+
+Limitazioni
+
+Eventuali restrizioni
+
+Questi campi costituiscono la struttura documentata della scheda ITM.
+
+VIII.13.5 — Regola dello strumento necessario
+Quando una procedura richiede uno strumento specifico, la Guida può stabilire che la
+procedura:
+1.​ sia eseguibile senza quello strumento;
+2.​ sia eseguibile soltanto con strumenti improvvisati;
+3.​ sia impossibile senza lo strumento richiesto.
+L'assenza di un ITM non produce automaticamente:
+●​ −4 al test;
+●​ Fumble esteso a 16–18;
+●​ una nuova Competenza.
+
+Queste vecchie meccaniche risultano abrogate nella fonte recuperata.
+
+VIII.13.6 — Funzioni possibili di un ITM
+Un ITM può:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+consentire un'azione;
+rendere possibile una procedura;
+fornire informazioni;
+contenere materiali;
+proteggere da una condizione ambientale compatibile;
+consumarsi;
+essere requisito di una procedura;
+essere requisito di Crafting.
+
+L'ITM non sostituisce però la risoluzione prevista dal sistema.
+
+VIII.13.7 — Registro storico e compatibilità
+La fonte documenta:
+●​ ITM-001–050 come identificativi storici mantenuti per compatibilità;
+●​ ITM-051–100 come nuova estensione del catalogo documentato.
+Questo permette di mantenere la continuità con i documenti precedenti senza riutilizzare gli
+ID già esistenti.
+
+Regola di compatibilità
+Un ID storico non deve essere riassegnato a un oggetto differente senza una procedura
+esplicita di migrazione.
+Eventuali record ritirati, ricostruiti, migrati o sostituiti devono conservare la propria
+tracciabilità nel registro degli stati.
+
+VIII.13.8 — Catalogo recuperato: ITM-001–010
+La fonte recupera il blocco dei kit specialistici.
+Tra i record documentati:
+●​ ITM-001 — Valigetta Chirurgica Avanzata;
+
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+ITM-002 — Kit da Orologiaio e Meccanica Fine;
+ITM-003 — Kit da Artificiere e Inneschi;
+ITM-004 — Kit Forense e Dattiloscopico;
+ITM-005 — Kit da Armaiolo e Calibrazione;
+ITM-006 — Vetreria Chimica e Fiale Sterili;
+ITM-007 — Kit Elettrotecnico e Segnali;
+ITM-008 — Set di Grimaldelli di Precisione;
+ITM-009 — Kit di Camuffamento e Trucco;
+ITM-010 — Ritirato dal catalogo ordinario.
+
+ITM-010 è sospeso perché il vecchio Catalizzatore Eterico Portatile appartiene al sistema
+magico/anomalo e non al normale Equipment non magico.
+
+VIII.13.9 — Catalogo ITM-061–090
+Il catalogo recuperato comprende inoltre
+comunicazione e strumenti professionali.
+
+oggetti
+
+di
+
+esplorazione,
+
+Sono documentati, tra gli altri:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+ITM-061 — Tenda Individuale;
+ITM-062 — Tenda da Gruppo;
+ITM-063 — Poncho Impermeabile;
+ITM-064 — Coperta Termica d'Emergenza;
+ITM-065 — Filtro Portatile per Acqua;
+ITM-066 — Pentola da Campo;
+ITM-067 — Set da Cucina da Campo;
+ITM-068 — Acciarino da Campo;
+ITM-069 — Torcia Chimica ×5;
+ITM-070 — Occhiali Protettivi.
+
+Sono inoltre documentati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+ITM-071 — Carta Topografica;
+ITM-072 — Set Cartografico;
+ITM-073 — Cronometro di Precisione;
+ITM-074 — Radio Portatile;
+ITM-075 — Radio a Lunga Distanza;
+ITM-076 — Antenna Portatile;
+ITM-077 — Megafono;
+ITM-078 — Visore Ottico Notturno;
+ITM-079 — Monocolo da Ricognizione;
+ITM-080 — Registratore Portatile.
+
+Il blocco successivo comprende strumenti professionali ITM-081–090, tra cui:
+
+navigazione,
+
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Cassetta Attrezzi Generica;
+Kit da Elettricista;
+Kit da Meccanico;
+Kit da Fabbro;
+Kit da Falegname;
+Kit da Tessitore e Riparatore;
+Kit da Chimico di Campo;
+Kit da Navigatore;
+Kit da Tecnico di Comunicazione;
+Banco da Lavoro Portatile.
+
+VIII.13.10 — Valore e Tesori
+Il blocco ITM-091–095 comprende oggetti destinati a essere venduti, scambiati, utilizzati
+come garanzia o conservati come ricchezza.
+Sono documentati:
+ID
+
+Oggetto
+
+Peso
+
+Censo
+
+Valore
+indicativo
+
+ITM-091
+
+Gioiello
+Comune
+
+1 kg
+
+II
+
+25 Cr
+
+ITM-092
+
+Gioiello
+Pregiato
+
+1 kg
+
+III
+
+75 Cr
+
+ITM-093
+
+Pietra Preziosa
+
+1 kg
+
+III
+
+100 Cr
+
+ITM-094
+
+Artefatto Storico
+Non Magico
+
+2 kg
+
+IV
+
+150 Cr
+
+ITM-095
+
+Reperto Raro di 3 kg
+Grande Valore
+
+V
+
+250 Cr
+
+Il Valore indicativo non equivale automaticamente al prezzo di vendita.
+Il prezzo realizzabile dipende da:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+Valutazione e Autenticazione;
+Mercato;
+Censo;
+Reputation;
+provenienza;
+autenticità;
+domanda;
+rischio;
+
+●​ Dossier.
+Un tesoro falso o non autenticato può quindi avere un valore realizzabile molto inferiore.
+Questo integra direttamente VIII.12 senza duplicarne le regole.
+
+VIII.13.11 — Componenti da Crafting
+Il blocco ITM-096–100 comprende componenti già selezionate e utilizzabili.
+ID
+
+Oggetto
+
+Peso
+
+Classe
+
+Valore
+
+ITM-096
+
+Componenti
+Meccanici
+
+1 kg
+
+US-M
+
+5 Cr
+
+ITM-097
+
+Componenti
+Chimici
+
+1 kg
+
+US-C
+
+5 Cr
+
+ITM-098
+
+Componenti
+Elettrici
+
+1 kg
+
+US-M
+
+8 Cr
+
+ITM-099
+
+Componenti
+Organici
+
+1 kg
+
+US-C
+
+8 Cr
+
+ITM-100
+
+Componenti
+Tecnologici
+Speciali
+
+1 kg
+
+US-E*
+
+20 Cr
+
+* US-E è applicabile soltanto quando la componente è effettivamente anomala/tecnologica.
+Gli ITM-CF rappresentano materiale già selezionato e utilizzabile. Non sostituiscono le U.S.
+quando un progetto richiede una quantità specifica di U.S.
+
+VIII.13.12 — Relazione con le U.S.
+Le U.S. — Unità di Scarto costituiscono una risorsa materiale astratta distinta dagli ITM.
+La struttura documentata è:
+Codice
+US-M
+
+Categoria
+Meccaniche/Balistiche
+
+Utilizzi
+metallo, meccanica, armi,
+armature
+
+US-C
+
+Chimiche/Organiche
+
+reagenti, fluidi, composti
+
+US-E
+
+Eteriche/Anomale
+
+tecnologia
+anomala,
+componenti speciali
+
+Ogni U.S. pesa 1 kg.
+La distinzione rimane:
+ITM-CF = componente/oggetto materiale già selezionato
+U.S. = risorsa astratta utilizzata da specifiche procedure di Crafting
+
+VIII.13.13 — Produzione degli ITM
+Gli ITM producibili possono essere classificati secondo cinque fasce:
+Classe
+
+Complessità
+
+Tempo indicativo
+
+P1
+
+Comune
+
+2 ore
+
+P2
+
+Specializzata
+
+4 ore
+
+P3
+
+Avanzata
+
+8 ore
+
+P4
+
+Eccezionale
+
+1 Downtime
+
+P5
+
+Unica
+
+2+ Downtime
+
+La classe di produzione non sostituisce la Competenza richiesta dal progetto.
+Quando è richiesta una prova:
+3D6 ≤ Competenza pertinente
+La Competenza viene determinata dal progetto.
+Tra gli esempi documentati:
+●​
+●​
+●​
+●​
+●​
+●​
+
+Medicina e Chirurgia;
+Artigianato e Fabbricazione;
+Materiali e Tecnologie;
+Elettrotecnica e Segnali;
+Meccanismi di Precisione;
+Tossicologia e Composti.
+
+VIII.13.14 — Successo, Fallimento e Fumble nella
+produzione
+Un successo completa il progetto secondo la relativa scheda.
+Un successo critico può, quando appropriato, produrre:
+●​
+●​
+●​
+●​
+
+risparmio di materiale;
+riduzione del tempo;
+maggiore qualità;
+recupero di componenti.
+
+Non crea automaticamente proprietà superiori.
+Un fallimento può comportare consumo di:
+●​ tempo;
+●​ materiali;
+●​ componenti.
+Il Fumble Reale è il naturale 18.
+Può produrre:
+●​
+●​
+●​
+●​
+●​
+
+perdita di materiali;
+danneggiamento dello strumento;
+perdita di tempo;
+configurazione errata;
+necessità di riparazione.
+
+Non produce automaticamente esplosioni, danni al Personaggio, sanguinamento o
+distruzione totale.
+
+VIII.13.15 — Riparazione degli ITM
+Gli ITM ordinari non utilizzano un sistema universale di Durabilità.
+Quando necessario, possono assumere gli stati:
+Integro → Danneggiato → Inutilizzabile
+La riparazione richiede, quando pertinente:
+●​
+●​
+●​
+●​
+
+strumento appropriato;
+Competenza appropriata;
+materiali;
+tempo.
+
+La riparazione non può trasformare automaticamente un ITM comune in un oggetto
+superiore.
+
+VIII.13.16 — Consumabili
+Un consumabile viene consumato quando la relativa procedura lo specifica.
+Esempi documentati:
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+razioni;
+bendaggi;
+disinfettanti;
+filtri;
+torce chimiche;
+reagenti;
+componenti.
+
+Il consumo deve essere indicato dalla scheda o dalla procedura pertinente.
+
+VIII.13.17 — Equipment e Occupation
+Le Occupation possono fornire dotazioni iniziali.
+Questa dotazione:
+●​ non costituisce una nuova fonte di PExp;
+●​ non crea una nuova Competenza;
+●​ assegna semplicemente gli oggetti previsti dall'Occupation.
+Il valore economico dell'oggetto rimane quello del catalogo.
+
+VIII.13.18 — Stato del Registro
+
+🟢 LOCK ALPHA
+
+Il catalogo ITM recuperato è dichiarato LOCK ALPHA nella fonte.
+Sono quindi consolidati a livello strutturale:
+●​ definizione ITM;
+●​ confini rispetto alle altre categorie;
+●​ categorie K/M/T/S/C/V/CF/P/X;
+
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+●​
+
+struttura dei record;
+regola dello strumento necessario;
+separazione Competenza/ITM;
+relazione ITM/U.S.;
+produzione;
+riparazione;
+consumabili;
+dotazioni professionali.
+
+🟡 BETA / DA MANTENERE DISTINTO
+I singoli valori economici del catalogo devono essere letti insieme al sistema Censo +
+Mercato + Reputation.
+Il valore riportato nella scheda non equivale automaticamente al prezzo effettivamente
+realizzabile sul Mercato.
+
+🔴 OPEN — RECORD NON RECUPERATI
+
+La fonte attualmente recuperata documenta il catalogo fino a ITM-100.
+Eventuali record successivi non vengono ricostruiti a memoria.
+Regola del Master Core:
+Un ID non recuperato rimane OPEN fino al recupero del record effettivo o alla sua
+ricostruzione documentata e verificata.
+Questo impedisce di trasformare un numero presente nell'ID Registry in un oggetto
+inventato.
+
+VIII.13.19 — Relazione con gli altri registri
+Il Registro Equipment deve essere collegato senza duplicazioni a:
+VIII.2 — Armi
+VIII.3 — Armature
+VIII.4 — Oggetti
+VIII.5 — Munizioni
+VIII.7 — Materiali
+VIII.8 — Crafting
+
+VIII.9 — Ricette
+VIII.10 — Scavenging
+VIII.12 — Mercato
+Il principio è:
+Il Registro identifica l'oggetto; il relativo sottosistema ne disciplina l'uso.
+Un ITM non deve quindi contenere una seconda versione delle regole di Crafting, Combat o
+Mercato.
+
+VIII.13.20 — Verdetto
+VIII.13 — REGISTRO EQUIPMENT
+Architettura: PASS
+Catalogo ITM recuperato: LOCK ALPHA
+Record documentati: ITM-001–100
+Record oltre ITM-100: OPEN / da recuperare prima di essere dichiarati canonici
+Economia: integrata con Censo + Mercato + Reputation
+U.S. ≠ ITM
+ITM ≠ Competenza
+ITM ≠ Talento
+ITM ≠ PExp
+Con VIII.13 viene completata la struttura del Capitolo VIII — Equipment, Mercato e
+Crafting a livello di sezioni previste dall'Indice Master. L'indice conferma infatti VIII.13 come
+ultima sezione del capitolo e IX.1 come apertura del Manuale del Custode.
+
+
