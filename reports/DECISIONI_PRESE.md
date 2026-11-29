@@ -62,3 +62,10 @@ Queste decisioni sono la base della revisione **LB2** del manuale e del motore. 
 | 35 | PM a metà carriera | +1 PM massimo per livello di Lancio posseduto (max +8, tetto 25) |
 | 36 | Archetipi senza armi | Arma base nei kit: pistola compatta + 10 cartucce (12 archetipi) o randello (7 archetipi), pagata con i Crediti residui |
 | 37 | Uso generale delle armi | Armi semplici (randello, coltello, pistola compatta, balestra leggera) a Target Base 8 senza la Macro (XVI.6.7) |
+
+## Talenti nell'IPC e ruoli
+| # | Tema | Decisione |
+|---|---|---|
+| 38 | Mischia contro armi a distanza | Bonus di mischia: +3 danno (Gate ≤16) / +4 (Gate 17-18) a una mano; il doppio e +1 PEN a due mani (XVI.6.8) |
+| 39 | Magia offensiva con i Talenti | +1 danno per Maestria H sulla Sub-Qualità d'attacco (max +3); +1 Target agli incantesimi d'attacco dal Talento di accesso al Lancio (XVI.4.9) |
+| 40 | Tiratori ai livelli alti | Bonus al Target oltre 18 convertiti in +1 danno per punto (XVI.6.9) |

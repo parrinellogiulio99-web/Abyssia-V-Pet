@@ -56,15 +56,76 @@ def attack_value_per_round(att: Combatant, attack: Attack, defender: Combatant, 
     return n * p * dmg
 
 
-def dpr(att: Combatant, defenders: Sequence[Combatant], defended_share: float = 0.5) -> float:
-    """Danno per round medio contro gli avversari dati, con l'attacco migliore."""
+def _use_value(att: Combatant, attack: Attack, defenders: Sequence[Combatant], defended_share: float) -> float:
+    """Danno netto atteso di UN uso dell'attacco, mediato sui difensori."""
+    tot = 0.0
+    for d in defenders:
+        p_free = float(hit_probability(attack.target))
+        dt = d.best_defense(attack)
+        if dt:
+            bonus = getattr(d, "_eff_def_bonus", 0.0)
+            p_def = float(hit_probability(attack.target, dt[1] + bonus)) if bonus else float(hit_probability(attack.target, dt[1]))
+            p = defended_share * p_def + (1 - defended_share) * p_free
+        else:
+            p = p_free
+        dmg = attack.damage
+        tot += p * _expected_capped_net(dmg.dice, dmg.bonus, dmg.pen, dmg.admits_pa, d.pa, max(1, d.pf_max))
+    return tot / len(defenders)
+
+
+def fight_allocation(att: Combatant, defenders: Sequence[Combatant], defended_share: float = 0.5,
+                     rounds: int = REFERENCE_ROUNDS) -> Tuple[float, float]:
+    """Ripartizione ottimale di AP e PM su uno scontro di ``rounds`` round.
+
+    Restituisce (danno per round, PM non spesi). Usi massimi per round: quota offensiva 3 e AP;
+    gli attacchi a costo PM (Talenti, incantesimi) si scelgono per enumerazione esaustiva.
+    """
     if not defenders or not att.attacks:
-        return 0.0
-    best = 0.0
-    for a in att.attacks:
-        v = sum(attack_value_per_round(att, a, d, defended_share) for d in defenders) / len(defenders)
-        best = max(best, v)
-    return best
+        return 0.0, float(att.pm)
+    opts = [(a, _use_value(att, a, defenders, defended_share)) for a in att.attacks]
+    free = [(a, v) for a, v in opts if a.pm_cost == 0]
+    paid_all = [(a, v) for a, v in opts if a.pm_cost > 0]
+    by_val = sorted(paid_all, key=lambda x: -x[1])[:3]
+    by_eff = sorted(paid_all, key=lambda x: -x[1] / x[0].pm_cost)[:2]
+    paid = list({id(a): (a, v) for a, v in by_val + by_eff}.values())
+    slots = rounds * OFFENSIVE_QUOTA
+    ap_total = rounds * att.ap_budget
+    best_free_per_ap = max(((v / max(1, a.ap)), a.ap, v) for a, v in free) if free else None
+    best = (0.0, float(att.pm))
+    ranges = [range(0, min(slots, att.pm // max(1, a.pm_cost)) + 1) for a, _ in paid]
+    import itertools as _it
+    for counts in _it.product(*ranges) if paid else [()]:
+        uses = sum(counts)
+        pm_used = sum(c * a.pm_cost for c, (a, _) in zip(counts, paid))
+        ap_used = sum(c * a.ap for c, (a, _) in zip(counts, paid))
+        if uses > slots or pm_used > att.pm or ap_used > ap_total:
+            continue
+        # per round non si superano AP e quota: controllo medio
+        if any(c * a.ap > ap_total for c, (a, _) in zip(counts, paid)):
+            continue
+        val = sum(c * v for c, (_, v) in zip(counts, paid))
+        if best_free_per_ap:
+            _, fap, fv = best_free_per_ap
+            n_free = min(slots - uses, (ap_total - ap_used) // max(1, fap))
+            val += n_free * fv
+        if val > best[0] + 1e-12:
+            best = (val, float(att.pm - pm_used))
+    return best[0] / rounds, best[1]
+
+
+def dpr(att: Combatant, defenders: Sequence[Combatant], defended_share: float = 0.5) -> float:
+    """Danno per round con ripartizione ottimale di AP, quota offensiva e PM (Talenti, incantesimi)."""
+    return fight_allocation(att, defenders, defended_share)[0]
+
+
+def _with_defense_talent(c: Combatant, pm_left: float, defenses_per_round: float = 1.0) -> Combatant:
+    """Applica il Talento di Difesa con i PM avanzati: bonus × quota di Difese potenziate."""
+    if not c.defense_talent:
+        return c
+    bonus, cost = c.defense_talent
+    f = min(1.0, pm_left / (REFERENCE_ROUNDS * defenses_per_round * cost)) if cost > 0 else 1.0
+    c._eff_def_bonus = bonus * f
+    return c
 
 
 def side_strength(side: Sequence[Combatant], opponents: Sequence[Combatant], defended_share: float = 0.5) -> float:
@@ -93,8 +154,11 @@ def unit_terms(c: Combatant, ref: Optional[Combatant] = None) -> Tuple[float, fl
     """(offesa relativa, tenuta relativa) di un'unita' rispetto a R."""
     ref = ref or reference_combatant()
     d_rr = dpr(ref, [ref])
-    off = dpr(c, [ref]) / d_rr
+    off_val, pm_left = fight_allocation(c, [ref])
+    off = off_val / d_rr
+    _with_defense_talent(c, pm_left)
     d_in = dpr(ref, [c])
+    c._eff_def_bonus = 0.0
     ten = (c.pf_max / d_in) / (ref.pf_max / d_rr) if d_in > 0 else math.inf
     return off, ten
 

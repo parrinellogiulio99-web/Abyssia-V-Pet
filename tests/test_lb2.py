@@ -54,3 +54,19 @@ def test_ranghi_di_minaccia_XVI_9():
 
 def test_pm_per_livello_di_lancio_XVI_4_8():
     assert [P.pm_casting_level_bonus(n) for n in (0, 1, 3, 8, 10)] == [0, 1, 3, 8, 8]
+
+
+def test_bonus_mischia_XVI_6_8():
+    assert PM.melee_bonus(12) == (3, 0) and PM.melee_bonus(17) == (4, 0)
+    assert PM.melee_bonus(16, True) == (6, 1) and PM.melee_bonus(18, True) == (8, 1)
+
+
+def test_pg_di_riferimento_e_progressione():
+    from abyssis.reference_pg import reference_pc, reference_party, _cap_target
+    from abyssis.pressure import catalog_ipc
+    ipcs = [catalog_ipc(reference_party(g)) for g in (1, 9, 17, 25, 33)]
+    assert ipcs == sorted(ipcs)                                   # l'IPC cresce con il Grado
+    t, d = _cap_target(21, DamageProfile.parse("1D6"))
+    assert t == 18 and d.bonus == 3                               # XVI.6.9
+    c = reference_pc("lanciatore", 33)
+    assert c.pm <= 25 and max(a.target for a in c.attacks) <= 18

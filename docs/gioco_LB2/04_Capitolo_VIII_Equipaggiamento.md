@@ -44,6 +44,8 @@ Copie, kit e sistemi condivisi conservano l’identità dell’esemplare secondo
 
 # VIII.2 Armi munizioni e caricatori
 
+*Edizione LB2: alle armi da mischia si applica il bonus di mischia di XVI.6.8; alle armi di Gate pari +2 IP (XVI.6.1).*
+
 ## VIII.2.1 Accesso e campi comuni
 
 Le ventisei categorie seguenti comprendono otto modelli professionali ciascuna, con Gate CAP da 11 a 18. Il numero identifica il requisito del modello, distinto dal Grado del personaggio. Le varianti comuni compaiono accanto alla propria categoria con Gate 9 o 10. Tutte richiedono Possesso della Macro d’impiego; per la spada versatile il controllo è separato per i due assetti. WM-01 ha il proprio accesso specifico in VIII.2.28.

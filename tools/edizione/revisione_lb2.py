@@ -109,6 +109,10 @@ def apply_edits(texts):
     rx(texts, "04", r"(Gate CAP M-6: 1[5-8] \\\| PA integra: )(\d)", armor_pa, None or _count(texts, "04", r"Gate CAP M-6: 1[5-8] \\\| PA integra: \d"),
        "Decisione 14 PA +1 serie 15-18")
 
+    rep(texts, "04", "# VIII.2 Armi munizioni e caricatori\n",
+        "# VIII.2 Armi munizioni e caricatori\n\n*Edizione LB2: alle armi da mischia si applica il bonus di mischia di XVI.6.8; alle armi di Gate pari +2 IP (XVI.6.1).*\n",
+        1, "Decisione 38 nota VIII.2")
+
     # ---------------- magia (decisioni 6, 7, 8, 32) ----------------
     def dar_principal(m):
         g = ROMAN[m.group(2)]

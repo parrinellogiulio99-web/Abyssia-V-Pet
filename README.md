@@ -4,7 +4,7 @@ Sistema di gioco di ruolo originale, basato su 3D6 roll-under. È pensato per il
 
 - **Gioco completo, edizione LB2 (PDF)**: [`docs/3D6_ABYSSIS_LB2_Gioco_completo.pdf`](docs/3D6_ABYSSIS_LB2_Gioco_completo.pdf): 979 pagine, revisionato e bilanciato; testo sorgente in `docs/gioco_LB2/`.
 - **Regole di partenza**: revisione **LB1** (16/10/2026), in `docs/regole/` (originale non modificato).
-- **Decisioni dell'autore**: [`reports/DECISIONI_PRESE.md`](reports/DECISIONI_PRESE.md) (37 decisioni). Modifiche puntuali LB1 → LB2: [`reports/REVISIONE_LB2_registro.md`](reports/REVISIONE_LB2_registro.md). Verifica del bilanciamento: [`reports/BILANCIAMENTO_LB2.md`](reports/BILANCIAMENTO_LB2.md).
+- **Decisioni dell'autore**: [`reports/DECISIONI_PRESE.md`](reports/DECISIONI_PRESE.md) (40 decisioni). Modifiche puntuali LB1 → LB2: [`reports/REVISIONE_LB2_registro.md`](reports/REVISIONE_LB2_registro.md). Verifica del bilanciamento: [`reports/BILANCIAMENTO_LB2.md`](reports/BILANCIAMENTO_LB2.md).
 - **Stato**: aritmetica verificata. Le decisioni di design ancora aperte sono in `reports/DECISIONI.md`.
 - **Rapporto completo**: [`reports/VALIDAZIONE.md`](reports/VALIDAZIONE.md).
 - **Errata E1** (correzioni a LB1, compreso il nuovo spareggio): [`reports/ERRATA.md`](reports/ERRATA.md).
@@ -60,10 +60,11 @@ python3 tools/tabelle_probabilita.py   # rigenera reports/probabilita.md
 python3 tools/simula_bestiario.py      # rigenera reports/simulazioni_bestiario.md
 python3 tools/calibra_ipc.py           # ricalibra l'IPC (reports/pwr_calibrazione.json)
 python3 tools/bilanciamento_lb2.py     # verifica il bilanciamento LB2
+python3 tools/progressione_ipc.py      # IPC dei PG per Grado (Talenti e incantesimi) e ranghi consigliati
 python3 tools/edizione/revisione_lb2.py && python3 tools/edizione/genera_pdf.py   # rigenera edizione LB2 e PDF
 ```
 
-Risultato attuale: 82 test superati; 40.032 asserzioni superate e 16 fallite. Le 16 fallite corrispondono ad anomalie note del testo, documentate e attese finché il manuale non viene corretto.
+Risultato attuale: 84 test superati; 40.032 asserzioni superate e 16 fallite. Le 16 fallite corrispondono ad anomalie note del testo, documentate e attese finché il manuale non viene corretto.
 
 ## Principi del motore
 

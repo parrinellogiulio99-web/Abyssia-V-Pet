@@ -167,3 +167,13 @@ WIND_TABLE = {1: ("calmo", 0, 1.0), 2: ("calmo", 0, 1.0), 3: ("moderato", -1, 1.
 def wind(d6: int):
     """LB2 XVI.2.4: (condizione, modificatore alla conduzione, moltiplicatore della crociera)."""
     return WIND_TABLE[d6]
+
+
+MELEE_CATEGORIES_ONE_HAND = ("CAT-M01", "CAT-M02", "CAT-M03", "CAT-M04", "CAT-M05", "CAT-M06", "CAT-M07")
+MELEE_CATEGORIES_TWO_HAND = ("CAT-M08", "CAT-M09", "CAT-M10")
+
+
+def melee_bonus(gate: int, two_handed: bool = False):
+    """LB2 XVI.6.8: (bonus al lordo, bonus PEN) delle armi da mischia professionali e comuni."""
+    b = 3 if gate <= 16 else 4
+    return (2 * b, 1) if two_handed else (b, 0)

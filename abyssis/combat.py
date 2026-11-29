@@ -194,6 +194,7 @@ class Combatant:
     ceased: bool = False
     defense_reserve: int = 0     # politica: AP da tenere per le Difese durante il proprio turno
     pillars: Dict[str, int] = field(default_factory=dict)   # per la parita' d'Iniziativa (PM-01)
+    defense_talent: Optional[Tuple[int, int]] = None        # (bonus al Target di Difesa, costo PM per uso)
     log: List[str] = field(default_factory=list)
 
     def __post_init__(self):

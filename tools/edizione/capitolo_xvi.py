@@ -160,7 +160,9 @@ XVI.4.6 **Contromisure estese.** Cerchio di avversione protegge da tutte le evoc
 
 XVI.4.7 **Cadenza dei Gradi alti.** I Gradi VIII restano colpi decisivi: circa un lancio per riserva piena.
 
-XVI.4.8 **PM e carriera magica.** Ogni livello di Lancio posseduto aggiunge +1 al Massimo dei PM, fino a +8, entro il tetto totale di 25 (II.2.6). Effetto verificato: il lanciatore offensivo ottiene circa il 78% del danno marziale per scontro alla creazione, il 50% a metà carriera, il 59% ai Gradi avanzati e il 53% al vertice. A questo si aggiungono gittata, aree, assenza di Parata e controllo.
+XVI.4.9 **Talenti della magia offensiva.** Ogni Maestria magica (H) sulla Sub-Qualità di un incantesimo d'attacco aggiunge +1 al danno lordo di quell'incantesimo (massimo +3). Il Talento di accesso al Lancio concede +1 al Target degli incantesimi d'attacco della propria Scuola. Il lanciatore offensivo raggiunge così il 56-70% dell'offesa del combattente da mischia ai Gradi avanzati, e resta il ruolo con più gittata, aree e controllo (`reports/PROGRESSIONE_IPC.md`).
+
+XVI.4.8 **PM e carriera magica.** Ogni livello di Lancio posseduto aggiunge +1 al Massimo dei PM, fino a +8, entro il tetto totale di 25 (II.2.6). Effetto verificato, a confronto con un'arma senza Talenti: il lanciatore offensivo ottiene circa il 78% del danno per scontro alla creazione, il 50% a metà carriera, il 59% ai Gradi avanzati e il 53% al vertice. A questo si aggiungono gittata, aree, assenza di Parata e controllo.
 
 # XVI.5 PWR, IPC e difficoltà degli incontri
 
@@ -204,6 +206,10 @@ XVI.6.6 **Arma base nei kit (VIII.5).** I kit degli archetipi che non contenevan
 
 I Crediti residui stampati in III.2.2 si riducono del costo dell'arma; masse e Carico restano entro i limiti. L'arma si usa con le Macro dell'archetipo o, in mancanza, con l'uso generale di XVI.6.7.
 
+XVI.6.8 **Bonus di mischia (VIII.2).** Le armi da mischia (categorie CAT-M01-M10, comuni e professionali) aggiungono al danno lordo: +3 per Gate fino a 16 e +4 per Gate 17-18 se a una mano; +6/+8 e +1 PEN se a due mani. A parità di Gate un'arma da mischia a una mano infligge così circa il 78% del danno per AP di un'arma da fuoco e una a due mani circa lo stesso, contro il 35-45% di LB1. Il bonus non si applica agli attacchi naturali delle creature né a REF-NU.
+
+XVI.6.9 **Target oltre 18.** Ogni punto di bonus al Target concesso da Talenti, Sub-Talenti o Maestrie che porterebbe il Target d'attacco oltre 18 diventa +1 al danno lordo di quell'attacco. Il Target resta 18 (Fumble invariato).
+
 XVI.6.7 **Uso generale delle armi semplici (IV.1.3).** Senza la Macro pertinente, chiunque usa le armi semplici (randello WM-01, coltello WM-02, pistole compatte CAT-F01, balestre leggere CAT-D07) con Target Base 8 invece di 6, entro il CAP. Le altre armi seguono l'uso generale ordinario. Effetto: il personaggio non addestrato colpisce circa una volta su quattro, contro più di due su tre di un combattente addestrato.
 
 # XVI.7 Ranghi di minaccia e scontri epici
@@ -218,28 +224,34 @@ Facoltà, PA nativa e PEN restano invariate. Il rango si annota accanto all'ID (
 
 XVI.7.2 **Effetto sull'IPC.** In mediana sul Bestiario ogni rango moltiplica l'IPC per circa 2,9 (Veterano), 6,1 (Élite) e 10,3 (Leggendario). I PF dei ranghi possono superare il tetto di 60: è una regola speciale dei ranghi. Il premio d'incontro usa il Grado IPC effettivo, come in XVI.5.5.
 
-XVI.7.3 **Rango consigliato.** Grado d'incontro della tipologia mediana di ogni classe per 4 PG tipici del Grado indicato. I PG di riferimento sono senza Talenti né incantesimi; i gruppi reali sono più forti, quindi conviene salire di un rango in caso di dubbio.
+XVI.7.3 **Rango consigliato.** Grado d'incontro della tipologia mediana di ogni classe per il gruppo di riferimento (due combattenti, un tiratore, un lanciatore) costruito con Talenti, Sub-Talenti e incantesimi (`reports/PROGRESSIONE_IPC.md`, che riporta anche i Gradi PG intermedi). Per uno scontro impegnativo si sceglie il rango che porta al Grado d'incontro 5-12.
 
 | Grado PG | Classe | Base | Veterano | Élite | Leggendario |
 |---|---|---|---|---|---|
-| I | Singolo | 1 | 4 | 14 | 16 |
+| I | Singolo | 1 | 4 | 12 | 16 |
 | I | Gruppo | 4 | 16 | 16 | 16 |
-| XII | Singolo | 1 | 1 | 2 | 5 |
-| XII | Gruppo | 1 | 3 | 16 | 16 |
-| XII | Mini Boss | 2 | 6 | 11 | 16 |
-| XII | Boss | 6 | 12 | 16 | 16 |
-| XXV | Gruppo | 1 | 1 | 8 | 16 |
-| XXV | Mini Boss | 1 | 2 | 4 | 7 |
-| XXV | Boss | 2 | 5 | 8 | 13 |
-| XXXIII | Gruppo | 1 | 1 | 5 | 11 |
-| XXXIII | Mini Boss | 1 | 1 | 2 | 4 |
-| XXXIII | Boss | 1 | 3 | 5 | 8 |
+| I | Mini Boss | 14 | 16 | 16 | 16 |
+| IX | Singolo | 1 | 1 | 4 | 9 |
+| IX | Gruppo | 1 | 8 | 16 | 16 |
+| IX | Mini Boss | 5 | 11 | 16 | 16 |
+| IX | Boss | 11 | 16 | 16 | 16 |
+| XVII | Singolo | 1 | 1 | 2 | 4 |
+| XVII | Gruppo | 1 | 4 | 16 | 16 |
+| XVII | Mini Boss | 2 | 5 | 9 | 15 |
+| XVII | Boss | 5 | 10 | 16 | 16 |
+| XXV | Singolo | 1 | 1 | 1 | 2 |
+| XXV | Gruppo | 1 | 2 | 11 | 16 |
+| XXV | Mini Boss | 1 | 3 | 6 | 10 |
+| XXV | Boss | 3 | 6 | 11 | 16 |
+| XXXIII | Gruppo | 1 | 1 | 6 | 15 |
+| XXXIII | Mini Boss | 1 | 1 | 3 | 5 |
+| XXXIII | Boss | 1 | 3 | 6 | 9 |
 
 Ai Gradi PG più alti la sfida si costruisce combinando più tipologie nello stesso incontro: l'IPC dello schieramento è (somma delle offese) × (somma delle tenute), quindi due Boss valgono circa quattro volte uno. A questo si aggiungono gli scontri epici di XVI.7.4.
 
 XVI.7.4 **Scontri epici.** OST-G16, OST-G17, OST-G18, OST-G19, OST-G20, OST-MB09, OST-MB10 e OST-B10 (IPC da 466 a 3.220) sono **scontri epici**, pensati per gruppi di 5-6 PG al vertice o per le condizioni di vittoria alternative di XII.13. La loro scheda resta invariata; la Guida li dichiara epici nella preparazione dell'incontro.
 
-XVI.7.5 **IPC di riferimento dei PG.** Valori indicativi per un gruppo di 4 PG combattenti tipici, senza Talenti né incantesimi: Grado I 29; Grado XII 148; Grado XXV 342; Grado XXXIII 528. Il valore esatto si calcola dalla scheda (XVI.5.2) o con il motore digitale.
+XVI.7.5 **IPC di riferimento dei PG.** Gruppo di riferimento di 4 PG (due combattenti, un tiratore, un lanciatore) con Talenti e incantesimi: Grado I 34; V 54; IX 90; XIII 132; XVII 171; XXI 236; XXV 264; XXIX 318; XXXIII 468. Il valore esatto si calcola dalla scheda (XVI.5.2) o con il motore digitale.
 
 # XVI.8 Matrice VI.15.1 aggiornata
 

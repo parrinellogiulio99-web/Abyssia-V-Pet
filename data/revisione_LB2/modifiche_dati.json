@@ -386,7 +386,10 @@
     6.1,
     10.3
    ]
-  }
+  },
+  "melee_bonus": "+3 lordo (Gate <=16) / +4 (17-18) a una mano; +6/+8 e +1 PEN a due mani (XVI.6.8)",
+  "target_overflow": "bonus al Target da Talenti oltre 18 -> +1 lordo per punto (XVI.6.9)",
+  "magic_talents": "+1 lordo per H sulla Sub-Qualita' d'attacco (max +3); +1 Target da Talento di accesso al Lancio (XVI.4.9)"
  },
  "kits": [
   {
